@@ -136,12 +136,12 @@ int main() {
 	auto remove_monkey = [&](int i) -> void {
 		auto ps = remove_node(monkey_locs[i]);
 		for (int z = 0; z < 2; z++) {
-			for (int x = 0; x < 2; x++) {
-				assert(ps[z][x].first == &monkey_nodes[i][2*z+x]);
-				assert(ps[z][x].second == false);
-				assert(!monkey_nodes[i][2*z+x].p);
-				assert(!monkey_nodes[i][2*z+x].c[0]);
-				assert(!monkey_nodes[i][2*z+x].c[1]);
+			for (int v = 0; v < 2; v++) {
+				assert(ps[z][v].first == &monkey_nodes[i][2*z+v]);
+				assert(ps[z][v].second == false);
+				assert(!ps[z][v].first->p);
+				assert(!ps[z][v].first->c[0]);
+				assert(!ps[z][v].first->c[1]);
 			}
 		}
 	};
@@ -200,7 +200,19 @@ int main() {
 	std::vector<std::array<splay_node, 2>> mirror_nodes(M+Q);
 	int nxt_mirror_node = 0;
 	auto remove_mirror = [&](int x, int y) -> void {
-		remove_node({x, y});
+		auto ps = remove_node({x, y});
+		for (int z = 0; z < 2; z++) {
+			for (int v = 0; v < 2; v++) {
+				assert(ps[z][v].second == z);
+				assert(!ps[z][v].first->p);
+				assert(!ps[z][v].first->c[0]);
+				assert(!ps[z][v].first->c[1]);
+			}
+		}
+		assert(
+			(ps[0][0].first == ps[1][0].first && ps[0][1].first == ps[1][1].first)
+			|| (ps[0][0].first == ps[1][1].first && ps[0][1].first == ps[1][0].first)
+		);
 	};
 	auto maybe_remove_mirror = [&](int x, int y) -> void {
 		auto itx = lines[0][x].find(y);
