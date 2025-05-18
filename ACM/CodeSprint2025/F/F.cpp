@@ -313,6 +313,7 @@ int main() {
 			return -1;
 		} else {
 			it = get_rightmost(it);
+			cerr << "got " << dbg(it) << '\n';
 			splay_node* st = monkey_nodes.data()->data();
 			if (st <= it && it < (st + 4 * N)) {
 				return int(it - st) / 4 + 1;
