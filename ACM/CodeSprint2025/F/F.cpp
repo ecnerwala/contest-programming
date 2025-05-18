@@ -152,7 +152,7 @@ int main() {
 		cerr << "split " << dbg2(l) << ' ' << dbg2(r) << '\n';
 		auto it = get_line(l);
 		assert(!it->p);
-		dump_tree(it);
+		//dump_tree(it);
 		if (it->is_cyc) {
 			it->is_cyc = false;
 			auto v = cut_right(it);
@@ -192,7 +192,7 @@ int main() {
 			it->c[1] = jt;
 			jt->p = it;
 		}
-		dump_tree(it);
+		//dump_tree(it);
 	};
 
 
@@ -326,7 +326,7 @@ int main() {
 		assert(!it->p);
 		assert(!it->is_cyc);
 		assert(!it->c[0]);
-		dump_tree(it);
+		//dump_tree(it);
 		if (!it->c[1]) {
 			return -1;
 		} else {
