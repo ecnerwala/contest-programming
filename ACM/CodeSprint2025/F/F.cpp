@@ -232,7 +232,7 @@ int main() {
 		auto it = get_rightmost(get_line({&monkey_nodes[i][idx], false}));
 		splay_node* st = monkey_nodes.data()->data();
 		if (st <= it && it < (st + 4 * N)) {
-			return int(it - st) / 4 + 1;
+			return int(it - st) / 4;
 		} else {
 			return -1;
 		}
