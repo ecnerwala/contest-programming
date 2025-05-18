@@ -149,7 +149,7 @@ int main() {
 	};
 
 	auto split = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
-		cerr << "split " << dbg2(l) << ' ' << dbg2(r) << '\n';
+		//cerr << "split " << dbg2(l) << ' ' << dbg2(r) << '\n';
 		auto it = get_line(l);
 		assert(!it->p);
 		//dump_tree(it);
@@ -174,7 +174,7 @@ int main() {
 		}
 	};
 	auto merge = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
-		cerr << "merge " << dbg2(l) << ' ' << dbg2(r) << '\n';
+		//cerr << "merge " << dbg2(l) << ' ' << dbg2(r) << '\n';
 		auto it = get_line(l);
 		assert(!it->p);
 		assert(!it->is_cyc);
@@ -287,7 +287,7 @@ int main() {
 		if (itx != lines[0][x].end()) remove_mirror(x, y);
 	};
 	auto set_mirror = [&](int x, int y, char c) -> void {
-		cerr << "set " << x << ' ' << y << ' ' << c << '\n';
+		//cerr << "set " << x << ' ' << y << ' ' << c << '\n';
 		auto& nodes = mirror_nodes[nxt_mirror_node++];
 		if (c == '\\') {
 			insert_node({x, y}, {
@@ -322,7 +322,7 @@ int main() {
 		else if (d == 'E') idx = 3;
 		else assert(false);
 		auto it = get_line({&monkey_nodes[i][idx], false});
-		cerr << "query " << dbg(it) << '\n';
+		//cerr << "query " << dbg(it) << '\n';
 		assert(!it->p);
 		assert(!it->is_cyc);
 		assert(!it->c[0]);
@@ -331,7 +331,7 @@ int main() {
 			return -1;
 		} else {
 			it = get_rightmost(it);
-			cerr << "got " << dbg(it) << '\n';
+			//cerr << "got " << dbg(it) << '\n';
 			splay_node* st = monkey_nodes.data()->data();
 			if (st <= it && it < (st + 4 * N)) {
 				return int(it - st) / 4 + 1;
@@ -349,7 +349,6 @@ int main() {
 		int x, y; char c; cin >> x >> y >> c;
 		set_mirror(x, y, c);
 	}
-	cerr << "done inserting mirrors" << '\n';
 	int ENCRYPT_S = 0;
 	for (int q = 0; q < Q; q++) {
 		int op; cin >> op;
