@@ -122,6 +122,39 @@ template <typename T> T power(T a, long long b) {
 	T r = 1; while (b) { if (b & 1) r *= a; b >>= 1; a *= a; } return r;
 }
 
+using num = modnum<int(1e9)+7>;
+num solve(std::vector<int> A, std::vector<int> B) {
+	int N = int(A.size());
+	for (int i = 0; i < N; i++) {
+		if ((A[i] == 0) != (i == 0)) return 0;
+		if ((B[i] == 0) != (i == 1)) return 0;
+	}
+	if (A[1] != B[0]) return 0;
+	int L = A[1];
+	std::vector<std::vector<int>> cnts(L+1);
+	for (int i = 0; i < N; i++) {
+		if (A[i] + B[i] < L) return 0;
+		if (std::abs(A[i] - B[i]) > L) return 0;
+		if ((A[i] ^ B[i] ^ L) & 1) return 0;
+		int p = (A[i] - B[i] + L) / 2;
+		int d = (A[i] + B[i] - L) / 2;
+		cnts[p].push_back(d);
+	}
+	num ans = 1;
+	for (auto& v : cnts) {
+		std::vector<int> freq(v.size());
+		for (auto a : v) {
+			if (a >= int(freq.size())) return 0;
+			freq[a]++;
+		}
+		if (freq[0] != 1) return 0;
+		for (auto a : v) {
+			if (a) ans *= freq[a-1];
+		}
+	}
+	return ans;
+}
+
 int main() {
 	using namespace std;
 	ios_base::sync_with_stdio(false), cin.tie(nullptr);
@@ -131,37 +164,7 @@ int main() {
 	for (auto& a : A) cin >> a;
 	std::vector<int> B(N);
 	for (auto& b : B) cin >> b;
-	using num = modnum<int(1e9)+7>;
-	cout << [&]() -> num {
-		for (int i = 0; i < N; i++) {
-			if ((A[i] == 0) != (i == 0)) return 0;
-			if ((B[i] == 0) != (i == 1)) return 0;
-		}
-		if (A[1] != B[0]) return 0;
-		int L = A[1];
-		std::vector<std::vector<int>> cnts(L+1);
-		for (int i = 0; i < N; i++) {
-			if (A[i] + B[i] < L) return 0;
-			if (std::abs(A[i] - B[i]) > L) return 0;
-			if ((A[i] ^ B[i] ^ L) & 1) return 0;
-			int p = (A[i] - B[i] + L) / 2;
-			int d = (A[i] + B[i] - L) / 2;
-			cnts[p].push_back(d);
-		}
-		num ans = 1;
-		for (auto& v : cnts) {
-			std::vector<int> freq(v.size());
-			for (auto a : v) {
-				if (a >= int(freq.size())) return 0;
-				freq[a]++;
-			}
-			if (freq[0] != 1) return 0;
-			for (auto a : v) {
-				if (a) ans *= freq[a-1];
-			}
-		}
-		return ans;
-	}() << '\n';
+	cout << solve(A, B) << '\n';
 
 	return 0;
 }
