@@ -272,6 +272,7 @@ int main() {
 		int x, y; char c; cin >> x >> y >> c;
 		set_mirror(x, y, c);
 	}
+	cerr << "done inserting mirrors" << '\n';
 	int ENCRYPT_S = 0;
 	for (int q = 0; q < Q; q++) {
 		int op; cin >> op;
