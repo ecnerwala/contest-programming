@@ -129,10 +129,12 @@ int main() {
 				assert(!v->c[1]);
 				assert(it != v);
 				assert(!v->is_cyc);
+				assert(!v->lazy_flip);
 				v->c[1] = it;
 				it->p = v;
 			}
 		} else {
+			assert(!it->lazy_flip);
 			assert(it->c[1]);
 			it->c[1]->p = nullptr;
 			it->c[1] = nullptr;
