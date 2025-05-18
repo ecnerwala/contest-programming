@@ -159,6 +159,7 @@ int main() {
 				v->do_flip();
 				auto x = get_line(ps[z][0]);
 				assert(!x->c[1]);
+				assert(!v->p);
 				x->c[1] = v;
 				v->p = x;
 			}
@@ -171,6 +172,7 @@ int main() {
 				v->do_flip();
 				auto x = get_line(ps[z][1]);
 				assert(!x->c[1]);
+				assert(!v->p);
 				x->c[1] = v;
 				v->p = x;
 			}
