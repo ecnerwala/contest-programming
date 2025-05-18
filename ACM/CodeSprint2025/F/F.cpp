@@ -91,6 +91,19 @@ int main() {
 	auto dbg2 = [&](std::pair<splay_node*, bool> v) -> std::string {
 		return dbg(v.first) + "+-"[v.second];
 	};
+	auto dump_tree = [&](splay_node* rt) -> void {
+		auto dump_tree_rec = [&](auto&& self, splay_node* x) -> void {
+			if (!x) return;
+			x->downdate();
+			self(self, x->c[0]);
+			cerr << dbg(x) << "+-"[x->dir] << ' ';
+			self(self, x->c[1]);
+		};
+		assert(!rt->p);
+		dump_tree_rec(dump_tree_rec, rt);
+		if (rt->is_cyc) cerr << "cyc" << ' ';
+		cerr << '\n';
+	};
 
 	std::array<std::vector<std::map<int, std::array<std::pair<splay_node*, bool>, 2>>>, 2> lines;
 	lines[0].resize(X_MAX);
@@ -158,6 +171,7 @@ int main() {
 			it->c[1]->p = nullptr;
 			it->c[1] = nullptr;
 		}
+		dump_tree(it);
 	};
 	auto merge = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
 		cerr << "merge " << dbg2(l) << ' ' << dbg2(r) << '\n';
@@ -178,6 +192,7 @@ int main() {
 			it->c[1] = jt;
 			jt->p = it;
 		}
+		dump_tree(jt);
 	};
 
 
