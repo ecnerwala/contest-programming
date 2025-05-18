@@ -235,10 +235,10 @@ int main() {
 
 	auto query = [&](int i, char d) -> int {
 		int idx = 0;
-		if (d == 'W') idx = 0;
-		else if (d == 'E') idx = 1;
-		else if (d == 'S') idx = 2;
-		else if (d == 'N') idx = 3;
+		if (d == 'S') idx = 0;
+		else if (d == 'N') idx = 1;
+		else if (d == 'W') idx = 2;
+		else if (d == 'E') idx = 3;
 		else assert(false);
 		auto it = get_rightmost(get_line({&monkey_nodes[i][idx], false}));
 		splay_node* st = monkey_nodes.data()->data();
