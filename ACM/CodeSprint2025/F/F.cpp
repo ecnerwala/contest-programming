@@ -51,7 +51,7 @@ struct splay_node {
 		pa->c[x] = ch;
 
 		pa->p = this;
-		this->c[!x] = p;
+		this->c[!x] = pa;
 	}
 
 	void splay() {
