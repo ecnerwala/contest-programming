@@ -300,6 +300,7 @@ int main() {
 	};
 
 	auto query = [&](int i, char d) -> int {
+		cerr << "query " << i << '\n';
 		int idx = 0;
 		if (d == 'S') idx = 0;
 		else if (d == 'N') idx = 1;
