@@ -74,6 +74,24 @@ int main() {
 	const int X_MAX = int(1e6)+1;
 	const int X_MOD = int(1e6)+3;
 
+	std::vector<std::array<splay_node, 4>> monkey_nodes(N);
+	std::vector<std::array<int, 2>> monkey_locs(N);
+	std::vector<std::array<splay_node, 2>> mirror_nodes(M+Q);
+	int nxt_mirror_node = 0;
+
+	auto dbg = [&](splay_node* it) -> std::string {
+		splay_node* mon = monkey_nodes.data()->data();
+		splay_node* mir = mirror_nodes.data()->data();
+		if (mon <= it && it < (mon + 4 * N)) {
+			return std::format("monkey_{}_{}", int(it-mon) / 4 + 1, "SNWE"[int(it-mon) % 4]);
+		} else if (mir <= it && it < (mir + 2 * (nxt_mirror_node))) {
+			return std::format("mirror_{}_{}", int(it-mir) / 2, int(it-mir)%2);
+		} else assert(false);
+	};
+	auto dbg2 = [&](std::pair<splay_node*, bool> v) -> std::string {
+		return dbg(v.first) + "+-"[v.second];
+	};
+
 	std::array<std::vector<std::map<int, std::array<std::pair<splay_node*, bool>, 2>>>, 2> lines;
 	lines[0].resize(X_MAX);
 	lines[1].resize(X_MAX);
@@ -118,6 +136,7 @@ int main() {
 	};
 
 	auto split = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
+		cerr << "split " << dbg2(l) << ' ' << dbg2(r) << '\n';
 		auto it = get_line(l);
 		assert(!it->p);
 		if (it->is_cyc) {
@@ -141,6 +160,7 @@ int main() {
 		}
 	};
 	auto merge = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
+		cerr << "merge " << dbg2(l) << ' ' << dbg2(r) << '\n';
 		auto it = get_line(l);
 		assert(!it->p);
 		assert(!it->is_cyc);
@@ -160,9 +180,6 @@ int main() {
 		}
 	};
 
-
-	std::vector<std::array<splay_node, 4>> monkey_nodes(N);
-	std::vector<std::array<int, 2>> monkey_locs(N);
 
 	auto remove_node = [&](std::array<int, 2> loc) -> std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> {
 		std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> ps;
@@ -235,8 +252,6 @@ int main() {
 		});
 	};
 
-	std::vector<std::array<splay_node, 2>> mirror_nodes(M+Q);
-	int nxt_mirror_node = 0;
 	auto remove_mirror = [&](int x, int y) -> void {
 		auto ps = remove_node({x, y});
 		for (int z = 0; z < 2; z++) {
