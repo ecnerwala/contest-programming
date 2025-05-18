@@ -87,14 +87,6 @@ int main() {
 	std::vector<std::array<splay_node, 4>> monkey_nodes(N);
 	std::vector<std::array<int, 2>> monkey_locs(N);
 
-	auto cut_ch = [&](splay_node* a) -> std::array<splay_node*, 2> {
-		assert(!a->lazy_flip);
-		auto r = a->c;
-		a->c = {nullptr, nullptr};
-		if (r[0]) r[0]->p = nullptr;
-		if (r[1]) r[1]->p = nullptr;
-		return r;
-	};
 	auto cut_right = [&](splay_node* a) -> splay_node* {
 		assert(!a->lazy_flip);
 		auto r = a->c[1];
@@ -140,7 +132,6 @@ int main() {
 	};
 
 	auto remove_monkey = [&](int i) -> void {
-		auto loc = monkey_locs[i];
 		remove_node(monkey_locs[i]);
 	};
 
@@ -241,7 +232,7 @@ int main() {
 		auto it = get_rightmost(get_line({&monkey_nodes[i][idx], false}));
 		splay_node* st = monkey_nodes.data()->data();
 		if (st <= it && it < (st + 4 * N)) {
-			return int(it - st) / 4;
+			return int(it - st) / 4 + 1;
 		} else {
 			return -1;
 		}
