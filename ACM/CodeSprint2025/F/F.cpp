@@ -309,6 +309,7 @@ int main() {
 		auto it = get_line({&monkey_nodes[i][idx], false});
 		cerr << "query " << dbg(it) << '\n';
 		assert(!it->is_cyc);
+		assert(!it->c[0]);
 		if (!it->c[1]) {
 			return -1;
 		} else {
