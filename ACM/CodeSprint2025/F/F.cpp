@@ -76,6 +76,7 @@ int main() {
 		a.first->splay();
 		if (a.first->dir != a.second) {
 			a.first->do_flip();
+			a.first->downdate();
 		}
 		assert(a.first->dir == a.second);
 		assert(!a.first->p);
