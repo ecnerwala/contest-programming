@@ -5,6 +5,7 @@ struct splay_node {
 	std::array<splay_node*, 2> c = {nullptr, nullptr};
 	bool lazy_flip = false;
 	bool dir = false;
+	bool is_cyc = false;
 	int d() const {
 		assert(p);
 		return this == p->c[1];
@@ -36,7 +37,14 @@ struct splay_node {
 		assert(!lazy_flip);
 		assert(!pa->lazy_flip);
 
-		if (pa->p) pa->p->c[pa->d()] = this;
+		assert(!is_cyc);
+		if (pa->p) {
+			assert(!pa->is_cyc);
+			pa->p->c[pa->d()] = this;
+		} else {
+			is_cyc = pa->is_cyc;
+			pa->is_cyc = false;
+		}
 		this->p = pa->p;
 
 		if (ch) ch->p = pa;
@@ -84,17 +92,6 @@ int main() {
 		return a.first;
 	};
 
-	std::vector<std::array<splay_node, 4>> monkey_nodes(N);
-	std::vector<std::array<int, 2>> monkey_locs(N);
-
-	auto cut_right = [&](splay_node* a) -> splay_node* {
-		assert(!a->lazy_flip);
-		auto r = a->c[1];
-		a->c[1] = nullptr;
-		if (r) r->p = nullptr;
-		return r;
-	};
-
 	auto get_rightmost = [&](splay_node* a) -> splay_node* {
 		assert(!a->p);
 		while (true) {
@@ -112,23 +109,76 @@ int main() {
 		return a;
 	};
 
+	auto cut_right = [&](splay_node* a) -> splay_node* {
+		assert(!a->lazy_flip);
+		auto r = a->c[1];
+		a->c[1] = nullptr;
+		if (r) r->p = nullptr;
+		return r;
+	};
+
+	auto split = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
+		auto it = get_line(l);
+		assert(!it->p);
+		if (it->is_cyc) {
+			// TODO: cycle them
+			it->is_cyc = false;
+			auto v = cut_right(it);
+			if (v) {
+				v = get_rightmost(v);
+				assert(!it->p);
+				assert(!v->c[1]);
+				assert(it != v);
+				assert(!v->is_cyc);
+				v->c[1] = it;
+				it->p = v;
+			}
+		} else {
+			assert(it->c[1]);
+			it->c[1]->p = nullptr;
+			it->c[1] = nullptr;
+		}
+	};
+	auto merge = [&](std::pair<splay_node*, bool> l, std::pair<splay_node*, bool> r) -> void {
+		auto it = get_line(l);
+		assert(!it->p);
+		assert(!it->is_cyc);
+		auto jt = get_line(r);
+		assert(!jt->p);
+		assert(!jt->is_cyc);
+		assert(it != jt);
+		if (it->p) {
+			// then we must be joining the two ends of the same cycle
+			jt->is_cyc = true;
+		} else {
+			assert(!it->c[1]);
+			assert(!jt->c[1]);
+			jt->do_flip();
+			it->c[1] = jt;
+			jt->p = it;
+		}
+	};
+
+
+	std::vector<std::array<splay_node, 4>> monkey_nodes(N);
+	std::vector<std::array<int, 2>> monkey_locs(N);
+
 	auto remove_node = [&](std::array<int, 2> loc) -> std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> {
 		std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> ps;
 		for (int z = 0; z < 2; z++) {
 			auto it = lines[z][loc[z]].find(loc[!z]);
 			assert(it != lines[z][loc[z]].end());
 			ps[z] = it->second;
-			lines[z][loc[z]].erase(it);
-			auto r0 = cut_right(get_line(ps[z][0]));
-			auto r1 = cut_right(get_line(ps[z][1]));
-			if (r0 && r1) {
-				// meld
-				r0->do_flip();
-				r0 = get_rightmost(r0);
-
-				r0->c[1] = r1;
-				r1->p = r0;
+			if (it != lines[z][loc[z]].begin()) {
+				split(std::prev(it)->second[1], it->second[0]);
 			}
+			if (std::next(it) != lines[z][loc[z]].end()) {
+				split(it->second[1], std::next(it)->second[0]);
+			}
+			if (it != lines[z][loc[z]].begin() && std::next(it) != lines[z][loc[z]].end()) {
+				merge(std::prev(it)->second[1], std::next(it)->second[0]);
+			}
+			lines[z][loc[z]].erase(it);
 		}
 		return ps;
 	};
@@ -142,6 +192,7 @@ int main() {
 				assert(!ps[z][v].first->p);
 				assert(!ps[z][v].first->c[0]);
 				assert(!ps[z][v].first->c[1]);
+				assert(!ps[z][v].first->is_cyc);
 			}
 		}
 	};
@@ -151,30 +202,14 @@ int main() {
 			auto [it, did_insert] = lines[z][loc[z]].insert({loc[!z], ps[z]});
 			assert(did_insert);
 
+			if (it != lines[z][loc[z]].begin() && std::next(it) != lines[z][loc[z]].end()) {
+				split(std::prev(it)->second[1], std::next(it)->second[0]);
+			}
 			if (it != lines[z][loc[z]].begin()) {
-				auto o = std::prev(it)->second[1];
-				auto v = get_line(o);
-				assert(v);
-				cut_right(v);
-				v->do_flip();
-				auto x = get_line(ps[z][0]);
-				assert(!x->c[1]);
-				assert(!v->p);
-				x->c[1] = v;
-				v->p = x;
+				merge(std::prev(it)->second[1], it->second[0]);
 			}
 			if (std::next(it) != lines[z][loc[z]].end()) {
-				auto o = std::next(it)->second[0];
-				auto v = get_line(o);
-				assert(v);
-				// we already cut the right side
-				assert(!v->c[1]);
-				v->do_flip();
-				auto x = get_line(ps[z][1]);
-				assert(!x->c[1]);
-				assert(!v->p);
-				x->c[1] = v;
-				v->p = x;
+				merge(it->second[1], std::next(it)->second[0]);
 			}
 		}
 	};
