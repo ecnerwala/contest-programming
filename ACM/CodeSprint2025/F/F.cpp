@@ -300,7 +300,6 @@ int main() {
 	};
 
 	auto query = [&](int i, char d) -> int {
-		cerr << "query " << i << '\n';
 		int idx = 0;
 		if (d == 'S') idx = 0;
 		else if (d == 'N') idx = 1;
@@ -308,6 +307,7 @@ int main() {
 		else if (d == 'E') idx = 3;
 		else assert(false);
 		auto it = get_line({&monkey_nodes[i][idx], false});
+		cerr << "query " << dbg(it) << '\n';
 		assert(!it->is_cyc);
 		if (!it->c[1]) {
 			return -1;
