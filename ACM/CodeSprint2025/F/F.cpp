@@ -291,7 +291,7 @@ int main() {
 		else if (d == 'E') idx = 3;
 		else assert(false);
 		auto it = get_line({&monkey_nodes[i][idx], false});
-		assert(!it->c[0]);
+		assert(!it->is_cyc);
 		if (!it->c[1]) {
 			return -1;
 		} else {
