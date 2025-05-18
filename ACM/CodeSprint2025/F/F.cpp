@@ -112,14 +112,15 @@ int main() {
 		return a;
 	};
 
-	auto remove_node = [&](std::array<int, 2> loc) -> void {
+	auto remove_node = [&](std::array<int, 2> loc) -> std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> {
+		std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> ps;
 		for (int z = 0; z < 2; z++) {
 			auto it = lines[z][loc[z]].find(loc[!z]);
 			assert(it != lines[z][loc[z]].end());
-			auto ps = it->second;
+			ps[z] = it->second;
 			lines[z][loc[z]].erase(it);
-			auto r0 = cut_right(get_line(ps[0]));
-			auto r1 = cut_right(get_line(ps[1]));
+			auto r0 = cut_right(get_line(ps[z][0]));
+			auto r1 = cut_right(get_line(ps[z][1]));
 			if (r0 && r1) {
 				// meld
 				r0->do_flip();
@@ -129,10 +130,20 @@ int main() {
 				r1->p = r0;
 			}
 		}
+		return ps;
 	};
 
 	auto remove_monkey = [&](int i) -> void {
-		remove_node(monkey_locs[i]);
+		auto ps = remove_node(monkey_locs[i]);
+		for (int z = 0; z < 2; z++) {
+			for (int x = 0; x < 2; x++) {
+				assert(ps[z][x].first == &monkey_nodes[i][2*z+x]);
+				assert(ps[z][x].second == false);
+				assert(!monkey_nodes[i][2*z+x].p);
+				assert(!monkey_nodes[i][2*z+x].c[0]);
+				assert(!monkey_nodes[i][2*z+x].c[1]);
+			}
+		}
 	};
 
 	auto insert_node = [&](std::array<int, 2> loc, std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> ps) {
