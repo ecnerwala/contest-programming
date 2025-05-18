@@ -121,7 +121,6 @@ int main() {
 		auto it = get_line(l);
 		assert(!it->p);
 		if (it->is_cyc) {
-			// TODO: cycle them
 			it->is_cyc = false;
 			auto v = cut_right(it);
 			if (v) {
