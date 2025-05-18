@@ -221,6 +221,7 @@ int main() {
 		if (itx != lines[0][x].end()) remove_mirror(x, y);
 	};
 	auto set_mirror = [&](int x, int y, char c) -> void {
+		cerr << "set " << x << ' ' << y << ' ' << c << '\n';
 		auto& nodes = mirror_nodes[nxt_mirror_node++];
 		if (c == '\\') {
 			insert_node({x, y}, {
