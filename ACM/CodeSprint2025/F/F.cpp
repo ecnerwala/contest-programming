@@ -255,12 +255,18 @@ int main() {
 		else if (d == 'W') idx = 2;
 		else if (d == 'E') idx = 3;
 		else assert(false);
-		auto it = get_rightmost(get_line({&monkey_nodes[i][idx], false}));
-		splay_node* st = monkey_nodes.data()->data();
-		if (st <= it && it < (st + 4 * N)) {
-			return int(it - st) / 4 + 1;
-		} else {
+		auto it = get_line({&monkey_nodes[i][idx], false});
+		assert(!it->c[0]);
+		if (!it->c[1]) {
 			return -1;
+		} else {
+			it = get_rightmost(it);
+			splay_node* st = monkey_nodes.data()->data();
+			if (st <= it && it < (st + 4 * N)) {
+				return int(it - st) / 4 + 1;
+			} else {
+				return -1;
+			}
 		}
 	};
 
