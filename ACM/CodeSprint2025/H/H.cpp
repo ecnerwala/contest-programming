@@ -147,7 +147,7 @@ num solve(std::vector<int> A, std::vector<int> B) {
 			if (a >= int(freq.size())) return 0;
 			freq[a]++;
 		}
-		if (freq[0] != 1) return 0;
+		if (freq.empty() || freq[0] != 1) return 0;
 		for (auto a : v) {
 			if (a) ans *= freq[a-1];
 		}
