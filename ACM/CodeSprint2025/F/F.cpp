@@ -95,6 +95,13 @@ int main() {
 		if (r[1]) r[1]->p = nullptr;
 		return r;
 	};
+	auto cut_right = [&](splay_node* a) -> splay_node* {
+		assert(!a->lazy_flip);
+		auto r = a->c[1];
+		a->c[1] = nullptr;
+		if (r) r->p = nullptr;
+		return r;
+	};
 
 	auto get_rightmost = [&](splay_node* a) -> splay_node* {
 		assert(!a->p);
@@ -113,19 +120,14 @@ int main() {
 		return a;
 	};
 
-	auto remove_monkey = [&](int i) -> void {
-		auto loc = monkey_locs[i];
+	auto remove_node = [&](std::array<int, 2> loc) -> void {
 		for (int z = 0; z < 2; z++) {
 			auto it = lines[z][loc[z]].find(loc[!z]);
 			assert(it != lines[z][loc[z]].end());
 			auto ps = it->second;
 			lines[z][loc[z]].erase(it);
-			assert((ps[0] == std::pair<splay_node*, bool>{&monkey_nodes[i][2*z+0], false}));
-			assert((ps[1] == std::pair<splay_node*, bool>{&monkey_nodes[i][2*z+1], false}));
-			auto [l0, r0] = cut_ch(get_line(ps[0]));
-			auto [l1, r1] = cut_ch(get_line(ps[1]));
-			assert(!l0);
-			assert(!l1);
+			auto r0 = cut_right(get_line(ps[0]));
+			auto r1 = cut_right(get_line(ps[1]));
 			if (r0 && r1) {
 				// meld
 				r0->do_flip();
@@ -137,49 +139,96 @@ int main() {
 		}
 	};
 
-	auto insert_monkey = [&](int i) -> void {
+	auto remove_monkey = [&](int i) -> void {
 		auto loc = monkey_locs[i];
-		for (int z = 0; z < 2; z++) {
-			assert(!monkey_nodes[i][2*z+0].p);
-			assert(!monkey_nodes[i][2*z+0].c[0]);
-			assert(!monkey_nodes[i][2*z+0].c[1]);
-			assert(!monkey_nodes[i][2*z+0].dir);
-			assert(!monkey_nodes[i][2*z+1].p);
-			assert(!monkey_nodes[i][2*z+1].c[0]);
-			assert(!monkey_nodes[i][2*z+1].c[1]);
-			assert(!monkey_nodes[i][2*z+1].dir);
+		remove_node(monkey_locs[i]);
+	};
 
-			std::array<std::pair<splay_node*, bool>, 2> ps{
-				std::pair<splay_node*, bool>{&monkey_nodes[i][2*z+0], false},
-				std::pair<splay_node*, bool>{&monkey_nodes[i][2*z+1], false}
-			};
-			auto [it, did_insert] = lines[z][loc[z]].insert({loc[!z], ps});
+	auto insert_node = [&](std::array<int, 2> loc, std::array<std::array<std::pair<splay_node*, bool>, 2>, 2> ps) {
+		for (int z = 0; z < 2; z++) {
+			auto [it, did_insert] = lines[z][loc[z]].insert({loc[!z], ps[z]});
 			assert(did_insert);
 
 			if (it != lines[z][loc[z]].begin()) {
 				auto o = std::prev(it)->second[1];
 				auto v = get_line(o);
 				assert(v);
+				cut_right(v);
 				v->do_flip();
-				ps[0].first->c[1] = v;
-				v->p = ps[0].first;
+				auto x = get_line(ps[z][0]);
+				assert(!x->c[1]);
+				x->c[1] = v;
+				v->p = x;
 			}
 			if (std::next(it) != lines[z][loc[z]].end()) {
 				auto o = std::next(it)->second[0];
 				auto v = get_line(o);
 				assert(v);
+				// we already cut the right side
+				assert(!v->c[1]);
 				v->do_flip();
-				ps[1].first->c[1] = v;
-				v->p = ps[1].first;
+				auto x = get_line(ps[z][1]);
+				assert(!x->c[1]);
+				x->c[1] = v;
+				v->p = x;
 			}
 		}
 	};
 
+	auto insert_monkey = [&](int i) -> void {
+		auto loc = monkey_locs[i];
+		for (int z = 0; z < 4; z++) {
+			assert(!monkey_nodes[i][z].p);
+			assert(!monkey_nodes[i][z].c[0]);
+			assert(!monkey_nodes[i][z].c[1]);
+		}
+
+		insert_node(loc, {
+			std::array<std::pair<splay_node*, bool>, 2>{
+				std::pair<splay_node*, bool>{&monkey_nodes[i][0], false},
+				std::pair<splay_node*, bool>{&monkey_nodes[i][1], false}
+			},
+			std::array<std::pair<splay_node*, bool>, 2>{
+				std::pair<splay_node*, bool>{&monkey_nodes[i][2], false},
+				std::pair<splay_node*, bool>{&monkey_nodes[i][3], false}
+			}
+		});
+	};
+
+	std::vector<std::array<splay_node, 2>> mirror_nodes(M+Q);
+	int nxt_mirror_node = 0;
 	auto remove_mirror = [&](int x, int y) -> void {
+		remove_node({x, y});
+	};
+	auto maybe_remove_mirror = [&](int x, int y) -> void {
+		auto itx = lines[0][x].find(y);
+		if (itx != lines[0][x].end()) remove_mirror(x, y);
 	};
 	auto set_mirror = [&](int x, int y, char c) -> void {
-	};
-	auto update_mirror = [&](int x, int y, char c) -> void {
+		auto& nodes = mirror_nodes[nxt_mirror_node++];
+		if (c == '\\') {
+			insert_node({x, y}, {
+				std::array<std::pair<splay_node*, bool>, 2>{
+					std::pair<splay_node*, bool>{&nodes[0], false},
+					std::pair<splay_node*, bool>{&nodes[1], false}
+				},
+				std::array<std::pair<splay_node*, bool>, 2>{
+					std::pair<splay_node*, bool>{&nodes[0], true},
+					std::pair<splay_node*, bool>{&nodes[1], true}
+				}
+			});
+		} else if (c == '/') {
+			insert_node({x, y}, {
+				std::array<std::pair<splay_node*, bool>, 2>{
+					std::pair<splay_node*, bool>{&nodes[0], false},
+					std::pair<splay_node*, bool>{&nodes[1], false}
+				},
+				std::array<std::pair<splay_node*, bool>, 2>{
+					std::pair<splay_node*, bool>{&nodes[1], true},
+					std::pair<splay_node*, bool>{&nodes[0], true}
+				}
+			});
+		} else assert(false);
 	};
 
 	auto query = [&](int i, char d) -> int {
@@ -227,7 +276,8 @@ int main() {
 			if (c == '.') {
 				remove_mirror(x, y);
 			} else if (c == '/' || c == '\\') {
-				update_mirror(x, y, c);
+				maybe_remove_mirror(x, y);
+				set_mirror(x, y, c);
 			}
 		} else if (op == 3) {
 			int i; char d; cin >> i >> d; i--;
