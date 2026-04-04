@@ -54,6 +54,7 @@ int main() {
 	auto res = solve(A);
 	std::cout << res.size() << '\n';
 	for (auto r : res) {
+		std::cerr << r.size() << '\n';
 		for (int i = 0; i < int(r.size()); i++) {
 			std::cout << r[i]+1 << " \n"[i+1==int(r.size())];
 		}
