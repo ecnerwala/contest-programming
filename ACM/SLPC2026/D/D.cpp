@@ -69,9 +69,9 @@ int main() {
 				auto it = vals.begin();
 				for (auto v : op) A[z][v] = *(it++);
 			}
-		}
-		for (int z = 0; z < 2; z++) {
-			for (auto& v : A[z]) { std::cerr << v << ' '; } std::cerr << '\n';
+			for (int z = 0; z < 2; z++) {
+				for (auto& v : A[z]) { std::cerr << v << ' '; } std::cerr << '\n';
+			}
 		}
 		for (int i = 0; i < N; i++) {
 			assert(A[0][i] == i);
