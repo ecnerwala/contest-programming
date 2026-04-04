@@ -44,6 +44,7 @@ int main() {
 			std::ranges::iota(los, z * (N/2));
 			res.emplace_back(std::move(los));
 		}
+		for (auto& op : res) { std::ranges::sort(op); }
 		return res;
 	};
 
