@@ -130,7 +130,7 @@ int main() {
 
 		// prune out top guys
 		while (st_lo + 1 < int(hull_lo.size()) && cross3(hull_lo.end()[-2].p, hull_lo.end()[-1].p, cur_lo) <= 0) hull_lo.pop_back();
-		while (st_hi + 1 < int(hull_hi.size()) && cross3(hull_hi.end()[-2].p, hull_hi.end()[-1].p, cur_hi) <= 0) hull_hi.pop_back();
+		while (st_hi + 1 < int(hull_hi.size()) && cross3(hull_hi.end()[-2].p, hull_hi.end()[-1].p, cur_hi) >= 0) hull_hi.pop_back();
 
 		// first, prune out old guys which are no longer visible
 		while (st_lo + 1 < int(hull_lo.size()) && cross3(hull_lo[st_lo].p, hull_lo[st_lo+1].p, cur_hi) >= 0) {
