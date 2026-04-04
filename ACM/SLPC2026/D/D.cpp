@@ -47,6 +47,28 @@ int main() {
 		return res;
 	};
 
+	std::mt19937 mt(48);
+	for (int iter = 0; iter < 1000; iter++) {
+		int N = 1024;
+		std::array<std::vector<int>, 2> A;
+		for (auto& a : A) {
+			a.resize(N);
+			std::ranges::iota(a, 0);
+			std::ranges::shuffle(a, mt);
+		}
+		auto res = solve(A);
+		for (auto op : res) {
+			assert(int(op.size()) * 2 == N);
+			for (int z = 0; z < 2; z++) {
+				std::vector<int> vals; vals.reserve(op.size());
+				for (auto v : op) vals.push_back(A[z][v]);
+				std::ranges::sort(vals);
+				auto it = vals.begin();
+				for (auto v : op) A[z][v] = *(it++);
+			}
+		}
+	}
+
 	int N; std::cin >> N;
 	std::array<std::vector<int>, 2> A;
 	for (auto& a : A) { a.resize(N); for (auto& v : a) { std::cin >> v; v--; } }
