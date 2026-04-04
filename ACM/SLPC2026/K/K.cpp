@@ -5,7 +5,7 @@ int main() {
 
 	int N, M; std::cin >> N >> M;
 	std::vector<int> max_right(N+1, 0);
-	for (int e = 0; e < N; e++) {
+	for (int e = 0; e < M; e++) {
 		int x, y; std::cin >> x >> y;
 		max_right[x] = std::max(max_right[x], y-x);
 	}
