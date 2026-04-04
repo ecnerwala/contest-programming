@@ -16,7 +16,7 @@ int main() {
 		int l, r; std::cin >> l >> r; l--;
 		bs diffs = cur ^ (cur >> 1);
 		diffs <<= (L - r);
-		diffs >>= (L - l);
+		diffs >>= (L - (r-l));
 		cur ^= diffs;
 		diffs >>= (N+1 - (r-l));
 		cur ^= diffs;
