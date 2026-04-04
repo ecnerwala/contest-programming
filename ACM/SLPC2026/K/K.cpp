@@ -24,7 +24,7 @@ int main() {
 		if (i < N && max_right[i] == max_right[i+1] + 1) {
 			stk.pop_back();
 			assert(stk.back().first >= max_right[i]);
-			val += (stk.back().first == N+1 ? N : (stk.back().second + max_right[i])) - i;
+			val += (stk.back().first == N+1 ? N+1 : (stk.back().second + max_right[i])) - i;
 		} else {
 			assert(i == N || max_right[i] <= max_right[i+1]);
 			val += max_right[i];
