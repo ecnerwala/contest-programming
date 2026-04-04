@@ -67,6 +67,10 @@ int main() {
 				for (auto v : op) A[z][v] = *(it++);
 			}
 		}
+		for (int i = 0; i < N; i++) {
+			assert(A[0][i] == i);
+			assert(A[1][i] == i);
+		}
 		std::cerr << "good " << iter << '\n';
 	}
 
