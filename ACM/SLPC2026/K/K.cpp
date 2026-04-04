@@ -24,7 +24,7 @@ int main() {
 			stk.pop_back();
 		}
 		assert(max_right[i] <= stk.back().first);
-		val += stk.back().second - i;
+		val += stk.back().second - i - 1;
 		ans += val;
 		while (stk.back().first == max_right[i]) stk.pop_back();
 		stk.push_back({max_right[i], i});
