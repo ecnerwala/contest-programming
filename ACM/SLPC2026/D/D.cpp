@@ -58,9 +58,6 @@ int main() {
 			std::ranges::shuffle(a, mt);
 		}
 		auto res = solve(A);
-		for (int z = 0; z < 2; z++) {
-			for (auto& v : A[z]) { std::cerr << v << ' '; } std::cerr << '\n';
-		}
 		for (auto op : res) {
 			assert(int(op.size()) * 2 == N);
 			for (int z = 0; z < 2; z++) {
@@ -69,9 +66,6 @@ int main() {
 				std::ranges::sort(vals);
 				auto it = vals.begin();
 				for (auto v : op) A[z][v] = *(it++);
-			}
-			for (int z = 0; z < 2; z++) {
-				for (auto& v : A[z]) { std::cerr << v << ' '; } std::cerr << '\n';
 			}
 		}
 		for (int i = 0; i < N; i++) {
