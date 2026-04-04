@@ -23,10 +23,13 @@ int main() {
 		assert(i == N || max_right[i] <= max_right[i+1] + 1);
 		if (i < N && max_right[i] == max_right[i+1] + 1) {
 			stk.pop_back();
+			val += stk.back().second - i - 1;
+		} else {
+			assert(i == N || max_right[i] <= max_right[i+1]);
+			val += max_right[i];
 		}
-		assert(max_right[i] <= stk.back().first);
-		val += stk.back().second - i - 1;
 		ans += val;
+		assert(max_right[i] <= stk.back().first);
 		while (stk.back().first == max_right[i]) stk.pop_back();
 		stk.push_back({max_right[i], i});
 	}
