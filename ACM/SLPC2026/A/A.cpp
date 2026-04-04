@@ -144,8 +144,8 @@ int main() {
 			hull_lo[st_lo] = hull_hi[st_hi];
 		}
 
-		double d_lo = abs(cur_lo - hull_lo.back().p);
-		double d_hi = abs(cur_hi - hull_hi.back().p);
+		double d_lo = abs(cur_lo - hull_lo.back().p) + hull_lo.back().v;
+		double d_hi = abs(cur_hi - hull_hi.back().p) + hull_hi.back().v;
 		hull_lo.push_back({cur_lo, d_lo});
 		hull_hi.push_back({cur_hi, d_hi});
 	}
