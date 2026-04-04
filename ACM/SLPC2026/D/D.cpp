@@ -4,7 +4,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	auto solve = [&](std::array<std::vector<int>, 2> A) -> std::vector<std::vector<int>> {
-		int N = int(A.size());
+		int N = int(A[0].size());
 		assert(N % 8 == 0);
 		std::array<std::array<std::vector<int>, 4>, 2> inds;
 		for (int i = 0; i < N; i++) {
