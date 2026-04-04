@@ -114,8 +114,6 @@ int main() {
 		return a[0].y < b[0].y;
 	});
 
-	N += 2;
-
 	struct hull_t {
 		pt_t p;
 		double v;
