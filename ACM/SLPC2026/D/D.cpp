@@ -9,7 +9,7 @@ int main() {
 		std::array<std::array<std::vector<int>, 4>, 2> inds;
 		for (int i = 0; i < N; i++) {
 			bool b0 = (A[i][0] >= N/2) != (i >= N/2);
-			bool b1 = (A[i][0] >= N/2) != (i >= N/2);
+			bool b1 = (A[i][1] >= N/2) != (i >= N/2);
 			inds[i >= N/2][b0 * 2 + b1].push_back(i);
 		}
 		assert(int(inds[0][1].size()) + int(inds[0][3].size()) == int(inds[1][1].size()) + int(inds[1][3].size()));
