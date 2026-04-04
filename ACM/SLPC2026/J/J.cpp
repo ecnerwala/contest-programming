@@ -12,8 +12,8 @@ int main() {
 		for (int i = 0; i < N; i++) pref[i+1] = pref[i] + (S[i] == 'S' ? +1 : -1);
 
 		std::vector<int> last_idx(2*N+1, -1);
-		std::vector<std::pair<int, int>> dp_exact(N, {-1, -1});
-		std::vector<std::pair<int, int>> dp_any(N, {-1, -1});
+		std::vector<std::pair<int, int>> dp_exact(N+1, {-1, -1});
+		std::vector<std::pair<int, int>> dp_any(N+1, {-1, -1});
 		dp_any[0] = {0, 0};
 		last_idx[pref[0]] = 0;
 		for (int i = 1; i <= N; i++) {
