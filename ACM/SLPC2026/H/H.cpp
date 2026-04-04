@@ -20,7 +20,7 @@ int main() {
 		std::cerr << l << ' ' << r << '\n';
 		std::cerr << diffs << '\n';
 		cur ^= diffs;
-		diffs >>= (N+1 - (r-l));
+		diffs <<= (N+1 - (r-l));
 		cur ^= diffs;
 		for (int i = 0; i < N; i++) { std::cerr << (cur[i+1] ^ cur[i]); } std::cerr << '\n';
 	}
