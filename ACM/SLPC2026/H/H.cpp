@@ -20,6 +20,7 @@ int main() {
 		cur ^= diffs;
 		diffs >>= (N+1 - (r-l));
 		cur ^= diffs;
+		for (int i = 0; i < N; i++) { std::cerr << (cur[i+1] ^ cur[i]); } std::cerr << '\n';
 	}
 
 	for (int i = 0; i < N; i++) {
