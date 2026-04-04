@@ -27,7 +27,7 @@ int main() {
 	}
 
 	for (int i = 0; i < N; i++) {
-		std::cout << (cur[i+1] ^ cur[i]);
+		std::cout << cur[i];
 	}
 	std::cout << '\n';
 
