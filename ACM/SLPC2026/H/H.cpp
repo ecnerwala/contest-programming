@@ -5,7 +5,7 @@ int main() {
 
 	int N, Q; std::cin >> N >> Q;
 	std::string S; std::cin >> S;
-	const int L = int(1e5) + 20;
+	const int L = int(1e2) + 20;
 	using bs = std::bitset<L>;
 	bs cur;
 	for (int i = 0; i < N; i++) {
@@ -17,6 +17,8 @@ int main() {
 		bs diffs = cur ^ (cur >> 1);
 		diffs <<= (L - r);
 		diffs >>= (L - (r-l));
+		std::cerr << l << ' ' << r << '\n';
+		std::cerr << diffs << '\n';
 		cur ^= diffs;
 		diffs >>= (N+1 - (r-l));
 		cur ^= diffs;
