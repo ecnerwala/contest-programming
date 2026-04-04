@@ -1,3 +1,8 @@
+#pragma GCC optimize("unroll-loops")
+#pragma GCC optimize("Ofast")
+#pragma GCC target("sse,sse2,sse3,ssse3,popcnt,abm,mmx") // Safe for yandex
+
+#pragma GCC target("sse,sse2,sse3,ssse3,sse4,popcnt,abm,bmi,bmi2,mmx,avx,avx2,fma") // Requires AVX2
 #include <bits/stdc++.h>
 
 int main() {
@@ -23,7 +28,6 @@ int main() {
 		cur ^= diffs;
 		diffs <<= (N+1 - (r-l));
 		cur ^= diffs;
-		for (int i = 0; i < N; i++) { std::cerr << cur[i]; } std::cerr << '\n';
 	}
 
 	for (int i = 0; i < N; i++) {
