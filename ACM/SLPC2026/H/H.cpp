@@ -15,6 +15,7 @@ int main() {
 	for (int q = 0; q < Q; q++) {
 		int l, r; std::cin >> l >> r; l--;
 		bs diffs = cur ^ (cur >> 1);
+		std::cerr << diffs << '\n';
 		diffs <<= (L - r);
 		diffs >>= (L - (r-l));
 		std::cerr << l << ' ' << r << '\n';
