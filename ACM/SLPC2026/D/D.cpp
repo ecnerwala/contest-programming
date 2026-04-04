@@ -49,7 +49,7 @@ int main() {
 
 	int N; std::cin >> N;
 	std::array<std::vector<int>, 2> A;
-	for (auto& a : A) { for (auto& v : a) { std::cin >> v; v--; } }
+	for (auto& a : A) { a.resize(N); for (auto& v : a) { std::cin >> v; v--; } }
 
 	auto res = solve(A);
 	std::cout << res.size() << '\n';
