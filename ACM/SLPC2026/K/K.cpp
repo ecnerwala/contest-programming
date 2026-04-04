@@ -19,15 +19,17 @@ int main() {
 	std::vector<std::pair<int, int>> stk; stk.reserve(N+2);
 	stk.push_back({N+1, N+1});
 	for (int i = N; i >= 0; i--) {
+		std::cerr << i << ' ' << max_right[i] << '\n';
 		assert(i == N || max_right[i] <= max_right[i+1] + 1);
 		if (i < N && max_right[i] == max_right[i+1] + 1) {
 			stk.pop_back();
-			val += max_right[i] + stk.back().second - i;
+			val += stk.back().second - i;
 		} else {
 			assert(i == N || max_right[i] <= max_right[i+1]);
 			val += max_right[i];
 		}
 		ans += val;
+		std::cerr << val << '\n';
 		assert(max_right[i] <= stk.back().first);
 		while (stk.back().first == max_right[i]) stk.pop_back();
 		stk.push_back({max_right[i], i});
