@@ -67,6 +67,7 @@ int main() {
 				for (auto v : op) A[z][v] = *(it++);
 			}
 		}
+		std::cerr << "good " << iter << '\n';
 	}
 
 	int N; std::cin >> N;
