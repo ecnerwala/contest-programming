@@ -48,31 +48,33 @@ int main() {
 		return res;
 	};
 
-	std::mt19937 mt(48);
-	for (int iter = 0; iter < 1000; iter++) {
-		int N = 1024;
-		std::array<std::vector<int>, 2> A;
-		for (auto& a : A) {
-			a.resize(N);
-			std::ranges::iota(a, 0);
-			std::ranges::shuffle(a, mt);
-		}
-		auto res = solve(A);
-		for (auto op : res) {
-			assert(int(op.size()) * 2 == N);
-			for (int z = 0; z < 2; z++) {
-				std::vector<int> vals; vals.reserve(op.size());
-				for (auto v : op) vals.push_back(A[z][v]);
-				std::ranges::sort(vals);
-				auto it = vals.begin();
-				for (auto v : op) A[z][v] = *(it++);
+	if (false) {
+		std::mt19937 mt(48);
+		for (int iter = 0; iter < 1000; iter++) {
+			int N = 1024;
+			std::array<std::vector<int>, 2> A;
+			for (auto& a : A) {
+				a.resize(N);
+				std::ranges::iota(a, 0);
+				std::ranges::shuffle(a, mt);
 			}
+			auto res = solve(A);
+			for (auto op : res) {
+				assert(int(op.size()) * 2 == N);
+				for (int z = 0; z < 2; z++) {
+					std::vector<int> vals; vals.reserve(op.size());
+					for (auto v : op) vals.push_back(A[z][v]);
+					std::ranges::sort(vals);
+					auto it = vals.begin();
+					for (auto v : op) A[z][v] = *(it++);
+				}
+			}
+			for (int i = 0; i < N; i++) {
+				assert(A[0][i] == i);
+				assert(A[1][i] == i);
+			}
+			std::cerr << "good " << iter << '\n';
 		}
-		for (int i = 0; i < N; i++) {
-			assert(A[0][i] == i);
-			assert(A[1][i] == i);
-		}
-		std::cerr << "good " << iter << '\n';
 	}
 
 	int N; std::cin >> N;
