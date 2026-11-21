@@ -1043,7 +1043,7 @@ int main() {
 			int mi = -1, ma = 2*N;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
-				if (evts[md].t < 2*t) mi = md;
+				if (evts[md].t <= 2*t) mi = md;
 				else ma = md;
 			}
 		}
