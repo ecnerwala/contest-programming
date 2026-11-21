@@ -25,7 +25,7 @@ int main() {
 	min_pq<std::tuple<int64_t, int, int>> pq;
 	std::vector<int64_t> dist(N);
 	std::vector<int> speed_at(N);
-	pq.push({0, boats[0], })
+	pq.push({dist[0] = 0, speed_at[0] = boats[0], })
 	while (!q.empty)
 
 	return 0;
