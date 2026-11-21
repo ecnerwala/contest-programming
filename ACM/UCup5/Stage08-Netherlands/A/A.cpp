@@ -1083,6 +1083,8 @@ int main() {
 		if (it->first == t) return;
 		assert(it->first > t);
 
+		// split the big guys
+
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
 			// throw them into 2 halves
