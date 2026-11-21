@@ -1154,7 +1154,7 @@ int main() {
 				if (seg_freq[1][a] == 0) return;
 				if (a >= layout.N) {
 					assert(seg_freq[1][a] == 1);
-					ans -= evts[layout.get_leaf_index(a)].t - i0.l_real;
+					ans -= (evts[layout.get_leaf_index(a)].t >> 1) - i0.l_real;
 				} else {
 					self(a.c(0));
 					self(a.c(1));
