@@ -1013,7 +1013,7 @@ int main() {
 	}
 	std::sort(evts.begin(), evts.end(), [&](auto a, auto b) { return a.t < b.t; });
 
-	wala::vec<int>
+	wala::vec<int> inv_evt(2*N);
 
 	return 0;
 }
