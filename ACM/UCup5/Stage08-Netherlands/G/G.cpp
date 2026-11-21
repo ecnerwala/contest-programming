@@ -35,6 +35,9 @@ int main() {
 			dist[cur] = t;
 		}
 		speed_at[cur] = s;
+		for (auto [nxt, w] : adj[cur]) {
+			pq.push({nxt, })
+		}
 	}
 
 	return 0;
