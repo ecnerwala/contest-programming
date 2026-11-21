@@ -746,6 +746,8 @@ int main() {
 			x[i] += alpha * p[i];
 		}
 
+		r = B;
+		auto b2 = mul_A(x);
 	}
 
 	return 0;
