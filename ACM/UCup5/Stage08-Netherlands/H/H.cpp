@@ -710,7 +710,7 @@ int main() {
 	using ld = double;
 
 	int N, M; std::cin >> N >> M;
-	wala::vec<ld>
+	wala::vec<ld> B(N);
 
 	return 0;
 }
