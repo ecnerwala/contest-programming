@@ -1006,6 +1006,7 @@ int main() {
 		int t; int idx;
 	};
 	wala::vec<evt_t> evts(2*N);
+	// starts are at x
 	for (int i = 0; i < 2*N; i++) {
 		int x; std::cin >> x;
 		evts[i] = {2*x + !(i & 1), i};
