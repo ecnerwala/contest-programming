@@ -716,6 +716,7 @@ int main() {
 		B[i] += t;
 		B[0] -= t;
 	}
+	struct edge_t { int u, v; int d; };
 
 	return 0;
 }
