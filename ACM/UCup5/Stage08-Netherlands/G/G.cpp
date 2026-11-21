@@ -43,6 +43,7 @@ int main() {
 			}
 		}
 	}
+	std::cout << dist[N-1] << '\n';
 
 	return 0;
 }
