@@ -1652,7 +1652,8 @@ int main() {
 	int TOT_L = 0;
 	for (auto& w : W) TOT_L += int(w.size());
 
-	auto transform_str = [&](const std::string& s) -> std::
+	auto transform_str = [&](const std::string& s) -> wala::vec<int> {
+	};
 	for (int i = 0; i < N; i++) {
 	}
 
