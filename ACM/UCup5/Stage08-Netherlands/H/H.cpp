@@ -756,6 +756,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			x[i] += alpha * p[i];
 		}
+		ld cnd = get_val(x);
 
 		auto b2 = mul_A(x);
 		for (int i = 0; i < N; i++) r[i] = B[i] - b2[i];
