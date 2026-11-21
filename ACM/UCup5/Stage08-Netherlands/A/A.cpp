@@ -1032,7 +1032,7 @@ int main() {
 	}
 
 	auto get_interval = [&](int t) -> std::optional<std::array<int, 2>> {
-		// split things >= t
+		// split things that are < t <-> >= t
 		auto rng = layout.get_range(0, t);
 		rng.for_each_l_to_r([&](this auto&& self, auto a) -> void {
 			if (seg_live[a] < t)
