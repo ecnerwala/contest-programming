@@ -1160,22 +1160,14 @@ int main() {
 				if (seg_freq[1][a].cnt == 0) return;
 				if (a >= layout.N) {
 					assert(seg_freq[1][a].cnt == 1);
-					ans -= i0.r_real - seg_freq[1][a].sum;
+					ans -= seg_freq[1][a].sum - i0.l_real;
 				} else {
 					self(a.c(0));
 					self(a.c(1));
 				}
-				seg_freq[0][a] = {0, 0};
+				seg_freq[1][a] = {0, 0};
 			});
 			rng.for_parents_up(update_freq(0));
-		}
-		{
-			auto rng = layout.get_range(t, i0.r);
-			int tot_cnt = 0;
-			rng.for_each([&](auto a) -> void {
-				tot_cnt += seg_freq[1][a].cnt;
-			});
-			i0.whole_cnt += tot_cnt;
 		}
 
 		strip_intervals(t, [&](int i, int j) -> void {
