@@ -1048,6 +1048,9 @@ int main() {
 			}
 			t = ma;
 		}
+		if (op == "split") {
+		} else if (op == "skip") {
+		} else assert(false);
 	}
 	return 0;
 }
