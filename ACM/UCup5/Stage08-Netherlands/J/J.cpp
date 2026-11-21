@@ -36,6 +36,7 @@ int main() {
 			}
 			std::cout << v;
 		}
+		std::cout << '\n' << std::flush;
 	}
 
 	return 0;
