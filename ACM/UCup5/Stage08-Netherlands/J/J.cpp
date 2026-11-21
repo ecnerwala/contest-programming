@@ -10,13 +10,15 @@ int main() {
 	assert(gap_size >= 1);
 	int big_gaps = (N - 1) % (TURNS - 1);
 	std::vector<int> is_gap(N);
-	int cur = 0;
-	is_gap[cur] = true;
-	for (int i = 0; i < TURNS - 1; i++) {
-		cur += gap_size + (i < big_gaps);
+	{
+		int cur = 0;
 		is_gap[cur] = true;
+		for (int i = 0; i < TURNS - 1; i++) {
+			cur += gap_size + (i < big_gaps);
+			is_gap[cur] = true;
+		}
+		assert(cur == N-1);
 	}
-	assert(cur == N-1);
 
 	return 0;
 }
