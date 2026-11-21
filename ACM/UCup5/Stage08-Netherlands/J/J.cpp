@@ -13,6 +13,7 @@ int main() {
 	int cur = 0;
 	is_gap[cur] = true;
 	for (int i = 0; i < TURNS - 1; i++) {
+		cur += gap_size + (i < big_gaps);
 		is_gap[gap_size]
 	}
 
