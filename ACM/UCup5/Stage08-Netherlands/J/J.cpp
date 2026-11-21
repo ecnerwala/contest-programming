@@ -5,6 +5,22 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	auto test = [&](int N, int A, int B) -> void {
+		int TURNS = ((B - A) * N + B-1) / B;
+		if (TURNS == 1) return;
+		std::cerr << "test " << N << ' ' << A << ' ' << B << '\n';
+		int gap_size = (N - 1) / (TURNS - 1);
+		assert(gap_size >= 1);
+		int big_gaps = (N - 1) % (TURNS - 1);
+		std::vector<int> is_gap(N, false);
+		{
+			int cur = 0;
+			is_gap[cur] = true;
+			for (int i = 0; i < TURNS - 1; i++) {
+				cur += gap_size + (i < big_gaps);
+				is_gap[cur] = true;
+			}
+			assert(cur == N-1);
+		}
 
 		for (int l = 0; l < N; l++) {
 			for (int r = l+1; r <= N; r++) {
