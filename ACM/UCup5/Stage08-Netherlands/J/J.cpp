@@ -20,5 +20,6 @@ int main() {
 		assert(cur == N-1);
 	}
 
+
 	return 0;
 }
