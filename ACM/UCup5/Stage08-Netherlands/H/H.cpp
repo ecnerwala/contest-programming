@@ -735,7 +735,7 @@ int main() {
 		return r;
 	};
 
-	auto get_val = [&]() -> ld {
+	auto get_val = [&](const wala::vec<ld>& x) -> ld {
 	};
 
 	wala::vec<ld> x(N, 0.);
