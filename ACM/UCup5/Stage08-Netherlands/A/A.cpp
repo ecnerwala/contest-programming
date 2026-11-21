@@ -1143,6 +1143,7 @@ int main() {
 			rng.for_each([&](this auto&& self, auto a) -> void {
 				if (seg_freq[0][a].cnt == 0) return;
 				if (a >= layout.N) {
+					assert(seg_freq[0][a].cnt == 0);
 					seg_freq[0][a].sum;
 				} else {
 				}
