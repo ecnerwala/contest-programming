@@ -1031,6 +1031,8 @@ int main() {
 		update_live_node(a);
 	}
 
+	int64_t ans = 0;
+
 	auto strip_intervals = [&](int t, auto&& f) -> void {
 		// split things that are < t <-> >= t
 		auto rng = layout.get_range(0, t);
