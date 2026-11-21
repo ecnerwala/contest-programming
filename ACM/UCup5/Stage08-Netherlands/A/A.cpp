@@ -1141,6 +1141,8 @@ int main() {
 			// left endpoints in here get removed
 			auto rng = layout.get_range(i0.l, t);
 			rng.for_each([&](this auto&& self, auto a) -> void {
+				if (a >= layout.N) {
+				}
 				seg_freq[0][a] = {0, 0};
 			});
 			rng.for_parents_up(update_freq(0));
