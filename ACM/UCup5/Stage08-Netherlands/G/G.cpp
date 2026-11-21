@@ -14,6 +14,7 @@ int main() {
 		assert(!boats[b]);
 		boats[b] = s;
 	}
+	assert(boats[0]);
 
 	return 0;
 }
