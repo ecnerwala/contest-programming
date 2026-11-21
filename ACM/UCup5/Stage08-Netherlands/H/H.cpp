@@ -736,6 +736,12 @@ int main() {
 	};
 
 	auto get_val = [&](const wala::vec<ld>& x) -> ld {
+		ld energy = 0;
+		for (auto [u, v, d] : edges) {
+			ld a = x[u] - x[v];
+			energy += a * a * d;
+		}
+		return energy;
 	};
 
 	wala::vec<ld> x(N, 0.);
