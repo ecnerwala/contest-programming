@@ -32,9 +32,9 @@ int main() {
 			assert(t >= dist[cur]);
 			if (s >= speed_at[cur]) continue;
 		} else {
-			dist[cur] = 
+			dist[cur] = t;
 		}
-			speed_at[cur] = s;
+		speed_at[cur] = s;
 	}
 
 	return 0;
