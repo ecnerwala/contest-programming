@@ -1047,6 +1047,7 @@ int main() {
 			int i = layout.get_leaf_index(a);
 			int j = match[i];
 			assert(j == seg_live[i]);
+			seg_live[i] = -1;
 		});
 		rng.for_parents_up(update_live_node);
 	};
