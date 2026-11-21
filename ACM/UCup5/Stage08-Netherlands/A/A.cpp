@@ -1141,7 +1141,7 @@ int main() {
 				if (seg_freq[0][a] == 0) return;
 				if (a >= layout.N) {
 					assert(seg_freq[0][a] == 1);
-					std::cerr << "remove right " << layout.get_leaf_index(a) << '\n';
+					std::cerr << "remove left " << layout.get_leaf_index(a) << '\n';
 					ans -= i0.r_real - (evts[layout.get_leaf_index(a)].t >> 1);
 				} else {
 					self(a.c(0));
