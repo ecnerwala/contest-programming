@@ -1063,7 +1063,8 @@ int main() {
 		int cnt;
 		int64_t sum;
 		freq_t operator + (freq_t o) {
-		};
+			return {cnt + o.cnt, sum + o.sum};
+		}
 	};
 
 	struct interval_t {
