@@ -1063,6 +1063,7 @@ int main() {
 		});
 	};
 
+	std::cout << ans << '\n';
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
 		int t; std::cin >> t;
