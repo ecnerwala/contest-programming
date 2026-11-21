@@ -1154,6 +1154,22 @@ int main() {
 			rng.for_parents_up(update_freq(0));
 		}
 		{
+			// left endpoints in here get removed
+			auto rng = layout.get_range(i0.l, t);
+			rng.for_each([&](this auto&& self, auto a) -> void {
+				if (seg_freq[0][a].cnt == 0) return;
+				if (a >= layout.N) {
+					assert(seg_freq[0][a].cnt == 1);
+					ans -= i0.r_real - seg_freq[0][a].sum;
+				} else {
+					self(a.c(0));
+					self(a.c(1));
+				}
+				seg_freq[0][a] = {0, 0};
+			});
+			rng.for_parents_up(update_freq(0));
+		}
+		{
 			auto rng = layout.get_range(t, i0.r);
 			int tot_cnt = 0;
 			rng.for_each([&](auto a) -> void {
