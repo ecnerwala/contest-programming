@@ -1101,7 +1101,7 @@ int main() {
 			i1.whole_cnt += tot_cnt;
 		}
 		{
-			auto rng = layout.get_range(i0.l, i1.r);
+			auto rng = layout.get_range(i1.l, i1.r);
 		}
 
 		strip_intervals(t, [&](int i, int j) -> void {
