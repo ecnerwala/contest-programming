@@ -712,5 +712,6 @@ int main() {
 	wala::vec<std::string> W(K);
 	for (auto& w : W) std::cin >> w;
 
+
 	return 0;
 }
