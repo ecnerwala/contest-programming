@@ -38,7 +38,8 @@ int main() {
 		speed_at[cur] = s;
 		for (auto [nxt, w] : adj[cur]) {
 			int64_t nt = t + int64_t(w) * s;
-			pq.push({nxt, });
+			if (dist[nxt] == -1 || s < speed_at[nxt]) {
+			}
 		}
 	}
 
