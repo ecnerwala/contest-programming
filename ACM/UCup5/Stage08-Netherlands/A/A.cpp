@@ -1025,6 +1025,7 @@ int main() {
 		seg_live[layout.get_point(i)] = match[i];
 	}
 	auto update_live_node = [&](wala::seg_tree::point a) -> void {
+		seg_live[a] = std::min(seg_live[a.c(0)], seg_live[a.c(1)]);
 	};
 	for (wala::seg_tree::point a(layout.N-1); a > 0; a--) {
 		seg_live
