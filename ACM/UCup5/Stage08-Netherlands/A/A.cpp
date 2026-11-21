@@ -1166,7 +1166,7 @@ int main() {
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
-			ans -= evts[j].t - evts[i].t;
+			ans -= (evts[j].t >> 1) - (evts[i].t >> 1);
 		});
 	};
 
