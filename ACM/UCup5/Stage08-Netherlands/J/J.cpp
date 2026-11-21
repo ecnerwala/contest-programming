@@ -37,7 +37,7 @@ int main() {
 		}
 	};
 
-	for (int N = 1; N <= 0; N++) {
+	for (int N = 1; N <= 100; N++) {
 		std::cerr << "testing " << N << '\n';
 		for (int B = 2; B <= 100; B++) {
 			for (int A = 1; A < B; A++) {
