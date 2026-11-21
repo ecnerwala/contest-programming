@@ -1112,7 +1112,7 @@ int main() {
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
-			std::cerr << "separate " << i << ' ' << j << '\n';
+			std::cerr << "separate " << i << ' ' << evts[i].t << ' ' << j << ' ' << evts[j].t << '\n';
 			// throw them into 2 halves
 			{
 				auto a = layout.get_point(i);
