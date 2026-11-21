@@ -731,7 +731,7 @@ int main() {
 	};
 
 	wala::vec<ld> x(N, 0.);
-	wala::vec<ld> r = b;
+	wala::vec<ld> r = B;
 
 	return 0;
 }
