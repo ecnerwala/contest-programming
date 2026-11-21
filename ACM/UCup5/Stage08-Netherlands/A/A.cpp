@@ -1023,7 +1023,7 @@ int main() {
 	wala::vec<int> live(2*layout.N);
 	for (int i = 0; i < 2*N; i++) {
 		int j = match[i];
-		layout.get_point(i);
+		auto a = layout.get_point(i);
 	}
 
 	return 0;
