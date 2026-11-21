@@ -1031,7 +1031,7 @@ int main() {
 		update_live_node(a);
 	}
 
-	auto get_interval = [&](int t, auto&& f) -> void {
+	auto strip_intervals = [&](int t, auto&& f) -> void {
 		// split things that are < t <-> >= t
 		auto rng = layout.get_range(0, t);
 		rng.for_each_l_to_r([&](this auto&& self, auto a) -> void {
@@ -1043,6 +1043,7 @@ int main() {
 			} else {
 			}
 		});
+		rng.for_parents_up(update_live_node);
 	};
 	auto do_split = [&]() {
 	};
