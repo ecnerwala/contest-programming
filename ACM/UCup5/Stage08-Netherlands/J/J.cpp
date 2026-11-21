@@ -47,23 +47,23 @@ int main() {
 	}
 
 	int N, A, B; std::cin >> N >> A >> B;
-		int TURNS = ((B - A) * N + B-1) / B;
-		std::vector<int> is_gap(N, false);
-		int max_pref = 0;
-		int cur_pref = 0;
-		int cur_turns = 0;
-		for (int i = 0; i < N; i++) {
-			cur_pref -= A;
-			if (cur_pref < max_pref - B) {
-				cur_pref += B;
-				is_gap[i] = false;
-			} else {
-				is_gap[i] = true;
-				cur_turns++;
-			}
-			max_pref = std::max(max_pref, cur_pref);
+	int TURNS = ((B - A) * N + B-1) / B;
+	std::vector<int> is_gap(N, false);
+	int max_pref = 0;
+	int cur_pref = 0;
+	int cur_turns = 0;
+	for (int i = 0; i < N; i++) {
+		cur_pref -= A;
+		if (cur_pref < max_pref - B) {
+			cur_pref += B;
+			is_gap[i] = false;
+		} else {
+			is_gap[i] = true;
+			cur_turns++;
 		}
-		assert(cur_turns >= TURNS);
+		max_pref = std::max(max_pref, cur_pref);
+	}
+	assert(cur_turns >= TURNS);
 
 	std::vector<int> filled(N, false);
 	int num_filled = 0;
