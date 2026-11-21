@@ -1071,7 +1071,7 @@ int main() {
 	seg_freq[1] = wala::vec<freq_t>(2*layout.N);
 	auto update_freq = [&](int z) {
 		return [&](wala::seg_tree::point a) -> void {
-			seg[z][a] = seg[z][a.c(0)] + seg[z][a.c(1)];
+			seg_freq[z][a] = seg_freq[z][a.c(0)] + seg_freq[z][a.c(1)];
 		};
 	};
 
