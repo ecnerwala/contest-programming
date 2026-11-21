@@ -707,7 +707,7 @@ template <typename T> struct growable_vec : private bounded_vec<T> {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	using ld = std::float128;
+	using ld = __float128;
 
 	int N, M; std::cin >> N >> M;
 	wala::vec<ld> B(N);
