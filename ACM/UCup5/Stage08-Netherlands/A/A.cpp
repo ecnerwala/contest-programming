@@ -1060,7 +1060,7 @@ int main() {
 	};
 	struct interval_t {
 	};
-	std::map<int, 
+	std::map<int, > cut_locs;
 	auto do_split = [&](int t) -> void {
 		strip_intervals(t, [&](int i, int j) -> void {
 			// throw them into 2 halves
