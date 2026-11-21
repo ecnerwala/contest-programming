@@ -43,7 +43,7 @@ int main() {
 	}
 
 	int N, A, B; std::cin >> N >> A >> B;
-	int TURNS = ((B - A) * N + A-1) / A;
+	int TURNS = ((B - A) * N + B-1) / B;
 	int gap_size = (N - 1) / (TURNS - 1);
 	assert(gap_size >= 1);
 	int big_gaps = (N - 1) % (TURNS - 1);
