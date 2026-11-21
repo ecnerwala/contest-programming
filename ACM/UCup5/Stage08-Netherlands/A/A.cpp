@@ -1032,6 +1032,8 @@ int main() {
 	}
 
 	int64_t ans = 0;
+	for (int i = 0; i < N; i++) {
+	}
 
 	auto strip_intervals = [&](int t, auto&& f) -> void {
 		// split things that are < t <-> >= t
