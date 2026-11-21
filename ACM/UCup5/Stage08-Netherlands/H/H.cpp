@@ -768,12 +768,7 @@ int main() {
 		}
 	}
 
-	ld energy = 0;
-	for (auto [u, v, d] : edges) {
-		ld a = x[u] - x[v];
-		energy += a * a * d;
-	}
-	std::cout << std::fixed << std::setprecision(20) << energy << '\n';
+	std::cout << std::fixed << std::setprecision(20) << ans << '\n';
 
 	return 0;
 }
