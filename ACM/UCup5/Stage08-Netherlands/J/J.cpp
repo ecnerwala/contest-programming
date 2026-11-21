@@ -14,7 +14,7 @@ int main() {
 			if (cur_pref < max_pref - B) {
 				cur_pref += B;
 			}
-			max_pref = std::min()
+			max_pref = std::min(max_pref, cur_pref);
 		}
 		int TURNS = ((B - A) * N + B-1) / B;
 		if (TURNS == 1) return;
