@@ -1017,6 +1017,7 @@ int main() {
 	for (int i = 0; i < 2*N; i++) inv_evt[evts[i].idx] = i;
 
 	wala::vec<int> match(2*N);
+	for (int i = 0; i < 2*N; i++) match[i] = inv_evt[evts[i].idx ^ 1];
 
 	wala::seg_tree::in_order_layout layout(2*N);
 	for (int i = 0; i < 2*N; i++) {
