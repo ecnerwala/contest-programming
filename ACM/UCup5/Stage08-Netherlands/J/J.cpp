@@ -54,7 +54,7 @@ int main() {
 	int cur_turns = 0;
 	for (int i = 0; i < N; i++) {
 		cur_pref -= A;
-		if (cur_pref < max_pref - B) {
+		if (cur_pref <= max_pref - B) {
 			cur_pref += B;
 			is_gap[i] = false;
 		} else {
