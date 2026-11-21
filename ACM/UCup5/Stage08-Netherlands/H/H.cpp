@@ -730,6 +730,7 @@ int main() {
 		return r;
 	};
 
+	wala::vec<ld> x;
 	wala::vec<ld> r;
 
 	return 0;
