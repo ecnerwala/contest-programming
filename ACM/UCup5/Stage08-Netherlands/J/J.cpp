@@ -20,7 +20,7 @@ int main() {
 		assert(cur == N-1);
 	}
 
-	std::vector<int> filled(N);
+	std::vector<int> filled(N, false);
 	int num_filled = 0;
 	while (true) {
 	}
