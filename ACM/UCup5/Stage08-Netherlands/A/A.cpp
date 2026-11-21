@@ -1113,6 +1113,7 @@ int main() {
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
 			assert(match[i] == j);
+			assert(match[j] == i);
 			std::cerr << "separate " << i << ' ' << evts[i].t << ' ' << j << ' ' << evts[j].t << '\n';
 			// throw them into 2 halves
 			{
