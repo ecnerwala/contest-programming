@@ -1066,6 +1066,7 @@ int main() {
 	cut_locs[2*N] = {0, 2*N, 0};
 	auto do_split = [&](int t) -> void {
 		auto it = cut_locs.lower_bound(t);
+		assert(it != cut_locs.end());
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
 			// throw them into 2 halves
