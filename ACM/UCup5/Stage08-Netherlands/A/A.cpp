@@ -1036,7 +1036,6 @@ int main() {
 		if (evts[i].idx & 1) ans += evts[i].t;
 		else ans -= evts[i].t;
 	}
-		std::cerr << op << ' ' << t << ' ' << t_real << '\n';
 
 	auto strip_intervals = [&](int t, auto&& f) -> void {
 		// split things that are < t <-> >= t
