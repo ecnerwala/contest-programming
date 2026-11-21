@@ -1079,7 +1079,9 @@ int main() {
 		if (op == "split") {
 			do_split(t);
 		} else if (op == "skip") {
+			do_skip(t);
 		} else assert(false);
+		std::cout << ans << '\n';
 	}
 	return 0;
 }
