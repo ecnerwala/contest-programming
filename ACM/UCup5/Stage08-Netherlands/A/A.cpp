@@ -1053,6 +1053,7 @@ int main() {
 		rng.for_parents_up(update_live_node);
 	};
 	auto do_split = [&]() {
+		strip_intervals();
 	};
 
 	for (int q = 0; q < Q; q++) {
