@@ -1083,6 +1083,7 @@ int main() {
 		if (jt->first == t) return;
 		assert(jt->first > t);
 
+		// split the whole first
 		auto [it, did_insert] = cut_locs.insert({t, interval_t{std::exchange(jt->second.l, t), t, jt->second.whole_cnt}});
 		assert(did_insert);
 
