@@ -82,10 +82,10 @@ int main() {
 			num_filled -= filled[i];
 			filled[i] = v;
 			num_filled += filled[i];
-			std::cout << v;
+			std::cout << v << " \n"[i+1==r];
 		}
 		assert(num_miss >= -1);
-		std::cout << '\n' << std::flush;
+		std::cout << std::flush;
 	}
 
 	return 0;
