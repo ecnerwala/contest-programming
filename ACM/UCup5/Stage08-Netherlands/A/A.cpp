@@ -1077,6 +1077,7 @@ int main() {
 			t = ma;
 		}
 		if (op == "split") {
+			do_split(t);
 		} else if (op == "skip") {
 		} else assert(false);
 	}
