@@ -1033,7 +1033,7 @@ int main() {
 
 	auto get_interval = [&](int t) -> void {
 		// split things >= t
-		layout.get_range(t-1);
+		layout.get_range(t);
 	};
 	auto do_split = [&]() {
 	};
