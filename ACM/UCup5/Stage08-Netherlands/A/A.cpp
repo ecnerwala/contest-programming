@@ -1121,6 +1121,7 @@ int main() {
 			// throw them into 2 halves
 			{
 				auto a = layout.get_point(i);
+				seg_freq[0][i] = {1, evts[i].t};
 			}
 		});
 	};
