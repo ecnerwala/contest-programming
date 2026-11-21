@@ -1142,7 +1142,7 @@ int main() {
 			auto rng = layout.get_range(i0.l, t);
 			freq_t tot{0, 0};
 			rng.for_each([&](auto a) -> void {
-				tot += seg_freq[0][a];
+				tot = tot + seg_freq[0][a];
 			});
 			i1.whole_cnt += tot_cnt;
 		}
