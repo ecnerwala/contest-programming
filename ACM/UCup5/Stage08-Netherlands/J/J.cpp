@@ -22,7 +22,7 @@ int main() {
 
 	std::vector<int> filled(N, false);
 	int num_filled = 0;
-	while (true) {
+	while (num_filled < N) {
 		int l, r; std::cin >> l >> r; l--;
 		int num_miss = (B - A) * (r - l) / A;
 		for (int i = l; i < r; i++) {
@@ -34,6 +34,9 @@ int main() {
 			} else {
 				v = true;
 			}
+			num_filled -= filled[i];
+			filled[i] = v;
+			num_filled += filled[i];
 			std::cout << v;
 		}
 		assert(num_miss >= -1);
