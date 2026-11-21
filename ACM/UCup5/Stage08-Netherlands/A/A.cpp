@@ -1021,8 +1021,8 @@ int main() {
 
 	wala::seg_tree::in_order_layout layout(2*N);
 	for (int i = 0; i < 2*N; i++) {
-		if (evts[i].idx & 1) continue;
-		int j = evts[i].idx;
+		int j = match[i];
+		if (j < i) continue;
 	}
 
 	return 0;
