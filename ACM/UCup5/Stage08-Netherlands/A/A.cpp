@@ -1039,6 +1039,7 @@ int main() {
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
 		int t; std::cin >> t;
+		int mi = -1, ma = 2*N;
 		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a, int b) -> bool { return a.t < b; }) - evts.begin();
 	}
 	return 0;
