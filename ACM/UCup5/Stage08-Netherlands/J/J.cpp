@@ -5,6 +5,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N, A, B; std::cin >> N >> A >> B;
+	int TURNS = ((B - A) * N + A-1)A
 
 	return 0;
 }
