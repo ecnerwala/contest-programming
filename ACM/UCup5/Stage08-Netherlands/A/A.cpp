@@ -1058,11 +1058,13 @@ int main() {
 		});
 		rng.for_parents_up(update_live_node);
 	};
-	auto do_split = [&](int t) {
+	auto do_split = [&](int t) -> void {
 		strip_intervals(t, [&](int i, int j) -> void {
 		});
 	};
-	auto do_skip = [&](int t) {
+	auto do_skip = [&](int t) -> void {
+		strip_intervals(t, [&](int i, int j) -> void {
+		});
 	};
 
 	std::cout << ans << '\n';
