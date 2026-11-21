@@ -1154,6 +1154,7 @@ int main() {
 			});
 			i0.whole_cnt += tot_cnt;
 		}
+
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
 			ans -= evts[j].t - evts[i].t;
