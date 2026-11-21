@@ -751,6 +751,7 @@ int main() {
 
 		auto oldNormR = normR;
 		normR = dot(r, r);
+		ld beta = normR / oldNormR;
 	}
 
 	return 0;
