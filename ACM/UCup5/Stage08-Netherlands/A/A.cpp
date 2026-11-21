@@ -1002,6 +1002,10 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N, Q; std::cin >> N >> Q;
+	struct evt_t {
+		int t; int idx;
+	};
+	wala::vec<std
 
 	return 0;
 }
