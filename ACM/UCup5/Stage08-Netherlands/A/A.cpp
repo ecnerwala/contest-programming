@@ -1060,7 +1060,7 @@ int main() {
 	};
 	struct interval_t {
 		int l, r;
-		int whole_cnt;
+		int whole_cnt = 0;
 	};
 	std::map<int, interval_t> cut_locs;
 	cut_locs[2*N] = {}
