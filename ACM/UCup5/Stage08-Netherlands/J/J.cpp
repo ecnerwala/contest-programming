@@ -30,6 +30,8 @@ int main() {
 			if (is_gap[i] && num_miss > 0) {
 				v = false;
 				num_miss--;
+			} else {
+				v = true;
 			}
 		}
 	}
