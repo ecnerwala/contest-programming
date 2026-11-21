@@ -1095,7 +1095,6 @@ int main() {
 			// left endpoints in here get split
 			auto rng = layout.get_range(i0.l, i0.r);
 		}
-		seg_freq
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
