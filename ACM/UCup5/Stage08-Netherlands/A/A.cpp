@@ -1032,6 +1032,7 @@ int main() {
 	}
 
 	auto get_interval = [&](int t) -> void {
+		// split things >= t
 	};
 	auto do_split = [&]() {
 	};
