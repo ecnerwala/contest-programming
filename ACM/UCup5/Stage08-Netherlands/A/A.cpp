@@ -1075,7 +1075,7 @@ int main() {
 	};
 	std::map<int, interval_t> cut_locs;
 	const int T_INF = int(1e6) + 100;
-	cut_locs[int(1e6) + 100] = {0, 2*N, evts.front().t - 1, evts.back().t + 1, 0};
+	cut_locs[int(1e6) + 100] = {0, 2*N, -T_INF, T_INF, 0};
 
 	auto do_split = [&](int t, int t_real) -> void {
 		auto jt = cut_locs.lower_bound(t_real);
