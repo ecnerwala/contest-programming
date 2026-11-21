@@ -757,6 +757,7 @@ int main() {
 		}
 	}
 
+	ld energy = 0;
 	for (auto [u, v, d] : edges) {
 	}
 
