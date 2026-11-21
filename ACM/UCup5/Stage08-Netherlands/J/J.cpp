@@ -28,6 +28,7 @@ int main() {
 		for (int i = l; i < r; i++) {
 			bool v;
 			if (is_gap[i]) {
+				if (num_miss > 0);
 				v = false;
 				num_miss--;
 			} else {
