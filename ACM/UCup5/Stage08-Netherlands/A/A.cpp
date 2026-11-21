@@ -1132,7 +1132,7 @@ int main() {
 		});
 	};
 	auto do_skip = [&](int t, int t_real) -> void {
-		auto it = cut_locs.lower_bound(t);
+		auto it = cut_locs.lower_bound(t_real);
 		if (it->first == t) return;
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
