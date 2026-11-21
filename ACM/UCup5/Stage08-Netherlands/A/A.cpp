@@ -1044,6 +1044,7 @@ int main() {
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
 				if (evts[md].t < 2*t) mi = md;
+				else ma = md;
 			}
 		}
 		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a, int b) -> bool { return a.t < b; }) - evts.begin();
