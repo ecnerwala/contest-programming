@@ -1059,6 +1059,7 @@ int main() {
 		rng.for_parents_up(update_live_node);
 	};
 
+
 	struct interval_t {
 		int l, r;
 		int whole_cnt = 0;
