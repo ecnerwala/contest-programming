@@ -1100,6 +1100,8 @@ int main() {
 			});
 			i1.whole_cnt += tot_cnt;
 		}
+		{
+		}
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
