@@ -16,6 +16,7 @@ int main() {
 		cur += gap_size + (i < big_gaps);
 		is_gap[cur] = true;
 	}
+	assert(cur == N-1;)
 
 	return 0;
 }
