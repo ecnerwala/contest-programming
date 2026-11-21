@@ -1058,12 +1058,14 @@ int main() {
 		});
 		rng.for_parents_up(update_live_node);
 	};
+
 	struct interval_t {
 		int l, r;
 		int whole_cnt = 0;
 	};
 	std::map<int, interval_t> cut_locs;
 	cut_locs[2*N] = {0, 2*N, 0};
+
 	auto do_split = [&](int t) -> void {
 		auto it = cut_locs.lower_bound(t);
 		assert(it != cut_locs.end());
