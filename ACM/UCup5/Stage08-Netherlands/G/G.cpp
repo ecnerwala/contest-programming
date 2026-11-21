@@ -27,7 +27,7 @@ int main() {
 	std::vector<int> speed_at(N);
 	pq.push({0, boats[0], 0});
 	while (!pq.empty()) {
-		auto [t, s, i] = pq.top(); pq.pop();
+		auto [t, s, cur] = pq.top(); pq.pop();
 	}
 
 	return 0;
