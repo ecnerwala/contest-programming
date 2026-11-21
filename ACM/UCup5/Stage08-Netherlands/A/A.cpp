@@ -1060,12 +1060,14 @@ int main() {
 	};
 
 	struct freq_t {
-		int cnt;
-		int64_t sum;
+		int cnt = 0;
+		int64_t sum = 0;
 		freq_t operator + (freq_t o) const {
 			return {cnt + o.cnt, sum + o.sum};
 		}
 	};
+	std::array<wala::vec<freq_t>, 2> seg_freq;
+	seg_freq[0] = wala::vec<freq_t>
 
 	struct interval_t {
 		int l, r;
