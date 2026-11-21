@@ -6,17 +6,15 @@ int main() {
 
 	auto test = [&](int N, int A, int B) -> void {
 		std::vector<int> is_gap(N, false);
-		int min_pref = 0;
+		int max_pref = 0;
 		int cur_pref = 0;
 		for (int i = 0; i < N; i++) {
 			cur_pref -= A;
 			is_gap[i] = true;
-			if (cur_pref < min_pref - B) {
+			if (cur_pref < max_pref - B) {
 				cur_pref += B;
-				assert(cur_pref )
-			} else {
-				min_pref = 
 			}
+			max_pref = std::min()
 		}
 		int TURNS = ((B - A) * N + B-1) / B;
 		if (TURNS == 1) return;
