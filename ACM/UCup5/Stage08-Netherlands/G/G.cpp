@@ -16,6 +16,11 @@ int main() {
 	}
 	assert(boats[0]);
 	std::vector<std::vector<std::pair<int, int>>> adj(N);
+	for (int e = 0; e < M; e++) {
+		int u, v, w; std::cin >> u >> v >> w; u--, v--;
+		adj[u].push_back({v, w});
+		adj[v].push_back({u, w});
+	}
 
 	return 0;
 }
