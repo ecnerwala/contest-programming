@@ -22,7 +22,10 @@ int main() {
 		adj[v].push_back({u, w});
 	}
 
-	min_pq<std::tuple<int64_t, int, int>> q;
+	min_pq<std::tuple<int64_t, int, int>> pq;
+	std::vector<int64_t> dist(N);
+	pq.push({0, boats[0], })
+	while (!q.empty)
 
 	return 0;
 }
