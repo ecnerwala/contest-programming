@@ -713,6 +713,8 @@ int main() {
 	wala::vec<ld> B(N);
 	for (int i = 1; i < N; i++) {
 		int t; std::cin >> t;
+		B[i] = t;
+		B[0] -= t;
 	}
 
 	return 0;
