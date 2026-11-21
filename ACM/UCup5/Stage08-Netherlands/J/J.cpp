@@ -13,6 +13,9 @@ int main() {
 			is_gap[i] = true;
 			if (cur_pref < min_pref - B) {
 				cur_pref += B;
+				assert(cur_pref )
+			} else {
+				min_pref = 
 			}
 		}
 		int TURNS = ((B - A) * N + B-1) / B;
