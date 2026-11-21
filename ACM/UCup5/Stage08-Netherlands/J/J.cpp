@@ -4,6 +4,9 @@
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	auto test = [&](int N, int A, int B) -> void {
+	};
+
 	int N, A, B; std::cin >> N >> A >> B;
 	int TURNS = ((B - A) * N + A-1) / A;
 	int gap_size = (N - 1) / (TURNS - 1);
