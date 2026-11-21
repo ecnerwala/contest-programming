@@ -1060,6 +1060,7 @@ int main() {
 	};
 	struct interval_t {
 		int l, r;
+		int tot_cnt = 0;
 	};
 	std::map<int, > cut_locs;
 	auto do_split = [&](int t) -> void {
