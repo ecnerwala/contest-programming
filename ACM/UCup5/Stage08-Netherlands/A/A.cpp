@@ -1031,6 +1031,8 @@ int main() {
 		update_live_node(a);
 	}
 
+	auto get_interval = [&](int cutoff) -> void {
+	};
 	auto do_split = [&]() {
 	};
 
