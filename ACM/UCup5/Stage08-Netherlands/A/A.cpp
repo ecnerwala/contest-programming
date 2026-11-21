@@ -1143,6 +1143,7 @@ int main() {
 			freq_t tot{0, 0};
 			rng.for_each([&](this auto&& self, auto a) -> void {
 				tot = tot + seg_freq[0][a];
+				seg_freq[0][a] = {0, 0};
 			});
 			i1.whole_cnt += tot_cnt;
 		}
