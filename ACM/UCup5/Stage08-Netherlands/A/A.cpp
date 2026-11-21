@@ -1094,6 +1094,8 @@ int main() {
 		{
 			// left endpoints in here get split
 			auto rng = layout.get_range(i0.l, i0.r);
+			rng.for_each([&](auto a) -> void {
+			});
 		}
 
 		strip_intervals(t, [&](int i, int j) -> void {
