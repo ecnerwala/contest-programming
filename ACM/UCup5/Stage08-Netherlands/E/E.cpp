@@ -1319,6 +1319,7 @@ int main() {
 	int TOT_L = 0;
 	for (auto& w : W) TOT_L += int(w.size());
 
+	// transform 
 	for (int i = 0; i < N; i++) {
 	}
 
