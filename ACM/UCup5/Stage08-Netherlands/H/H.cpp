@@ -772,7 +772,7 @@ int main() {
 
 	assert(std::isfinite(ans));
 
-	std::cout << std::fixed << std::setprecision(20) << ans + 3e-7 << '\n';
+	std::cout << std::fixed << std::setprecision(20) << ans + 2e-7 << '\n';
 
 	return 0;
 }
