@@ -1172,8 +1172,8 @@ int main() {
 	std::cout << ans << '\n';
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
-		int64_t t_real; std::cin >> t_real;
-		t_real ^= ans;
+		int64_t t_real_enc; std::cin >> t_real_enc;
+		int t_real = int(t_real_enc ^ ans);
 		int t;
 		{
 			int mi = -1, ma = 2*N;
