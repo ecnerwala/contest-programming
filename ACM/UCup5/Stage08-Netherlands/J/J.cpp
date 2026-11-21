@@ -11,6 +11,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			cur_pref -= A;
 			is_gap[i] = true;
+			if (cur_pref)
 		}
 		int TURNS = ((B - A) * N + B-1) / B;
 		if (TURNS == 1) return;
