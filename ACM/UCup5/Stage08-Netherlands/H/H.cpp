@@ -711,6 +711,9 @@ int main() {
 
 	int N, M; std::cin >> N >> M;
 	wala::vec<ld> B(N);
+	for (int i = 1; i < N; i++) {
+		int t; std::cin >> t;
+	}
 
 	return 0;
 }
