@@ -1044,6 +1044,9 @@ int main() {
 			}
 
 			assert(a >= layout.N);
+			int i = layout.get_leaf_index(a);
+			int j = match[i];
+			assert(j == seg_live[i]);
 		});
 		rng.for_parents_up(update_live_node);
 	};
