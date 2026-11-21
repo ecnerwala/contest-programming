@@ -30,6 +30,7 @@ int main() {
 		auto [t, s, cur] = pq.top(); pq.pop();
 		if (dist[cur] != -1) {
 			assert(t >= dist[cur]);
+			if (s >= speed_at[cur]) continue;
 		}
 	}
 
