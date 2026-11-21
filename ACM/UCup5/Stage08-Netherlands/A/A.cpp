@@ -1033,6 +1033,8 @@ int main() {
 
 	int64_t ans = 0;
 	for (int i = 0; i < 2*N; i++) {
+		if (evts[i].idx & 1) ans += evts[i].t;
+		else ans -= evts[i].t;
 	}
 
 	auto strip_intervals = [&](int t, auto&& f) -> void {
