@@ -1068,6 +1068,7 @@ int main() {
 		auto it = cut_locs.lower_bound(t);
 		assert(it != cut_locs.end());
 		if (it->first == t) return;
+		assert(it->first > t);
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
