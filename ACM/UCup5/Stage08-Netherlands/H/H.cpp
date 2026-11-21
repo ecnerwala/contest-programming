@@ -757,6 +757,7 @@ int main() {
 		}
 	}
 
+	for (auto [u, v, d] : edges) {
 	}
 
 	return 0;
