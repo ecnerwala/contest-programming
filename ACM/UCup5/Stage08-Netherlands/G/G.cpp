@@ -15,6 +15,7 @@ int main() {
 		boats[b] = s;
 	}
 	assert(boats[0]);
+	std::vector<std::vector<std::pair<int, int>>> adj(N);
 
 	return 0;
 }
