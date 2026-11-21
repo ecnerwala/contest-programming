@@ -717,6 +717,8 @@ int main() {
 		B[0] -= t;
 	}
 	struct edge_t { int u, v; int d; };
+	wala::vec<edge_t> edges(M);
+	for (auto& [u, v, d] : edges) { std::cin >> u >> v >> d; u--, v--; }
 
 	return 0;
 }
