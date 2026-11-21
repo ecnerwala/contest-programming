@@ -5,6 +5,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	auto test = [&](int N, int A, int B) -> void {
+		std::vector<int> is_gap(N, false);
 		int min_pref = 0;
 		int cur_pref = 0;
 		for (int i = 0; i < N; i++) {
@@ -15,7 +16,6 @@ int main() {
 		int gap_size = (N - 1) / (TURNS - 1);
 		assert(gap_size >= 1);
 		int big_gaps = (N - 1) % (TURNS - 1);
-		std::vector<int> is_gap(N, false);
 		{
 			int cur = 0;
 			is_gap[cur] = true;
