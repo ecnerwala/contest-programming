@@ -757,6 +757,7 @@ int main() {
 			x[i] += alpha * p[i];
 		}
 		ld cnd = get_val(x);
+		if (std::isfinite(cnd)) ans = std::min(ans, cnd);
 
 		auto b2 = mul_A(x);
 		for (int i = 0; i < N; i++) r[i] = B[i] - b2[i];
