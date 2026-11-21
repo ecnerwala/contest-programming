@@ -1036,7 +1036,7 @@ int main() {
 	auto do_split = [&]() {
 	};
 
-	while (Q--) {
+	for (int q = 0; q < Q; q++) {
 	}
 	return 0;
 }
