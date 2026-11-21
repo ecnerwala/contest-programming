@@ -738,6 +738,7 @@ int main() {
 		for (auto v : r) alpha += v * v;
 		auto Ap = mul_A(p);
 		for (int i = 0; i < N; i++) {
+			p[i] * Ap[i];
 		}
 
 	}
