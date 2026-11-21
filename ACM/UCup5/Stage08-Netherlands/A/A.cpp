@@ -1058,6 +1058,9 @@ int main() {
 		});
 		rng.for_parents_up(update_live_node);
 	};
+	struct interval_t {
+	};
+	std::map<int, 
 	auto do_split = [&](int t) -> void {
 		strip_intervals(t, [&](int i, int j) -> void {
 			// throw them into 2 halves
