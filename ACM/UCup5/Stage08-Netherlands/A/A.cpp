@@ -1059,14 +1059,7 @@ int main() {
 		rng.for_parents_up(update_live_node);
 	};
 
-	struct freq_t {
-		int cnt = 0;
-		int64_t sum = 0;
-		freq_t operator + (freq_t o) const {
-			return {cnt + o.cnt, sum + o.sum};
-		}
-	};
-	std::array<wala::vec<freq_t>, 2> seg_freq;
+	std::array<wala::vec<int>, 2> seg_freq;
 	seg_freq[0] = wala::vec<freq_t>(2*layout.N);
 	seg_freq[1] = wala::vec<freq_t>(2*layout.N);
 	auto update_freq = [&](int z) {
