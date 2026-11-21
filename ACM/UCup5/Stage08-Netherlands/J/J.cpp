@@ -11,7 +11,7 @@ int main() {
 	std::vector<int> is_gap(N);
 	is_gap[0] = true;
 	int cur = 0;
-	for (int i = 1; i < TURNS; i++) {
+	for (int i = 0; i < TURNS - 1; i++) {
 	}
 
 	return 0;
