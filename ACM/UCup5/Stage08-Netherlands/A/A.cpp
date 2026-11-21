@@ -1067,7 +1067,7 @@ int main() {
 		}
 	};
 	std::array<wala::vec<freq_t>, 2> seg_freq;
-	seg_freq[0] = wala::vec<freq_t>(ans);
+	seg_freq[0] = wala::vec<freq_t>(2*layout.N);
 
 	struct interval_t {
 		int l, r;
