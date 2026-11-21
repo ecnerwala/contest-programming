@@ -1172,7 +1172,7 @@ int main() {
 	std::cout << ans << '\n';
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
-		int t_real; std::cin >> t_real;
+		int64_t t_real; std::cin >> t_real;
 		t_real ^= ans;
 		int t;
 		{
