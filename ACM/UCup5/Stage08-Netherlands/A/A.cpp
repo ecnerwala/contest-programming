@@ -1048,6 +1048,7 @@ int main() {
 			int j = match[i];
 			assert(j == seg_live[i]);
 			seg_live[i] = -1;
+			f(i, j);
 		});
 		rng.for_parents_up(update_live_node);
 	};
