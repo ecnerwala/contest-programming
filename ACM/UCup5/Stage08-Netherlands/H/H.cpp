@@ -722,6 +722,9 @@ int main() {
 
 	auto mul_A = [&](const wala::vec<ld>& x) -> wala::vec<ld> {
 		wala::vec<ld> r(N);
+		for (auto [u, v, d] : edges) {
+			r[u] += x[u] * d;
+		}
 	};
 
 	return 0;
