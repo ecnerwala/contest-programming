@@ -1048,7 +1048,6 @@ int main() {
 			}
 			t = ma;
 		}
-		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a, int b) -> bool { return a.t < b; }) - evts.begin();
 	}
 	return 0;
 }
