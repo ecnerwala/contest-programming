@@ -36,6 +36,7 @@ int main() {
 			}
 			std::cout << v;
 		}
+		assert(num_miss >= -1);
 		std::cout << '\n' << std::flush;
 	}
 
