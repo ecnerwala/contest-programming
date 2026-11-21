@@ -1039,10 +1039,12 @@ int main() {
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
 		int t; std::cin >> t;
-		int mi = -1, ma = 2*N;
-		while (ma - mi > 1) {
-			int md = (mi + ma) / 2;
-			if (evts[md].t < 2*t) mi = md;
+		{
+			int mi = -1, ma = 2*N;
+			while (ma - mi > 1) {
+				int md = (mi + ma) / 2;
+				if (evts[md].t < 2*t) mi = md;
+			}
 		}
 		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a, int b) -> bool { return a.t < b; }) - evts.begin();
 	}
