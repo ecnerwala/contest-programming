@@ -739,9 +739,9 @@ int main() {
 		ld energy = 0;
 		for (auto [u, v, d] : edges) {
 			ld a = x[u] - x[v];
-			ld b = B[u] - B[v];
-			energy += a * (2 * b - a) * d;
+			energy += a * a * d;
 		}
+		energy = 2 * dot(x, B) - energy;
 		return energy;
 	};
 
