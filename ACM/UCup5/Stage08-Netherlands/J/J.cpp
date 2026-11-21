@@ -9,6 +9,10 @@ int main() {
 	int gap_size = (N - 1) / (TURNS - 1);
 	int big_gaps = (N - 1) % (TURNS - 1);
 	std::vector<int> is_gap(N);
+	is_gap[0] = true;
+	int cur = 0;
+	for (int i = 1; i < TURNS; i++) {
+	}
 
 	return 0;
 }
