@@ -1114,12 +1114,12 @@ int main() {
 			// throw them into 2 halves
 			{
 				auto a = layout.get_point(i);
-				seg_freq[0][a] = {1, evts[i].t};
+				seg_freq[0][a] = 1;
 				a.for_parents_up(update_freq(0));
 			}
 			{
 				auto a = layout.get_point(j);
-				seg_freq[1][a] = {1, evts[j].t};
+				seg_freq[1][a] = 1;
 				a.for_parents_up(update_freq(1));
 			}
 		});
