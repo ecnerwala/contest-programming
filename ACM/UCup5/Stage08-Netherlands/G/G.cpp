@@ -4,5 +4,6 @@
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	int N, M, K; std::cin >> N >> M >> K;
 	return 0;
 }
