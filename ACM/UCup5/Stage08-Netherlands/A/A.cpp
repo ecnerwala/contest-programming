@@ -1022,8 +1022,7 @@ int main() {
 	wala::seg_tree::in_order_layout layout(2*N);
 	wala::vec<int> live(2*layout.N);
 	for (int i = 0; i < 2*N; i++) {
-		int j = match[i];
-		auto a = layout.get_point(i);
+		seg[layout.get_point(i)] = match[i];
 	}
 
 	return 0;
