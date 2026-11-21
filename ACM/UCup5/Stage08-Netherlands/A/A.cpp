@@ -1034,10 +1034,9 @@ int main() {
 	auto get_interval = [&](int t) -> std::optional<std::array<int, 2>> {
 		// split things >= t
 		auto rng = layout.get_range(0, t);
-		rng.for_each_l_to_r([&](auto a) -> void {
-			[&](this auto&& self, auto a) -> void {
-			};
-		});
+		rng.for_each_l_to_r( [&](this auto&& self, auto a) -> void {
+			}
+		);
 	};
 	auto do_split = [&]() {
 	};
