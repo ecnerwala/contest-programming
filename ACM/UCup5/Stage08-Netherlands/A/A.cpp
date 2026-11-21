@@ -1005,7 +1005,7 @@ int main() {
 	struct evt_t {
 		int t; int idx;
 	};
-	wala::vec<std
+	wala::vec<evt_t> evts;
 
 	return 0;
 }
