@@ -28,7 +28,6 @@ int main() {
 						num_miss--;
 					} else {
 					}
-					std::cout << v;
 				}
 				assert(num_miss >= -1);
 			}
