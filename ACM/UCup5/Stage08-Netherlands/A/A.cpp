@@ -1024,6 +1024,7 @@ int main() {
 	for (int i = 0; i < 2*N; i++) {
 		int j = match[i];
 		if (j < i) continue;
+		layout.get_point(i);
 	}
 
 	return 0;
