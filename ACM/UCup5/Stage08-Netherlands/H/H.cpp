@@ -740,6 +740,7 @@ int main() {
 	wala::vec<ld> p = r;
 	ld normR = dot(r, r);
 	for (int k = 0; k <= N; k++) {
+		if (normR <= 1e-9) break;
 		auto Ap = mul_A(p);
 		ld alpha = normR / dot(p, Ap);
 		for (int i = 0; i < N; i++) {
@@ -751,7 +752,6 @@ int main() {
 
 		auto oldNormR = normR;
 		normR = dot(r, r);
-		if (normR <= 1e-9) break;
 		ld beta = normR / oldNormR;
 		for (int i = 0; i < N; i++) {
 			p[i] = r[i] + beta * p[i];
