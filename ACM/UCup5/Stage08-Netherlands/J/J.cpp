@@ -8,6 +8,7 @@ int main() {
 		std::vector<int> is_gap(N, false);
 		int max_pref = 0;
 		int cur_pref = 0;
+		int num_gaps = 0;
 		for (int i = 0; i < N; i++) {
 			cur_pref -= A;
 			is_gap[i] = true;
