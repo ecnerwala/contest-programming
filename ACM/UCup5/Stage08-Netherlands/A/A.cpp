@@ -1136,7 +1136,7 @@ int main() {
 			// just drop them
 			ans -= evts[j].t - evts[i].t;
 		});
-		auto jt = cut_locs.lower_bound(t);
+		auto it = cut_locs.lower_bound(t);
 	};
 
 	std::cout << ans << '\n';
