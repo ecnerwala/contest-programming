@@ -1013,5 +1013,7 @@ int main() {
 	}
 	std::sort(evts.begin(), evts.end(), [&](auto a, auto b) { return a.t < b.t; });
 
+	wala::vec<int>
+
 	return 0;
 }
