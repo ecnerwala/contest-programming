@@ -26,6 +26,7 @@ int main() {
 		int l, r; std::cin >> l >> r; l--;
 		int num_miss = (B - A) * (r - l) / A;
 		for (int i = l; i < r; i++) {
+			bool v;
 			if (is_gap[i] && num_miss > 0) {
 			}
 		}
