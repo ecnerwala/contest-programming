@@ -710,6 +710,7 @@ int main() {
 	std::string S; std::cin >> S;
 	int K; std::cin >> K;
 	wala::vec<std::string> W(K);
+	for (auto& w : W) std::cin >> w;
 
 	return 0;
 }
