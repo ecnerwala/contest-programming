@@ -28,6 +28,7 @@ int main() {
 	pq.push({0, boats[0], 0});
 	while (!pq.empty()) {
 		auto [t, s, cur] = pq.top(); pq.pop();
+		if (boats[cur]) s = std::min(s, boats[cur]);
 		if (dist[cur] != -1) {
 			assert(t >= dist[cur]);
 			if (s >= speed_at[cur]) continue;
