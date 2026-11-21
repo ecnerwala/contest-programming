@@ -1132,11 +1132,12 @@ int main() {
 		});
 	};
 	auto do_skip = [&](int t) -> void {
+		auto it = cut_locs.lower_bound(t);
+		if (it->first == t) return;
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
 			ans -= evts[j].t - evts[i].t;
 		});
-		auto it = cut_locs.lower_bound(t);
 	};
 
 	std::cout << ans << '\n';
