@@ -1138,9 +1138,9 @@ int main() {
 			t = ma;
 		}
 		if (op == "split") {
-			do_split(t_real);
+			do_split(t, t_real);
 		} else if (op == "skip") {
-			do_skip(t_real);
+			do_skip(t, t_real);
 		} else assert(false);
 		std::cout << ans << '\n';
 	}
