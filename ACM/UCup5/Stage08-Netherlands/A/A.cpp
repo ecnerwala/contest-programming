@@ -1060,6 +1060,7 @@ int main() {
 	};
 	auto do_split = [&](int t) -> void {
 		strip_intervals(t, [&](int i, int j) -> void {
+			// throw them into 2 halves
 		});
 	};
 	auto do_skip = [&](int t) -> void {
