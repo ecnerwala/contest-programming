@@ -13,6 +13,7 @@ int main() {
 			is_gap[i] = true;
 			if (cur_pref < max_pref - B) {
 				cur_pref += B;
+				is_gap[i] = false;
 			}
 			max_pref = std::min(max_pref, cur_pref);
 		}
