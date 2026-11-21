@@ -1091,7 +1091,9 @@ int main() {
 		auto& i1 = jt->second;
 
 		// split the prefix/suffix guys
+		{
 		auto rng = layout.get_range(i0.l, i0.r);
+		}
 		seg_freq
 
 		strip_intervals(t, [&](int i, int j) -> void {
