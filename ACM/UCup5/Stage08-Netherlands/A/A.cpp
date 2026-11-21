@@ -1065,6 +1065,7 @@ int main() {
 	auto do_skip = [&](int t) -> void {
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
+			ans -= evts[j].t - evts[i].t;
 		});
 	};
 
