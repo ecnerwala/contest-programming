@@ -1144,7 +1144,7 @@ int main() {
 				if (seg_freq[0][a].cnt == 0) return;
 				if (a >= layout.N) {
 					assert(seg_freq[0][a].cnt == 1);
-					seg_freq[0][a].sum;
+					ans -= i0.r_real - seg_freq[0][a].sum;
 				} else {
 				}
 				seg_freq[0][a] = {0, 0};
