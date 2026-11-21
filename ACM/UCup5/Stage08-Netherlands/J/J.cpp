@@ -15,7 +15,7 @@ int main() {
 				cur_pref += B;
 				is_gap[i] = false;
 			}
-			max_pref = std::min(max_pref, cur_pref);
+			max_pref = std::max(max_pref, cur_pref);
 		}
 		int TURNS = ((B - A) * N + B-1) / B;
 		if (TURNS == 1) return;
