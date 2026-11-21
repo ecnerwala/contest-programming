@@ -34,6 +34,14 @@ int main() {
 		}
 	};
 
+	for (int N = 1; N <= 100; N++) {
+		for (int B = 2; B <= 10000; B++) {
+			for (int A = 1; A < B; A++) {
+				test(N, A, B);
+			}
+		}
+	}
+
 	int N, A, B; std::cin >> N >> A >> B;
 	int TURNS = ((B - A) * N + A-1) / A;
 	int gap_size = (N - 1) / (TURNS - 1);
