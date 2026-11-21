@@ -770,6 +770,8 @@ int main() {
 		}
 	}
 
+	assert(std::isfinite(ans));
+
 	std::cout << std::fixed << std::setprecision(20) << ans << '\n';
 
 	return 0;
