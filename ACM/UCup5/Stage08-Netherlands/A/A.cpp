@@ -1005,7 +1005,10 @@ int main() {
 	struct evt_t {
 		int t; int idx;
 	};
-	wala::vec<evt_t> evts;
+	wala::vec<evt_t> evts(2*N);
+	for (int i = 0; i < N; i++) {
+		evts[2*i] = {x, 2*i+0};
+	}
 
 	return 0;
 }
