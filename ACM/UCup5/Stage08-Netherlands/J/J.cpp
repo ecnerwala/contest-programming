@@ -21,20 +21,7 @@ int main() {
 			}
 			max_pref = std::max(max_pref, cur_pref);
 		}
-		if (TURNS == 1) return;
-		std::cerr << "test " << N << ' ' << A << ' ' << B << '\n';
-		int gap_size = (N - 1) / (TURNS - 1);
-		assert(gap_size >= 1);
-		int big_gaps = (N - 1) % (TURNS - 1);
-		{
-			int cur = 0;
-			is_gap[cur] = true;
-			for (int i = 0; i < TURNS - 1; i++) {
-				cur += gap_size + (i < big_gaps);
-				is_gap[cur] = true;
-			}
-			assert(cur == N-1);
-		}
+		assert(cur_turns >= TURNS);
 
 		for (int l = 0; l < N; l++) {
 			for (int r = l+1; r <= N; r++) {
