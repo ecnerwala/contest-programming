@@ -743,7 +743,7 @@ int main() {
 		auto Ap = mul_A(p);
 		ld alpha = normR / dot(p, Ap);
 		for (int i = 0; i < N; i++) {
-			x[i] += alpha + p[i];
+			x[i] += alpha * p[i];
 		}
 
 	}
