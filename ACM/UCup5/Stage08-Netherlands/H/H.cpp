@@ -720,5 +720,9 @@ int main() {
 	wala::vec<edge_t> edges(M);
 	for (auto& [u, v, d] : edges) { std::cin >> u >> v >> d; u--, v--; }
 
+	auto mul_A = [&](const wala::vec<ld>& x) -> wala::vec<ld> {
+		wala::vec<ld> r(N);
+	};
+
 	return 0;
 }
