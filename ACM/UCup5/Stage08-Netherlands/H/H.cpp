@@ -738,6 +738,7 @@ int main() {
 	wala::vec<ld> x(N, 0.);
 	wala::vec<ld> r = B;
 	wala::vec<ld> p = r;
+	ld dotR = dot(r, r);
 	for (int k = 0; k < N; k++) {
 		auto Ap = mul_A(p);
 		ld alpha = dot(r, r) / dot(p, Ap);
