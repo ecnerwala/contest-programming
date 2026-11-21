@@ -1035,7 +1035,7 @@ int main() {
 		// split things that are < t <-> >= t
 		auto rng = layout.get_range(0, t);
 		rng.for_each_l_to_r([&](this auto&& self, auto a) -> void {
-			if (seg_live[a] < t)
+			if (seg_live[a] < t) return;
 			if (a >= layout.N) {
 			}
 		});
