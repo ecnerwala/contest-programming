@@ -1014,6 +1014,7 @@ int main() {
 	std::sort(evts.begin(), evts.end(), [&](auto a, auto b) { return a.t < b.t; });
 
 	wala::vec<int> inv_evt(2*N);
+	for (int i = 0; i < 2*N; i++) inv_evt[evts[i].idx] = i;
 
 	return 0;
 }
