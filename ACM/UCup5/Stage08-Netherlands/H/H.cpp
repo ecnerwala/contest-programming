@@ -729,6 +729,11 @@ int main() {
 		}
 		return r;
 	};
+	auto dot = [&](const wala::vec<ld>& x, const wala::vec<ld>& y) -> ld {
+		ld r = 0;
+		for (int i = 0; i < N; i++) r += x[i] * y[i];
+		return r;
+	};
 
 	wala::vec<ld> x(N, 0.);
 	wala::vec<ld> r = B;
@@ -737,6 +742,7 @@ int main() {
 		ld alpha = 0;
 		for (auto v : r) alpha += v * v;
 		auto Ap = mul_A(p);
+		ld alpha_den = 0;
 		for (int i = 0; i < N; i++) {
 			p[i] * Ap[i];
 		}
