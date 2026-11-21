@@ -34,7 +34,7 @@ int main() {
 			} else {
 				v = true;
 			}
-			std::cout << v << '\n';
+			std::cout << v;
 		}
 	}
 
