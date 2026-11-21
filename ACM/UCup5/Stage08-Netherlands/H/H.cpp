@@ -741,6 +741,8 @@ int main() {
 	for (int k = 0; k < N; k++) {
 		auto Ap = mul_A(p);
 		ld alpha = dot(r, r) / dot(p, Ap);
+		for (int i = 0; i < N; i++) {
+		}
 
 	}
 
