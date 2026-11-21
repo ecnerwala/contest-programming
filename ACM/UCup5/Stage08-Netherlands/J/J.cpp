@@ -12,10 +12,12 @@ int main() {
 		int cur_turns = 0;
 		for (int i = 0; i < N; i++) {
 			cur_pref -= A;
-			is_gap[i] = true;
 			if (cur_pref < max_pref - B) {
 				cur_pref += B;
 				is_gap[i] = false;
+			} else {
+				is_gap[i] = true;
+				cur_turns++;
 			}
 			max_pref = std::max(max_pref, cur_pref);
 		}
