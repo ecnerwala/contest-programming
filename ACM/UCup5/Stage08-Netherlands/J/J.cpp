@@ -6,6 +6,7 @@ int main() {
 
 	auto test = [&](int N, int A, int B) -> void {
 		int min_pref = 0;
+		int cur_pref = 0;
 		for (int i = 0; i < N; i++) {
 		}
 		int TURNS = ((B - A) * N + B-1) / B;
