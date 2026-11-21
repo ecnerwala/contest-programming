@@ -1041,7 +1041,7 @@ int main() {
 				self(a.c(1));
 			} else {
 			}
-				update_live_node(a);
+			update_live_node(a);
 		});
 		rng.for_parents_up(update_live_node);
 	};
