@@ -1169,6 +1169,7 @@ int main() {
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
+			std::cerr << "skipping " << i << ' ' << j << '\n';
 			ans -= (evts[j].t >> 1) - (evts[i].t >> 1);
 		});
 	};
