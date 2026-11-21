@@ -1062,6 +1062,8 @@ int main() {
 		strip_intervals(t, [&](int i, int j) -> void {
 		});
 	};
+	auto do_skip = [&](int t) {
+	};
 
 	std::cout << ans << '\n';
 	for (int q = 0; q < Q; q++) {
