@@ -770,7 +770,7 @@ int main() {
 		}
 	}
 
-	std::cout << std::fixed << std::setprecision(20) << ans << '\n';
+	std::cout << std::fixed << std::setprecision(20) << -ans << '\n';
 
 	return 0;
 }
