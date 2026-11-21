@@ -1052,8 +1052,7 @@ int main() {
 			assert(a >= layout.N);
 			int i = layout.get_leaf_index(a);
 			int j = seg_live[a];
-			int j = match[i];
-			assert(j == seg_live[i]);
+			assert(j == match[i]);
 			seg_live[i] = -1;
 			f(i, j);
 		});
