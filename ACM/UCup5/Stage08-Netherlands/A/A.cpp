@@ -1039,9 +1039,10 @@ int main() {
 			if (a < layout.N) {
 				self(a.c(0));
 				self(a.c(1));
+				update_live_node(a);
+				return;
 			} else {
 			}
-			update_live_node(a);
 		});
 		rng.for_parents_up(update_live_node);
 	};
