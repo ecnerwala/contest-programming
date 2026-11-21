@@ -1062,7 +1062,7 @@ int main() {
 		int l, r;
 		int tot_cnt;
 	};
-	std::map<int, > cut_locs;
+	std::map<int, interval_t> cut_locs;
 	auto do_split = [&](int t) -> void {
 		strip_intervals(t, [&](int i, int j) -> void {
 			// throw them into 2 halves
