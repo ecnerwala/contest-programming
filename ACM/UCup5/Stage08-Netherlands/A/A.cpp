@@ -1160,7 +1160,7 @@ int main() {
 				}
 				seg_freq[1][a] = 0;
 			});
-			rng.for_parents_up(update_freq(0));
+			rng.for_parents_up(update_freq(1));
 		}
 
 		strip_intervals(t, [&](int i, int j) -> void {
