@@ -1092,7 +1092,7 @@ int main() {
 
 		// split the prefix/suffix guys
 		{
-		auto rng = layout.get_range(i0.l, i0.r);
+			auto rng = layout.get_range(i0.l, i0.r);
 		}
 		seg_freq
 
