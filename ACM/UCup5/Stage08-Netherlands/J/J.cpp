@@ -24,6 +24,7 @@ int main() {
 	int num_filled = 0;
 	while (true) {
 		int l, r; std::cin >> l >> r; l--;
+		int num_miss = (B - A) * (r - l) / A;
 	}
 
 	return 0;
