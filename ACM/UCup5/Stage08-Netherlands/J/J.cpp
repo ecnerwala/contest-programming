@@ -32,9 +32,6 @@ int main() {
 				assert(num_miss >= -1);
 			}
 		}
-			int l, r; std::cin >> l >> r; l--;
-			std::cout << '\n' << std::flush;
-		}
 	};
 
 	int N, A, B; std::cin >> N >> A >> B;
