@@ -1,4 +1,5 @@
 #include <bits/stdc++.h>
+#include <math.h>
 #include <cassert>
 
 #if 1 // region https://github.com/ecnerwala/cp-book (`scripts/bundle.py containers/vec.hpp`)
