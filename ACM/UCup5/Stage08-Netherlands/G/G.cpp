@@ -9,6 +9,7 @@ int main() {
 	int N, M, K; std::cin >> N >> M >> K;
 	std::vector<int> boats(N);
 	for (int z = 0; z < K; z++) {
+		assert(!boats[z]);
 	}
 
 	return 0;
