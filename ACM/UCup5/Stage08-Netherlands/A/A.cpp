@@ -1007,7 +1007,7 @@ int main() {
 	};
 	wala::vec<evt_t> evts(2*N);
 	for (int i = 0; i < 2*N; i++) {
-		evts[i] = {x, 2*i+0};
+		evts[i] = {2*x + !(i & 1), 2*i+0};
 	}
 
 	return 0;
