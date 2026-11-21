@@ -28,7 +28,9 @@ int main() {
 	pq.push({0, boats[0], 0});
 	while (!pq.empty()) {
 		auto [t, s, cur] = pq.top(); pq.pop();
-		if (dist[cur] != -1) assert(t >= dist[cur]);
+		if (dist[cur] != -1) {
+			assert(t >= dist[cur]);
+		}
 	}
 
 	return 0;
