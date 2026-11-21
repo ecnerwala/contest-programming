@@ -1036,10 +1036,11 @@ int main() {
 		auto rng = layout.get_range(0, t);
 		rng.for_each_l_to_r([&](this auto&& self, auto a) -> void {
 			if (seg_live[a] < t) return;
-			if (a >= layout.N) {
+			if (a < layout.N) {
+				self(a.c(0));
+				self(a.c(1));
+				return
 			}
-			self(a.c(0));
-			self(a.c(1));
 		});
 	};
 	auto do_split = [&]() {
