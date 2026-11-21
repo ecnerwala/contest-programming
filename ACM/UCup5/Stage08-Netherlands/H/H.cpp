@@ -733,6 +733,9 @@ int main() {
 	wala::vec<ld> x(N, 0.);
 	wala::vec<ld> r = B;
 	wala::vec<ld> p = R;
+	for (int k = 0; k < N; k++) {
+
+	}
 
 	return 0;
 }
