@@ -760,6 +760,7 @@ int main() {
 	ld energy = 0;
 	for (auto [u, v, d] : edges) {
 		ld a = x[u] - x[v];
+		energy += a * a * d;
 	}
 
 	return 0;
