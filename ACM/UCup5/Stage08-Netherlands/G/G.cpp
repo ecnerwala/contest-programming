@@ -22,5 +22,7 @@ int main() {
 		adj[v].push_back({u, w});
 	}
 
+	min_pq<std::tuple<int, int, int>>;
+
 	return 0;
 }
