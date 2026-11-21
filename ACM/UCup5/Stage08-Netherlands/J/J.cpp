@@ -5,6 +5,9 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	auto test = [&](int N, int A, int B) -> void {
+		int min_pref = 0;
+		for (int i = 0; i < N; i++) {
+		}
 		int TURNS = ((B - A) * N + B-1) / B;
 		if (TURNS == 1) return;
 		std::cerr << "test " << N << ' ' << A << ' ' << B << '\n';
