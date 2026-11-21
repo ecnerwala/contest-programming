@@ -1185,6 +1185,7 @@ int main() {
 			}
 			t = ma;
 		}
+		std::cerr << op << ' ' << t << ' ' << t_real << '\n';
 		if (op == "split") {
 			do_split(t, t_real);
 		} else if (op == "skip") {
