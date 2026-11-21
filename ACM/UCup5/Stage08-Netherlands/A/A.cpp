@@ -1084,7 +1084,7 @@ int main() {
 	cut_locs[2*N] = {0, 2*N, evts.front().t - 1, evts.back().t + 1, 0};
 
 	auto do_split = [&](int t, int t_real) -> void {
-		auto jt = cut_locs.lower_bound(t);
+		auto jt = cut_locs.lower_bound(t_real);
 		assert(jt != cut_locs.end());
 		if (jt->first == t) return;
 		assert(jt->first > t);
