@@ -752,6 +752,9 @@ int main() {
 		auto oldNormR = normR;
 		normR = dot(r, r);
 		ld beta = normR / oldNormR;
+		for (int i = 0; i < N; i++) {
+			p[i] = r[i] + beta * p[i];
+		}
 	}
 
 	return 0;
