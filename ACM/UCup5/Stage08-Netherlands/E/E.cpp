@@ -709,6 +709,7 @@ int main() {
 
 	std::string S; std::cin >> S;
 	int K; std::cin >> K;
+	wala::vec<std::string> W(N);
 
 	return 0;
 }
