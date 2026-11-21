@@ -1041,6 +1041,8 @@ int main() {
 		int t; std::cin >> t;
 		int mi = -1, ma = 2*N;
 		while (ma - mi > 1) {
+			int md = (mi + ma) / 2;
+			if (evts[md].t < t)
 		}
 		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a, int b) -> bool { return a.t < b; }) - evts.begin();
 	}
