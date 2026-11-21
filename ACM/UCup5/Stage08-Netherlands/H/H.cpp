@@ -1,5 +1,4 @@
 #include <bits/stdc++.h>
-#include <quadmath.h>
 #include <cassert>
 
 #if 1 // region https://github.com/ecnerwala/cp-book (`scripts/bundle.py containers/vec.hpp`)
@@ -708,7 +707,7 @@ template <typename T> struct growable_vec : private bounded_vec<T> {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	using ld = __float128;
+	using ld = long double;
 
 	int N, M; std::cin >> N >> M;
 	wala::vec<ld> B(N);
@@ -758,7 +757,7 @@ int main() {
 			x[i] += alpha * p[i];
 		}
 		ld cnd = get_val(x);
-		if (isfinite(cnd)) ans = std::max(ans, cnd);
+		if (std::isfinite(cnd)) ans = std::max(ans, cnd);
 
 		auto b2 = mul_A(x);
 		for (int i = 0; i < N; i++) r[i] = B[i] - b2[i];
