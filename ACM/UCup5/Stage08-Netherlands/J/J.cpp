@@ -19,7 +19,7 @@ int main() {
 				is_gap[i] = true;
 				cur_turns++;
 			}
-			max_pref = std::max(max_pref, cur_pref);
+			assert(cur_pref <= max_pref);
 		}
 		assert(cur_turns >= TURNS);
 
