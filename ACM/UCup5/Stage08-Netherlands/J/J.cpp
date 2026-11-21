@@ -5,6 +5,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	auto test = [&](int N, int A, int B) -> void {
+		int TURNS = ((B - A) * N + B-1) / B;
 		std::vector<int> is_gap(N, false);
 		int max_pref = 0;
 		int cur_pref = 0;
@@ -18,7 +19,6 @@ int main() {
 			}
 			max_pref = std::max(max_pref, cur_pref);
 		}
-		int TURNS = ((B - A) * N + B-1) / B;
 		if (TURNS == 1) return;
 		std::cerr << "test " << N << ' ' << A << ' ' << B << '\n';
 		int gap_size = (N - 1) / (TURNS - 1);
