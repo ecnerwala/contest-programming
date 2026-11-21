@@ -1062,6 +1062,8 @@ int main() {
 	struct freq_t {
 		int cnt;
 		int64_t sum;
+		freq_t operator + (freq_t o) {
+		};
 	};
 
 	struct interval_t {
