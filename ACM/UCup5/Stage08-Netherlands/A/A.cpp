@@ -1146,6 +1146,8 @@ int main() {
 					assert(seg_freq[0][a].cnt == 1);
 					ans -= i0.r_real - seg_freq[0][a].sum;
 				} else {
+					self(a.c(0));
+					self(a.c(1));
 				}
 				seg_freq[0][a] = {0, 0};
 			});
