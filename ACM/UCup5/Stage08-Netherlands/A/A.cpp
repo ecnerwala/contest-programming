@@ -1038,6 +1038,8 @@ int main() {
 			if (seg_live[a] < t) return;
 			if (a >= layout.N) {
 			}
+			self(a.c(0));
+			self(a.c(1));
 		});
 	};
 	auto do_split = [&]() {
