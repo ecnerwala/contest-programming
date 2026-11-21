@@ -1033,7 +1033,7 @@ int main() {
 
 	auto get_interval = [&](int t) -> std::optional<std::array<int, 2>> {
 		// split things >= t
-		auto rng = layout.get_range(t);
+		auto rng = layout.get_range(0, t);
 	};
 	auto do_split = [&]() {
 	};
