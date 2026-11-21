@@ -1062,7 +1062,7 @@ int main() {
 	struct freq_t {
 		int cnt;
 		int64_t sum;
-		freq_t operator + (freq_t o) {
+		freq_t operator + (freq_t o) const {
 			return {cnt + o.cnt, sum + o.sum};
 		}
 	};
