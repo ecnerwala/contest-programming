@@ -1135,7 +1135,7 @@ int main() {
 		auto it = cut_locs.lower_bound(t_real);
 		if (it->first == t_real) return;
 		auto& i0 = it->second;
-		ans -= std::exchange(i0.whole_cnt, 0) * int64_t(i0)
+		ans -= std::exchange(i0.whole_cnt, 0) * int64_t(i0.r_real - i0.l_real);
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
 			ans -= evts[j].t - evts[i].t;
