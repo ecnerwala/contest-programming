@@ -26,7 +26,7 @@ int main() {
 	std::vector<int64_t> dist(N);
 	std::vector<int> speed_at(N);
 	pq.push({0, boats[0], 0});
-	while (!pq.empty) {
+	while (!pq.empty()) {
 	}
 
 	return 0;
