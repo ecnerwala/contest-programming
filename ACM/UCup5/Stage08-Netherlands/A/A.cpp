@@ -1016,5 +1016,8 @@ int main() {
 	wala::vec<int> inv_evt(2*N);
 	for (int i = 0; i < 2*N; i++) inv_evt[evts[i].idx] = i;
 
+	for (int i = 0; i < N; i++) {
+	}
+
 	return 0;
 }
