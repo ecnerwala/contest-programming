@@ -1039,7 +1039,8 @@ int main() {
 			if (a < layout.N) {
 				self(a.c(0));
 				self(a.c(1));
-				return
+				return;
+			} else {
 			}
 		});
 	};
