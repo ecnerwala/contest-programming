@@ -1142,7 +1142,6 @@ int main() {
 			auto rng = layout.get_range(i0.l, t);
 			freq_t tot{0, 0};
 			rng.for_each([&](this auto&& self, auto a) -> void {
-				tot = tot + seg_freq[0][a];
 				seg_freq[0][a] = {0, 0};
 			});
 			rng.for_parents_up(update_freq(0));
