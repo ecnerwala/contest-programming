@@ -1083,6 +1083,8 @@ int main() {
 		if (it->first == t) return;
 		assert(it->first > t);
 
+		cut_locs[t] = {i}
+
 		// split the big guys
 
 		strip_intervals(t, [&](int i, int j) -> void {
