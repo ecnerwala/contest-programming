@@ -21,6 +21,9 @@ int main() {
 	}
 
 	std::vector<int> filled(N);
+	int num_filled = 0;
+	while (true) {
+	}
 
 	return 0;
 }
