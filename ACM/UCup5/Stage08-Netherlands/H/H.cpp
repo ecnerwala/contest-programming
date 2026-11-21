@@ -745,6 +745,7 @@ int main() {
 	};
 
 	wala::vec<ld> x(N, 0.);
+	ld ans = get_val(x);
 	wala::vec<ld> r = B;
 	wala::vec<ld> p = r;
 	ld normR = dot(r, r);
