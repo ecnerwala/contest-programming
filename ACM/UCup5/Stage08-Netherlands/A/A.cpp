@@ -1138,7 +1138,7 @@ int main() {
 		ans -= std::exchange(i0.whole_cnt, 0) * int64_t(i0.r_real - i0.l_real);
 
 		{
-			// left endpoints in here get split
+			// left endpoints in here get removed
 			auto rng = layout.get_range(i0.l, t);
 			int tot_cnt = 0;
 			rng.for_each([&](auto a) -> void {
