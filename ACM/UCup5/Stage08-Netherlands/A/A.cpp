@@ -1098,6 +1098,7 @@ int main() {
 			rng.for_each([&](auto a) -> void {
 				tot_cnt += seg_freq[0][a].cnt;
 			});
+			i1.whole_cnt += tot_cnt;
 		}
 
 		strip_intervals(t, [&](int i, int j) -> void {
