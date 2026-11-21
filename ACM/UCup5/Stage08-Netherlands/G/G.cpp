@@ -37,7 +37,7 @@ int main() {
 		}
 		speed_at[cur] = s;
 		for (auto [nxt, w] : adj[cur]) {
-			int nt = t + w * s;
+			int64_t nt = t + int64_t(w) * s;
 			pq.push({nxt, });
 		}
 	}
