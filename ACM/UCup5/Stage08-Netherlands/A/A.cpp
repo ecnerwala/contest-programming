@@ -1022,7 +1022,7 @@ int main() {
 	wala::seg_tree::in_order_layout layout(2*N);
 	wala::vec<int> seg_live(2*layout.N);
 	for (int i = 0; i < 2*N; i++) {
-		seg_live[layout.get_point(i)] = match[i];
+		seg_live[layout.get_point(i)] = (match[i] > i ? match[i] : -1);
 	}
 	auto update_live_node = [&](wala::seg_tree::point a) -> void {
 		seg_live[a] = std::max(seg_live[a.c(0)], seg_live[a.c(1)]);
