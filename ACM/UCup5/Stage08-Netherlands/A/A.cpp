@@ -1078,12 +1078,12 @@ int main() {
 	cut_locs[2*N] = {0, 2*N, 0};
 
 	auto do_split = [&](int t) -> void {
-		auto it = cut_locs.lower_bound(t);
-		assert(it != cut_locs.end());
-		if (it->first == t) return;
-		assert(it->first > t);
+		auto jt = cut_locs.lower_bound(t);
+		assert(jt != cut_locs.end());
+		if (jt->first == t) return;
+		assert(jt->first > t);
 
-		auto [jt, did_insert] = cut_locs.insert({t, interval_t{it->second.t, i}});
+		auto [it, did_insert] = cut_locs.insert({t, interval_t{jt->second.l, i}});
 		assert(did_insert);
 
 		// split the big guys
