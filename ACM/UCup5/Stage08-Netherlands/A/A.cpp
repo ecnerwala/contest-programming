@@ -1152,7 +1152,6 @@ int main() {
 				seg_freq[0][a] = {0, 0};
 			});
 			rng.for_parents_up(update_freq(0));
-			i1.whole_cnt += tot_cnt;
 		}
 		{
 			auto rng = layout.get_range(t, i0.r);
