@@ -20,6 +20,7 @@ int main() {
 		assert(cur == N-1);
 	}
 
+	std::vector<int> filled(N);
 
 	return 0;
 }
