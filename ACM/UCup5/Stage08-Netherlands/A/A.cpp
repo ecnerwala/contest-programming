@@ -1127,6 +1127,7 @@ int main() {
 		std::string op; std::cin >> op;
 		int t_real; std::cin >> t_real;
 		t_real ^= ans;
+		int t;
 		{
 			int mi = -1, ma = 2*N;
 			while (ma - mi > 1) {
@@ -1134,7 +1135,7 @@ int main() {
 				if (evts[md].t <= 2*t_real+0) mi = md;
 				else ma = md;
 			}
-			t_real = ma;
+			t = ma;
 		}
 		if (op == "split") {
 			do_split(t_real);
