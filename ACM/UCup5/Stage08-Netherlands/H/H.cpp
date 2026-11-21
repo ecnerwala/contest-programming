@@ -734,6 +734,8 @@ int main() {
 	wala::vec<ld> r = B;
 	wala::vec<ld> p = r;
 	for (int k = 0; k < N; k++) {
+		ld alpha = 0;
+		for (auto v : r) alpha += v * v;
 
 	}
 
