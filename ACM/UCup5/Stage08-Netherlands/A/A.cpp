@@ -1087,7 +1087,7 @@ int main() {
 		auto [it, did_insert] = cut_locs.insert({t, interval_t{std::exchange(jt->second.l, t), t, jt->second.whole_cnt}});
 		assert(did_insert);
 
-		// split the big guys
+		// split the prefix/suffix guys
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			assert(i < t && t <= j);
