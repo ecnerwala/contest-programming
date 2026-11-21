@@ -762,7 +762,7 @@ int main() {
 		ld a = x[u] - x[v];
 		energy += a * a * d;
 	}
-	std::cout << fixed << setprecision(20) << energy << '\n';
+	std::cout << std::fixed << std::setprecision(20) << energy << '\n';
 
 	return 0;
 }
