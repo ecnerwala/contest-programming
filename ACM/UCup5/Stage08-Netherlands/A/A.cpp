@@ -1155,7 +1155,7 @@ int main() {
 		}
 		{
 			// left endpoints in here get removed
-			auto rng = layout.get_range(i0.l, t);
+			auto rng = layout.get_range(t, i0.r);
 			rng.for_each([&](this auto&& self, auto a) -> void {
 				if (seg_freq[0][a].cnt == 0) return;
 				if (a >= layout.N) {
