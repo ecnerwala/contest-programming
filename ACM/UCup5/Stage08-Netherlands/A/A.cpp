@@ -1125,21 +1125,21 @@ int main() {
 	std::cout << ans << '\n';
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
-		int t; std::cin >> t;
-		t ^= ans;
+		int t_real; std::cin >> t_real;
+		t_real ^= ans;
 		{
 			int mi = -1, ma = 2*N;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
-				if (evts[md].t <= 2*t+0) mi = md;
+				if (evts[md].t <= 2*t_real+0) mi = md;
 				else ma = md;
 			}
-			t = ma;
+			t_real = ma;
 		}
 		if (op == "split") {
-			do_split(t);
+			do_split(t_real);
 		} else if (op == "skip") {
-			do_skip(t);
+			do_skip(t_real);
 		} else assert(false);
 		std::cout << ans << '\n';
 	}
