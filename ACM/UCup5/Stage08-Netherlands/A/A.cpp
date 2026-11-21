@@ -1140,7 +1140,7 @@ int main() {
 		{
 			// left endpoints in here get removed
 			auto rng = layout.get_range(i0.l, t);
-			int tot_cnt = 0;
+			freq_t tot;
 			rng.for_each([&](auto a) -> void {
 				tot_cnt += seg_freq[0][a].cnt;
 			});
