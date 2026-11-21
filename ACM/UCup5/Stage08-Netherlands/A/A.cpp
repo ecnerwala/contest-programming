@@ -1136,6 +1136,24 @@ int main() {
 		if (it->first == t_real) return;
 		auto& i0 = it->second;
 		ans -= std::exchange(i0.whole_cnt, 0) * int64_t(i0.r_real - i0.l_real);
+
+		{
+			// left endpoints in here get split
+			auto rng = layout.get_range(i0.l, i0.r);
+			int tot_cnt = 0;
+			rng.for_each([&](auto a) -> void {
+				tot_cnt += seg_freq[0][a].cnt;
+			});
+			i1.whole_cnt += tot_cnt;
+		}
+		{
+			auto rng = layout.get_range(i1.l, i1.r);
+			int tot_cnt = 0;
+			rng.for_each([&](auto a) -> void {
+				tot_cnt += seg_freq[1][a].cnt;
+			});
+			i0.whole_cnt += tot_cnt;
+		}
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
 			ans -= evts[j].t - evts[i].t;
