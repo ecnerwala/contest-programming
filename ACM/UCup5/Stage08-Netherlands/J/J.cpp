@@ -69,7 +69,7 @@ int main() {
 	int num_filled = 0;
 	while (num_filled < N) {
 		int l, r; std::cin >> l >> r; l--;
-		int num_miss = (B - A) * (r - l) / B;
+		int num_miss = ((B - A) * (r - l) - 1) / B;
 		for (int i = l; i < r; i++) {
 			bool v;
 			if (is_gap[i]) {
