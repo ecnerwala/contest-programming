@@ -750,7 +750,7 @@ int main() {
 	wala::vec<ld> r = B;
 	wala::vec<ld> p = r;
 	ld normR = dot(r, r);
-	for (int k = 0; k <= 2*N; k++) {
+	for (int k = 0; k <= 3*N; k++) {
 		auto Ap = mul_A(p);
 		ld alpha = normR / dot(p, Ap);
 		for (int i = 0; i < N; i++) {
