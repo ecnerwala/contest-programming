@@ -23,6 +23,7 @@ int main() {
 	}
 
 	min_pq<std::tuple<int64_t, int, int>> pq;
+	const int64_t INF = 8e18;
 	std::vector<int64_t> dist(N, -1);
 	std::vector<int> speed_at(N);
 	pq.push({0, boats[0], 0});
