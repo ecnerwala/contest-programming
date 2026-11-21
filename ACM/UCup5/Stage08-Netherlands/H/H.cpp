@@ -736,6 +736,7 @@ int main() {
 	for (int k = 0; k < N; k++) {
 		ld alpha = 0;
 		for (auto v : r) alpha += v * v;
+		auto Ap = mul_A(p);
 
 	}
 
