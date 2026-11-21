@@ -29,7 +29,6 @@ int main() {
 	while (!pq.empty()) {
 		auto [t, s, cur] = pq.top(); pq.pop();
 		assert(t >= dist[cur]);
-		if (t == dist[cur])
 	}
 
 	return 0;
