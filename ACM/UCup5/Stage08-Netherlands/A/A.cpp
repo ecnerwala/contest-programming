@@ -1060,6 +1060,8 @@ int main() {
 	};
 
 	struct freq_t {
+		int cnt;
+		int64_t sum;
 	};
 
 	struct interval_t {
