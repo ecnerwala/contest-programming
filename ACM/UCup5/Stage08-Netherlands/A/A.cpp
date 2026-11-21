@@ -1020,9 +1020,13 @@ int main() {
 	for (int i = 0; i < 2*N; i++) match[i] = inv_evt[evts[i].idx ^ 1];
 
 	wala::seg_tree::in_order_layout layout(2*N);
-	wala::vec<int> live(2*layout.N);
+	wala::vec<int> seg_live(2*layout.N);
 	for (int i = 0; i < 2*N; i++) {
-		seg[layout.get_point(i)] = match[i];
+		seg_live[layout.get_point(i)] = match[i];
+	}
+	auto 
+	for (wala::seg_tree::point a(layout.N-1); a > 0; a--) {
+		seg_live
 	}
 
 	return 0;
