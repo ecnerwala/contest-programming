@@ -36,6 +36,7 @@ int main() {
 	};
 
 	for (int N = 1; N <= 100; N++) {
+		std::cerr << "testing " << N << '\n';
 		for (int B = 2; B <= 10000; B++) {
 			for (int A = 1; A < B; A++) {
 				test(N, A, B);
