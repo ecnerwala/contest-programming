@@ -1104,7 +1104,7 @@ int main() {
 			auto rng = layout.get_range(i1.l, i1.r);
 			int tot_cnt = 0;
 			rng.for_each([&](auto a) -> void {
-				tot_cnt += seg_freq[0][a].cnt;
+				tot_cnt += seg_freq[1][a].cnt;
 			});
 			i1.whole_cnt += tot_cnt;
 		}
