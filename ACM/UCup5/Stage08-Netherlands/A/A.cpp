@@ -1059,6 +1059,7 @@ int main() {
 		rng.for_parents_up(update_live_node);
 	};
 	struct interval_t {
+		int l, r;
 	};
 	std::map<int, > cut_locs;
 	auto do_split = [&](int t) -> void {
