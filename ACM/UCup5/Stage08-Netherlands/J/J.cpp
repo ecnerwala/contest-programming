@@ -20,26 +20,20 @@ int main() {
 			assert(cur == N-1);
 		}
 
-		std::vector<int> filled(N, false);
-		int num_filled = 0;
-		while (num_filled < N) {
-			int l, r; std::cin >> l >> r; l--;
-			int num_miss = (B - A) * (r - l) / A;
-			for (int i = l; i < r; i++) {
-				bool v;
-				if (is_gap[i]) {
-					if (num_miss > 0) v = false;
-					else v = true;
-					num_miss--;
-				} else {
-					v = true;
+		for (int l = 0; l < N; l++) {
+			for (int r = l+1; r <= N; r++) {
+				int num_miss = (B - A) * (r - l) / A;
+				for (int i = l; i < r; i++) {
+					if (is_gap[i]) {
+						num_miss--;
+					} else {
+					}
+					std::cout << v;
 				}
-				num_filled -= filled[i];
-				filled[i] = v;
-				num_filled += filled[i];
-				std::cout << v;
+				assert(num_miss >= -1);
 			}
-			assert(num_miss >= -1);
+		}
+			int l, r; std::cin >> l >> r; l--;
 			std::cout << '\n' << std::flush;
 		}
 	};
