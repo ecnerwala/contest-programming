@@ -1125,6 +1125,9 @@ int main() {
 				a.for_parents_up(update_freq(0));
 			}
 			{
+				auto a = layout.get_point(j);
+				seg_freq[1][a] = {1, evts[j].t};
+				a.for_parents_up(update_freq(0));
 			}
 		});
 	};
