@@ -1066,6 +1066,7 @@ int main() {
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
 		int t; std::cin >> t;
+		t ^= ans;
 		{
 			int mi = -1, ma = 2*N;
 			while (ma - mi > 1) {
