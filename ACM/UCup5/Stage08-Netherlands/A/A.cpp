@@ -1059,6 +1059,8 @@ int main() {
 		rng.for_parents_up(update_live_node);
 	};
 
+	struct freq_t {
+	};
 
 	struct interval_t {
 		int l, r;
