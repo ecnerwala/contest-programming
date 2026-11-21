@@ -748,6 +748,9 @@ int main() {
 
 		auto b2 = mul_A(x);
 		for (int i = 0; i < N; i++) r[i] = B[i] - b2[i];
+
+		auto oldNormR = normR;
+		normR = dot(r, r);
 	}
 
 	return 0;
