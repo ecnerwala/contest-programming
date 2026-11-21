@@ -741,7 +741,7 @@ int main() {
 			ld a = x[u] - x[v];
 			energy += a * a * d;
 		}
-		energy -= 2 * dot(x, B);
+		energy = 2 * dot(x, B) - energy;
 		return energy;
 	};
 
