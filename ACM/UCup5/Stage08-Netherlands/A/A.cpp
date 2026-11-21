@@ -1087,8 +1087,9 @@ int main() {
 		auto& i1 = jt->second;
 
 		// split the whole first
-		auto [it, did_insert] = cut_locs.insert({t, interval_t{std::exchange(jt->second.l, t), t, std::exchange(jt->second.l_real, t_real), t_real, jt->second.whole_cnt}});
+		auto [it, did_insert] = cut_locs.insert({t, interval_t{std::exchange(i1.l, t), t, std::exchange(jt->second.l_real, t_real), t_real, jt->second.whole_cnt}});
 		assert(did_insert);
+
 		auto& i0 = it->second;
 
 		// split the prefix/suffix guys
