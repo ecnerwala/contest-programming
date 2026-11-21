@@ -25,7 +25,7 @@ int main() {
 
 		for (int l = 0; l < N; l++) {
 			for (int r = l+1; r <= N; r++) {
-				int num_miss = (B - A) * (r - l) / B;
+				int num_miss = ((B - A) * (r - l) - 1) / B;
 				for (int i = l; i < r; i++) {
 					if (is_gap[i]) {
 						num_miss--;
