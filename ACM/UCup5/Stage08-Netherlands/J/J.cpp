@@ -23,7 +23,7 @@ int main() {
 	std::vector<int> filled(N, false);
 	int num_filled = 0;
 	while (true) {
-		int l, r; std::cin >> l >> r; l--, r--
+		int l, r; std::cin >> l >> r; l--:
 	}
 
 	return 0;
