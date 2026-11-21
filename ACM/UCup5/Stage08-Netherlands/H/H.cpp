@@ -724,7 +724,7 @@ int main() {
 		wala::vec<ld> r(N);
 		for (auto [u, v, d] : edges) {
 			r[u] += (x[u] - x[v]) * d;
-			r[v] -= 
+			r[v] -= (x[u] - x[v]) * d;
 		}
 	};
 
