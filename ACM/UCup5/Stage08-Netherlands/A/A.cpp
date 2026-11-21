@@ -1039,7 +1039,7 @@ int main() {
 	for (int q = 0; q < Q; q++) {
 		std::string op; std::cin >> op;
 		int t; std::cin >> t;
-		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a) -> void {})  - )
+		t = std::lower_bound(evts.begin(), evts.end(), [&](auto a) -> void {});  - )
 	}
 	return 0;
 }
