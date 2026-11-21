@@ -1086,8 +1086,8 @@ int main() {
 	auto do_split = [&](int t, int t_real) -> void {
 		auto jt = cut_locs.lower_bound(t_real);
 		assert(jt != cut_locs.end());
-		if (jt->first == t) return;
-		assert(jt->first > t);
+		if (jt->first == t_real) return;
+		assert(jt->first > t_real);
 
 		auto& i1 = jt->second;
 
