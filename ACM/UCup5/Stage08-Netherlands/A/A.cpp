@@ -1031,7 +1031,8 @@ int main() {
 		update_live_node(a);
 	}
 
-	auto do_split = [&]()
+	auto do_split = [&]() {
+	};
 
 	return 0;
 }
