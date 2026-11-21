@@ -1114,7 +1114,7 @@ int main() {
 			assert(i < t && t <= j);
 			assert(match[i] == j);
 			assert(match[j] == i);
-			std::cerr << "separate " << i << ' ' << evts[i].t << ' ' << j << ' ' << evts[j].t << '\n';
+			//std::cerr << "separate " << i << ' ' << evts[i].t << ' ' << j << ' ' << evts[j].t << '\n';
 			// throw them into 2 halves
 			{
 				auto a = layout.get_point(i);
@@ -1141,7 +1141,7 @@ int main() {
 				if (seg_freq[0][a] == 0) return;
 				if (a >= layout.N) {
 					assert(seg_freq[0][a] == 1);
-					std::cerr << "remove left " << layout.get_leaf_index(a) << '\n';
+					//std::cerr << "remove left " << layout.get_leaf_index(a) << '\n';
 					ans -= i0.r_real - (evts[layout.get_leaf_index(a)].t >> 1);
 				} else {
 					self(a.c(0));
@@ -1158,7 +1158,7 @@ int main() {
 				if (seg_freq[1][a] == 0) return;
 				if (a >= layout.N) {
 					assert(seg_freq[1][a] == 1);
-					std::cerr << "remove right " << layout.get_leaf_index(a) << '\n';
+					//std::cerr << "remove right " << layout.get_leaf_index(a) << '\n';
 					ans -= (evts[layout.get_leaf_index(a)].t >> 1) - i0.l_real;
 				} else {
 					self(a.c(0));
@@ -1171,7 +1171,7 @@ int main() {
 
 		strip_intervals(t, [&](int i, int j) -> void {
 			// just drop them
-			std::cerr << "skipping " << i << ' ' << j << '\n';
+			//std::cerr << "skipping " << i << ' ' << j << '\n';
 			ans -= (evts[j].t >> 1) - (evts[i].t >> 1);
 		});
 	};
@@ -1191,7 +1191,7 @@ int main() {
 			}
 			t = ma;
 		}
-		std::cerr << op << ' ' << t << ' ' << t_real << '\n';
+		//std::cerr << op << ' ' << t << ' ' << t_real << '\n';
 		if (op == "split") {
 			do_split(t, t_real);
 		} else if (op == "skip") {
