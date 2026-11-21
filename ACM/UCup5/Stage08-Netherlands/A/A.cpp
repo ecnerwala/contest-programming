@@ -1028,7 +1028,7 @@ int main() {
 		seg_live[a] = std::max(seg_live[a.c(0)], seg_live[a.c(1)]);
 	};
 	for (wala::seg_tree::point a(layout.N-1); a > 0; a--) {
-		seg_live
+		update_live_node(a);
 	}
 
 	return 0;
