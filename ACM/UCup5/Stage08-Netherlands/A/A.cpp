@@ -1031,7 +1031,7 @@ int main() {
 		update_live_node(a);
 	}
 
-	auto get_interval = [&](int t) -> void {
+	auto get_interval = [&](int t) -> std::optional<int> {
 		// split things >= t
 		layout.get_range(t);
 	};
