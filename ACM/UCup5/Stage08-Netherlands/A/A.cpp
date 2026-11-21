@@ -1094,7 +1094,9 @@ int main() {
 		{
 			// left endpoints in here get split
 			auto rng = layout.get_range(i0.l, i0.r);
+			int tot_cnt = 0;
 			rng.for_each([&](auto a) -> void {
+				tot_cnt += seg_freq[0][a].cnt;
 			});
 		}
 
