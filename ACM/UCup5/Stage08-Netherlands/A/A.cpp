@@ -1042,6 +1042,8 @@ int main() {
 				update_live_node(a);
 				return;
 			}
+
+			assert(a >= layout.N);
 		});
 		rng.for_parents_up(update_live_node);
 	};
