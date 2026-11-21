@@ -1011,6 +1011,7 @@ int main() {
 		int x; std::cin >> x;
 		evts[i] = {2*x + !(i & 1), i};
 	}
+	std::sort(evts.begin(), evts.end(), [&](auto a, auto b) { return a.t < b.t; });
 
 	return 0;
 }
