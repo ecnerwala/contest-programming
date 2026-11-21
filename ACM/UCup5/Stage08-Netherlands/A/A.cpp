@@ -1150,9 +1150,9 @@ int main() {
 			// left endpoints in here get removed
 			auto rng = layout.get_range(t, i0.r);
 			rng.for_each([&](this auto&& self, auto a) -> void {
-				if (seg_freq[1][a].cnt == 0) return;
+				if (seg_freq[1][a] == 0) return;
 				if (a >= layout.N) {
-					assert(seg_freq[1][a].cnt == 1);
+					assert(seg_freq[1][a] == 1);
 					ans -= evts[layout.get_leaf_index(a)].t - i0.l_real;
 				} else {
 					self(a.c(0));
