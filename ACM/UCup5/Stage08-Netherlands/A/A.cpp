@@ -1142,7 +1142,7 @@ int main() {
 					self(a.c(0));
 					self(a.c(1));
 				}
-				seg_freq[0][a] = {0, 0};
+				seg_freq[0][a] = 0;
 			});
 			rng.for_parents_up(update_freq(0));
 		}
