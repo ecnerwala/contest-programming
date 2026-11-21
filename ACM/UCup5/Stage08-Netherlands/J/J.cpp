@@ -6,6 +6,7 @@ int main() {
 
 	auto test = [&](int N, int A, int B) -> void {
 		int TURNS = ((B - A) * N + B-1) / B;
+		if (TURNS == 1) continue;
 		int gap_size = (N - 1) / (TURNS - 1);
 		assert(gap_size >= 1);
 		int big_gaps = (N - 1) % (TURNS - 1);
