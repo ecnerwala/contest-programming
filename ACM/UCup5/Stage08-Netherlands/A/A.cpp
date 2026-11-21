@@ -1083,7 +1083,8 @@ int main() {
 		if (it->first == t) return;
 		assert(it->first > t);
 
-		cut_locs[t] = {i}
+		auto [jt, did_insert] = cut_locs.insert({t, interval_t{it->second.t, i}});
+		assert(did_insert);
 
 		// split the big guys
 
