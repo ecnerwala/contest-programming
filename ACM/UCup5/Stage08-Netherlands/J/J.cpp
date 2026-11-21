@@ -9,7 +9,7 @@ int main() {
 	int gap_size = (N - 1) / (TURNS - 1);
 	assert(gap_size >= 1);
 	int big_gaps = (N - 1) % (TURNS - 1);
-	std::vector<int> is_gap(N);
+	std::vector<int> is_gap(N, false);
 	{
 		int cur = 0;
 		is_gap[cur] = true;
