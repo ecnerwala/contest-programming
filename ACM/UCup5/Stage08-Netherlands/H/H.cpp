@@ -739,10 +739,10 @@ int main() {
 	wala::vec<ld> r = B;
 	wala::vec<ld> p = r;
 	for (int k = 0; k < N; k++) {
-		ld alpha = 0;
-		for (auto v : r) alpha += v * v;
 		auto Ap = mul_A(p);
-		ld alpha_den = 0;
+		ld alpha = dot(r, r) / dot(p, Ap);
+		for (auto v : r) alpha += v * v;
+		alpha /= dot(p, Ap);
 		for (int i = 0; i < N; i++) {
 			p[i] * Ap[i];
 		}
