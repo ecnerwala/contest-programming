@@ -1806,6 +1806,7 @@ int main() {
 						}
 						int mid_idx = ma;
 						// TODO: insert new node
+						stk.back().split_val = cur;
 						break;
 					}
 				} else {
@@ -1839,6 +1840,7 @@ int main() {
 					}
 					int mid_idx = ma;
 					// TODO: insert new node
+					stk.back().split_val = cur;
 					break;
 				}
 				assert(false);
