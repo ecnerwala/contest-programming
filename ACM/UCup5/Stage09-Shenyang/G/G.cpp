@@ -157,10 +157,12 @@ int main() {
 				std::sort(init_pts.begin(), init_pts.end(), [&](int i, int j) -> bool {
 					return lex_less(P[i], P[j]);
 				});
+				for (int i = 0; i < N; i++) { std::cerr << init_pts[i] << ' '; } std::cerr << '\n';
 				for (int i = 0; i < N; i++) cur_rank[init_pts[i]] = i;
 			}
 
 			for (auto [i, j] : evts) {
+				std::cerr << "swap " << i << ' ' << j << '\n';
 				assert(cur_rank[j] - cur_rank[i] == 1);
 				cur_rank[j]--;
 				cur_rank[i]++;
