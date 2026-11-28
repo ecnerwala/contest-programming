@@ -1716,6 +1716,7 @@ int main() {
 						cur = cur->c[0];
 						continue;
 					} else if (matches(cur->bot_idx, cur->ins_loc)) {
+						// go right
 					}
 				} else {
 				}
