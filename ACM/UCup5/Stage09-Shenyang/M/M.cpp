@@ -1717,6 +1717,8 @@ int main() {
 			}
 			auto lo = cut(split_edge).first;
 			auto hi = cut(split_loc).second;
+			assert(split_loc->is_path);
+			split_loc->
 		};
 
 		auto push_char = [&](char c) -> bool {
