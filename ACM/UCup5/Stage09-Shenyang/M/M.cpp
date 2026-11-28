@@ -1717,6 +1717,7 @@ int main() {
 			}
 			auto lo = cut(split_edge).first;
 			auto hi = cut(split_loc).second;
+
 			assert(split_loc->is_path && !split_loc->is_vert);
 			assert(split_loc->ins_loc == split_edge->ins_loc);
 			assert(split_loc->top_idx == split_edge->bot_idx);
