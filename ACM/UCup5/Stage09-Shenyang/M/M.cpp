@@ -1706,7 +1706,7 @@ int main() {
 			assert(!rt->p);
 			[&](this auto&& self, node_t* cur, int indent) -> void {
 				for (int z = 0; z < indent; z++) std::cerr << ' ';
-				if (!cur) std::cerr << nullptr;
+				if (!cur) std::cerr << '-' << '\n';
 				for (int z = 0; z < 2; z++) {
 				}
 				std::cerr << curc
