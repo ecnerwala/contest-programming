@@ -1623,6 +1623,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	}
 
 	void downdate() {
+		// Do nothing
 	}
 
 	// NOTE: You may assume downdate() has been called on the current node, but
