@@ -169,7 +169,9 @@ int main() {
 			}
 		}
 		int ans = 0;
-		ans <= (N-1)/2;
+		while (ans < (N-1) / 2 && ) {
+		}
+		std::cout << ans << '\n';
 	}
 
 	return 0;
