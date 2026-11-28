@@ -1759,6 +1759,8 @@ int main() {
 						}
 					}
 					assert(n_val == e_val);
+					if (matches(cur->bot_idx, cur->ins_loc)) {
+					}
 				}
 				assert(false);
 			}
