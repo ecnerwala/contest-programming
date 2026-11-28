@@ -1704,8 +1704,8 @@ int main() {
 
 		auto dump_tree = [&]() -> void {
 			assert(!rt->p);
-			[&](this auto&& self, node_t* cur) -> void {
-				std::cerr << cur->c
+			[&](this auto&& self, node_t* cur, int indent) -> void {
+				std::cerr << curc
 			};
 		};
 
