@@ -1938,6 +1938,7 @@ int main() {
 
 					split_edge->c[2] = split_vert;
 					split_edge->c[2]->p = split_edge;
+
 					split_vert->c[1] = cur;
 					cur->p = split_vert;
 
