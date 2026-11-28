@@ -1697,7 +1697,7 @@ int main() {
 			node_t* split_val;
 		};
 		wala::bounded_vec<stk_t> stk(MAX_LEN+1);
-		stk[0] = {'-', hsh_t(0)};
+		stk[0] = {'-', hsh_t(0), nullptr};
 
 		auto pop_char = [&]() -> void {
 			// TODO: Delete
