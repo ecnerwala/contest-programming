@@ -1743,7 +1743,7 @@ int main() {
 			rt = split_loc;
 
 			// should cut apart split_vert and my_vert
-			cut(my_edge);
+			auto [a, b] = cut(my_edge);
 		};
 
 		auto push_char = [&](char c) -> void {
