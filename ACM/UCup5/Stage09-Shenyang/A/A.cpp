@@ -8,8 +8,12 @@ int main() {
 	while (T--) {
 		int K; std::cin >> K;
 		struct pfac_t {
+			int64_t p;
+			int e;
 		};
-		std::vector<std::
+		std::vector<pfac_t> pfacs(K);
+		for (auto& [p, e] : pfacs) {
+		}
 	}
 
 	return 0;
