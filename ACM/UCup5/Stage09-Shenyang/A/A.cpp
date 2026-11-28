@@ -59,6 +59,7 @@ int main() {
 
 		// 1 is valid
 		auto get_phi = [&](int64_t g) -> int64_t {
+			std::cerr << "good " << g << '\n';
 			int64_t res = 1;
 			for (auto [p, e] : pfacs) {
 				while (g % p == 0) g /= p, e--;
