@@ -1632,7 +1632,7 @@ int main() {
 				} else if ('a' <= c && c <= 'z') {
 					cur_len++;
 					MAX_LEN = std::max(MAX_LEN, cur_len);
-				}
+				} else assert(false);
 			}
 		}
 	}
