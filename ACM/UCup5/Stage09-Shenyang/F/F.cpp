@@ -14,7 +14,7 @@ int main() {
 			while (j < N && A[j] < A[i] + D) j++;
 			if (j < N && A[j] < int64_t(A[i]) + 2 * D) has_bad = true;
 		}
-		std::cout << (has_bad ? 2 * D : D) << '\n';
+		std::cout << (has_bad ? 2 : 1) << '\n';
 	}
 
 	return 0;
