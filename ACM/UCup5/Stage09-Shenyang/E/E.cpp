@@ -1227,7 +1227,7 @@ int main() {
 					int cur_a = r + a - l;
 					num v = probs[l];
 					num va = probs[l] * inv(num(cur_a));
-					if (cur_a) probs[l]
+					if (cur_a) probs[l+1] += v - va;
 					probs[l] = v;
 				}
 			}
