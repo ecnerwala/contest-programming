@@ -1668,11 +1668,12 @@ int main() {
 			char c;
 			hsh_t pref_val;
 		};
+		std::vector<stk_t> stk;
 
 		auto pop_char = [&]() -> void {
 		};
 
-		auto push_char = [&]() -> void {
+		auto push_char = [&](char c) -> void {
 		};
 
 		for (char c : S) {
