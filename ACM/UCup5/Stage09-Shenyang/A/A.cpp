@@ -71,6 +71,8 @@ int main() {
 			int i = 0;
 			while (facs[i] != p0) i++;
 			// now, all multiples of i
+			auto it = pows.begin();
+			for (int j = i; j < )
 		}
 		std::cout << ans << '\n';
 	}
