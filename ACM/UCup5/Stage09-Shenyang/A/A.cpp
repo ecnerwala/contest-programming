@@ -22,7 +22,9 @@ int main() {
 		{
 			int cur_facs = 1;
 			for (auto [p, e] : pfacs) {
-				for (int i = 0; i < e; i++) {
+				for (int z = 0; z < int(facs.size()); z++) {
+					for (int i = 0; i < e; i++) {
+					}
 				}
 			}
 		}
