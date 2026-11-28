@@ -1723,8 +1723,8 @@ int main() {
 			auto lo = split_edge->c[0];
 			assert(lo);
 			split_edge->c[0]->p = nullptr;
-			split_edge->c[0] = nullptr;
 			split_edge->c[1]->p = nullptr;
+			split_edge->c[0] = nullptr;
 			split_edge->c[1] = nullptr;
 
 			assert(split_loc->is_path && !split_loc->is_vert);
