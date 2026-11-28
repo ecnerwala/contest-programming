@@ -20,7 +20,7 @@ int main() {
 
 		std::vector<int64_t> facs(num_facs);
 		{
-			int cur_facs = 0;
+			int cur_facs = 1;
 			for (auto [p, e] : pfacs) {
 				for (int i = 0; i < e; i++) {
 				}
