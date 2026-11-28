@@ -1668,7 +1668,7 @@ int main() {
 			char c;
 			hsh_t pref_val;
 		};
-		std::vector<stk_t> stk;
+		std::vector<stk_t> stk(MAX_LEN+1);
 
 		auto pop_char = [&]() -> void {
 		};
