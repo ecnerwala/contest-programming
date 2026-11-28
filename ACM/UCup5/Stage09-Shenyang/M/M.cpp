@@ -1736,6 +1736,7 @@ int main() {
 						assert(ma > mi);
 						while (ma - mi > 1) {
 							int md = (mi + ma) / 2;
+							if (matches(mi, cur->ins_loc))
 						}
 					}
 				} else {
