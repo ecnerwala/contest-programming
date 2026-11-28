@@ -1223,6 +1223,8 @@ int main() {
 			// Probability of l conditioning on this value of r
 			probs[0] = num(1);
 			for (int r = 0; r <= S - a; r++) {
+				for (int l = 0; l <= r + a; l++) {
+				}
 			}
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
