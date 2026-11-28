@@ -1669,6 +1669,7 @@ int main() {
 			hsh_t pref_val;
 		};
 		std::vector<stk_t> stk(MAX_LEN+1);
+		stk[0] = {'-', hsh_t(0)};
 
 		auto pop_char = [&]() -> void {
 		};
