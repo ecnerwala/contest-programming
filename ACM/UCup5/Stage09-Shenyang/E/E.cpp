@@ -1227,7 +1227,7 @@ int main() {
 					int cur_a = r + a - l;
 					assert(cur_a >= 0);
 					num v = probs[l];
-					num va = probs[l] * inv(num(cur_a+1));
+					num va = v * inv(num(cur_a+1));
 					if (cur_a) probs[l+1] += v - va;
 					probs[l] = va;
 				}
