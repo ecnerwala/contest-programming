@@ -43,9 +43,9 @@ int main() {
 		std::vector<std::pair<int64_t, int64_t>> pows(num_pows);
 		{
 			int cur_pows = 0;
-		for (auto [p, e] : pfacs) {
-			num_pows++;
-		}
+			for (auto [p, e] : pfacs) {
+				num_pows++;
+			}
 		}
 	}
 
