@@ -1703,6 +1703,7 @@ int main() {
 		stk.push_back({'-', hsh_t(0), nullptr});
 
 		auto dump_tree = [&]() -> void {
+			assert(!rt->p);
 		};
 
 		auto pop_char = [&]() -> void {
