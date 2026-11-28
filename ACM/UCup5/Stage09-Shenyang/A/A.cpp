@@ -36,6 +36,9 @@ int main() {
 			}
 		}
 		std::sort(facs.begin(), facs.end());
+
+		for (auto [p, e] : pfacs) {
+		}
 	}
 
 	return 0;
