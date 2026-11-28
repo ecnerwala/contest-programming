@@ -1947,13 +1947,6 @@ int main() {
 					split_vert->c[1] = cur;
 					cur->p = split_vert;
 
-					split_edge->c[0] = cur->c[0];
-					split_edge->c[0]->p = split_edge;
-
-					cur->c[0] = split_edge;
-					cur->c[0]->p = cur;
-
-					my_edge->p = split_vert;
 
 					my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
 
