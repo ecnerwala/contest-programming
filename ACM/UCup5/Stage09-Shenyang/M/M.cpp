@@ -1887,6 +1887,7 @@ int main() {
 
 					assert(cur->p);
 					cur->p->c[cur->d()] = split_edge;
+					split_edge->p = cur->p;
 
 					split_edge->is_path = false;
 
