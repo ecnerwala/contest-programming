@@ -1641,7 +1641,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 			if (c[0]) max_ins_loc = std::max(max_ins_loc, ins_loc);
 			if (c[1]) max_ins_loc = std::max(max_ins_loc, ins_loc);
 		} else if (is_path) {
-			max_ins_loc = std::max(ins_loc,)
+			max_ins_loc = std::max(ins_loc,);
 		} else {
 			max_ins_loc = std::max(ins_loc, c[2]->max_ins_loc);
 			if (c[0]) max_ins_loc = std::max(max_ins_loc, ins_loc);
