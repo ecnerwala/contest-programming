@@ -134,7 +134,7 @@ int main() {
 		std::vector<pt_t> P(N);
 		for (auto& p : P) std::cin >> p;
 
-		std::vector<std::vector<std::array<pt_t, 2>> halfplanes(N);
+		std::vector<std::vector<std::array<pt_t, 2>>> halfplanes(N);
 
 		{
 			std::vector<std::array<int, 2>> evts; evts.reserve(N * (N-1));
