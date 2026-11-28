@@ -1739,7 +1739,7 @@ int main() {
 							if (matches(mi, cur->ins_loc)) ma = md;
 							else mi = md;
 						}
-						int cut = ma;
+						int mid_idx = ma;
 					}
 				} else {
 				}
