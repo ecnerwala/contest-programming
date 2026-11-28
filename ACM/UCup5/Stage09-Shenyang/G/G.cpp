@@ -174,6 +174,7 @@ int main() {
 		// We want the right-hand-side of plane[0] -> plane[1]
 		auto is_nonempty = [&](std::vector<std::array<pt_t, 2>> halfplanes) -> bool {
 		};
+
 		int ans = 0;
 		while (ans < (N-1) / 2 && !halfplanes[ans].empty() && is_nonempty(halfplanes[ans])) ans++;
 		assert(ans >= 1);
