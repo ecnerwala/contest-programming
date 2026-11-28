@@ -1700,9 +1700,10 @@ int main() {
 		stk[0] = {'-', hsh_t(0), nullptr};
 
 		auto pop_char = [&]() -> void {
+			int L = int(skt.size()) - 1;
 			if (stk.size() == 1) return;
 			// TODO: Delete
-			node_t* stk.back().split_val;
+			node_t* idx = stk.back().split_val;
 		};
 
 		auto push_char = [&](char c) -> bool {
