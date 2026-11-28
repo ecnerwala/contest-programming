@@ -1216,6 +1216,8 @@ int main() {
 		for (auto a : A) S += a;
 
 		std::vector<num> invs(S);
+		for (int i = 1; i < S; i++) {
+		}
 
 		wala::vec<num> vals(S+1);
 		for (int i = 0; i <= S; i++) vals[i] = num(i);
