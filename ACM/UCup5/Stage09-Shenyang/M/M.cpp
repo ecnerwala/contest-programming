@@ -1820,6 +1820,8 @@ int main() {
 						split_edge->ins_loc = cur->ins_loc;
 						cur->top_idx = mid_idx;
 
+						split_edge->is_path = true;
+
 						stk.back().split_val = cur;
 						break;
 					}
