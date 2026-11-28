@@ -1218,9 +1218,8 @@ int main() {
 		wala::vec<num> vals(S+1);
 		for (int i = 0; i <= S; i++) vals[i] = num(i);
 		for (auto a : A) {
-			S -= a;
-			wala::vec<num> probs(S+a + 1);
-			wala::vec<num> nprobs(S+a + 1);
+			wala::vec<num> probs(S+1);
+			wala::vec<num> nprobs(S+1);
 			// Probability of l conditioning on this value of r
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
