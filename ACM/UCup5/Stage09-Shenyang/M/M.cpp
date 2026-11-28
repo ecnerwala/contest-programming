@@ -1675,6 +1675,7 @@ int main() {
 		};
 
 		auto push_char = [&](char c) -> void {
+			stk.push_back({});
 			// Look for the thing
 			my_top_tree_node* rt = &nodes[0];
 		};
