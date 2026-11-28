@@ -1815,6 +1815,7 @@ int main() {
 						}
 						int mid_idx = ma;
 						// TODO: insert new node
+						cur->top_idx = mid_idx;
 						stk.back().split_val = cur;
 						break;
 					}
