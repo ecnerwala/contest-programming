@@ -1933,6 +1933,9 @@ int main() {
 
 					split_edge->is_path = false;
 
+					cur->p->c[cur->d()] = split_edge;
+					split_edge->p
+
 					split_edge->c[0] = cur->c[0];
 					split_edge->c[0]->p = split_edge;
 
