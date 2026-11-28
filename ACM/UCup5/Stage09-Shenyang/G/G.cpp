@@ -168,6 +168,8 @@ int main() {
 				std::swap(cur_rank[i], cur_rank[j]);
 			}
 		}
+		int ans = 0;
+		ans <= (N-1)/2;
 	}
 
 	return 0;
