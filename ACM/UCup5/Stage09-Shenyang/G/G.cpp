@@ -159,6 +159,10 @@ int main() {
 				});
 				for (int i = 0; i < N; i++) cur_rank[init_pts[i]] = i;
 			}
+
+			for (auto [i, j] : evts) {
+				assert(cur_rank[j] - cur_rank[i] == 1);
+			}
 		}
 	}
 
