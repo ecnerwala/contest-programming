@@ -1216,7 +1216,6 @@ int main() {
 		for (auto a : A) S += a;
 		for (auto a : A) {
 			wala::tensor<num, 2> dp({S+1, S-a+1});
-
 		}
 	}
 
