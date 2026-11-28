@@ -7,6 +7,9 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int K; std::cin >> K;
+		struct pfac_t {
+		};
+		std::vector<std::
 	}
 
 	return 0;
