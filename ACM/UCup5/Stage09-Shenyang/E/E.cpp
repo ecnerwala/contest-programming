@@ -1222,6 +1222,10 @@ int main() {
 				invs[i] = f;
 				f *= num(i+1);
 			}
+			f = inv(f);
+			for (int i = S-1; i >= 0; i--) {
+				invs[i] *= f;
+			}
 		}
 
 		wala::vec<num> vals(S+1);
