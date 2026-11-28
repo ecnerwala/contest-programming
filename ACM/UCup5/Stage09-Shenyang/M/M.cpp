@@ -1686,6 +1686,8 @@ int main() {
 			bool is_right = true;
 			while (true) {
 				if (cur->is_vert) {
+					cur->c[is_right];
+				} else if (cur->is_path) {
 				}
 			}
 		};
