@@ -1223,6 +1223,7 @@ int main() {
 			// Probability of l conditioning on this value of r
 			probs[0] = num(1);
 			for (int r = 0; r <= S - a; r++) {
+				num nv = 0;
 				for (int l = 0; l <= r + a; l++) {
 					int cur_a = r + a - l;
 					assert(cur_a >= 0);
