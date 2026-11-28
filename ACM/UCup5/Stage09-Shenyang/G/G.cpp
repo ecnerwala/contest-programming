@@ -132,6 +132,7 @@ int main() {
 		int N; std::cin >> N;
 		using pt_t = wala::Point<int, int>;
 		std::vector<pt_t> P(N);
+		for (auto& p : P) std::cin >> p;
 	}
 
 	return 0;
