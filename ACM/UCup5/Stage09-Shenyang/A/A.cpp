@@ -54,11 +54,14 @@ int main() {
 		}
 
 		// 1 is valid
-		auto get_phi = [&](int64_t g) -> void {
+		auto get_phi = [&](int64_t g) -> int64_t {
+			int64_t res = 1;
 			for (auto [p, e] : pfacs) {
 				while (g % p == 0) g /= p, e--;
 				assert(e >= 0);
 				if (!e) continue;
+				e--;
+				while (e--)
 			}
 		};
 		for (int k = 0; k < K; k++) {
