@@ -127,6 +127,7 @@ public:
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	using pt_t = wala::Point<int, int>;
 	// We want the right-hand-side of plane[0] -> plane[1]
 	auto is_nonempty = [&](std::vector<std::array<pt_t, 2>> halfplanes) -> bool {
 		// TODO
@@ -136,7 +137,6 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
-		using pt_t = wala::Point<int, int>;
 		std::vector<pt_t> P(N);
 		for (auto& p : P) std::cin >> p;
 
