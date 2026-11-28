@@ -1695,6 +1695,7 @@ int main() {
 			int cur_depth = 0;
 
 			auto get_hash = [&](int st, int en) -> void {
+				return stk[en].pref_val - stk[st].pref_val * pow_base[en - st];
 			};
 
 			auto matches = [&](int st, int en) -> void {
