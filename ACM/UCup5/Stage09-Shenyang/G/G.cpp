@@ -134,9 +134,7 @@ int main() {
 		std::vector<pt_t> P(N);
 		for (auto& p : P) std::cin >> p;
 
-		struct evt_t {
-		};
-		std::vector<
+		std::vector<std::array<int, 2>> evts; evts.reserve(N * (N-1));
 		for (int i = 0; i < N; i++) {
 			for (int j = 0; j < N; j++) {
 				if (i == j) continue;
