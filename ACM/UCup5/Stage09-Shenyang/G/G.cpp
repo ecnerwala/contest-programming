@@ -127,6 +127,12 @@ public:
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	// We want the right-hand-side of plane[0] -> plane[1]
+	auto is_nonempty = [&](std::vector<std::array<pt_t, 2>> halfplanes) -> bool {
+		// TODO
+	};
+
+
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
@@ -172,11 +178,6 @@ int main() {
 				cur_rank[i]--;
 			}
 		}
-
-		// We want the right-hand-side of plane[0] -> plane[1]
-		auto is_nonempty = [&](std::vector<std::array<pt_t, 2>> halfplanes) -> bool {
-			return true;
-		};
 
 		int ans = 0;
 		while (is_nonempty(halfplanes[ans])) ans++;
