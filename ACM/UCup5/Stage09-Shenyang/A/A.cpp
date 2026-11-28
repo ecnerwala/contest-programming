@@ -67,7 +67,9 @@ int main() {
 			return res;
 		};
 		int64_t ans = get_phi(1);
-		for (int k = 0; k < K; k++) {
+		for (auto [p0, _] : pfacs) {
+			int i = 0;
+			while (k)
 		}
 		std::cout << ans << '\n';
 	}
