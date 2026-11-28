@@ -1227,6 +1227,7 @@ int main() {
 				num r_val = 0;
 
 				for (int l = 0; l <= r + a; l++) {
+					assert(l <= S);
 					int cur_a = r + a - l;
 					assert(cur_a >= 0);
 					num v = probs[l];
