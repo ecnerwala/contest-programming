@@ -19,7 +19,6 @@ int main() {
 				if (!has_1) return 1;
 			}
 		}() << '\n';
-		std::cout << (has_bad ? 2 : 1) << '\n';
 	}
 
 	return 0;
