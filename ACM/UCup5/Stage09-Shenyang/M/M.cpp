@@ -1640,7 +1640,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	std::mt19937_64 mt();
+	std::mt19937_64 mt(48);
 
 	int T; std::cin >> T;
 	while (T--) {
