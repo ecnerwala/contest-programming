@@ -1224,8 +1224,8 @@ int main() {
 			}
 			f = inv(f);
 			for (int i = S-1; i >= 0; i--) {
-				f *= num(i+1);
 				invs[i] *= f;
+				f *= num(i+1);
 			}
 		}
 
