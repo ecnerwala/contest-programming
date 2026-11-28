@@ -136,7 +136,7 @@ int main() {
 
 		assert(N >= 3);
 
-		std::vector<std::vector<std::array<pt_t, 2>>> halfplanes((N-1)/2);
+		std::vector<std::vector<std::array<pt_t, 2>>> halfplanes(N);
 
 		{
 			std::vector<std::array<int, 2>> evts; evts.reserve(N * (N-1));
