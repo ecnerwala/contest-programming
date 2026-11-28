@@ -1768,8 +1768,8 @@ int main() {
 					}
 				} else {
 					assert(cur->bot_idx < cur->top_idx);
-					char e_val = stk[cur->top_idx - 1].c;
-					char n_val = stk[L - (cur->ins_loc - cur->top_idx) - 1].c;
+					char e_val = stk[cur->top_idx].c;
+					char n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
 					if (n_val != e_val) {
 						is_right = n_val > e_val;
 						if (!cur->c[is_right]) {
