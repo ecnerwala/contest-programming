@@ -74,7 +74,7 @@ int main() {
 		for (auto [p0, e0] : pfacs) {
 			int i = 0;
 			while (facs[i] != p0) i++;
-			std::vector<int> cur_cnts(N);
+			std::vector<int> cur_cnts(K);
 			// now, all multiples of i
 			auto it = pows.begin();
 			
