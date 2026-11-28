@@ -1214,6 +1214,7 @@ int main() {
 
 		int S = 0;
 		for (auto a : A) S += a;
+
 		wala::vec<num> vals(S+1);
 		for (int i = 0; i <= S; i++) vals[i] = num(i);
 		for (auto a : A) {
