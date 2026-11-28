@@ -31,6 +31,8 @@ int main() {
 						facs[]
 					}
 				}
+				assert(idx == cur_facs * (e+1));
+				cur_facs = idx;
 			}
 		}
 	}
