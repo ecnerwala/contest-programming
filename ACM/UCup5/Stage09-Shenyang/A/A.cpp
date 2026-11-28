@@ -67,7 +67,7 @@ int main() {
 			return res;
 		};
 		int64_t ans = get_phi(1);
-		for (auto [p0, _] : pfacs) {
+		for (auto [p0, e0] : pfacs) {
 			int i = 0;
 			while (k)
 		}
