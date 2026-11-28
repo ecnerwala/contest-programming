@@ -1681,13 +1681,15 @@ int main() {
 		};
 
 		auto push_char = [&](char c) -> bool {
-			auto matches = [&](int st, int en) -> void {
-			};
+			int L = stk.size();
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c)});
 			// Look for the thing
 			node_t* cur = rt;
 			bool is_right = true;
 			int cur_depth = 0;
+
+			auto matches = [&](int st, int en) -> void {
+			};
 
 			while (true) {
 				if (cur->is_vert) {
