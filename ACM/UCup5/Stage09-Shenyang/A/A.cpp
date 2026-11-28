@@ -56,6 +56,9 @@ int main() {
 			}
 			assert(idx == num_pows);
 		}
+		std::sort(pows.begin(), pows.end(), [&](auto a, auto b) -> bool {
+			return a.q < b.q;
+		});
 
 		// 1 is valid
 		auto get_phi = [&](int64_t g) -> int64_t {
