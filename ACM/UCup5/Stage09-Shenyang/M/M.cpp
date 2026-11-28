@@ -1884,7 +1884,7 @@ int main() {
 					}
 					int mid_idx = ma;
 					assert(cur->bot_idx < mid_idx && mid_idx < cur->top_idx);
-					std::cerr << "splice vert " << cur->bot_idx << ' ' << mid_idx << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
+					std::cerr << "splice npath " << cur->bot_idx << ' ' << mid_idx << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
 					// TODO: insert new node
 					split_edge->top_idx = cur->top_idx;
 					split_edge->bot_idx = mid_idx;
