@@ -27,7 +27,7 @@ int main() {
 					int64_t a = facs[z];
 					for (int i = 0; i < e; i++) {
 						a *= p;
-						facs.push_back(a);
+						facs[]
 					}
 				}
 			}
