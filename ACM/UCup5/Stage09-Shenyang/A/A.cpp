@@ -12,6 +12,7 @@ int main() {
 			int e;
 		};
 		std::vector<pfac_t> pfacs(K);
+		int num_facs = 0;
 		for (auto& [p, e] : pfacs) {
 			std::cin >> p >> e;
 		}
