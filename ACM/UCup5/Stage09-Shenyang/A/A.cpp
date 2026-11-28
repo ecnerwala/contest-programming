@@ -40,6 +40,10 @@ int main() {
 		}
 		std::sort(facs.begin(), facs.end());
 
+		struct pow_t {
+			int64_t p, q;
+			int e;
+		};
 		std::vector<std::pair<int64_t, int64_t>> pows(num_pows);
 		{
 			int idx = 0;
