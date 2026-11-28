@@ -62,7 +62,7 @@ int main() {
 
 		// 1 is valid
 		auto get_phi = [&](int64_t g) -> int64_t {
-			std::cerr << "good " << g << '\n';
+			//std::cerr << "good " << g << '\n';
 			int64_t res = 1;
 			for (auto [p, e] : pfacs) {
 				while (g % p == 0) g /= p, e--;
@@ -93,7 +93,7 @@ int main() {
 					cur_val *= it->p;
 					want_facs /= it->e;
 					want_facs *= it->e + 1;
-					std::cerr << p0 << ' ' << cur_val << ' ' << want_facs << '\n';
+					//std::cerr << p0 << ' ' << cur_val << ' ' << want_facs << '\n';
 				}
 				if (j / i + 1 == want_facs && cur_val == cur_lcm) {
 					ans += get_phi(cur_val);
