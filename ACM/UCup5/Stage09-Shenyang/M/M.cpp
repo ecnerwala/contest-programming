@@ -1638,6 +1638,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	void update() {
 		if (is_vert) {
 			max_ins_loc = ins_loc;
+			if (c[0]) max_ins_loc = std::max(max_ins_loc, ins_loc);
 		} else if (is_path) {
 		} else {
 		}
