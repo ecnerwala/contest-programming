@@ -77,6 +77,7 @@ int main() {
 			// now, all multiples of i
 			auto it = pows.begin();
 			
+			int num_cnds = 0;
 			for (int j = i; j < num_facs; j += i) {
 				while (it != pows.end() && it->q < facs[j]) ++it;
 				if (it != pows.end() && facs[j] == it->q) {
