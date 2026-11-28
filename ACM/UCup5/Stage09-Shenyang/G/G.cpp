@@ -162,6 +162,8 @@ int main() {
 
 			for (auto [i, j] : evts) {
 				assert(cur_rank[j] - cur_rank[i] == 1);
+				cur_rank[j]--;
+				cur_rank[i]++;
 			}
 		}
 	}
