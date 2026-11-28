@@ -1847,6 +1847,7 @@ int main() {
 			}
 			my_vert->update_all();
 			my_edge->expose_edge();
+			rt = my_edge;
 		};
 
 		for (char c : S) {
