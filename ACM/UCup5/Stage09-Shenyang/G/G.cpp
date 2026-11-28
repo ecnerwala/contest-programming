@@ -179,7 +179,7 @@ int main() {
 		};
 
 		int ans = 0;
-		while (!halfplanes[ans].empty() && is_nonempty(halfplanes[ans])) ans++;
+		while (is_nonempty(halfplanes[ans])) ans++;
 		assert(ans >= 1);
 		std::cout << ans << '\n';
 	}
