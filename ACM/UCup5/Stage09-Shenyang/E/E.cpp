@@ -1214,7 +1214,7 @@ int main() {
 		for (auto a : A) S += a;
 
 		for (auto a : A) {
-			tensor<int, 2> dp({S, S-a});
+			tensor<int, 2> dp({S+1, S-a+1});
 		}
 	}
 
