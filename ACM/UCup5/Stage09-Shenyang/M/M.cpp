@@ -1656,7 +1656,7 @@ int main() {
 			}
 		}
 
-		std::vector<int>
+		std::vector<my_top_tree_node>
 		for (char c : S) {
 		}
 	}
