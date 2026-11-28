@@ -141,7 +141,9 @@ int main() {
 				evts.push_back({i, j});
 			}
 		}
-		std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> pt_t {
+		std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> bool {
+			pt_t da = P[a[1]] - P[a[0]];
+			pt_t db = P[b[1]] - P[b[0]];
 		});
 	}
 
