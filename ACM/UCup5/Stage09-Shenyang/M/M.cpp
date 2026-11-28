@@ -1733,7 +1733,9 @@ int main() {
 						assert(n_val == e_val);
 						int mi = cur->bot_idx;
 						int ma = cur->top_idx - 1;
+						assert(ma > mi);
 						while (ma - mi > 1) {
+							int md = (mi + ma) / 2;
 						}
 					}
 				} else {
