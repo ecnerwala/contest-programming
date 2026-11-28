@@ -1818,7 +1818,7 @@ int main() {
 							else mi = md;
 						}
 						int mid_idx = ma;
-					assert(cur->bot_idx < mid_idx && mid_idx < cur->top_idx);
+						assert(cur->bot_idx < mid_idx && mid_idx < cur->top_idx);
 						// TODO: insert new node
 						split_edge->top_idx = cur->top_idx;
 						split_edge->bot_idx = mid_idx;
