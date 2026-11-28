@@ -147,12 +147,14 @@ int main() {
 			return angle_less_upto(pt_t{0, 1}, da, db);
 		});
 
+		std::vector<int> cur_rank(N);
 		{
 			std::vector<int> init_pts(N);
 			std::iota(init_pts.begin(), init_pts.end(), 0);
 			std::sort(init_pts.begin(), init_pts.end(), [&](int i, int j) -> bool {
 				return lex_less(P[i], P[j]);
 			});
+			for (int i = 0; i < N; i++) cur_rank[init_pts[i]] = i;
 		}
 	}
 
