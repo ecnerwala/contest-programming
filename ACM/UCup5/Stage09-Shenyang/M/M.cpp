@@ -1857,6 +1857,7 @@ int main() {
 					split_edge->bot_idx = mid_idx;
 					split_edge->ins_loc = cur->ins_loc;
 					cur->top_idx = mid_idx;
+
 					stk.back().split_val = cur;
 					break;
 				}
