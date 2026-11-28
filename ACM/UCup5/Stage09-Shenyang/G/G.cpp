@@ -138,7 +138,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			for (int j = 0; j < N; j++) {
 				if (i == j) continue;
-				pt_t dir = P[j] - P[i];
+				evts.push_back({i, j});
 			}
 		}
 	}
