@@ -1694,6 +1694,9 @@ int main() {
 			bool is_right = true;
 			int cur_depth = 0;
 
+			auto get_hash = [&](int st, int en) -> void {
+			};
+
 			auto matches = [&](int st, int en) -> void {
 			};
 
