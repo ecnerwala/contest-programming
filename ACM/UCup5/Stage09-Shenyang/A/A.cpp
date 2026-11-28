@@ -16,6 +16,7 @@ int main() {
 		int num_facs = 1;
 		for (auto& [p, e] : pfacs) {
 			std::cin >> p >> e;
+			assert(e > 0);
 			num_pows += e;
 			num_facs *= (e+1);
 		}
