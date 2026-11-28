@@ -44,7 +44,7 @@ int main() {
 			int64_t p, q;
 			int e;
 		};
-		std::vector<std::pair<int64_t, int64_t>> pows(num_pows);
+		std::vector<pow_t> pows(num_pows);
 		{
 			int idx = 0;
 			for (auto [p, e] : pfacs) {
