@@ -1260,7 +1260,7 @@ int main() {
 			for (int i = 0; i <= S; i++) {
 				vals[i] += 2 * i + 1;
 			}
-			std::cout << vals[0] << '\n';
+			std::cout << vals[0] << " \n"[z+1==N];
 		}
 	}
 
