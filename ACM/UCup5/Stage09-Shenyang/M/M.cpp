@@ -1761,6 +1761,8 @@ int main() {
 			node_t* my_edge = &nodes[4 * L - 1];
 			node_t* my_vert = &nodes[4 * L - 0];
 
+			assert(!my_vert->c[0]);
+			assert(!my_vert->c[1]);
 			my_vert->is_vert = my_vert->is_path = true;
 			my_vert->top_idx = my_vert->bot_idx = 0;
 			my_vert->ins_loc = L;
