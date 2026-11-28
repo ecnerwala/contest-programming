@@ -1676,7 +1676,7 @@ int main() {
 
 		auto push_char = [&](char c) -> void {
 			// Look for the thing
-			my_top_tree_node* rt;
+			my_top_tree_node* rt = &nodes[0];
 		};
 
 		for (char c : S) {
