@@ -8,6 +8,7 @@ int main() {
 	while (T--) {
 		int N, D; std::cin >> N >> D;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
+		// We want to see if any 2 are within [D,2D)
 	}
 
 	return 0;
