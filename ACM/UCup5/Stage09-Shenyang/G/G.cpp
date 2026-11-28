@@ -134,27 +134,31 @@ int main() {
 		std::vector<pt_t> P(N);
 		for (auto& p : P) std::cin >> p;
 
-		std::vector<std::array<int, 2>> evts; evts.reserve(N * (N-1));
-		for (int i = 0; i < N; i++) {
-			for (int j = 0; j < N; j++) {
-				if (i == j) continue;
-				evts.push_back({i, j});
-			}
-		}
-		std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> bool {
-			pt_t da = P[a[1]] - P[a[0]];
-			pt_t db = P[b[1]] - P[b[0]];
-			return angle_less_upto(pt_t{0, 1}, da, db);
-		});
+		std::vector<std::vector<std::array<pt_t, 2>> halfplanes(N);
 
-		std::vector<int> cur_rank(N);
 		{
-			std::vector<int> init_pts(N);
-			std::iota(init_pts.begin(), init_pts.end(), 0);
-			std::sort(init_pts.begin(), init_pts.end(), [&](int i, int j) -> bool {
-				return lex_less(P[i], P[j]);
+			std::vector<std::array<int, 2>> evts; evts.reserve(N * (N-1));
+			for (int i = 0; i < N; i++) {
+				for (int j = 0; j < N; j++) {
+					if (i == j) continue;
+					evts.push_back({i, j});
+				}
+			}
+			std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> bool {
+				pt_t da = P[a[1]] - P[a[0]];
+				pt_t db = P[b[1]] - P[b[0]];
+				return angle_less_upto(pt_t{0, 1}, da, db);
 			});
-			for (int i = 0; i < N; i++) cur_rank[init_pts[i]] = i;
+
+			std::vector<int> cur_rank(N);
+			{
+				std::vector<int> init_pts(N);
+				std::iota(init_pts.begin(), init_pts.end(), 0);
+				std::sort(init_pts.begin(), init_pts.end(), [&](int i, int j) -> bool {
+					return lex_less(P[i], P[j]);
+				});
+				for (int i = 0; i < N; i++) cur_rank[init_pts[i]] = i;
+			}
 		}
 	}
 
