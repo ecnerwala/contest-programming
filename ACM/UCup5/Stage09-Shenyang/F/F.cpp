@@ -61,6 +61,11 @@ int main() {
 						pref_eq[k-1]--;
 					}
 				}
+				for (int i = 0; i+1 < N; i++) {
+					if (pref_eq[i]) {
+					}
+					pref_eq[i+1] += pref_eq[i];
+				}
 			}
 		}() << '\n';
 	}
