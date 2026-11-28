@@ -1215,15 +1215,15 @@ int main() {
 		int S = 0;
 		for (auto a : A) S += a;
 
-		std::vector<num> invs(S);
+		std::vector<num> invs(S+1);
 		{
 			num f = 1;
-			for (int i = 0; i < S; i++) {
+			for (int i = 1; i <= S; i++) {
 				invs[i] = f;
 				f *= num(i+1);
 			}
 			f = inv(f);
-			for (int i = S-1; i >= 0; i--) {
+			for (int i = S; i >= 1; i--) {
 				invs[i] *= f;
 				f *= num(i+1);
 			}
