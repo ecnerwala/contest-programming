@@ -70,6 +70,7 @@ int main() {
 		for (auto [p0, e0] : pfacs) {
 			int i = 0;
 			while (facs[i] != p0) i++;
+			// now, all multiples of i
 		}
 		std::cout << ans << '\n';
 	}
