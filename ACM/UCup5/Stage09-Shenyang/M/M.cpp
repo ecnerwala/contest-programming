@@ -1624,6 +1624,8 @@ int main() {
 	while (T--) {
 		std::string S; std::cin >> S;
 		int MAX_LEN = 0;
+		for (char c : S) {
+		}
 	}
 
 	return 0;
