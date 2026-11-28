@@ -59,10 +59,13 @@ int main() {
 					if (j < k) {
 						pref_eq[j]++;
 						pref_eq[k-1]--;
+						merge(2*i+0, 2*j+1);
+						merge(2*i+1, 2*j+0);
 					}
 				}
 				for (int i = 0; i+1 < N; i++) {
 					if (pref_eq[i]) {
+						merge()
 					}
 					pref_eq[i+1] += pref_eq[i];
 				}
