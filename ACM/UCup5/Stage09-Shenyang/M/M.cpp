@@ -1741,6 +1741,7 @@ int main() {
 			node_t* split_edge = &nodes[4 * L - 3];
 			node_t* split_vert = &nodes[4 * L - 2];
 			split_vert->c = {nullptr, nullptr, nullptr};
+			split_vert->p = nullptr;
 			node_t* my_edge = &nodes[4 * L - 1];
 			node_t* my_vert = &nodes[4 * L - 0];
 
