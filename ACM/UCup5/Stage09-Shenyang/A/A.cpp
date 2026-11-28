@@ -82,6 +82,7 @@ int main() {
 			int want_facs = 0;
 			for (int j = i; j < num_facs; j += i) {
 				cur_lcm = std::lcm(cur_lcm, facs[j]);
+
 				while (it != pows.end() && it->q < facs[j]) ++it;
 				if (it != pows.end() && facs[j] == it->q) {
 					if (cur_val % (it->q / it->p) != 0) break;
