@@ -1665,6 +1665,7 @@ int main() {
 		nodes[0].update();
 
 		struct stk_t {
+			hsh_t pref_val;
 		};
 
 		auto pop_char = [&]() -> void {
