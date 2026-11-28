@@ -163,7 +163,7 @@ int main() {
 
 			for (auto [i, j] : evts) {
 				std::cerr << "swap " << i << ' ' << j << '\n';
-				assert(cur_rank[j] - cur_rank[i] == 1);
+				assert(cur_rank[i] - cur_rank[j] == 1);
 				cur_rank[j]--;
 				cur_rank[i]++;
 			}
