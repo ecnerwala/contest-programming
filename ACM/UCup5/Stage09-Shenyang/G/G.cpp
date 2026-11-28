@@ -149,6 +149,10 @@ int main() {
 
 		{
 			std::vector<int> init_pts(N);
+			std::iota(init_pts.begin(), init_pts.end(), 0);
+			std::sort(init_pts.begin(), init_pts.end(), [&](int i, int j) -> bool {
+				return lex_less(P[i], P[j]);
+			});
 		}
 	}
 
