@@ -1710,7 +1710,7 @@ int main() {
 						cur = cur->c[is_right];
 					}
 				} else if (cur->is_path) {
-					if (matches(cur->top_idx, cur->ins_loc)) {
+					if (!matches(cur->top_idx, cur->ins_loc)) {
 					}
 				} else {
 				}
