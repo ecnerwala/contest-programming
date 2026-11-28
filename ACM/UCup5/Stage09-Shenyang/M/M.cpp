@@ -1863,6 +1863,7 @@ int main() {
 						is_right = n_val > e_val;
 						if (!cur->c[is_right]) {
 							// Insert here
+							std::cerr << "splice into edges " << cur->ins_loc << ' ' << cur->top_idx << '\n';
 							my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
 							cur->c[is_right] = my_edge;
 							my_edge->p = cur;
