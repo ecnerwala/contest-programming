@@ -1731,6 +1731,8 @@ int main() {
 							continue;
 						}
 						assert(n_val == e_val);
+						int mi = cur.top_idx + 1;
+						int ma = cur.bot_idx;
 					}
 				} else {
 				}
