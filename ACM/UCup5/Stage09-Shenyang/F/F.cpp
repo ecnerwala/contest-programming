@@ -40,6 +40,8 @@ int main() {
 					while (j < N && A[j] < A[i] + D) j++;
 					while (k < N && A[k] < A[i] + 2 * D) k++;
 					if (j < k) {
+						pref_eq[j]++;
+						pref_eq[k-1]--;
 					}
 				}
 			}
