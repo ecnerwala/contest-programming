@@ -1225,6 +1225,7 @@ int main() {
 			for (int r = 0; r <= S - a; r++) {
 				for (int l = 0; l <= r + a; l++) {
 					int cur_a = r + a - l;
+					assert(cur_a >= 0);
 					num v = probs[l];
 					num va = probs[l] * inv(num(cur_a+1));
 					if (cur_a) probs[l+1] += v - va;
