@@ -1715,6 +1715,7 @@ int main() {
 				rt = cut(my_edge).first;
 				return;
 			}
+
 			auto hi = cut(split_loc).second;
 
 			assert(split_loc->is_path && !split_loc->is_vert);
