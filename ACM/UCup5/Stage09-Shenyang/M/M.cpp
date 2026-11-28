@@ -1766,6 +1766,8 @@ int main() {
 			my_vert->ins_loc = L;
 			my_vert->update();
 
+			assert(!my_edge->c[0]);
+			assert(!my_edge->c[1]);
 			my_edge->bot_idx = 0;
 			my_edge->ins_loc = L;
 			my_edge->is_path = false, my_edge->is_vert = false;
