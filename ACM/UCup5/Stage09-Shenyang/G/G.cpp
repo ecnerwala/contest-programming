@@ -168,7 +168,7 @@ int main() {
 				std::swap(cur_rank[i], cur_rank[j]);
 			}
 		}
-		// We want the right half of plane[0] -> plane[1]
+		// We want the right-hand-side of plane[0] -> plane[1]
 		auto is_nonempty = [&](std::vector<std::array<pt_t, 2>> halfplanes) {
 		};
 		int ans = 0;
