@@ -1218,12 +1218,12 @@ int main() {
 		std::vector<num> invs(S+2);
 		{
 			num f = 1;
-			for (int i = 1; i <= S; i++) {
+			for (int i = 1; i <= S+1; i++) {
 				invs[i] = f;
 				f *= num(i);
 			}
 			f = inv(f);
-			for (int i = S; i >= 1; i--) {
+			for (int i = S+1; i >= 1; i--) {
 				invs[i] *= f;
 				f *= num(i);
 			}
