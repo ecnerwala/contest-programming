@@ -1240,6 +1240,7 @@ int main() {
 				nvals[r] = r_val;
 			}
 			std::swap(vals, nvals);
+			S -= a;
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
 					// We have a + r - l tickets
