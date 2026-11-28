@@ -1758,6 +1758,7 @@ int main() {
 							continue;
 						}
 					}
+					assert(n_val == e_val);
 				}
 				assert(false);
 			}
