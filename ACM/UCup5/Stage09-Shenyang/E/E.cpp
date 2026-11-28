@@ -1241,16 +1241,7 @@ int main() {
 			}
 			std::swap(vals, nvals);
 			S -= a;
-			for (int l = 0; l <= S; l++) {
-				for (int r = 0; r <= S-a; r++) {
-					// We have a + r - l tickets
-					if (a + r - l < 0) {
-						prob[{l, r}] = 0;
-						continue;
-					}
-					if (a + r - l == 0) {
-					}
-				}
+			for (int i = 0; i <= S; i++) {
 			}
 		}
 	}
