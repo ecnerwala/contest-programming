@@ -1848,6 +1848,9 @@ int main() {
 			my_vert->update_all();
 			my_edge->expose_edge();
 			rt = my_edge;
+
+			if (my_edge->c[0]->max_reach >= L) {
+			}
 		};
 
 		for (char c : S) {
