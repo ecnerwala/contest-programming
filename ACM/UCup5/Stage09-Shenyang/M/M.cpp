@@ -1936,6 +1936,11 @@ int main() {
 				push_char(c);
 			} else assert(false);
 		}
+		for (int i = 1; i < stk.size(); i++) {
+			std::cout << stk[i].c;
+		}
+		if (stk.size() == 1) std::cout << '-';
+		std::cout << '\n';
 	}
 
 	return 0;
