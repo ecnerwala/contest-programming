@@ -1707,7 +1707,7 @@ int main() {
 			[&](this auto&& self, node_t* cur, int indent) -> void {
 				for (int z = 0; z < indent; z++) std::cerr << ' ';
 				std::cerr << curc
-			}(rt, indent);
+			}(rt, 0);
 		};
 
 		auto pop_char = [&]() -> void {
