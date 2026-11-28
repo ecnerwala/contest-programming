@@ -1229,7 +1229,7 @@ int main() {
 					num v = probs[l];
 					num va = v * inv(num(cur_a+1));
 					if (cur_a) probs[l+1] += v - va;
-
+					probs[l] = va;
 				}
 			}
 			for (int l = 0; l <= S; l++) {
