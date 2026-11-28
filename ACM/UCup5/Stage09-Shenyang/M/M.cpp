@@ -1689,7 +1689,7 @@ int main() {
 				pop_char();
 			} else if ('a' <= c && c <= 'z') {
 				push_char(c);
-			} else assert(false0;)
+			} else assert(false);
 		}
 	}
 
