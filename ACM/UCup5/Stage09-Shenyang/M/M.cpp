@@ -1671,7 +1671,7 @@ int main() {
 
 		std::vector<hsh_t> pow_base(MAX_LEN+1);
 		pow_base[0] = 1;
-		for (int i = 0; i < MAX_LEN; i++) pow_base[i] = pow_base[i];
+		for (int i = 0; i < MAX_LEN; i++) pow_base[i+1] = pow_base[i] * BASE;
 
 		struct stk_t {
 			char c;
