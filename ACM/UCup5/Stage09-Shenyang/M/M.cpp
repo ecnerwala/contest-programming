@@ -1617,7 +1617,7 @@ template <typename T> struct mod_constraint {
 #line 1618 __BASE_FILE__
 #endif // endregion
 
-struct my_top_tree_node : public top_tree_node_base<my_top_tree_node> {
+struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	void do_flip_path() {
 		assert(false);
 		assert(is_path);
