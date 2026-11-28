@@ -11,6 +11,7 @@ int main() {
 		// We want to see if any 2 have diff [D,2D)
 		for (int i = 0, j = 0; i < N; i++) {
 			while (j < N && A[j] < A[i] + D) j++;
+			if (j < N && A[j] < A[i] + 2 * D)
 		}
 	}
 
