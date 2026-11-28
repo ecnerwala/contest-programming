@@ -1715,7 +1715,7 @@ int main() {
 				rt = cut(my_edge).first;
 				return;
 			}
-			auto [l, r] = cut(split_edge);
+			auto [lo, mi] = cut(split_edge);
 			cut(split_loc);
 		};
 
