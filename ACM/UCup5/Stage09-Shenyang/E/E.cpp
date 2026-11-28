@@ -1223,6 +1223,8 @@ int main() {
 						prob[{l, r}] = 0;
 						continue;
 					}
+					if (a + r - l == 0) {
+					}
 				}
 			}
 		}
