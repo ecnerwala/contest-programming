@@ -90,6 +90,7 @@ int main() {
 					cur_val *= it->p;
 					want_facs /= it->e;
 					want_facs *= it->e + 1;
+					std::cerr << p0 << ' ' << cur_val << ' ' << want_facs << '\n';
 				}
 				if (j / i + 1 == want_facs && cur_val == cur_lcm) {
 					ans += get_phi(cur_val);
