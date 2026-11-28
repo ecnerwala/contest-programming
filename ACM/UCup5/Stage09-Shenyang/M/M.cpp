@@ -1722,6 +1722,7 @@ int main() {
 						cur = cur->c[1];
 						continue;
 					} else if (!matches(cur->top_idx + 1, cur->ins_loc)) {
+						S[cur->top_idx];
 					}
 				} else {
 				}
