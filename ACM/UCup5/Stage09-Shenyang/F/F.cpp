@@ -6,7 +6,7 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		int N, D; std::cin >> N >> D;
+		int N; int64_t D; std::cin >> N >> D;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::cout << [&]() -> int {
 			// We want to see if any 2 have diff [D,2D)
@@ -21,7 +21,7 @@ int main() {
 			{
 				bool has_2 = false;
 				for (int i = 0, j = 0; i < N; i++) {
-					while (j < N && A[j] < A[i] + D) j++;
+					while (j < N && A[j] < A[i] + 2 * D) j++;
 					if (j < N && A[j] < int64_t(A[i]) + 2 * D) has_2 = true;
 				}
 				if (!has_2) return 2;
