@@ -57,6 +57,7 @@ int main() {
 		auto get_phi = [&](int64_t g) -> void {
 			for (auto [p, e] : pfacs) {
 				while (g % p == 0) g /= p, e--;
+				assert(e >= 0);
 			}
 		};
 		for (int k = 0; k < K; k++) {
