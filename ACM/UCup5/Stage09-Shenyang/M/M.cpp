@@ -1755,6 +1755,7 @@ int main() {
 			node_t* my_vert = &nodes[4 * L - 0];
 			my_vert->is_vert = my_vert->is_path = true;
 			my_vert->top_idx = my_vert->bot_idx = my_vert->ins_loc = L;
+			my_vert->update();
 
 			my_edge->is_path = false, my_edge->is_vert = false;
 			my_edge->c[2] = my_vert;
