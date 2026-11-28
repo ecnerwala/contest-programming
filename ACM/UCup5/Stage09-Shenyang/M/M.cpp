@@ -1708,7 +1708,6 @@ int main() {
 						cur = cur->c[is_right];
 						continue;
 					} else {
-						continue;
 					}
 				} else if (cur->is_path) {
 					if (!matches(cur->top_idx, cur->ins_loc)) {
