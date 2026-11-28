@@ -1705,8 +1705,9 @@ int main() {
 		auto dump_tree = [&]() -> void {
 			assert(!rt->p);
 			[&](this auto&& self, node_t* cur, int indent) -> void {
+				for (int z = 0; z < indent; z++) std::cerr << ' ';
 				std::cerr << curc
-			};
+			}(rt, indent);
 		};
 
 		auto pop_char = [&]() -> void {
