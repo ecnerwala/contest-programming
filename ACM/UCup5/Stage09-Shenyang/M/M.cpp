@@ -1711,7 +1711,9 @@ int main() {
 			assert(L < MAX_LEN);
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
 
+			node_t* split_edge = &nodes[4 * (L-1)];
 			node_t* my_
+			node_t* my_edge = &nodes[4 * (L-1) + 4];
 			node_t* my_vert = &nodes[4 * (L-1) + 4];
 
 			// Look for the thing
