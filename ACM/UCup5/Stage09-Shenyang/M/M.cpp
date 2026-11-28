@@ -1936,9 +1936,9 @@ int main() {
 					cur->p->c[cur->d()] = split_edge;
 					split_edge->p = cur->p;
 
-					split_edge->c[0] = cur->c[0];
+					split_edge->c[0] = std::exchange(cur->c[0], nullptr);
 					if (split_edge->c[0]) split_edge->c[0]->p = split_edge;
-					split_edge->c[1] = cur->c[1];
+					split_edge->c[1] = std::exchange(cur->c[1], nullptr);
 					if (split_edge->c[1]) split_edge->c[1]->p = split_edge;
 
 					split_edge->c[2] = split_vert;
