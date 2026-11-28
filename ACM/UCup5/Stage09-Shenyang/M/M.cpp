@@ -1710,6 +1710,7 @@ int main() {
 				std::cerr << cur - nodes.data() << ' ' << (cur->is_vert ? 'v' : cur->is_path ? 'p' : 'e') << ' ' << cur->bot_idx << '-' << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
 				for (int z = 0; z <= 2; z++) {
 					self(cur->c[z], indent+1);
+					assert(cur->c[z]->p == cur);
 				}
 			}(rt, 0);
 		};
