@@ -141,6 +141,8 @@ int main() {
 				evts.push_back({i, j});
 			}
 		}
+		std::sort(evts.begin(), evts.end(), [&]() -> void {
+		});
 	}
 
 	return 0;
