@@ -28,7 +28,7 @@ int main() {
 					int64_t a = facs[z];
 					for (int i = 0; i < e; i++) {
 						a *= p;
-						facs[]
+						facs[idx++] = a;
 					}
 				}
 				assert(idx == cur_facs * (e+1));
