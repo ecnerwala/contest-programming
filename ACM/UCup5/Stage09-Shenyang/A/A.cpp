@@ -58,7 +58,7 @@ int main() {
 			for (auto [p, e] : pfacs) {
 				while (g % p == 0) g /= p, e--;
 				assert(e >= 0);
-				if (e == 0)
+				if (!e) continue;
 			}
 		};
 		for (int k = 0; k < K; k++) {
