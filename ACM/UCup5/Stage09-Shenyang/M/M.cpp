@@ -1779,6 +1779,8 @@ int main() {
 					if (!cur->c[is_right]) {
 						// We just want to insert ourselves here
 						// TODO
+						cur->c[is_right] = my_edge;
+						my_edge->p = cur;
 						break;
 					} else {
 						cur = cur->c[is_right];
@@ -1822,12 +1824,12 @@ int main() {
 						split_vert->ins_loc = cur->ins_loc;
 						cur->top_idx = mid_idx;
 
-						split_edge->is_path = true;
-
 						e_val = stk[cur->top_idx].c;
 						n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
 						assert(n_val != e_val);
 						is_right = n_val > e_val;
+
+						split_edge->is_path = true;
 
 						stk.back().split_val = cur;
 						break;
