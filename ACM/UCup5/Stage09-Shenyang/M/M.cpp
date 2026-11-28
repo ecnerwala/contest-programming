@@ -1917,7 +1917,6 @@ int main() {
 			rt = my_edge;
 			assert(!rt->p);
 
-
 			std::cerr << "max_reach " << my_edge->c[0]->max_reach << '\n';
 			if (my_edge->c[0]->max_reach >= L) {
 				std::cerr << "popping" << '\n';
