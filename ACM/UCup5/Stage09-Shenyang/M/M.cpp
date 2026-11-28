@@ -1827,6 +1827,7 @@ int main() {
 						e_val = stk[cur->top_idx].c;
 						n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
 						assert(n_val != e_val);
+						is_right = n_val > e_val;
 
 						stk.back().split_val = cur;
 						break;
