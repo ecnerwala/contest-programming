@@ -1695,6 +1695,8 @@ int main() {
 						cur = cur->c[is_right];
 					}
 				} else if (cur->is_path) {
+					if ((cur->top_idx, cur->ins_loc)) {
+					}
 				} else {
 				}
 			}
