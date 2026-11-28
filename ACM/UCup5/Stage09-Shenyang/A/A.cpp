@@ -46,6 +46,8 @@ int main() {
 			for (auto [p, e] : pfacs) {
 				int64_t v = 1;
 				for (int z = 0; z < e; z++) {
+					v *= p;
+					pows[idx++] = {p, v};
 				}
 			}
 		}
