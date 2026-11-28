@@ -1620,9 +1620,6 @@ template <typename T> struct mod_constraint {
 struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	void do_flip_path() {
 		assert(false);
-		assert(is_path);
-		std::swap(c[0], c[1]);
-		lazy_flip_path ^= 1;
 	}
 
 	void downdate() {
