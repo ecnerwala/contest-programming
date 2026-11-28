@@ -1845,6 +1845,7 @@ int main() {
 				}
 				assert(false);
 			}
+			my_vert->expose();
 		};
 
 		for (char c : S) {
