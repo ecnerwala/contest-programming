@@ -1723,7 +1723,7 @@ int main() {
 						continue;
 					} else {
 						char e_val = stk[cur->top_idx].c;
-						char 
+						char n_val = stk[cur->ins_loc - cur->top_idx]
 					}
 				} else {
 				}
