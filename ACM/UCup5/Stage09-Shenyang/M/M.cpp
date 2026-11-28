@@ -1700,6 +1700,7 @@ int main() {
 		stk[0] = {'-', hsh_t(0), nullptr};
 
 		auto pop_char = [&]() -> void {
+			if (stk.size() == 1)
 			// TODO: Delete
 		};
 
