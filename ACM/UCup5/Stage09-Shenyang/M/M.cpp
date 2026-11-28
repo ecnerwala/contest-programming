@@ -1640,8 +1640,9 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 		if (is_vert) {
 			assert(bot_idx == top_idx);
 			max_ins_loc = ins_loc;
-			if (c[0]) max_ins_loc = std::max(max_ins_loc, ins_loc);
-			if (c[1]) max_ins_loc = std::max(max_ins_loc, ins_loc);
+			for (auto n : {c[0], c[1]}) {
+				if (n) max_ins_loc = std::max(max_ins_loc, n->max_ins_loc);
+			}
 
 			max_reach = max_ins_loc + (ins_loc - top_idx);
 		} else if (is_path) {
@@ -1652,8 +1653,9 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 			assert(bot_idx < top_idx);
 
 			max_ins_loc = std::max(ins_loc, c[2]->max_ins_loc);
-			if (c[0]) max_ins_loc = std::max(max_ins_loc, ins_loc);
-			if (c[1]) max_ins_loc = std::max(max_ins_loc, ins_loc);
+			for (auto n : {c[0], c[1]}) {
+				if (n) max_ins_loc = std::max(max_ins_loc, n->max_ins_loc);
+			}
 		}
 	}
 };
