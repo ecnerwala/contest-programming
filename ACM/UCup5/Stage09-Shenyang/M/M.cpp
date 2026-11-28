@@ -1712,6 +1712,7 @@ int main() {
 						continue;
 					}
 				} else if (cur->is_path) {
+					assert(cur->bot_idx < cur->top_idx);
 					if (!matches(cur->top_idx, cur->ins_loc)) {
 						// go left
 						cur = cur->c[0];
@@ -1721,6 +1722,7 @@ int main() {
 						cur = cur->c[1];
 						continue;
 					} else {
+						!matches(cur->top_idx)
 					}
 				} else {
 				}
