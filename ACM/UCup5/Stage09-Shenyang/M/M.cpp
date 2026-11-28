@@ -1660,6 +1660,9 @@ int main() {
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
 
+		struct stk_t {
+		};
+
 		auto pop_char = [&]() -> void {
 		};
 
