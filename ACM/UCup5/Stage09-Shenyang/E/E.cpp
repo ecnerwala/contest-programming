@@ -1214,7 +1214,7 @@ int main() {
 
 		int S = 0;
 		for (auto a : A) S += a;
-		wala::vec<num> probs(S+1);
+		wala::vec<num> vals(S+1);
 		for (auto a : A) {
 			wala::tensor<num, 2> prob({S+1, S-a+1});
 			// Probability of l conditioning on this value of r
