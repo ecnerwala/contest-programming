@@ -1908,8 +1908,8 @@ int main() {
 				}
 				assert(false);
 			}
-			my_vert->update_all();
 			dump_tree();
+			my_vert->update_all();
 			my_edge->expose_edge();
 			rt = my_edge;
 			assert(!rt->p);
