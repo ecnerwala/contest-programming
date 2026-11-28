@@ -1669,6 +1669,10 @@ int main() {
 		nodes[0].update();
 		node_t* rt = &nodes[0];
 
+		std::vector<hsh_t> pow_base(MAX_LEN+1);
+		pow_base[0] = 1;
+		for (int i = 0; i < MAX_LEN; i++) pow_base[i] = pow_base[i];
+
 		struct stk_t {
 			char c;
 			hsh_t pref_val;
