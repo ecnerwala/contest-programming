@@ -1773,6 +1773,8 @@ int main() {
 						// We just want to insert ourselves here
 						// TODO
 						my_edge->is_path = false, my_edge->is_vert = false;
+						my_edge->c[2] = my_vert;
+						my_vert->p = my_edge;
 						break;
 					} else {
 						cur = cur->c[is_right];
