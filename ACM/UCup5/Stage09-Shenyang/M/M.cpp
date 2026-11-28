@@ -1772,6 +1772,7 @@ int main() {
 					if (!cur->c[is_right]) {
 						// We just want to insert ourselves here
 						// TODO
+						my_edge->is_path = false, my_edge->is_vert = false;
 						break;
 					} else {
 						cur = cur->c[is_right];
