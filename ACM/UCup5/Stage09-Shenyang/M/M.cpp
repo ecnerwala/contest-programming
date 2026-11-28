@@ -1711,6 +1711,7 @@ int main() {
 					}
 				} else if (cur->is_path) {
 					if (!matches(cur->top_idx, cur->ins_loc)) {
+						// go left
 					}
 				} else {
 				}
