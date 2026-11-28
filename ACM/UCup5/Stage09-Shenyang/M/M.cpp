@@ -1623,6 +1623,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	int ins_loc = 0;
 
 	int max_ins_loc = 0;
+	int max_reach = 0;
 
 	void do_flip_path() {
 		assert(false);
