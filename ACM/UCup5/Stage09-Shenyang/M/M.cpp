@@ -1721,8 +1721,9 @@ int main() {
 						// go right
 						cur = cur->c[1];
 						continue;
-					} else if (!matches(cur->top_idx + 1, cur->ins_loc)) {
-						char val = stk[cur->top_idx].c;
+					} else {
+						char e_val = stk[cur->top_idx].c;
+						char 
 					}
 				} else {
 				}
