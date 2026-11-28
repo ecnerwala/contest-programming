@@ -1726,6 +1726,9 @@ int main() {
 						char n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
 						if (n_val != e_val) {
 							is_right = ;
+							cur = cur->c[0];
+							while (!cur->is_vert) cur = cur->c[1];
+							continue;
 						}
 					}
 				} else {
