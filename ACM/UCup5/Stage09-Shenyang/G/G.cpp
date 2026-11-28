@@ -148,7 +148,7 @@ int main() {
 		});
 
 		{
-			std::vector<int> cur_ranks(N);
+			std::vector<int> init_pts(N);
 		}
 	}
 
