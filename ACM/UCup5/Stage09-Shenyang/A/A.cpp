@@ -89,7 +89,8 @@ int main() {
 					want_facs /= it->e;
 					want_facs *= it->e + 1;
 				}
-				if (j / i == )
+				if (j / i + 1 == want_facs) {
+				}
 			}
 		}
 		std::cout << ans << '\n';
