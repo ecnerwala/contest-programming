@@ -1909,11 +1909,12 @@ int main() {
 				assert(false);
 			}
 			my_vert->update_all();
+
+			dump_tree();
+
 			my_edge->expose_edge();
 			rt = my_edge;
 			assert(!rt->p);
-
-			dump_tree();
 
 			std::cerr << "max_reach " << my_edge->c[0]->max_reach << '\n';
 			if (my_edge->c[0]->max_reach >= L) {
