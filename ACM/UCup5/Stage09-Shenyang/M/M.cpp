@@ -1853,6 +1853,10 @@ int main() {
 					}
 					int mid_idx = ma;
 					// TODO: insert new node
+						split_edge->top_idx = cur->top_idx;
+						split_edge->bot_idx = mid_idx;
+						split_edge->ins_loc = cur->ins_loc;
+						cur->top_idx = mid_idx;
 					stk.back().split_val = cur;
 					break;
 				}
