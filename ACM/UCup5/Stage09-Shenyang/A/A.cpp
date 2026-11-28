@@ -66,8 +66,10 @@ int main() {
 			}
 			return res;
 		};
+		int64_t ans = get_phi(1);
 		for (int k = 0; k < K; k++) {
 		}
+		std::cout << ans << '\n';
 	}
 
 	return 0;
