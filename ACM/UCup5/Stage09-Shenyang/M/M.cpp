@@ -1623,14 +1623,6 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	}
 
 	void downdate() {
-		if (lazy_flip_path) {
-			assert(is_path);
-			if (!is_vert) {
-				c[0]->do_flip_path();
-				c[1]->do_flip_path();
-			}
-			lazy_flip_path = false;
-		}
 	}
 
 	// NOTE: You may assume downdate() has been called on the current node, but
