@@ -12,9 +12,11 @@ int main() {
 			int e;
 		};
 		std::vector<pfac_t> pfacs(K);
+		int num_pows = 0;
 		int num_facs = 1;
 		for (auto& [p, e] : pfacs) {
 			std::cin >> p >> e;
+			num_pows += e;
 			num_facs *= (e+1);
 		}
 
