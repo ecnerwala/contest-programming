@@ -70,10 +70,11 @@ int main() {
 					}
 					pref_eq[i+1] += pref_eq[i];
 				}
+				bool can_split = true;
 				for (int i = 0; i < N; i++) {
-					if (get_par(2*i) == get_par(2*i+1)) return 3;
+					if (get_par(2*i) == get_par(2*i+1)) can_split = false;
 				}
-				return 1;
+				return can_split ? 2 : 3;
 			}
 		}() << '\n';
 	}
