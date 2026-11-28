@@ -1217,6 +1217,7 @@ int main() {
 
 		wala::vec<num> vals(S+1);
 		for (int i = 0; i <= S; i++) vals[i] = num(i);
+		wala::vec<num> nvals(S+1);
 		for (auto a : A) {
 			wala::vec<num> probs(S+1);
 			wala::vec<num> nprobs(S+1);
@@ -1230,6 +1231,7 @@ int main() {
 					num va = v * inv(num(cur_a+1));
 					if (cur_a) probs[l+1] += v - va;
 					probs[l] = va;
+					va * vals[]
 				}
 			}
 			for (int l = 0; l <= S; l++) {
