@@ -1637,6 +1637,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	// when accessing grandchildren information.
 	void update() {
 		if (is_vert) {
+			max_ins_loc = ins_loc;
 		} else if (is_path) {
 		} else {
 		}
