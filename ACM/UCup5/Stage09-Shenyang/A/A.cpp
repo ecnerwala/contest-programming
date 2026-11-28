@@ -53,6 +53,7 @@ int main() {
 			assert(idx == num_pows);
 		}
 
+		// 1 is valid
 		for (int k = 0; k < K; k++) {
 		}
 	}
