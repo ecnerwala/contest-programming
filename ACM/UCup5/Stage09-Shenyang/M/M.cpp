@@ -1743,7 +1743,7 @@ int main() {
 			cut(my_edge);
 		};
 
-		auto push_char = [&](char c) -> vodi {
+		auto push_char = [&](char c) -> void {
 			int L = stk.size();
 			assert(L < MAX_LEN);
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
