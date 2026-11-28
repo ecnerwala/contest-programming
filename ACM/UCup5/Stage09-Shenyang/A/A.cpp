@@ -78,7 +78,7 @@ int main() {
 			auto it = pows.begin();
 			
 			for (int j = i; j < num_facs; j += i) {
-				while (it != pows.end() && it->second < facs[j]) ++it;
+				while (it != pows.end() && it->q < facs[j]) ++it;
 			}
 		}
 		std::cout << ans << '\n';
