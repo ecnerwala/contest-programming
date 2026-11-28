@@ -1683,6 +1683,7 @@ int main() {
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c)});
 			// Look for the thing
 			node_t* cur = rt;
+			bool is_right = true;
 			while (true) {
 				if (cur->is_vert) {
 				}
