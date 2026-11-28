@@ -1216,7 +1216,7 @@ int main() {
 		for (auto a : A) S += a;
 		for (auto a : A) {
 			wala::tensor<num, 2> prob({S+1, S-a+1});
-			// Probability of l conditioning on r
+			// Probability of l conditioning on this value of r
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
 					// We have a + r - l tickets
