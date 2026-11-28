@@ -1704,6 +1704,8 @@ int main() {
 			if (L == 0) return;
 			// TODO: Delete
 			node_t* idx = stk.back().split_val;
+			node_t* my_edge = &nodes[4 * L - 1];
+			node_t* my_vert = &nodes[4 * L - 0];
 		};
 
 		auto push_char = [&](char c) -> bool {
