@@ -1909,7 +1909,7 @@ int main() {
 					split_edge->c[2] = split_vert;
 					split_vert->p = split_edge;
 
-					split_vert->c[!is_right] = cur;
+					split_vert->c[1] = cur;
 					cur->p = split_vert;
 
 					split_vert->c[is_right] = my_edge;
