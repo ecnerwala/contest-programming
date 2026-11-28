@@ -1708,10 +1708,12 @@ int main() {
 						// We just want to insert ourselves here
 					} else {
 						cur = cur->c[is_right];
+						continue;
 					}
 				} else if (cur->is_path) {
 					if (!matches(cur->top_idx, cur->ins_loc)) {
 						// go left
+						continue;
 					}
 				} else {
 				}
