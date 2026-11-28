@@ -1715,6 +1715,7 @@ int main() {
 				rt = cut(my_edge).first;
 				return;
 			}
+			cut(split_edge);
 		};
 
 		auto push_char = [&](char c) -> bool {
