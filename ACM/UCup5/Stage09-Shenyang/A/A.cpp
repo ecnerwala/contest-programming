@@ -62,7 +62,7 @@ int main() {
 				if (!e) continue;
 				e--;
 				res *= p-1;
-				while (e--)
+				while (e > 0) res *= 
 			}
 		};
 		for (int k = 0; k < K; k++) {
