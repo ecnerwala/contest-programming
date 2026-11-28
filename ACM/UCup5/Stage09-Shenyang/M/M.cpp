@@ -1713,7 +1713,7 @@ int main() {
 					}
 				} else if (cur->is_path) {
 					assert(cur->bot_idx < cur->top_idx);
-					if (!matches(cur->top_idx, cur->ins_loc)) {
+					if (!matches(cur->top_idx - 1, cur->ins_loc)) {
 						// go left
 						cur = cur->c[0];
 						continue;
