@@ -1685,6 +1685,7 @@ int main() {
 			node_t* cur = rt;
 			bool is_right = true;
 			int cur_depth = 0;
+
 			while (true) {
 				if (cur->is_vert) {
 					if (!cur->c[is_right]) {
