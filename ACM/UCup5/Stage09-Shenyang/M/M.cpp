@@ -1745,7 +1745,7 @@ int main() {
 
 		auto push_char = [&](char c) -> void {
 			int L = stk.size();
-			assert(L < MAX_LEN);
+			assert(L <= MAX_LEN);
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
 
 			node_t* split_edge = &nodes[4 * L - 3];
