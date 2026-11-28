@@ -1749,7 +1749,6 @@ int main() {
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
 
 			node_t* split_edge = &nodes[4 * L - 3];
-
 			node_t* split_vert = &nodes[4 * L - 2];
 			split_vert->is_vert = split_vert->is_path = true;
 			node_t* my_edge = &nodes[4 * L - 1];
