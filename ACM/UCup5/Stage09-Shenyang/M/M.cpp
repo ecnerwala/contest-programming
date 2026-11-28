@@ -1739,6 +1739,7 @@ int main() {
 			split_loc->c[1] = hi;
 			split_loc->c[0]->p = split_loc;
 			split_loc->c[1]->p = split_loc;
+			split_loc->update();
 			rt = split_loc;
 
 			// should cut apart split_vert and my_vert
