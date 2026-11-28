@@ -134,6 +134,8 @@ int main() {
 		std::vector<pt_t> P(N);
 		for (auto& p : P) std::cin >> p;
 
+		assert(N >= 3);
+
 		std::vector<std::vector<std::array<pt_t, 2>>> halfplanes((N-1)/2);
 
 		{
