@@ -49,9 +49,9 @@ int main() {
 			int idx = 0;
 			for (auto [p, e] : pfacs) {
 				int64_t v = 1;
-				for (int z = 0; z < e; z++) {
+				for (int z = 1; z <= e; z++) {
 					v *= p;
-					pows[idx++] = {p, v};
+					pows[idx++] = {p, v, z};
 				}
 			}
 			assert(idx == num_pows);
