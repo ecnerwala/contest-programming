@@ -1635,6 +1635,10 @@ int main() {
 				} else assert(false);
 			}
 		}
+
+		std::vector<int>
+		for (char c : S) {
+		}
 	}
 
 	return 0;
