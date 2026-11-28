@@ -1754,9 +1754,9 @@ int main() {
 			node_t* my_edge = &nodes[4 * L - 1];
 			node_t* my_vert = &nodes[4 * L - 0];
 			my_vert->is_vert = my_vert->is_path = true;
-						my_edge->is_path = false, my_edge->is_vert = false;
-						my_edge->c[2] = my_vert;
-						my_vert->p = my_edge;
+			my_edge->is_path = false, my_edge->is_vert = false;
+			my_edge->c[2] = my_vert;
+			my_vert->p = my_edge;
 
 			// Look for the thing
 			node_t* cur = rt;
