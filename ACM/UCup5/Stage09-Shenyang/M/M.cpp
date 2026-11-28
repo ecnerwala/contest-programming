@@ -1712,7 +1712,6 @@ int main() {
 
 			if (split_loc) {
 			} else {
-				node_t* my_edge = &nodes[4 * L - 1];
 				rt = cut(my_edge).first;
 			}
 		};
