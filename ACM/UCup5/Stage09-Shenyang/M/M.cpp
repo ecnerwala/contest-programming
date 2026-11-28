@@ -1727,7 +1727,8 @@ int main() {
 						if (n_val != e_val) {
 							is_right = n_val > e_val;
 							cur = cur->c[0];
-							while (!cur->is_vert) cur = cur->c[1];
+							// Optimization
+							//while (!cur->is_vert) cur = cur->c[1];
 							continue;
 						}
 						assert(n_val == e_val);
