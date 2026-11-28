@@ -1765,6 +1765,17 @@ int main() {
 						cur = cur->c[2];
 						continue;
 					}
+					int mi = cur->bot_idx;
+					int ma = cur->top_idx - 1;
+					assert(ma > mi);
+					while (ma - mi > 1) {
+						int md = (mi + ma) / 2;
+						if (matches(mi, cur->ins_loc)) ma = md;
+						else mi = md;
+					}
+					int mid_idx = ma;
+					// TODO: insert new node
+					break;
 				}
 				assert(false);
 			}
