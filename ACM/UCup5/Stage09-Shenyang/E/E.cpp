@@ -1224,6 +1224,7 @@ int main() {
 			probs[0] = num(1);
 			for (int r = 0; r <= S - a; r++) {
 				for (int l = 0; l <= r + a; l++) {
+					int cur_a = r + a - l;
 				}
 			}
 			for (int l = 0; l <= S; l++) {
