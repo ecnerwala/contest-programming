@@ -1716,7 +1716,7 @@ int main() {
 		};
 
 		auto pop_char = [&]() -> void {
-			std::cerr << "pop" << '\n';
+			//std::cerr << "pop" << '\n';
 			int L = int(stk.size()) - 1;
 			if (L == 0) return;
 			// TODO: Delete
@@ -1733,7 +1733,7 @@ int main() {
 				return;
 			}
 
-			std::cerr << "pop spliced" << '\n';
+			//std::cerr << "pop spliced" << '\n';
 
 			auto hi = cut(split_loc).second;
 			assert(hi);
@@ -1766,7 +1766,7 @@ int main() {
 		};
 
 		auto push_char = [&](char c) -> void {
-			std::cerr << "push " << c << '\n';
+			//std::cerr << "push " << c << '\n';
 			int L = stk.size();
 			assert(L <= MAX_LEN);
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
@@ -1807,7 +1807,7 @@ int main() {
 			while (true) {
 				if (cur->is_vert) {
 					if (!cur->c[is_right]) {
-						std::cerr << "splice into vert " << cur->ins_loc << ' ' << cur->top_idx << '\n';
+						//std::cerr << "splice into vert " << cur->ins_loc << ' ' << cur->top_idx << '\n';
 						// We just want to insert ourselves here
 						my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
 						cur->c[is_right] = my_edge;
@@ -1848,7 +1848,7 @@ int main() {
 						}
 						int mid_idx = ma;
 						assert(cur->bot_idx < mid_idx && mid_idx < cur->top_idx);
-						std::cerr << "splice path " << cur->bot_idx << ' ' << mid_idx << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
+						//std::cerr << "splice path " << cur->bot_idx << ' ' << mid_idx << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
 
 						// TODO: insert new node
 						split_edge->top_idx = cur->top_idx;
@@ -1890,7 +1890,7 @@ int main() {
 						is_right = n_val > e_val;
 						if (!cur->c[is_right]) {
 							// Insert here
-							std::cerr << "splice into edges " << cur->ins_loc << ' ' << cur->top_idx << '\n';
+							//std::cerr << "splice into edges " << cur->ins_loc << ' ' << cur->top_idx << '\n';
 							my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
 							cur->c[is_right] = my_edge;
 							my_edge->p = cur;
@@ -1917,9 +1917,9 @@ int main() {
 			rt = my_edge;
 			assert(!rt->p);
 
-			std::cerr << "max_reach " << my_edge->c[0]->max_reach << '\n';
+			//std::cerr << "max_reach " << my_edge->c[0]->max_reach << '\n';
 			if (my_edge->c[0]->max_reach >= L) {
-				std::cerr << "popping" << '\n';
+				//std::cerr << "popping" << '\n';
 				pop_char();
 			}
 		};
