@@ -50,6 +50,7 @@ int main() {
 					pows[idx++] = {p, v};
 				}
 			}
+			assert(idx == num_pows);
 		}
 	}
 
