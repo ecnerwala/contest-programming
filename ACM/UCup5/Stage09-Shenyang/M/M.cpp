@@ -1885,6 +1885,8 @@ int main() {
 					assert(n_val != e_val);
 					is_right = n_val > e_val;
 
+					assert(cur->p);
+
 					split_edge->is_path = false;
 
 					stk.back().split_val = cur;
