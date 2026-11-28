@@ -43,6 +43,11 @@ int main() {
 					}
 					return a;
 				};
+				auto merge = [&](int a, int b) -> bool {
+					a = get_par(a);
+					b = get_par(b);
+					if (par[a] > par[b]) std::swap(a, b);
+				};
 				std::vector<int> pref_eq(N);
 				for (int i = 0, j = 0, k = 0; i < N; i++) {
 					while (j < N && A[j] < A[i] + D) j++;
