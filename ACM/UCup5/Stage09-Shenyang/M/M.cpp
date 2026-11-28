@@ -1744,6 +1744,8 @@ int main() {
 
 			// should cut apart split_vert and my_vert
 			auto [a, b] = cut(my_edge);
+			assert(a == split_vert);
+			assert(b == my_vert);
 		};
 
 		auto push_char = [&](char c) -> void {
