@@ -146,6 +146,10 @@ int main() {
 			pt_t db = P[b[1]] - P[b[0]];
 			return angle_less_upto(pt_t{0, 1}, da, db);
 		});
+
+		{
+			std::vector<int> cur_ranks(N);
+		}
 	}
 
 	return 0;
