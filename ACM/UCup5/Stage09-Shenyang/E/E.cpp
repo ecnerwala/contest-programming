@@ -1236,7 +1236,7 @@ int main() {
 					r_prob += va;
 					va * vals[];
 				}
-				assert(r_prob == 0);
+				assert(r_prob == num(1));
 			}
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
