@@ -1718,6 +1718,7 @@ int main() {
 
 			auto hi = cut(split_loc).second;
 
+			// cut split_edge but don't meld the left
 			split_edge->expose_edge();
 			auto lo = split_edge->c[0];
 			assert(lo);
