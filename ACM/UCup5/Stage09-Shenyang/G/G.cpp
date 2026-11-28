@@ -166,7 +166,7 @@ int main() {
 			for (auto [i, j] : evts) {
 				std::cerr << "swap " << i << ' ' << j << '\n';
 				assert(cur_rank[i] - cur_rank[j] == 1);
-				if (cur_rank[j] < (N-1)/2) halfplanes[cur_rank[j]].push_back({P[i], P[j]});
+				halfplanes[cur_rank[j]].push_back({P[i], P[j]});
 				std::swap(cur_rank[i], cur_rank[j]);
 			}
 		}
