@@ -1761,6 +1761,7 @@ int main() {
 			my_vert->top_idx = my_vert->bot_idx = my_vert->ins_loc = L;
 			my_vert->update();
 
+			my_edge->bot_idx = 0;
 			my_edge->ins_loc = L;
 			my_edge->is_path = false, my_edge->is_vert = false;
 			my_edge->c[2] = my_vert;
