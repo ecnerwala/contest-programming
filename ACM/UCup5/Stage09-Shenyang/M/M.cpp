@@ -1846,7 +1846,7 @@ int main() {
 				assert(false);
 			}
 			my_vert->update_all();
-			my_edge->expose();
+			my_edge->expose_edge();
 		};
 
 		for (char c : S) {
