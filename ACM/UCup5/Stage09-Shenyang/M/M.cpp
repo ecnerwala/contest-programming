@@ -1824,6 +1824,8 @@ int main() {
 
 						split_edge->is_path = true;
 
+						e_val = stk[cur->top_idx].c;
+
 						stk.back().split_val = cur;
 						break;
 					}
