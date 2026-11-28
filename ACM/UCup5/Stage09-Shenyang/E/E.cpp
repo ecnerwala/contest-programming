@@ -1212,7 +1212,6 @@ int main() {
 
 		int S = 0;
 		for (auto a : A) S += a;
-
 	}
 
 	return 0;
