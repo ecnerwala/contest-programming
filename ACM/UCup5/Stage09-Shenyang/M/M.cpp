@@ -1707,7 +1707,7 @@ int main() {
 			[&](this auto&& self, node_t* cur, int indent) -> void {
 				for (int z = 0; z < indent; z++) std::cerr << ' ';
 				if (!cur) { std::cerr << '-' << '\n'; return; }
-				std::cerr << cur - nodes.base() << ' ' << (cur->is_vert ? 'v' : cur->is_path ? 'p' : 'e') << '\n';
+				std::cerr << cur - nodes.data() << ' ' << (cur->is_vert ? 'v' : cur->is_path ? 'p' : 'e') << ' ' << cur->bot_idx << '-' << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
 				for (int z = 0; z <= 2; z++) {
 				}
 				std::cerr << curc
