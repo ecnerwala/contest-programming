@@ -1674,6 +1674,7 @@ int main() {
 		stk[0] = {'-', hsh_t(0)};
 
 		auto pop_char = [&]() -> void {
+			// TODO: Delete
 		};
 
 		auto push_char = [&](char c) -> bool {
