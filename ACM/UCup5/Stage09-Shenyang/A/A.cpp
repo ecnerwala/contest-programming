@@ -70,6 +70,7 @@ int main() {
 		for (auto [p0, e0] : pfacs) {
 			int i = 0;
 			while (facs[i] != p0) i++;
+			std::vector<int>
 			// now, all multiples of i
 			auto it = pows.begin();
 			for (int j = i; j < num_facs; j += i) {
