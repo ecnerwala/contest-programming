@@ -13,7 +13,7 @@ int main() {
 		};
 		std::vector<pfac_t> pfacs(K);
 		int num_facs = 1;
-		int num_prime_pows =0 ;
+		int num_prime_pows = 0;
 		for (auto& [p, e] : pfacs) {
 			std::cin >> p >> e;
 			num_facs *= (e+1);
