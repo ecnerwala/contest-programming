@@ -1661,6 +1661,11 @@ int main() {
 		nodes[0].update();
 
 		for (char c : S) {
+			if (c == '-') {
+				pop_char();
+			} else {
+
+			}
 		}
 	}
 
