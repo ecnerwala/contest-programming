@@ -1792,7 +1792,7 @@ int main() {
 					assert(ma > mi);
 					while (ma - mi > 1) {
 						int md = (mi + ma) / 2;
-						if (matches(mi, cur->ins_loc)) ma = md;
+						if (matches(md, cur->ins_loc)) ma = md;
 						else mi = md;
 					}
 					int mid_idx = ma;
