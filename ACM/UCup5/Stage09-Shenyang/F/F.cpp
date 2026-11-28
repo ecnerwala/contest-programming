@@ -32,6 +32,14 @@ int main() {
 				}
 				if (!has_2) return 2;
 			}
+
+			// Now, we either need do
+			{
+				for (int i = 0, j = 0, k = 0; i < N; i++) {
+					while (j < N && A[j] < A[i] + D) j++;
+					while (k < N && A[k] < A[i] + 2 * D) k++;
+				}
+			}
 		}() << '\n';
 	}
 
