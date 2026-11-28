@@ -1730,6 +1730,7 @@ int main() {
 							while (!cur->is_vert) cur = cur->c[1];
 							continue;
 						}
+						assert(n_val == e_val);
 					}
 				} else {
 				}
