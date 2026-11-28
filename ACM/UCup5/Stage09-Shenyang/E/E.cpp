@@ -1210,11 +1210,13 @@ int main() {
 		wala::vec<int> A(N);
 		for (auto& a : A) std::cin >> a;
 
+		using num = wala::modnum<998244353>;
+
 		int S = 0;
 		for (auto a : A) S += a;
-
 		for (auto a : A) {
-			tensor<int, 2> dp({S+1, S-a+1});
+			wala::tensor<w, 2> dp({S+1, S-a+1});
+
 		}
 	}
 
