@@ -1741,6 +1741,7 @@ int main() {
 						}
 						int mid_idx = ma;
 						// TODO: insert new node
+						break;
 					}
 				} else {
 					assert(cur->bot_idx < cur->top_idx);
@@ -1757,6 +1758,7 @@ int main() {
 						}
 					}
 				}
+				assert(false);
 			}
 		};
 
