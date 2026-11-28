@@ -131,7 +131,7 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		using pt_t = wala::Point<int, int>;
-		std::vector<Point<
+		std::vector<pt_t> P(N);
 	}
 
 	return 0;
