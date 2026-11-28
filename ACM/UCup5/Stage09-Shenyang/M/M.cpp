@@ -1692,7 +1692,6 @@ int main() {
 			// Look for the thing
 			node_t* cur = rt;
 			bool is_right = true;
-			int cur_depth = 0;
 
 			auto get_hash = [&](int st, int en) -> hsh_t {
 				return stk[en].pref_val - stk[st].pref_val * pow_base[en - st];
