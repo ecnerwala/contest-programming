@@ -1737,6 +1737,7 @@ int main() {
 			split_loc->c[1]->p = split_loc;
 			rt = split_loc;
 
+			// should cut apart split_vert and my_vert
 			cut(my_edge);
 		};
 
