@@ -1232,7 +1232,8 @@ int main() {
 		wala::vec<num> vals(S+1);
 		for (int i = 0; i <= S; i++) vals[i] = num(i);
 		wala::vec<num> nvals(S+1);
-		for (auto a : A) {
+		for (int z = 0; z < N; z++) {
+			int a = A[z];
 			wala::vec<num> probs(S+1);
 			// Probability of l conditioning on this value of r
 			probs[0] = num(1);
