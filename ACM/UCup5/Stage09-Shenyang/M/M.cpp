@@ -1876,49 +1876,8 @@ int main() {
 						cur = cur->c[2];
 						continue;
 					}
-					int mi = cur->bot_idx;
-					int ma = cur->top_idx - 1;
-					assert(ma > mi);
-					while (ma - mi > 1) {
-						int md = (mi + ma) / 2;
-						if (matches(md, cur->ins_loc)) ma = md;
-						else mi = md;
-					}
-					int mid_idx = ma;
-					assert(cur->bot_idx < mid_idx && mid_idx < cur->top_idx);
-					std::cerr << "splice npath " << cur->bot_idx << ' ' << mid_idx << ' ' << cur->top_idx << ' ' << cur->ins_loc << '\n';
-					// TODO: insert new node
-					split_edge->top_idx = cur->top_idx;
-					split_edge->bot_idx = mid_idx;
-					split_edge->ins_loc = cur->ins_loc;
-					split_vert->top_idx = split_vert->bot_idx = mid_idx;
-					split_vert->ins_loc = cur->ins_loc;
-					cur->top_idx = mid_idx;
-
-					e_val = stk[cur->top_idx].c;
-					n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
-					assert(n_val != e_val);
-					is_right = n_val > e_val;
-
-					split_edge->is_path = false;
-
-					assert(cur->p);
-					cur->p->c[cur->d()] = split_edge;
-					split_edge->p = cur->p;
-
-					split_edge->c[2] = split_vert;
-					split_vert->p = split_edge;
-
-					split_vert->c[1] = cur;
-					cur->p = split_vert;
-
-					split_vert->c[is_right] = my_edge;
-					my_edge->p = split_vert;
-
-					my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
-
-					stk.back().split_val = cur;
-					break;
+					cur->expose_edge();
+					continue;
 				}
 				assert(false);
 			}
