@@ -1219,7 +1219,7 @@ int main() {
 		{
 			num f = 1;
 			for (int i = 0; i < S; i++) {
-				invs[i] = 
+				invs[i] = f;
 			}
 		}
 
