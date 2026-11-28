@@ -1717,6 +1717,7 @@ int main() {
 						continue;
 					} else if (matches(cur->bot_idx, cur->ins_loc)) {
 						// go right
+						cur = cur->c[1];
 					}
 				} else {
 				}
