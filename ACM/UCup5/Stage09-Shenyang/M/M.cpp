@@ -1684,7 +1684,8 @@ int main() {
 			// Look for the thing
 			node_t* cur = rt;
 			while (true) {
-
+				if (cur->is_vert) {
+				}
 			}
 		};
 
