@@ -1724,7 +1724,8 @@ int main() {
 			split_loc->top_idx = split_edge->top_idx;
 			split_loc->c[0] = lo;
 			split_loc->c[1] = hi;
-			split_loc->c[0]->
+			split_loc->c[0]->p = split_loc;
+			split_loc->c[1]->p = split_loc;
 		};
 
 		auto push_char = [&](char c) -> bool {
