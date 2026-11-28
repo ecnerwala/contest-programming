@@ -1225,6 +1225,7 @@ int main() {
 			for (int r = 0; r <= S - a; r++) {
 				for (int l = 0; l <= r + a; l++) {
 					int cur_a = r + a - l;
+					inv(num(cur_a));
 				}
 			}
 			for (int l = 0; l <= S; l++) {
