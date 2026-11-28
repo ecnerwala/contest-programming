@@ -1690,7 +1690,7 @@ int main() {
 		nodes[0].update();
 		node_t* rt = &nodes[0];
 
-		std::vector<hsh_t> pow_base(MAX_LEN+1);
+		wala::vec<hsh_t> pow_base(MAX_LEN+1);
 		pow_base[0] = 1;
 		for (int i = 0; i < MAX_LEN; i++) pow_base[i+1] = pow_base[i] * BASE;
 
@@ -1699,7 +1699,7 @@ int main() {
 			hsh_t pref_val;
 			node_t* split_val;
 		};
-		wala::bounded_vec<stk_t> stk(MAX_LEN+1);
+		wala::bounded_vec<stk_t> stk(wala::with_capacity{MAX_LEN+1});
 		stk[0] = {'-', hsh_t(0), nullptr};
 
 		auto pop_char = [&]() -> void {
