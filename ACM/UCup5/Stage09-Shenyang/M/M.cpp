@@ -1931,7 +1931,7 @@ int main() {
 					assert(n_val != e_val);
 					is_right = n_val > e_val;
 
-					split_edge->is_path = true;
+					split_edge->is_path = false;
 
 					split_edge->c[0] = cur->c[0];
 					split_edge->c[0]->p = split_edge;
