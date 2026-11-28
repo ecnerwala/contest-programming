@@ -1720,6 +1720,7 @@ int main() {
 						// go right
 						cur = cur->c[1];
 						continue;
+					} else {
 					}
 				} else {
 				}
