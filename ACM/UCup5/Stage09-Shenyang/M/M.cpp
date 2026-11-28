@@ -1694,11 +1694,12 @@ int main() {
 			bool is_right = true;
 			int cur_depth = 0;
 
-			auto get_hash = [&](int st, int en) -> void {
+			auto get_hash = [&](int st, int en) -> hsh_t {
 				return stk[en].pref_val - stk[st].pref_val * pow_base[en - st];
 			};
 
-			auto matches = [&](int st, int en) -> void {
+			auto matches = [&](int st, int en) -> bool {
+				return get_hash(st, en) == get_hash(L - (en - st), L);
 			};
 
 			while (true) {
