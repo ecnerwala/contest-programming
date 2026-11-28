@@ -19,8 +19,11 @@ int main() {
 		}
 
 		std::vector<int64_t> facs(num_facs);
-		for (auto [p, e] : pfacs) {
-			for (int i = 0; i < e; i++) {
+		{
+			int cur_facs = 0;
+			for (auto [p, e] : pfacs) {
+				for (int i = 0; i < e; i++) {
+				}
 			}
 		}
 	}
