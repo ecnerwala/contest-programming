@@ -79,13 +79,15 @@ int main() {
 			
 			int64_t cur_lcm = 1;
 			int64_t cur_val = 1;
-			int want_facs = 0;
+			int want_facs = 1;
 			for (int j = i; j < num_facs; j += i) {
 				cur_lcm = std::lcm(cur_lcm, facs[j]);
 
 				while (it != pows.end() && it->q < facs[j]) ++it;
 				if (it != pows.end() && facs[j] == it->q) {
 					if (cur_val % (it->q / it->p) != 0) break;
+					want_facs /= it->e;
+					want_facs *= it->e + 1;
 				}
 				if (j / i == )
 			}
