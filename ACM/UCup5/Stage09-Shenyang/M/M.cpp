@@ -1648,6 +1648,7 @@ int main() {
 			int cur_len = 0;
 			for (char c : S) {
 				if (c == '-') {
+					cur_len = std::max(cur_len, 0);
 					cur_len--;
 				} else if ('a' <= c && c <= 'z') {
 					cur_len++;
