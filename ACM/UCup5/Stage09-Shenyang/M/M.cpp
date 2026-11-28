@@ -1722,6 +1722,8 @@ int main() {
 			assert(lo);
 			split_edge->c[0] = nullptr;
 			lo->p = nullptr;
+			split_edge->c[1]->p = nullptr;
+			split_edge->c[1] = nullptr;
 
 			assert(split_loc->is_path && !split_loc->is_vert);
 			assert(split_loc->ins_loc == split_edge->ins_loc);
