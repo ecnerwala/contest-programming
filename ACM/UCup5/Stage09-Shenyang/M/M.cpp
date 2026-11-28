@@ -1760,6 +1760,9 @@ int main() {
 					}
 					assert(n_val == e_val);
 					if (matches(cur->bot_idx, cur->ins_loc)) {
+						is_right = true;
+						cur = cur->c[2];
+						continue;
 					}
 				}
 				assert(false);
