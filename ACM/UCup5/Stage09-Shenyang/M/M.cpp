@@ -1861,6 +1861,7 @@ int main() {
 					split_edge->ins_loc = cur->ins_loc;
 					split_vert->top_idx = split_vert->bot_idx = mid_idx;
 					split_vert->ins_loc = cur->ins_loc;
+
 					cur->top_idx = mid_idx;
 
 					split_edge->is_path = false;
