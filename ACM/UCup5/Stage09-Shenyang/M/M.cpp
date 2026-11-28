@@ -1617,6 +1617,36 @@ template <typename T> struct mod_constraint {
 #line 1618 __BASE_FILE__
 #endif // endregion
 
+struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
+	void do_flip_path() {
+		assert(false);
+		assert(is_path);
+		std::swap(c[0], c[1]);
+		lazy_flip_path ^= 1;
+	}
+
+	void downdate() {
+		if (lazy_flip_path) {
+			assert(is_path);
+			if (!is_vert) {
+				c[0]->do_flip_path();
+				c[1]->do_flip_path();
+			}
+			lazy_flip_path = false;
+		}
+	}
+
+	// NOTE: You may assume downdate() has been called on the current node, but
+	// it may not have been called on the children! In particular, be careful
+	// when accessing grandchildren information.
+	void update() {
+		if (is_vert) {
+		} else if (is_path) {
+		} else {
+		}
+	}
+};
+
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
