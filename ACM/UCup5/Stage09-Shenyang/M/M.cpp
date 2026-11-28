@@ -1870,6 +1870,11 @@ int main() {
 					split_vert->ins_loc = cur->ins_loc;
 					cur->top_idx = mid_idx;
 
+					e_val = stk[cur->top_idx].c;
+					n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
+					assert(n_val != e_val);
+					is_right = n_val > e_val;
+
 					split_edge->is_path = false;
 
 					stk.back().split_val = cur;
