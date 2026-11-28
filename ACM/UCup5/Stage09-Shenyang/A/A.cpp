@@ -13,6 +13,7 @@ int main() {
 		};
 		std::vector<pfac_t> pfacs(K);
 		for (auto& [p, e] : pfacs) {
+			std::cin >> p >> e;
 		}
 	}
 
