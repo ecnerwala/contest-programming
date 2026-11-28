@@ -1743,6 +1743,7 @@ int main() {
 						// TODO: insert new node
 					}
 				} else {
+					assert(cur->bot_idx < cur->top_idx);
 				}
 			}
 		};
