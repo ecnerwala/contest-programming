@@ -1687,9 +1687,9 @@ int main() {
 		for (char c : S) {
 			if (c == '-') {
 				pop_char();
-			} else {
-
-			}
+			} else if ('a' <= c && c <= 'z') {
+				push_char(c);
+			} else assert(false0;)
 		}
 	}
 
