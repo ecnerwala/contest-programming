@@ -1731,6 +1731,7 @@ int main() {
 			split_loc->c[1] = hi;
 			split_loc->c[0]->p = split_loc;
 			split_loc->c[1]->p = split_loc;
+			rt = split_loc;
 		};
 
 		auto push_char = [&](char c) -> bool {
