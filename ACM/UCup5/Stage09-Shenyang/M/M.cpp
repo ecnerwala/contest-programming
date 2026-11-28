@@ -1754,7 +1754,7 @@ int main() {
 							// TODO
 							break;
 						} else {
-							cur = cu->
+							cur = cur->c[is_right];
 						}
 					}
 				}
