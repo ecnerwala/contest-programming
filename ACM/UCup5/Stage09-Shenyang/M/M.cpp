@@ -1618,8 +1618,8 @@ template <typename T> struct mod_constraint {
 #endif // endregion
 
 struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
-	int bot_idx;
-	int top_idx;
+	int bot_idx = 0;
+	int top_idx = 0;
 	void do_flip_path() {
 		assert(false);
 	}
