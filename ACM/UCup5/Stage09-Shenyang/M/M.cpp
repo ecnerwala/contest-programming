@@ -1702,6 +1702,9 @@ int main() {
 		wala::bounded_vec<stk_t> stk(wala::with_capacity{MAX_LEN+1});
 		stk.push_back({'-', hsh_t(0), nullptr});
 
+		auto dump_tree = [&]() -> void {
+		};
+
 		auto pop_char = [&]() -> void {
 			std::cerr << "pop" << '\n';
 			int L = int(stk.size()) - 1;
