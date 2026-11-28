@@ -1660,6 +1660,7 @@ int main() {
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
 
+		using hsh_t = wala::mod_goldilocks;
 		struct stk_t {
 		};
 
