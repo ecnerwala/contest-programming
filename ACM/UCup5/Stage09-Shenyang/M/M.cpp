@@ -1939,9 +1939,6 @@ int main() {
 					split_edge->c[2] = split_vert;
 					split_edge->c[2]->p = split_edge;
 
-					split_edge->c[0] = cur->c[0];
-					split_edge->c[0]->p = split_edge;
-
 					cur->c[0] = split_edge;
 					cur->c[0]->p = cur;
 
