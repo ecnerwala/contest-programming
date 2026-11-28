@@ -9,10 +9,12 @@ int main() {
 		int N, D; std::cin >> N >> D;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		// We want to see if any 2 have diff [D,2D)
+		bool has_bad = false;
 		for (int i = 0, j = 0; i < N; i++) {
 			while (j < N && A[j] < A[i] + D) j++;
-			if (j < N && A[j] < A[i] + 2 * D)
+			if (j < N && A[j] < int64_t(A[i]) + 2 * D) has_bad = true;
 		}
+		std::cout << (has_bad ? 2 * D : D) << '\n';
 	}
 
 	return 0;
