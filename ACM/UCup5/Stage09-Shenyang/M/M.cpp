@@ -1859,6 +1859,7 @@ int main() {
 						is_right = n_val > e_val;
 						if (!cur->c[is_right]) {
 							// Insert here
+							my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
 							cur->c[is_right] = my_edge;
 							my_edge->p = cur;
 							break;
