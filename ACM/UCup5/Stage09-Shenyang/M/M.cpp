@@ -1665,6 +1665,7 @@ int main() {
 		wala::vec<my_top_tree_node> nodes(1 + 4 * MAX_LEN);
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
+		my_top_tree_node rt = &nodes[0];
 
 		struct stk_t {
 			char c;
