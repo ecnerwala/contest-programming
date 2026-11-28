@@ -1923,7 +1923,7 @@ int main() {
 			my_edge->expose_edge();
 			rt = my_edge;
 
-			std::cerr << my_edge->c[0]->max_reach;
+			std::cerr << my_edge->c[0]->max_reach << '\n';
 			if (my_edge->c[0]->max_reach >= L) {
 				std::cerr << "popping" << '\n';
 				pop_char();
