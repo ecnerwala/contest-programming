@@ -1663,6 +1663,9 @@ int main() {
 		auto pop_char = [&]() -> void {
 		};
 
+		auto push_char = [&]() -> void {
+		};
+
 		for (char c : S) {
 			if (c == '-') {
 				pop_char();
