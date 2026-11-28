@@ -35,6 +35,8 @@ int main() {
 				cur_facs = idx;
 			}
 		}
+
+		std::sort(facs.begin(), facs.end());
 	}
 
 	return 0;
