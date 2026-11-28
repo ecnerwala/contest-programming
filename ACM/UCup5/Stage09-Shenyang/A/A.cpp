@@ -22,6 +22,7 @@ int main() {
 		{
 			facs[0] = 1;
 			int cur_facs = 1;
+			int idx = 1;
 			for (auto [p, e] : pfacs) {
 				for (int z = 0; z < cur_facs; z++) {
 					int64_t a = facs[z];
