@@ -15,6 +15,12 @@ int main() {
 		for (auto& [p, e] : pfacs) {
 			std::cin >> p >> e;
 		}
+
+		std::vector<int64_t> facs;
+		for (auto [p, e] : pfacs) {
+			for (int i = 0; i < e; i++) {
+			}
+		}
 	}
 
 	return 0;
