@@ -1912,6 +1912,7 @@ int main() {
 			my_edge->expose_edge();
 			rt = my_edge;
 			assert(!rt->p);
+
 			dump_tree();
 
 			std::cerr << "max_reach " << my_edge->c[0]->max_reach << '\n';
