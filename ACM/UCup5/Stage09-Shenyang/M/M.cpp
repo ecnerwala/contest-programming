@@ -1710,9 +1710,9 @@ int main() {
 			node_t* my_edge = &nodes[4 * L - 1];
 			node_t* my_vert = &nodes[4 * L - 0];
 
-			if (split_loc) {
-			} else {
+			if (!split_loc) {
 				rt = cut(my_edge).first;
+			} else {
 			}
 		};
 
