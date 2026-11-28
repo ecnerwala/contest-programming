@@ -1659,6 +1659,7 @@ int main() {
 		std::vector<my_top_tree_node> nodes(1 + 4 * MAX_LEN);
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
+
 		for (char c : S) {
 		}
 	}
