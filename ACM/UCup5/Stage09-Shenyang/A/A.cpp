@@ -37,7 +37,9 @@ int main() {
 		}
 		std::sort(facs.begin(), facs.end());
 
+		int num_pows = 0;
 		for (auto [p, e] : pfacs) {
+			num_pows++;
 		}
 	}
 
