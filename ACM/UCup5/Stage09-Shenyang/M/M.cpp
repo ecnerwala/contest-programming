@@ -1850,6 +1850,7 @@ int main() {
 			rt = my_edge;
 
 			if (my_edge->c[0]->max_reach >= L) {
+				pop_char();
 			}
 		};
 
