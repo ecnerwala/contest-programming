@@ -1886,6 +1886,7 @@ int main() {
 					is_right = n_val > e_val;
 
 					assert(cur->p);
+					cur->p->c[cur->d()] = split_edge;
 
 					split_edge->is_path = false;
 
