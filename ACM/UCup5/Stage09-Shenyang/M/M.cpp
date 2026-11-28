@@ -1721,7 +1721,7 @@ int main() {
 						// go right
 						cur = cur->c[1];
 						continue;
-					} else if (matches) {
+					} else {
 						!matches(cur->top_idx)
 					}
 				} else {
