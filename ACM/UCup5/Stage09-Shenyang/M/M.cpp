@@ -1707,7 +1707,7 @@ int main() {
 
 			if (split_loc) {
 			} else {
-				cut(my_edge);
+				rt = cut(my_edge);
 				node_t* my_edge = &nodes[4 * L - 1];
 				node_t* my_vert = &nodes[4 * L - 0];
 			}
