@@ -1656,7 +1656,7 @@ int main() {
 			}
 		}
 
-		std::vector<my_top_tree_node> nodes;
+		std::vector<my_top_tree_node> nodes(1 + 4 * MAX_LEN);
 		for (char c : S) {
 		}
 	}
