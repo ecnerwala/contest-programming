@@ -169,7 +169,7 @@ int main() {
 			}
 		}
 		int ans = 0;
-		while (ans < (N-1) / 2 && !halfplanes[ans].empty()) {
+		while (ans < (N-1) / 2 && !halfplanes[ans].empty() && is_nonempty(halfplanes[ans])) {
 		}
 		std::cout << ans << '\n';
 	}
