@@ -1219,7 +1219,7 @@ int main() {
 		for (int i = 0; i <= S; i++) vals[i] = num(i);
 		for (auto a : A) {
 			S -= a;
-			wala::vec<num> probs(S-a);
+			wala::vec<num> probs(S+a + 1);
 			wala::tensor<num, 2> prob({S+1, S-a+1});
 			// Probability of l conditioning on this value of r
 			for (int l = 0; l <= S; l++) {
