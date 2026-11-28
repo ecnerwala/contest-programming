@@ -1722,8 +1722,8 @@ int main() {
 			split_edge->expose_edge();
 			auto lo = split_edge->c[0];
 			assert(lo);
+			split_edge->c[0]->p = nullptr;
 			split_edge->c[0] = nullptr;
-			lo->p = nullptr;
 			split_edge->c[1]->p = nullptr;
 			split_edge->c[1] = nullptr;
 
