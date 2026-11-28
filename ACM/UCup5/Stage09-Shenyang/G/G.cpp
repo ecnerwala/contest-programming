@@ -167,6 +167,7 @@ int main() {
 				std::cerr << "swap " << i << ' ' << j << '\n';
 				assert(cur_rank[i] - cur_rank[j] == 1);
 				halfplanes[cur_rank[j]].push_back({P[i], P[j]});
+				halfplanes[cur_rank[i]].push_back({P[i], P[j]});
 				cur_rank[j]++;
 				cur_rank[i]--;
 			}
