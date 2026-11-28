@@ -1755,6 +1755,7 @@ int main() {
 							break;
 						} else {
 							cur = cur->c[is_right];
+							continue;
 						}
 					}
 				}
