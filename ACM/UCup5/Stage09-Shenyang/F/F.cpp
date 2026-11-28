@@ -65,7 +65,8 @@ int main() {
 				}
 				for (int i = 0; i+1 < N; i++) {
 					if (pref_eq[i]) {
-						merge()
+						merge(2*i+0, 2*i+2);
+						merge(2*i+3, 2*i+4);
 					}
 					pref_eq[i+1] += pref_eq[i];
 				}
