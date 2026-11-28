@@ -1704,6 +1704,7 @@ int main() {
 			if (L == 0) return;
 			// TODO: Delete
 			node_t* split_loc = stk.back().split_val;
+
 			node_t* split_edge = &nodes[4 * L - 3];
 			node_t* split_vert = &nodes[4 * L - 2];
 			node_t* my_edge = &nodes[4 * L - 1];
