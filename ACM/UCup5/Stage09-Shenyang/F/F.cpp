@@ -66,9 +66,12 @@ int main() {
 				for (int i = 0; i+1 < N; i++) {
 					if (pref_eq[i]) {
 						merge(2*i+0, 2*i+2);
-						merge(2*i+3, 2*i+4);
+						merge(2*i+1, 2*i+3);
 					}
 					pref_eq[i+1] += pref_eq[i];
+				}
+				for (int i = 0; i < N; i++) {
+					if (get_par(2*i) == get_par(2*i+1)) return false;
 				}
 			}
 		}() << '\n';
