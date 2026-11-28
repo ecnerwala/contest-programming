@@ -18,7 +18,7 @@ int main() {
 			num_facs *= (e+1);
 		}
 
-		std::vector<int64_t> facs;
+		std::vector<int64_t> facs(num_facs);
 		for (auto [p, e] : pfacs) {
 			for (int i = 0; i < e; i++) {
 			}
