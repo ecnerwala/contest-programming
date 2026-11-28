@@ -1641,6 +1641,8 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	std::mt19937_64 mt(48);
+	using hsh_t = wala::mod_goldilocks;
+	hsh_t BASE(mt());
 
 	int T; std::cin >> T;
 	while (T--) {
@@ -1662,7 +1664,6 @@ int main() {
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
 
-		using hsh_t = wala::mod_goldilocks;
 		struct stk_t {
 		};
 
