@@ -1714,6 +1714,7 @@ int main() {
 				} else if (cur->is_path) {
 					if (!matches(cur->top_idx, cur->ins_loc)) {
 						// go left
+						cur = cur->c[0];
 						continue;
 					}
 				} else {
