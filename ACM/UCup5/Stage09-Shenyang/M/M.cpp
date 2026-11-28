@@ -1762,6 +1762,7 @@ int main() {
 			assert(a == split_vert);
 			assert(b == my_vert);
 			assert(!rt->p);
+			dump_tree();
 		};
 
 		auto push_char = [&](char c) -> void {
