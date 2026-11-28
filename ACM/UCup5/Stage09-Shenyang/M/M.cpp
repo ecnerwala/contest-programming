@@ -1687,6 +1687,7 @@ int main() {
 			while (true) {
 				if (cur->is_vert) {
 					if (!cur->c[is_right]) {
+						// We just want to insert ourselves here
 					}
 				} else if (cur->is_path) {
 				} else {
