@@ -10,6 +10,7 @@ int main() {
 		struct pfac_t {
 			int64_t p;
 			int e;
+			uint64_t msk;
 		};
 		std::vector<pfac_t> pfacs(K);
 		for (auto& [p, e] : pfacs) {
