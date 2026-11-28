@@ -9,6 +9,8 @@ int main() {
 		int N, D; std::cin >> N >> D;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		// We want to see if any 2 have diff [D,2D)
+		for (int i = 0, j = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
