@@ -1219,6 +1219,7 @@ int main() {
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
 					// We have a + r - l tickets
+					if (a + r - l < 0) prob[{l, r}] = 0;
 				}
 			}
 		}
