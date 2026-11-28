@@ -1705,6 +1705,7 @@ int main() {
 				if (cur->is_vert) {
 					if (!cur->c[is_right]) {
 						// We just want to insert ourselves here
+						// TODO
 						break;
 					} else {
 						cur = cur->c[is_right];
