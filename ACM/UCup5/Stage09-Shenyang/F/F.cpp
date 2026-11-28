@@ -71,8 +71,9 @@ int main() {
 					pref_eq[i+1] += pref_eq[i];
 				}
 				for (int i = 0; i < N; i++) {
-					if (get_par(2*i) == get_par(2*i+1)) return false;
+					if (get_par(2*i) == get_par(2*i+1)) return 3;
 				}
+				return 1;
 			}
 		}() << '\n';
 	}
