@@ -22,7 +22,7 @@ int main() {
 				bool has_2 = false;
 				for (int i = 0, j = 0; i < N; i++) {
 					while (j < N && A[j] < A[i] + 2 * D) j++;
-					if (j < N && A[j] < int64_t(A[i]) + 2 * D) has_2 = true;
+					if (j < N && A[j] < int64_t(A[i]) + 3 * D) has_2 = true;
 				}
 				if (!has_2) return 2;
 			}
