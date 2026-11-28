@@ -1703,6 +1703,7 @@ int main() {
 		stk[0] = {'-', hsh_t(0), nullptr};
 
 		auto pop_char = [&]() -> void {
+			std::cerr << "pop" << '\n';
 			int L = int(stk.size()) - 1;
 			if (L == 0) return;
 			// TODO: Delete
