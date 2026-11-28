@@ -1721,7 +1721,6 @@ int main() {
 			assert(split_loc->ins_loc == split_edge->ins_loc);
 			assert(split_loc->top_idx == split_edge->bot_idx);
 			split_loc->top_idx = split_edge->top_idx;
-			split_loc->
 		};
 
 		auto push_char = [&](char c) -> bool {
