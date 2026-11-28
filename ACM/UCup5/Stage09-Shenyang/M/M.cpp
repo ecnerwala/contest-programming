@@ -1695,7 +1695,7 @@ int main() {
 						cur = cur->c[is_right];
 					}
 				} else if (cur->is_path) {
-					if ((cur->top_idx, cur->ins_loc)) {
+					if (get_hash(cur->top_idx, cur->ins_loc) != get_hash()) {
 					}
 				} else {
 				}
