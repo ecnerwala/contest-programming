@@ -1243,8 +1243,9 @@ int main() {
 			std::swap(vals, nvals);
 			S -= a;
 			for (int i = 0; i <= S; i++) {
-				nvals[i] += a;
+				vals[i] += 2 * i + 1;
 			}
+			std::
 		}
 	}
 
