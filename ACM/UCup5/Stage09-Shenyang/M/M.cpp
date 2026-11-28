@@ -1746,6 +1746,7 @@ int main() {
 			auto [a, b] = cut(my_edge);
 			assert(a == split_vert);
 			assert(b == my_vert);
+			assert(!rt->p);
 		};
 
 		auto push_char = [&](char c) -> void {
