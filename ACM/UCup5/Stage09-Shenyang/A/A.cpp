@@ -40,7 +40,7 @@ int main() {
 		}
 		std::sort(facs.begin(), facs.end());
 
-		int num_pows = 0;
+		std::vector<std::pair<int64_t, int64_t>> pows(num_pows);
 		for (auto [p, e] : pfacs) {
 			num_pows++;
 		}
