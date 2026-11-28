@@ -79,6 +79,8 @@ int main() {
 			
 			for (int j = i; j < num_facs; j += i) {
 				while (it != pows.end() && it->q < facs[j]) ++it;
+				if (it != pows.end() && facs[j] == it->q) {
+				}
 			}
 		}
 		std::cout << ans << '\n';
