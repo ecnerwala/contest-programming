@@ -1711,6 +1711,8 @@ int main() {
 			assert(L < MAX_LEN);
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
 
+			node_t* my_vert;
+
 			// Look for the thing
 			node_t* cur = rt;
 			bool is_right = true;
