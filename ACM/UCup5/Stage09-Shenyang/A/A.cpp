@@ -22,8 +22,11 @@ int main() {
 		{
 			int cur_facs = 1;
 			for (auto [p, e] : pfacs) {
-				for (int z = 0; z < int(facs.size()); z++) {
+				for (int z = 0; z < cur_facs; z++) {
+					int64_t a = facs[z];
 					for (int i = 0; i < e; i++) {
+						a *= p;
+						facs.push_back(a);
 					}
 				}
 			}
