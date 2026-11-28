@@ -1716,6 +1716,7 @@ int main() {
 				return;
 			}
 			cut(split_edge);
+			cut(split_loc);
 		};
 
 		auto push_char = [&](char c) -> bool {
