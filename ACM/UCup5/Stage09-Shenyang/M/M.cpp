@@ -1890,7 +1890,9 @@ int main() {
 					assert(cur->p);
 					cur->p->c[cur->d()] = split_edge;
 					split_edge->p = cur->p;
+
 					split_edge->c[2] = split_vert;
+					split_vert->p = split_edge;
 
 					split_vert->c[!is_right] = cur;
 					cur->p = split_vert;
