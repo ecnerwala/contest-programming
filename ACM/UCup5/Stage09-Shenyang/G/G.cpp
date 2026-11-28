@@ -168,6 +168,8 @@ int main() {
 				std::swap(cur_rank[i], cur_rank[j]);
 			}
 		}
+		auto is_nonempty = [&](std::vector<std::array<pt_t, 2>> intersect) {
+		};
 		int ans = 0;
 		while (ans < (N-1) / 2 && !halfplanes[ans].empty() && is_nonempty(halfplanes[ans])) ans++;
 		std::cout << ans+1 << '\n';
