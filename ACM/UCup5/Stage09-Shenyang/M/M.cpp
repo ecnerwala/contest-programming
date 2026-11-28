@@ -1720,6 +1720,8 @@ int main() {
 				return;
 			}
 
+			std::cerr << "pop spliced" << '\n';
+
 			auto hi = cut(split_loc).second;
 			assert(hi);
 
