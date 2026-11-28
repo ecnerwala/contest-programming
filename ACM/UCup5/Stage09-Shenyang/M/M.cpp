@@ -1623,7 +1623,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		std::string S; std::cin >> S;
-		int N = 0;
+		int MAX_LEN = 0;
 	}
 
 	return 0;
