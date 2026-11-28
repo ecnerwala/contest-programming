@@ -1744,6 +1744,7 @@ int main() {
 		};
 
 		auto push_char = [&](char c) -> void {
+			std::cerr << "push " << c << '\n';
 			int L = stk.size();
 			assert(L <= MAX_LEN);
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
