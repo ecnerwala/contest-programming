@@ -1701,7 +1701,7 @@ int main() {
 
 		auto pop_char = [&]() -> void {
 			int L = int(stk.size()) - 1;
-			if (stk.size() == 1) return;
+			if (!L) return;
 			// TODO: Delete
 			node_t* idx = stk.back().split_val;
 		};
