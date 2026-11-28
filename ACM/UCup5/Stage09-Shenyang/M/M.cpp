@@ -1830,6 +1830,8 @@ int main() {
 
 						split_edge->is_path = true;
 
+						// TODO: Splice ourselves in
+
 						stk.back().split_val = cur;
 						break;
 					}
