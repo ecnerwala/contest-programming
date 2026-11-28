@@ -134,6 +134,9 @@ int main() {
 		std::vector<pt_t> P(N);
 		for (auto& p : P) std::cin >> p;
 
+		struct evt_t {
+		};
+		std::vector<
 		for (int i = 0; i < N; i++) {
 			for (int j = 0; j < N; j++) {
 				if (i == j) continue;
