@@ -1722,7 +1722,7 @@ int main() {
 						cur = cur->c[1];
 						continue;
 					} else {
-						!matches(cur->top_idx)
+						matches(cur->top_idx)
 					}
 				} else {
 				}
