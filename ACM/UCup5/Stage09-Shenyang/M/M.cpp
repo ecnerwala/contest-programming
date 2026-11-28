@@ -1885,12 +1885,12 @@ int main() {
 					assert(n_val != e_val);
 					is_right = n_val > e_val;
 
+					split_edge->is_path = false;
+
 					assert(cur->p);
 					cur->p->c[cur->d()] = split_edge;
 					split_edge->p = cur->p;
 					split_edge->c[2] = split_vert;
-
-					split_edge->is_path = false;
 
 					stk.back().split_val = cur;
 					break;
