@@ -1682,6 +1682,7 @@ int main() {
 				} else assert(false);
 			}
 		}
+		std::cerr << "MAX_LEN = " << MAX_LEN << '\n';
 
 		using node_t = my_top_tree_node;
 		wala::vec<node_t> nodes(1 + 4 * MAX_LEN);
