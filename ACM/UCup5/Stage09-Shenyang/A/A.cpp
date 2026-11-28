@@ -61,6 +61,7 @@ int main() {
 				assert(e >= 0);
 				if (!e) continue;
 				e--;
+				res *= p-1;
 				while (e--)
 			}
 		};
