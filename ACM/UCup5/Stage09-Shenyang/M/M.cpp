@@ -1727,7 +1727,7 @@ int main() {
 						if (n_val != e_val) {
 							is_right = n_val > e_val;
 							cur = cur->c[0];
-							// Optimization
+							// Optimization here
 							while (!cur->is_vert) cur = cur->c[1];
 							continue;
 						}
