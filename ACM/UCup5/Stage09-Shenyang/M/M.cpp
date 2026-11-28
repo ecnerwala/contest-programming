@@ -1694,7 +1694,7 @@ int main() {
 		struct stk_t {
 			char c;
 			hsh_t pref_val;
-			bool has_split;
+			node_t* split_val;
 		};
 		wala::bounded_vec<stk_t> stk(MAX_LEN+1);
 		stk[0] = {'-', hsh_t(0)};
