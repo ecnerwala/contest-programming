@@ -1624,7 +1624,12 @@ int main() {
 	while (T--) {
 		std::string S; std::cin >> S;
 		int MAX_LEN = 0;
-		for (char c : S) {
+		{
+			int cur_len = 0;
+			for (char c : S) {
+				if (c == '-') cur_len--;
+				else cur_len++;
+			}
 		}
 	}
 
