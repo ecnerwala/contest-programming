@@ -1709,7 +1709,7 @@ int main() {
 		auto push_char = [&](char c) -> bool {
 			int L = stk.size();
 			assert(L < MAX_LEN);
-			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c)});
+			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c), nullptr});
 
 			// Look for the thing
 			node_t* cur = rt;
