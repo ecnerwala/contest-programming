@@ -72,7 +72,7 @@ int main() {
 				}
 				bool can_split = true;
 				for (int i = 0; i < N; i++) {
-					if (get_par(2*i) == get_par(2*i+1)) can_split = false;
+					if (get_par(2*i) == get_par(2*i+1)) { can_split = false; break; }
 				}
 				return can_split ? 2 : 3;
 			}
