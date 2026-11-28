@@ -1652,7 +1652,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 		} else {
 			assert(bot_idx < top_idx);
 
-			max_ins_loc = std::max(ins_loc, c[2]->max_ins_loc);
+			max_ins_loc = c[2]->max_ins_loc;
 			for (auto n : {c[0], c[1]}) {
 				if (n) max_ins_loc = std::max(max_ins_loc, n->max_ins_loc);
 			}
