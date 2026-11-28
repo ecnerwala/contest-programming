@@ -89,7 +89,8 @@ int main() {
 					want_facs /= it->e;
 					want_facs *= it->e + 1;
 				}
-				if (j / i + 1 == want_facs) {
+				if (j / i + 1 == want_facs && cur_val == cur_lcm) {
+					ans += get_phi(cur_val);
 				}
 			}
 		}
