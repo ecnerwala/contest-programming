@@ -1722,8 +1722,8 @@ int main() {
 						cur = cur->c[1];
 						continue;
 					} else {
-						char e_val = stk[cur->top_idx].c;
-						char n_val = stk[L - (cur->ins_loc - cur->top_idx)].c;
+						char e_val = stk[cur->top_idx - 1].c;
+						char n_val = stk[L - (cur->ins_loc - cur->top_idx) - 1].c;
 						if (n_val != e_val) {
 							is_right = n_val > e_val;
 							cur = cur->c[0];
@@ -1731,7 +1731,7 @@ int main() {
 							continue;
 						}
 						assert(n_val == e_val);
-						int mi = cur.top_idx + 1;
+						int mi = cur->top_idx + 1;
 						int ma = cur.bot_idx;
 					}
 				} else {
