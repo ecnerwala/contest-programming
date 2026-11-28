@@ -1220,12 +1220,12 @@ int main() {
 			num f = 1;
 			for (int i = 1; i <= S; i++) {
 				invs[i] = f;
-				f *= num(i+1);
+				f *= num(i);
 			}
 			f = inv(f);
 			for (int i = S; i >= 1; i--) {
 				invs[i] *= f;
-				f *= num(i+1);
+				f *= num(i);
 			}
 		}
 
