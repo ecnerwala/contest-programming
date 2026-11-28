@@ -35,6 +35,14 @@ int main() {
 
 			// Now, we either need do
 			{
+				std::vector<int> par(2*N);
+				auto get_par = [&](int a) -> int {
+					while (par[a] >= 0) {
+						if (par[par[a]] >= 0) par[a] = par[par[a]];
+						a = par[a];
+					}
+					return a;
+				};
 				std::vector<int> pref_eq(N);
 				for (int i = 0, j = 0, k = 0; i < N; i++) {
 					while (j < N && A[j] < A[i] + D) j++;
