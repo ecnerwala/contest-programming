@@ -1215,7 +1215,7 @@ int main() {
 		int S = 0;
 		for (auto a : A) S += a;
 
-		std::vector<num> invs(S+1);
+		std::vector<num> invs(S+2);
 		{
 			num f = 1;
 			for (int i = 1; i <= S; i++) {
