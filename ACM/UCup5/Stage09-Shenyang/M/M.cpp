@@ -1894,6 +1894,7 @@ int main() {
 
 					cur->p = split_vert;
 					split_vert->c[!is_right] = cur;
+					split_vert->c[is_right] = my_edge;
 
 					stk.back().split_val = cur;
 					break;
