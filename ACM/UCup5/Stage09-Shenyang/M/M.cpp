@@ -1662,7 +1662,7 @@ int main() {
 			}
 		}
 
-		std::vector<my_top_tree_node> nodes(1 + 4 * MAX_LEN);
+		wala::vec<my_top_tree_node> nodes(1 + 4 * MAX_LEN);
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
 
@@ -1670,7 +1670,7 @@ int main() {
 			char c;
 			hsh_t pref_val;
 		};
-		std::vector<stk_t> stk(MAX_LEN+1);
+		wala::bounded_vec<stk_t> stk(MAX_LEN+1);
 		stk[0] = {'-', hsh_t(0)};
 
 		auto pop_char = [&]() -> void {
