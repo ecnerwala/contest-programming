@@ -1239,6 +1239,7 @@ int main() {
 				assert(r_prob == num(1));
 				nvals[r] = r_val;
 			}
+			std::swap(vals, nvals);
 			for (int l = 0; l <= S; l++) {
 				for (int r = 0; r <= S-a; r++) {
 					// We have a + r - l tickets
