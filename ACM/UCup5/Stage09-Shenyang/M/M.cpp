@@ -1704,6 +1704,8 @@ int main() {
 
 		auto dump_tree = [&]() -> void {
 			assert(!rt->p);
+			[&](this auto&& self, node_t* cur) -> void {
+			};
 		};
 
 		auto pop_char = [&]() -> void {
