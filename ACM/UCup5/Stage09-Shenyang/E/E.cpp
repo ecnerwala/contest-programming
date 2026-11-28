@@ -1234,7 +1234,7 @@ int main() {
 					if (cur_a) probs[l+1] += v - va;
 					probs[l] = va;
 					r_prob += va;
-					va * vals[];
+					va * vals[l];
 				}
 				assert(r_prob == num(1));
 			}
