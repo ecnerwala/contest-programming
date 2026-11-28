@@ -1782,7 +1782,7 @@ int main() {
 			while (true) {
 				if (cur->is_vert) {
 					if (!cur->c[is_right]) {
-						std::cerr << "splice into vert " << '\n';
+						std::cerr << "splice into vert " << cur->ins_loc << ' ' << cur->top_idx << '\n';
 						// We just want to insert ourselves here
 						my_edge->top_idx = L - (cur->ins_loc - cur->top_idx);
 						cur->c[is_right] = my_edge;
