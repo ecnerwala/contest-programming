@@ -64,6 +64,7 @@ int main() {
 				res *= p-1;
 				for (; e > 0; e--) res *= p;
 			}
+			return res;
 		};
 		for (int k = 0; k < K; k++) {
 		}
