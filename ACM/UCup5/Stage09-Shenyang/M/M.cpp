@@ -1904,6 +1904,7 @@ int main() {
 						continue;
 					}
 					cur->expose_edge();
+					rt = cur;
 					continue;
 				}
 				assert(false);
