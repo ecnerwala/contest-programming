@@ -1711,9 +1711,9 @@ int main() {
 			stk.pop_back();
 
 			node_t* split_edge = &nodes[4 * L - 3];
-			//node_t* split_vert = &nodes[4 * L - 2];
+			node_t* split_vert = &nodes[4 * L - 2];
 			node_t* my_edge = &nodes[4 * L - 1];
-			//node_t* my_vert = &nodes[4 * L - 0];
+			node_t* my_vert = &nodes[4 * L - 0];
 
 			if (!split_loc) {
 				rt = cut(my_edge).first;
