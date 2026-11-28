@@ -1702,6 +1702,7 @@ int main() {
 		auto pop_char = [&]() -> void {
 			if (stk.size() == 1) return;
 			// TODO: Delete
+			stk.back();
 		};
 
 		auto push_char = [&](char c) -> bool {
