@@ -1663,10 +1663,10 @@ int main() {
 		}
 
 		using node_t = my_top_tree_node;
-		wala::vec<my_top_tree_node> nodes(1 + 4 * MAX_LEN);
+		wala::vec<node_t> nodes(1 + 4 * MAX_LEN);
 		nodes[0].is_vert = nodes[0].is_path = true;
 		nodes[0].update();
-		my_top_tree_node* rt = &nodes[0];
+		node_t* rt = &nodes[0];
 
 		struct stk_t {
 			char c;
@@ -1682,7 +1682,7 @@ int main() {
 		auto push_char = [&](char c) -> bool {
 			stk.push_back({c, stk.back().pref_val * BASE + hsh_t(c)});
 			// Look for the thing
-			my_top_tree_node* cur = 
+			node_t* cur = 
 			while (true) {
 
 			}
