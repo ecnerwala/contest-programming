@@ -1148,6 +1148,7 @@ int main() {
 				// Remove k from the range
 				k--;
 				int64_t nxt_t = vals[k].t - T;
+				std::cerr << "case k " << k << ' ' << nxt_t << '\n';
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
 				cur_tokens -= vals[k].l;
