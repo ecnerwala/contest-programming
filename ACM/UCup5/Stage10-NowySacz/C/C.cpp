@@ -1114,7 +1114,7 @@ int main() {
 				cur_tokens += vals[j].l;
 				if (cur_tokens <= L) {
 				}
-				// set without calling move_t
+				// set without calling move_to
 				cur_t = nxt_t;
 			} else if (cnd_k == max_cnd) {
 				// Remove k from the range
