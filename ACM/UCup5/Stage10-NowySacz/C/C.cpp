@@ -1013,7 +1013,7 @@ int main() {
 		// Try every time T
 		int64_t MAX_T = vals[N-1].t + T;
 		std::vector<int> pref_cnt(MAX_T + 1);
-		std::vector<int64_t> pref_cnt(MAX_T + 1);
+		std::vector<int64_t> pref_toks(MAX_T + 1);
 		for (int i = 0; i < T; i++) {
 		}
 	};
