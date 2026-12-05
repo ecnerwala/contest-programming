@@ -30,6 +30,9 @@ int main() {
 		if (is_start) {
 			ld cur_prob = flight_prob[t];
 		} else {
+			if (t > E) {
+				flight_prob[M] = 0;
+			}
 		}
 	}
 
