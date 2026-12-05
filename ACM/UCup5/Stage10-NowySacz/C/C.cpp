@@ -1051,7 +1051,7 @@ int main() {
 			auto move_to = [&](int64_t nxt_t) {
 				assert(nxt_t <= cur_t);
 				if (cur_tokens == 0) {
-					// don't need to do anything; strictly, could go delete them
+					// don't need to do anything; strictly, could go delete everything
 				} else if (cur_tokens >= L - C) {
 					assert(cur_t - nxt_t)
 				} else {
