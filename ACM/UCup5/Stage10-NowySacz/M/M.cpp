@@ -18,7 +18,7 @@ int main() {
 	std::reverse(evts.begin(), evts.end());
 	struct stack_t {
 	};
-	std::vector<std::vector<stack_t>> locs(N, );
+	std::vector<std::vector<stack_t>> locs(N);
 	locs[N-1] = {E, 1.};
 	std::vector<int> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
