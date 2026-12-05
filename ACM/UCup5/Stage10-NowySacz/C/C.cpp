@@ -1016,7 +1016,7 @@ int main() {
 	};
 	std::vector<instant_t> times(N);
 	for (int i = 0; i < N; i++) {
-		int64_t t, l; std::cin >> t >> l;
+		int t = vals[i].t;
 		int64_t cyc = t / T;
 		int64_t val = t % T;
 		vals[i] = {cyc, val, l};
