@@ -18,7 +18,8 @@ int main() {
 	const std::array<int, 4> mx{-1, 0, +1, 0};
 	const std::array<int, 4> my{0, -1, 0, +1};
 	[&](this auto&& self, int cur) -> int {
-		char c = G[cur/M][cur%M] - '0';
+		char c = G[cur/M][cur%M];
+		assert(c != 'X');
 		for (int dir = 0; dir < 4; dir++) {
 			int nx = cur / M + (mx[dir]);
 			int ny = cur % M + (my[dir]);
