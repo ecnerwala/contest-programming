@@ -9,8 +9,8 @@ int main() {
 	ld P; std::cin >> P;
 
 	struct evt_t {
+		int loc;
 	};
-	std::vector<std::vecto
 	for (int f = 0; f < M; f++) {
 		int a, b, s, t; std::cin >> a >> b >> s >> t; a--, b--;
 	}
