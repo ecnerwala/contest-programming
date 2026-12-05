@@ -31,7 +31,7 @@ int main() {
 			ld cur_prob = flight_prob[f];
 			if (cur_prob >= locs[l].prob) {
 				// Now, we get some extra benefit for being early
-				locs[l].t - cur_pro;
+				bool prob_make = locs[l].t - cur_prob;
 			}
 		} else {
 			if (t > E) {
