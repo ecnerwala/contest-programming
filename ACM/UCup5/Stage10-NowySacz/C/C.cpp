@@ -1117,6 +1117,7 @@ int main() {
 				cur_tokens += vals[j].l;
 				if (cur_tokens <= L && dp_val[j] != INF) {
 					auto a = layout.get_point(int(vals[j].t % T));
+					seg[a] = dp_val[j];
 				}
 				// set without calling move_to
 				cur_t = nxt_t;
