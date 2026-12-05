@@ -15,6 +15,7 @@ int main() {
 	const int V = N * M;
 	std::vector<int> vis(V, 0);
 	// returns how much extra this guy wants
+	const std::array<int, 4> mx{-1, 0, +1, 0};
 	[&](this auto&& self, int cur) -> int {
 		for (int dir = 0; dir < 4; dir++) {
 			cur / M + (mx[dir]);
