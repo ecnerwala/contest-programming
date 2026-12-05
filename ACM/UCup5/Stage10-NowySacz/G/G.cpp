@@ -21,6 +21,7 @@ int main() {
 		for (int dir = 0; dir < 4; dir++) {
 			int nx = cur / M + (mx[dir]);
 			int ny = cur % M + (my[dir]);
+			if (!(0 <= nx && nx < N && 0 <= ny && ny < M)) continue;
 		}
 	};
 
