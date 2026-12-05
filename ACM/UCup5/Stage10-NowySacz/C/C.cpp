@@ -1034,7 +1034,7 @@ int main() {
 
 	wala::seg_tree::in_order_layout layout(N);
 	const int64_t INF = 1e18;
-	std::vector<int64_t> seg(layout.N * 2);
+	std::vector<int64_t> seg(layout.N * 2, INF);
 
 	std::vector<int64_t> dp_val(N);
 	{
@@ -1075,6 +1075,7 @@ int main() {
 				int64_t nxt_t = vals[j].t;
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
+				// Now, just set ourselves 
 			} else if (cnd_k == max_cnd) {
 				// Remove k from the range
 				k--;
