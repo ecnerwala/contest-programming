@@ -1016,10 +1016,10 @@ int main() {
 	};
 	std::vector<instant_t> times(N);
 	for (int i = 0; i < N; i++) {
-		int t = vals[i].t;
+		int64_t t = vals[i].t;
 		int64_t cyc = t / T;
 		int64_t val = t % T;
-		vals[i] = {cyc, val, l};
+		vals[i] = {cyc, val, idx};
 	}
 	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
 		return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
