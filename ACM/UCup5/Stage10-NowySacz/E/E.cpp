@@ -17,7 +17,7 @@ int main() {
 	std::sort(fix.begin(), fix.end());
 
 	int ans = 0;
-	for (int i = 0; i < int(fix.size()); i++) {
+	for (int i = 0, j = 0; i < int(fix.size()); i = j) {
 	}
 	ans += pref[N];
 
