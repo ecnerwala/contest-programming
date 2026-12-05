@@ -1098,7 +1098,9 @@ int main() {
 					int64_t t_hi = vals[j].t + 1;
 					int64_t t_lo = std::max(t_hi - T, nxt_t);
 					// Query the interval t_lo .. t_hi
-					int lo = t_lo % T;
+					assert(t_hi - t_lo <= T);
+					int lo = int(t_lo % T);
+					int hi = int(t_hi - t_lo
 				}
 
 				if (i == -1) {
