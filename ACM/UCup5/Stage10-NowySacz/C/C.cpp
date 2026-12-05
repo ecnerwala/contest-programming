@@ -1144,9 +1144,8 @@ int main() {
 					}
 
 					if (i == -1) {
-						if (cost == INF) std::cout << "NIE" << '\n';
-						else std::cout << cost << '\n';
-						break;
+						if (cost == INF) return std::nullopt;
+						else return cost;
 					} else {
 						dp_val[i] = cost;
 					}
