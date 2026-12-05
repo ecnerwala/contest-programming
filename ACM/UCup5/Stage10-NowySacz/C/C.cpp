@@ -1026,7 +1026,9 @@ int main() {
 		std::vector<int> dp(MAX_T + 1, INF);
 		dp[MAX_T] = 0;
 		for (int64_t i = MAX_T - T; i >= 0; i--) {
-			if (pref_toks[])
+			if (pref_cnt[i+1] - pref_cnt[i] == 0) {
+			}
+			if (pref_toks[i] -)
 		}
 	};
 
