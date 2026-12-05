@@ -29,6 +29,7 @@ int main() {
 		t >>= 1;
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
+			while (!locs[l].empty() && ) {
 		} else {
 			if (t > E) {
 				flight_prob[f] = 0;
