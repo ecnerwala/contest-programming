@@ -35,7 +35,7 @@ int main() {
 			if (t > E) {
 				flight_prob[f] = 0;
 			} else {
-				flight_prob[f] = locs[l].empty() ? ld(0) : locs[l].back().tot_prob;
+				flight_prob[f] = locs[l].back().tot_prob;
 			}
 		}
 	}
