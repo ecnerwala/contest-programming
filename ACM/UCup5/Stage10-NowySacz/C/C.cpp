@@ -1038,6 +1038,7 @@ int main() {
 		while (true) {
 			int64_t cnd_i = i ? vals[i-1].t + T : 0;
 			int64_t cnd_j = j ? vals[j-1].t : ;
+			int64_t cnd_k = k ? vals[k-1].t - T : 0;
 		}
 	}
 
