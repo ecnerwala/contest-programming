@@ -1009,8 +1009,9 @@ int main() {
 	};
 	std::vector<val_t> vals(N);
 	struct val_t {
-		int64_t t;
-		int64_t l;
+		int64_t cyc;
+		int64_t off;
+		int64_t idx;
 	};
 	for (int i = 0; i < N; i++) {
 		int64_t t, l; std::cin >> t >> l;
