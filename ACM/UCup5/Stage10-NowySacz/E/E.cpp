@@ -6,6 +6,8 @@ int main() {
 
 	int N; std::cin >> N;
 	std::vector<int> A(N);
+	for (auto& a : A) { std::cin >> a; a--; }
+	std::vec
 	std::vector<std::pair<int, int>> A(N);
 
 	return 0;
