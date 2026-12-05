@@ -1213,6 +1213,7 @@ int main() {
 		if (slo != res) {
 			std::cerr << N << ' ' << C << ' ' << L << ' ' << T << '\n';
 			for (auto v : vals) std::cerr << v.t << ' ' << v.l << '\n';
+			std::cerr << slo.value_or(-1) << ' ' << res.value_or(-1) << '\n';
 		}
 		assert(slo == res);
 	}
