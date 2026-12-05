@@ -1158,5 +1158,7 @@ int main() {
 	std::cin >> N >> C >> L >> T;
 	std::vector<val_t> vals(N);
 	for (auto& [t, l] : vals) std::cin >> t >> l;
+	auto res = solve(N, C, L, T, vals);
+	std::cout << (res ? *res : "NIE") << '\n';
 	return 0;
 }
