@@ -1034,7 +1034,7 @@ int main() {
 				dp[i] = dp[i+1];
 			}
 			if (val <= limit) {
-				dp[i] = std::min(dp[i], dp[i+1] + unused);
+				dp[i] = std::min(dp[i], dp[i+T] + unused);
 			}
 		}
 		if (dp[0] >= INF) return std::nullopt;
