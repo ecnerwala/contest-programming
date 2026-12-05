@@ -1059,7 +1059,7 @@ int main() {
 			} else if (cnd_k == max_cnd) {
 				// Remove k from the range
 				k--;
-				int64_t nxt_t = vals[k+1].t;
+				int64_t nxt_t = vals[k].t - T;
 			} else assert(false);
 		}
 	}
