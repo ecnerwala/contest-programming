@@ -55,19 +55,7 @@ int main() {
 			int ny = cur % M + (my[dir]);
 			if (!(0 <= nx && nx < N && 0 <= ny && ny < M)) continue;
 			int nxt = nx * M + ny;
-			if (G[nx][ny] == 'X' || vis[nxt]) continue;
-			ops.push_back(mv[dir]);
-			int cnt = self(nxt);
-			// add on our trip into there
-			cnt++, cnt %= 3;
-			ops.push_back(mv[dir^2]);
-			v++, v %= 3;
-			while (cnt != 0) {
-				ops.push_back(mv[dir]);
-				cnt++, cnt %= 3;
-				ops.push_back(mv[dir^2]);
-				v++, v %= 3;
-			}
+			if (G[nx][ny] == 'X') continue;
 		}
 	}
 
