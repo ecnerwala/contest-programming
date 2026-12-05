@@ -11,8 +11,8 @@ int main() {
 	std::vector<std::tuple<int, int, int>> evts; evts.reserve(2*M+2);
 	for (int f = 0; f < M; f++) {
 		int a, b, s, t; std::cin >> a >> b >> s >> t; a--, b--;
-		evts.push_back({2*s+0, a, f});
-		evts.push_back({2*t+1, b, f});
+		evts.push_back({2*s+1, a, f});
+		evts.push_back({2*t+0, b, f});
 	}
 	std::sort(evts.begin(), evts.end());
 	std::reverse(evts.begin(), evts.end());
