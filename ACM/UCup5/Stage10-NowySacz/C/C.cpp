@@ -1036,7 +1036,7 @@ int main() {
 	const int64_t INF = 1e18;
 	std::vector<int64_t> seg(layout.N * 2, INF);
 	auto update_node = [&](wala::seg_tree::point a) -> void {
-		seg[a] = seg[a.c(0)], seg[a.c(1)];
+		seg[a] = std::min(seg[a.c(0)], seg[a.c(1)]);
 	};
 	auto clear_seg = [&]()
 
