@@ -1050,6 +1050,9 @@ int main() {
 			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
 			auto move_to = [&](int64_t nxt_t) {
 				// from nxt_t to cur_t
+				if (cur_tokens == 0) {
+					// don't need to do anything; strictly, could go delete them
+				}
 				cur_t = nxt_t;
 			};
 			if (cnd_i == max_cnd) {
