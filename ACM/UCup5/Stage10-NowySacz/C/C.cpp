@@ -1064,6 +1064,7 @@ int main() {
 				int64_t nxt_t = i == -1 ? vals[i].t + T : 0;
 				assert(nxt_t <= cur_t);
 				if (i != -1) assert(nxt_t < cur_t);
+				move_to(nxt_t);
 				if (i == -1) {
 					break;
 				}
