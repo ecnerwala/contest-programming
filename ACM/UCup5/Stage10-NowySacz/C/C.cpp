@@ -1130,6 +1130,7 @@ int main() {
 				// Move to dp_val[j]
 				j--;
 				int64_t nxt_t = vals[j].t;
+				std::cerr << "case j " << j << ' ' << nxt_t << '\n';
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
 				// Now, just set ourselves 
