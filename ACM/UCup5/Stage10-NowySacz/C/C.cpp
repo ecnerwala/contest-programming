@@ -1023,6 +1023,7 @@ int main() {
 	}
 	T = N;
 	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
+		return std::tie(a.cyc, a.off) < std::tie(b.cyc, b.off);
 	});
 
 	return 0;
