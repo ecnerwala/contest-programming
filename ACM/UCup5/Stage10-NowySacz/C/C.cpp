@@ -1006,8 +1006,6 @@ int main() {
 		int64_t l;
 	};
 	auto slow = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
-		for (int i = 0; i < N; i++) {
-		}
 	};
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
