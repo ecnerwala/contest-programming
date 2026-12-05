@@ -37,6 +37,7 @@ int main() {
 		bool is_start = t & 1;
 		t >>= 1;
 		if (t > E) continue;
+		assert(t <= locs[l].t);
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
 			if (cur_prob >= locs[l].prob) {
