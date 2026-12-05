@@ -64,6 +64,9 @@ int main() {
 		}
 	}
 	if (v_st == 0) {
+		std::cout << ops << '\n';
+	} else {
+		std::cout << "NIE" << '\n';
 	}
 
 	return 0;
