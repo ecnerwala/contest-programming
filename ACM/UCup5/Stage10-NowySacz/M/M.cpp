@@ -11,7 +11,7 @@ int main() {
 	std::vector<std::tuple<int, int, int>> evts; evts.reserve(2*M+2);
 	for (int f = 0; f < M; f++) {
 		int a, b, s, t; std::cin >> a >> b >> s >> t; a--, b--;
-		evts.push_back()
+		evts.push_back({, f});
 	}
 
 	return 0;
