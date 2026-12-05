@@ -1212,7 +1212,7 @@ int main() {
 		auto res = solve(N, C, L, T, vals);
 		if (slo != res) {
 			std::cerr << N << ' ' << C << ' ' << L << ' ' << T << '\n';
-			for (auto v : vals) 
+			for (auto v : vals) std::cerr << v.t << ' ' << v.l << '\n';
 		}
 		assert(slo == res);
 	}
