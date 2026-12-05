@@ -1160,7 +1160,7 @@ int main() {
 					} else if (dp_val[j] != INF) {
 						auto a = layout.get_point(int(vals[j].t % T));
 						// Add in the cost for all extra copies
-						seg[a] = std::min(seg[a], dp_val[j] + (vals[j].t / T));
+						seg[a] = dp_val[j] + (vals[j].t / T);
 						a.for_parents_up(update_node);
 					}
 					// set without calling move_to
