@@ -1166,7 +1166,6 @@ int main() {
 					int64_t nxt_t = i >= 0 ? vals[i].t + T : 0;
 					std::cerr << "case i " << i << ' ' << nxt_t << '\n';
 					assert(nxt_t <= cur_t);
-					if (i != -1) assert(nxt_t < cur_t);
 					move_to(nxt_t);
 					int64_t cost;
 					if (j == N) {
