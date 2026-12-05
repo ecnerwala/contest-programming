@@ -12,7 +12,7 @@ int main() {
 		assert(int(r.size()) == M);
 	}
 
-	int st = R * M + C;
+	const int V = N * M;
 	std::vector<int> vis(N*M);
 	[&](this auto&& self, int cur) -> int {
 	};
