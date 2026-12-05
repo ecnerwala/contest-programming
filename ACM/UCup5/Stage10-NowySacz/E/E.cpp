@@ -20,6 +20,8 @@ int main() {
 	for (int i = 0, j = 0; i < int(fix.size()); i = j) {
 		while (j < int(fix.size()) && fix[j].first == fix[i].first) {
 			int d = fix[j].second;
+			int lo = (fix[j].first - d) / 2;
+			int hi = (fix[j].first + d) / 2;
 			j++;
 		}
 	}
