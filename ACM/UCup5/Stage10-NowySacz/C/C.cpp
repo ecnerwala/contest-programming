@@ -1103,9 +1103,9 @@ int main() {
 					int hi = int(t_hi - t_lo / T * T);
 					assert(lo < T && hi < 2 * T);
 					if (hi > T) {
-						layout.get_range(lo, int(T));
+						cost = std::min(query_seg(lo, int(T)), query_seg(0, int(hi - T)));
 					} else {
-						layout.get_range(lo, hi);
+						cost = query_seg(lo, hi);
 					}
 					if (cost != INF) cost -= t_lo / T;
 				}
