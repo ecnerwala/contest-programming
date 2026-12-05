@@ -39,6 +39,8 @@ int main() {
 			ops.push_back(mv[dir^2]);
 			v++, v %= 3;
 			while (cnt != 0) {
+				cnt++, cnt %= 3;
+			v++, v %= 3;
 			}
 		}
 		return v;
