@@ -21,6 +21,8 @@ int main() {
 		char c = G[cur/M][cur%M];
 		assert(c != 'X');
 		assert(!vis[cur]);
+		vis[cur] = true;
+		int v = c - '0';
 		for (int dir = 0; dir < 4; dir++) {
 			int nx = cur / M + (mx[dir]);
 			int ny = cur % M + (my[dir]);
