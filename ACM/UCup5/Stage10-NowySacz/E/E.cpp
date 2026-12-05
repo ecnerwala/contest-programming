@@ -7,7 +7,8 @@ int main() {
 	int N; std::cin >> N;
 	std::vector<int> A(N);
 	for (auto& a : A) { std::cin >> a; a--; }
-	std::vec
+	std::vector<int> pref(N+1);
+	for (int i = 0; i < N; i++) pref[i+1] = pref[i] + (A[i] == i);
 	std::vector<std::pair<int, int>> A(N);
 
 	return 0;
