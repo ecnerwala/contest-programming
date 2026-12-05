@@ -1021,7 +1021,7 @@ int main() {
 		int64_t val = t % T;
 		times[i] = {cyc, val, i};
 	}
-	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
+	std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
 		return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
 	});
 	for (int i = 0; i < N; i++) {
