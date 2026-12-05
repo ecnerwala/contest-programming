@@ -16,6 +16,8 @@ int main() {
 	}
 	std::sort(evts.begin(), evts.end());
 	std::reverse(evts.begin(), evts.end());
+	struct stack_t {
+	};
 	struct val_t {
 		ld prob;
 	};
