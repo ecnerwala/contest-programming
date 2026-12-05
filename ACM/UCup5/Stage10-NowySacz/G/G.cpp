@@ -47,6 +47,12 @@ int main() {
 		}
 		return v;
 	}(ST);
+	for (int i = 0; i < N; i++) {
+		for (int j = 0; j < M; j++) {
+			if (G[i][j] != 'X' && G[i][j] != '0') {
+			}
+		}
+	}
 	if (v_st == 1) {
 		// visit something 3 more times
 		int cur = ST;
