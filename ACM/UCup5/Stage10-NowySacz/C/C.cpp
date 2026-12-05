@@ -1055,10 +1055,6 @@ int main() {
 					return;
 				}
 				assert(cur_tokens >= 0);
-				} else if (cur_tokens > L - C) {
-					assert(cur_t - nxt_t)
-				} else {
-				}
 				cur_t = nxt_t;
 			};
 			if (cnd_i == max_cnd) {
