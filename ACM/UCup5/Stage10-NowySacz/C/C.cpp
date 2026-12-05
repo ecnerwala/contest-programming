@@ -1106,7 +1106,7 @@ int main() {
 				k--;
 				int64_t nxt_t = vals[k].t - T;
 				assert(nxt_t < cur_t);
-				move_to(nxt_t + 1);
+				move_to(nxt_t);
 				// move from cur_t -> nxt_t
 			} else assert(false);
 		}
