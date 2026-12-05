@@ -1157,6 +1157,7 @@ int main() {
 					cur_tokens += vals[j].l;
 					auto a = layout.get_point(int(vals[j].t % T));
 					seg[a] = (cur_tokens <= L && dp_val[j] != INF) ? dp_val[j] + (vals[j].t / T) : INF;
+					a.for_parents_up(update_node);
 					// set without calling move_to
 					cur_t = nxt_t;
 				} else if (cnd_i == max_cnd) {
