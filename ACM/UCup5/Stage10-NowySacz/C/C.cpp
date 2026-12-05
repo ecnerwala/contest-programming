@@ -1036,7 +1036,7 @@ int main() {
 		int64_t cur_t = vals[N-1].t + T;
 		int i = N, j = N, k = N;
 		while (true) {
-			i ? vals[i-1].t + T : 0;
+			int64_t cnd_i = i ? vals[i-1].t + T : 0;
 		}
 	}
 
