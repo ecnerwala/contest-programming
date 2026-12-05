@@ -1033,6 +1033,7 @@ int main() {
 	}
 
 	wala::seg_tree::in_order_layout layout(N);
+	const int64_t INF = 1e18;
 	std::vector<int64_t> dp_val(N);
 	{
 		int64_t cur_t = vals[N-1].t + T;
