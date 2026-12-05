@@ -1094,6 +1094,7 @@ int main() {
 					cost = 0;
 				} else {
 					assert(j < N);
+					int64_t t_hi = vals[j].t;
 					int64_t t_lo = nxt_t;
 				}
 
