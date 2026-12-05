@@ -36,10 +36,12 @@ int main() {
 	for (auto [t, l, f] : evts) {
 		bool is_start = t & 1;
 		t >>= 1;
+		if (t > E) continue;
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
 			if (cur_prob >= locs[l].prob) {
 				// Now, we get some extra benefit for being early
+				ld p_late = pow_P(locs[l].t - t);
 				bool prob_make = locs[l].t - cur_prob;
 			}
 		} else {
