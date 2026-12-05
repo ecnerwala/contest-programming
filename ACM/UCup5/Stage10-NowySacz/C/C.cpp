@@ -1207,7 +1207,7 @@ int main() {
 			if (i) vals[i].t += vals[i-1].t;
 			vals[i].l = std::uniform_int_distribution<int64_t>(1, L)(mt);
 		}
-		assert()
+		auto slo = slow(N, C, L, T, vals);
 	}
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
