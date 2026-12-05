@@ -1006,154 +1006,153 @@ int main() {
 		int64_t l;
 	};
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> void {
-	{
-		struct instant_t {
-			int64_t cyc;
-			int64_t off;
-			int64_t idx;
+		{
+			struct instant_t {
+				int64_t cyc;
+				int64_t off;
+				int64_t idx;
+			};
+			std::vector<instant_t> times(N);
+			for (int i = 0; i < N; i++) {
+				int64_t t = vals[i].t;
+				int64_t cyc = t / T;
+				int64_t val = t % T;
+				times[i] = {cyc, val, i};
+			}
+			std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
+				return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
+			});
+			T = N;
+			for (int i = 0; i < N; i++) {
+				times[i].off = i;
+				vals[times[i].idx].t = times[i].cyc * T + times[i].off;
+			}
+		}
+
+		wala::seg_tree::in_order_layout layout(N);
+		const int64_t INF = 1e18;
+		std::vector<int64_t> seg(layout.N * 2, INF);
+		auto update_node = [&](wala::seg_tree::point a) -> void {
+			seg[a] = std::min(seg[a.c(0)], seg[a.c(1)]);
 		};
-		std::vector<instant_t> times(N);
-		for (int i = 0; i < N; i++) {
-			int64_t t = vals[i].t;
-			int64_t cyc = t / T;
-			int64_t val = t % T;
-			times[i] = {cyc, val, i};
-		}
-		std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
-			return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
-		});
-		T = N;
-		for (int i = 0; i < N; i++) {
-			times[i].off = i;
-			vals[times[i].idx].t = times[i].cyc * T + times[i].off;
-		}
-	}
+		auto clear_seg = [&](int lo, int hi) -> void {
+			auto rng = layout.get_range(lo, hi);
+			rng.for_each([&](this auto&& self, auto a) -> void {
+				if (seg[a] == INF) return;
+				if (a < layout.N) { self(a.c(0)), self(a.c(1)); }
+				seg[a] = INF;
+			});
+			rng.for_parents_up(update_node);
+		};
+		auto query_seg = [&](int lo, int hi) -> int64_t {
+			auto rng = layout.get_range(lo, hi);
+			int64_t res = INF;
+			rng.for_each([&](auto a) -> void {
+				res = std::min(res, seg[a]);
+			});
+			return res;
+		};
 
-	wala::seg_tree::in_order_layout layout(N);
-	const int64_t INF = 1e18;
-	std::vector<int64_t> seg(layout.N * 2, INF);
-	auto update_node = [&](wala::seg_tree::point a) -> void {
-		seg[a] = std::min(seg[a.c(0)], seg[a.c(1)]);
-	};
-	auto clear_seg = [&](int lo, int hi) -> void {
-		auto rng = layout.get_range(lo, hi);
-		rng.for_each([&](this auto&& self, auto a) -> void {
-			if (seg[a] == INF) return;
-			if (a < layout.N) { self(a.c(0)), self(a.c(1)); }
-			seg[a] = INF;
-		});
-		rng.for_parents_up(update_node);
-	};
-	auto query_seg = [&](int lo, int hi) -> int64_t {
-		auto rng = layout.get_range(lo, hi);
-		int64_t res = INF;
-		rng.for_each([&](auto a) -> void {
-			res = std::min(res, seg[a]);
-		});
-		return res;
-	};
-
-	std::vector<int64_t> dp_val(N, INF);
-	{
-		int64_t cur_t = vals[N-1].t + T + 1;
-		int i = N, j = N, k = N;
-		int64_t cur_tokens = 0;
-		while (true) {
-			int64_t cnd_i = i ? vals[i-1].t + T : 0;
-			int64_t cnd_j = j ? vals[j-1].t : -3*T;
-			int64_t cnd_k = k ? vals[k-1].t - T : -3*T;
-			int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
-			// at most 1 max, since the things are distinct mod T
-			auto move_to = [&](int64_t nxt_t) {
-				assert(nxt_t <= cur_t);
-				if (cur_tokens == 0) {
-					// don't need to do anything; strictly, could go delete everything
-				} else {
-					assert(cur_tokens > 0);
-					assert(cur_t - nxt_t <= T);
-					if (cur_tokens > L-C) {
-						// we need to remove everything in nxt_t .. cur_t
-						int lo = int(nxt_t - nxt_t / T * T);
-						int hi = int(cur_t - nxt_t / T * T);
-						assert(lo < T && hi < 2*T);
-						if (hi > T) {
-							clear_seg(lo, int(T));
-							clear_seg(0, int(hi - T));
-						} else {
-							clear_seg(lo, hi);
+		std::vector<int64_t> dp_val(N, INF);
+		{
+			int64_t cur_t = vals[N-1].t + T + 1;
+			int i = N, j = N, k = N;
+			int64_t cur_tokens = 0;
+			while (true) {
+				int64_t cnd_i = i ? vals[i-1].t + T : 0;
+				int64_t cnd_j = j ? vals[j-1].t : -3*T;
+				int64_t cnd_k = k ? vals[k-1].t - T : -3*T;
+				int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
+				// at most 1 max, since the things are distinct mod T
+				auto move_to = [&](int64_t nxt_t) {
+					assert(nxt_t <= cur_t);
+					if (cur_tokens == 0) {
+						// don't need to do anything; strictly, could go delete everything
+					} else {
+						assert(cur_tokens > 0);
+						assert(cur_t - nxt_t <= T);
+						if (cur_tokens > L-C) {
+							// we need to remove everything in nxt_t .. cur_t
+							int lo = int(nxt_t - nxt_t / T * T);
+							int hi = int(cur_t - nxt_t / T * T);
+							assert(lo < T && hi < 2*T);
+							if (hi > T) {
+								clear_seg(lo, int(T));
+								clear_seg(0, int(hi - T));
+							} else {
+								clear_seg(lo, hi);
+							}
 						}
 					}
-				}
-				cur_t = nxt_t;
-			};
-			if (cnd_j == max_cnd) {
-				// Move to dp_val[j]
-				j--;
-				int64_t nxt_t = vals[j].t;
-				//std::cerr << "case j " << j << ' ' << nxt_t << '\n';
-				assert(nxt_t < cur_t);
-				move_to(nxt_t + 1);
-				// Now, just set ourselves 
-				cur_tokens += vals[j].l;
-				if (cur_tokens <= L && dp_val[j] != INF) {
-					auto a = layout.get_point(int(vals[j].t % T));
-					assert(seg[a] == INF);
-					// Add in the cost for all extra copies
-					seg[a] = dp_val[j] + (vals[j].t / T);
-					a.for_parents_up(update_node);
-				}
-				// set without calling move_to
-				cur_t = nxt_t;
-			} else if (cnd_k == max_cnd) {
-				// Remove k from the range
-				k--;
-				int64_t nxt_t = vals[k].t - T;
-				//std::cerr << "case k " << k << ' ' << nxt_t << '\n';
-				assert(nxt_t < cur_t);
-				move_to(nxt_t + 1);
-				cur_tokens -= vals[k].l;
-				// not necessary really
-				move_to(nxt_t);
-			} else if (cnd_i == max_cnd) {
-				i--;
-				// Query at time 
-				int64_t nxt_t = i >= 0 ? vals[i].t + T : 0;
-				//std::cerr << "case i " << i << ' ' << nxt_t << '\n';
-				assert(nxt_t <= cur_t);
-				if (i != -1) assert(nxt_t < cur_t);
-				move_to(nxt_t);
-				int64_t cost;
-				if (j == N) {
-					cost = 0;
-				} else {
-					assert(j < N);
-					// half-open interval of valid start times
-					int64_t t_hi = vals[j].t + 1;
-					int64_t t_lo = std::max(t_hi - T, nxt_t);
-					// Query the interval t_lo .. t_hi
-					assert(t_hi - t_lo <= T);
-					int lo = int(t_lo % T);
-					int hi = int(t_hi - t_lo / T * T);
-					assert(lo < T && hi < 2 * T);
-					if (hi > T) {
-						cost = std::min(query_seg(lo, int(T)), query_seg(0, int(hi - T)));
-					} else {
-						cost = query_seg(lo, hi);
+					cur_t = nxt_t;
+				};
+				if (cnd_j == max_cnd) {
+					// Move to dp_val[j]
+					j--;
+					int64_t nxt_t = vals[j].t;
+					//std::cerr << "case j " << j << ' ' << nxt_t << '\n';
+					assert(nxt_t < cur_t);
+					move_to(nxt_t + 1);
+					// Now, just set ourselves 
+					cur_tokens += vals[j].l;
+					if (cur_tokens <= L && dp_val[j] != INF) {
+						auto a = layout.get_point(int(vals[j].t % T));
+						assert(seg[a] == INF);
+						// Add in the cost for all extra copies
+						seg[a] = dp_val[j] + (vals[j].t / T);
+						a.for_parents_up(update_node);
 					}
-					if (cost != INF) cost -= t_lo / T;
-				}
+					// set without calling move_to
+					cur_t = nxt_t;
+				} else if (cnd_k == max_cnd) {
+					// Remove k from the range
+					k--;
+					int64_t nxt_t = vals[k].t - T;
+					//std::cerr << "case k " << k << ' ' << nxt_t << '\n';
+					assert(nxt_t < cur_t);
+					move_to(nxt_t + 1);
+					cur_tokens -= vals[k].l;
+					// not necessary really
+					move_to(nxt_t);
+				} else if (cnd_i == max_cnd) {
+					i--;
+					// Query at time 
+					int64_t nxt_t = i >= 0 ? vals[i].t + T : 0;
+					//std::cerr << "case i " << i << ' ' << nxt_t << '\n';
+					assert(nxt_t <= cur_t);
+					if (i != -1) assert(nxt_t < cur_t);
+					move_to(nxt_t);
+					int64_t cost;
+					if (j == N) {
+						cost = 0;
+					} else {
+						assert(j < N);
+						// half-open interval of valid start times
+						int64_t t_hi = vals[j].t + 1;
+						int64_t t_lo = std::max(t_hi - T, nxt_t);
+						// Query the interval t_lo .. t_hi
+						assert(t_hi - t_lo <= T);
+						int lo = int(t_lo % T);
+						int hi = int(t_hi - t_lo / T * T);
+						assert(lo < T && hi < 2 * T);
+						if (hi > T) {
+							cost = std::min(query_seg(lo, int(T)), query_seg(0, int(hi - T)));
+						} else {
+							cost = query_seg(lo, hi);
+						}
+						if (cost != INF) cost -= t_lo / T;
+					}
 
-				if (i == -1) {
-					if (cost == INF) std::cout << "NIE" << '\n';
-					else std::cout << cost << '\n';
-					break;
-				} else {
-					dp_val[i] = cost;
-				}
-			} else assert(false);
+					if (i == -1) {
+						if (cost == INF) std::cout << "NIE" << '\n';
+						else std::cout << cost << '\n';
+						break;
+					} else {
+						dp_val[i] = cost;
+					}
+				} else assert(false);
+			}
 		}
-	}
-
 	};
 
 	int N; int64_t C, L, T;
