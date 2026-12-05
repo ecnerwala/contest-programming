@@ -1047,6 +1047,14 @@ int main() {
 		});
 		rng.for_parents_up(update_node);
 	};
+	auto query_seg = [&](int lo, int hi) -> int64_t {
+		auto rng = layout.get_range(lo, hi);
+		int64_t res = INF;
+		rng.for_each([&](auto a) -> void {
+			res = std::min(res, seg[a]);
+		});
+		return res;
+	};
 
 	std::vector<int64_t> dp_val(N, INF);
 	{
