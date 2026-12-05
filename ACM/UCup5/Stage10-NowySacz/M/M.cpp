@@ -29,7 +29,6 @@ int main() {
 		t >>= 1;
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
-			continue;
 		} else {
 			if (t > E) {
 				flight_prob[f] = 0;
