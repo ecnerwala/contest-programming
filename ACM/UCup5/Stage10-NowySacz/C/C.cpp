@@ -1013,6 +1013,7 @@ int main() {
 		int64_t off;
 		int64_t idx;
 	};
+	std::vector<instant_t> times(N);
 	for (int i = 0; i < N; i++) {
 		int64_t t, l; std::cin >> t >> l;
 		int64_t cyc = t / T;
