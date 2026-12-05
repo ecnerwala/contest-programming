@@ -1064,6 +1064,8 @@ int main() {
 			T = 0;
 			for (int i = 0, j = 0; i < N; i = j) {
 				times[i].off = i;
+			}
+			for (int i = 0; i < N; i++) {
 				vals[times[i].idx].t = times[i].cyc * T + times[i].off;
 			}
 		}
