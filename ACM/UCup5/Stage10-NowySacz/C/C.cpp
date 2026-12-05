@@ -1049,7 +1049,7 @@ int main() {
 			// at most 1 max, since the things are distinct mod T
 			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
 			auto move_to = [&](int64_t nxt_t) {
-				// from nxt_t to cur_t
+				assert(nxt_t <= cur_t);
 				if (cur_tokens == 0) {
 					// don't need to do anything; strictly, could go delete them
 				} else if (cur_tokens >= L - C) {
