@@ -31,6 +31,7 @@ int main() {
 			if (G[nx][ny] == 'X' || vis[nxt]) continue;
 			vis[nxt] = true;
 		}
+		return v;
 	};
 
 	return 0;
