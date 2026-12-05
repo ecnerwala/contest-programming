@@ -21,7 +21,7 @@ int main() {
 		ld prob;
 		ld tot_prob;
 	};
-	std::vector<std::vector<stack_t>> locs(N);
+	std::vector<stack_t> locs(N);
 	locs[N-1].push_back({E, 1, 1});
 	std::vector<ld> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
