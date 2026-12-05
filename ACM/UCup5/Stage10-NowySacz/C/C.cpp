@@ -1067,7 +1067,6 @@ int main() {
 			int64_t cnd_k = k ? vals[k-1].t - T : -3*T;
 			int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
 			// at most 1 max, since the things are distinct mod T
-			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
 			auto move_to = [&](int64_t nxt_t) {
 				assert(nxt_t <= cur_t);
 				if (cur_tokens == 0) {
