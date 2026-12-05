@@ -1048,7 +1048,7 @@ int main() {
 		rng.for_parents_up(update_node);
 	};
 
-	std::vector<int64_t> dp_val(N);
+	std::vector<int64_t> dp_val(N, INF);
 	{
 		int64_t cur_t = vals[N-1].t + T;
 		int i = N, j = N, k = N;
