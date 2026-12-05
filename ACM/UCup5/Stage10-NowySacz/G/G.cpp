@@ -32,6 +32,8 @@ int main() {
 			int nxt = nx * M + ny;
 			if (G[nx][ny] == 'X' || vis[nxt]) continue;
 			int cnt = self(nxt);
+			while (cnt != 0) {
+			}
 		}
 		return v;
 	}(ST);
