@@ -16,5 +16,8 @@ int main() {
 	}
 	std::sort(fix.begin(), fix.end());
 
+	int ans = 0;
+	ans += pref[N];
+
 	return 0;
 }
