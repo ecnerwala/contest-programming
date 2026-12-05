@@ -1032,6 +1032,7 @@ int main() {
 		}
 	}
 
+	wala::seg_tree::in_order_layout layout(N);
 	std::vector<int64_t> dp_val(N);
 	{
 		int64_t cur_t = vals[N-1].t + T;
@@ -1044,6 +1045,7 @@ int main() {
 			int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
 			// at most 1 max, since the things are distinct mod T
 			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
+			auto move_to = [&]()
 			if (cnd_i == max_cnd) {
 				i--;
 				// Query at time 
