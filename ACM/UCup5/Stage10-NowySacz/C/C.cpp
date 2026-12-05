@@ -1010,6 +1010,9 @@ int main() {
 	};
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
+		for (int i = 0; i < N-1; i++) {
+			assert(vals[i].t < vals[i+1].t);
+		}
 		{
 			struct instant_t {
 				int64_t cyc;
