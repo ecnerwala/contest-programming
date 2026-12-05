@@ -38,7 +38,7 @@ int main() {
 				flight_prob[f] = 0;
 			} else {
 				assert(t <= locs[l].t);
-				std::exp(p, locs[l].t - t);
+				std::exp(P, locs[l].t - t);
 				flight_prob[f] = locs[l].tot_prob;
 			}
 		}
