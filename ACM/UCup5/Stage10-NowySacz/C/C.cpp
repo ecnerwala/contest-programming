@@ -1006,6 +1006,7 @@ int main() {
 	struct val_t {
 		int64_t off;
 		int64_t t;
+		int64_t l;
 	};
 	std::vector<
 	for (int i = 0; i < N; i++) {
