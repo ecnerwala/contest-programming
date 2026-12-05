@@ -1203,14 +1203,15 @@ int main() {
 		int64_t T = std::uniform_int_distribution<int64_t>(1, 300)(mt);
 		std::vector<val_t> vals(N);
 		for (int i = 0; i < N; i++) {
-			vals[i].t = std::uniform_int_distribution<int64_t>(1, 300)(mt);
-			if (i) vals[i].t += vals[i-1].t;
+			vals[i].t = std::uniform_int_distribution<int64_t>(0, 300)(mt);
+			if (i) vals[i].t += vals[i-1].t + 1;
 			vals[i].l = std::uniform_int_distribution<int64_t>(1, L)(mt);
 		}
 		auto slo = slow(N, C, L, T, vals);
 		auto res = solve(N, C, L, T, vals);
 		if (slo != res) {
 			std::cerr << N << ' ' << C << ' ' << L << ' ' << T << '\n';
+			for (auto v : vals)
 		}
 		assert(slo == res);
 	}
