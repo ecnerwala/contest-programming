@@ -49,7 +49,7 @@ int main() {
 	}(ST);
 	for (int i = 0; i < N; i++) {
 		for (int j = 0; j < M; j++) {
-			if (G[i][j] != 'X' && G[i][j] != '0' && vis[i*M+j]) {
+			if (G[i][j] != 'X' && G[i][j] != '0' && !vis[i*M+j]) {
 			}
 		}
 	}
