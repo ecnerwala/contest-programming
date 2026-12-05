@@ -12,6 +12,7 @@ int main() {
 		int num_distract = T+1 - t;
 		tot += num_distract;
 	}
+	std::cout << (tot <= 2 * T ? "TAK" : "NIE") << '\n';
 
 	return 0;
 }
