@@ -1097,6 +1097,7 @@ int main() {
 					// half-open interval of valid start times
 					int64_t t_hi = vals[j].t + 1;
 					int64_t t_lo = std::max(t_hi - T, nxt_t);
+					// Query the interval t_lo .. t_hi
 				}
 
 				if (i == -1) {
