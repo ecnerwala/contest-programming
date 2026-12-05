@@ -1015,7 +1015,8 @@ int main() {
 		int64_t val = t % T;
 		vals[i] = {cyc, val, l};
 	}
-	std::sort()
+	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
+	});
 
 	return 0;
 }
