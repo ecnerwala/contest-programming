@@ -1023,6 +1023,7 @@ int main() {
 			pref_toks[i+1] += pref_toks[i];
 		}
 		std::vector<int> dp(MAX_T + 1);
+		dp[MAX_T] = 0;
 		for (int i = MAX_T - T; i >= 0; i--) {
 		}
 	};
