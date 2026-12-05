@@ -1039,7 +1039,7 @@ int main() {
 			int64_t cnd_i = i ? vals[i-1].t + T : 0;
 			int64_t cnd_j = j ? vals[j-1].t : -T;
 			int64_t cnd_k = k ? vals[k-1].t - T : -T;
-			std::max(cnd_i, cnd_j, cnd_k);
+			int64_t nxt_t = std::max(cnd_i, cnd_j, cnd_k);
 		}
 	}
 
