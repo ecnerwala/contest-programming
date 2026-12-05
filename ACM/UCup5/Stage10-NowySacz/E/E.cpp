@@ -22,7 +22,7 @@ int main() {
 			int d = fix[j].second;
 			int lo = (fix[j].first - d) / 2;
 			int hi = (fix[j].first + d) / 2;
-			ans = std::max(ans, (j - i + 1) - );
+			ans = std::max(ans, (j - i + 1) - (pref[hi+1] - pref[lo]));
 			j++;
 		}
 	}
