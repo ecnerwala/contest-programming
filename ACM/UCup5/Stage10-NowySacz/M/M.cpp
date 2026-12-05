@@ -16,6 +16,9 @@ int main() {
 	}
 	std::sort(evts.begin(), evts.end());
 	std::reverse(evts.begin(), evts.end());
+	std::vector<int>
+	for (auto [t, l, f] : evts) {
+	}
 
 	return 0;
 }
