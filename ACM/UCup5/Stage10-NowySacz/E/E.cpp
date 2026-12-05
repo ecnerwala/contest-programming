@@ -27,6 +27,7 @@ int main() {
 		}
 	}
 	ans += pref[N];
+	std::cout << ans << '\n';
 
 	return 0;
 }
