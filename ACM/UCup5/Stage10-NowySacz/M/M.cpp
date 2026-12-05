@@ -31,7 +31,7 @@ int main() {
 			ld cur_prob = flight_prob[t];
 		} else {
 			if (t > E) {
-				flight_prob[M] = 0;
+				flight_prob[f] = 0;
 			}
 		}
 	}
