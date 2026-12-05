@@ -1033,8 +1033,8 @@ int main() {
 	}
 
 	{
-		int64_t cur_t = 0;
-		int i = 0, j = 0;
+		int64_t cur_t = vals[t].N + 1;
+		int i = 
 		while (j < N && vals[j].t < cur_t + T) j++;
 	}
 
