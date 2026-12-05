@@ -1005,7 +1005,8 @@ int main() {
 	std::cin >> N >> C >> L >> T;
 	for (int i = 0; i < N; i++) {
 		int64_t t, l; std::cin >> t >> l;
-		t / T;
+		int64_t cyc = t / T;
+		int64_t val = t % T;
 	}
 
 	return 0;
