@@ -1030,8 +1030,10 @@ int main() {
 			int64_t limit = L;
 			int extra = (pref_cnt[i+1] - pref_cnt[i] == 0);
 			limit -= extra * C;
+			if (extra) {
+			}
 			if (val <= limit) {
-				dp[i] = std::min(dp[i], )
+				dp[i] = std::min(dp[i], dp[i+1] )
 			}
 		}
 	};
