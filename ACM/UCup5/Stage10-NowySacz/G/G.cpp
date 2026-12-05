@@ -6,7 +6,11 @@ int main() {
 
 	int N, M, R, C; std::cin >> N >> M >> R >> C; R--, C--;
 	std::vector<std::string> G(N);
-	for (int i = 0)
+	for (auto& r : G) {
+		r.reserve(M);
+		std::cin >> r;
+		assert(int(r.size()) == M);
+	}
 
 	return 0;
 }
