@@ -58,7 +58,7 @@ int main() {
 				ld p_early = 1 - p_late;
 				flight_prob[f] = p_early * locs[l].prob + p_late * locs[l].tot_prob;
 			}
-			std::cerr << f << ' ' << 
+			std::cerr << f << ' ' << flight_prob[f] << '\n';
 		}
 	}
 	int l = 0;
