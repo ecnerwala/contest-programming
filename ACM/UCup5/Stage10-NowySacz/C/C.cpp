@@ -1155,6 +1155,7 @@ int main() {
 					move_to(nxt_t + 1);
 					// Now, just set ourselves 
 					cur_tokens += vals[j].l;
+						auto a = layout.get_point(int(vals[j].t % T));
 					if (cur_tokens > L) {
 					} else if (dp_val[j] != INF) {
 						auto a = layout.get_point(int(vals[j].t % T));
