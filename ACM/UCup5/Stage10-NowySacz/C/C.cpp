@@ -1003,6 +1003,9 @@ int main() {
 
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
+	struct val_t {
+	};
+	std::vector<
 	for (int i = 0; i < N; i++) {
 		int64_t t, l; std::cin >> t >> l;
 		int64_t cyc = t / T;
