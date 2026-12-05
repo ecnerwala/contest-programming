@@ -1039,11 +1039,11 @@ int main() {
 			int64_t cnd_i = i ? vals[i-1].t + T : -1;
 			int64_t cnd_j = j ? vals[j-1].t : -T;
 			int64_t cnd_k = k ? vals[k-1].t - T : -T;
-			int64_t nxt_t = std::max({cnd_i, cnd_j, cnd_k});
-			assert(nxt_t < 0);
+			int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
+			assert(max_cnd < 0);
 			// at most 1 max, since the things are distinct mod T
-			assert((cnd_i == nxt_t) + (cnd_j == nxt_t) + (cnd_k == nxt_t) == 1);
-			if (cnd_i == nxt_t) {
+			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
+			if (cnd_i == max_cnd) {
 				// Query at time 
 			}
 		}
