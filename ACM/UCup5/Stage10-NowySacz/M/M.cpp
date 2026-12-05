@@ -52,7 +52,7 @@ int main() {
 				flight_prob[f] = 0;
 			} else {
 				assert(t <= locs[l].t);
-				ld p_late = pow_P(locs[l].t - t);
+				ld p_late = pow_P(locs[l].t + 1 - t);
 				ld p_early = 1 - p_late;
 				flight_prob[f] = p_early * locs[l].prob + p_late * locs[l].tot_prob;
 			}
