@@ -68,6 +68,7 @@ int main() {
 			ops.push_back(mv[dir]);
 			ops.push_back(mv[dir^2]);
 			ops.push_back(mv[dir]);
+			v_st = 0;
 			break;
 		}
 	}
