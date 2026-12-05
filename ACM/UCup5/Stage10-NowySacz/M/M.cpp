@@ -18,6 +18,7 @@ int main() {
 	std::reverse(evts.begin(), evts.end());
 	struct val_t {
 		int cur_t;
+		ld best_prob;
 		ld prob;
 	};
 	std::vector<val_t> locs(N, {E, 0.});
