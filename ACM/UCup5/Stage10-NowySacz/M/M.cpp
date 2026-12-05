@@ -15,6 +15,7 @@ int main() {
 		evts.push_back({2*t+1, b, f});
 	}
 	std::sort(evts.begin(), evts.end());
+	std::reverse(evts.begin(), evts.end());
 
 	return 0;
 }
