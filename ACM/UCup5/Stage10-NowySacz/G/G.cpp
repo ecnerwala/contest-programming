@@ -63,6 +63,8 @@ int main() {
 			break;
 		}
 	}
+	if (v_st == 0) {
+	}
 
 	return 0;
 }
