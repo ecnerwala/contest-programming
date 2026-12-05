@@ -14,6 +14,7 @@ int main() {
 	for (int i = 0; i < N; i++) {
 		fix.push_back({i + A[i], std::abs(i - A[i])});
 	}
+	std::sort(fix.begin(), fix.end());
 
 	return 0;
 }
