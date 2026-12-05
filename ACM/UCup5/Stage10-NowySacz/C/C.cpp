@@ -1016,6 +1016,7 @@ int main() {
 		vals[i] = {cyc, val, l};
 	}
 	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
+		return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
 	});
 
 	return 0;
