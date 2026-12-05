@@ -1046,7 +1046,7 @@ int main() {
 			if (cnd_i == max_cnd) {
 				i--;
 				// Query at time 
-				int64_t t = i == -1 ? vals[i].t + T : ;
+				int64_t t = i == -1 ? vals[i].t + T : 0;
 				if (i == -1) {
 					break;
 				}
