@@ -1096,6 +1096,7 @@ int main() {
 				}
 
 				if (i == -1) {
+					std::cout << cost << '\n';
 					break;
 				}
 			} else if (cnd_j == max_cnd) {
