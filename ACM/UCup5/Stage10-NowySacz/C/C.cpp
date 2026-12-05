@@ -1204,7 +1204,7 @@ int main() {
 	};
 
 	std::mt19937 mt(49);
-	for (int z = 0; z < 10000; z++) {
+	for (int z = 0; z < 0; z++) {
 		std::cerr << "testing " << z << '\n';
 		int N = std::uniform_int_distribution<int>(1, 20)(mt);
 		int64_t L = std::uniform_int_distribution<int64_t>(2, 30)(mt);
