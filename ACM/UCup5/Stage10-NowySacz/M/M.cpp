@@ -8,6 +8,11 @@ int main() {
 	int N, M, E; std::cin >> N >> M >> E;
 	ld P; std::cin >> P;
 
+	auto pow_P = [&](int l) -> ld {
+		assert(l >= 0);
+		ld r = 1;
+	};
+
 	std::vector<std::tuple<int, int, int>> evts; evts.reserve(2*M+2);
 	for (int f = 0; f < M; f++) {
 		int a, b, s, t; std::cin >> a >> b >> s >> t; a--, b--;
