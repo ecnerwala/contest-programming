@@ -36,6 +36,7 @@ int main() {
 			ops.push_back(mv[dir]);
 			int cnt = self(nxt);
 			ops.push_back(mv[dir^2]);
+			v++, v %= 3;
 			while (cnt != 0) {
 			}
 		}
