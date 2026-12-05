@@ -1008,7 +1008,8 @@ int main() {
 	auto slow = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
 		// Try every time T
 		int64_t MAX_T = vals[N-1].t + T;
-		std::vector<int> pref(MAX_T + 1);
+		std::vector<int> pref_cnt(MAX_T + 1);
+		std::vector<int64_t> pref_cnt(MAX_T + 1);
 		for (int i = 0; i < T; i++) {
 		}
 	};
