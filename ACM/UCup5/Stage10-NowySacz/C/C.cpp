@@ -1094,7 +1094,7 @@ int main() {
 				i--;
 				// Query at time 
 				int64_t nxt_t = i == -1 ? vals[i].t + T : 0;
-				std::cerr << "moving " << i << ' ' << nxt_t << '\n';
+				std::cerr << "case i " << i << ' ' << nxt_t << '\n';
 				assert(nxt_t <= cur_t);
 				if (i != -1) assert(nxt_t < cur_t);
 				move_to(nxt_t);
