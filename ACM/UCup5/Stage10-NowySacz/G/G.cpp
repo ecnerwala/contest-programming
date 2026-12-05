@@ -57,6 +57,9 @@ int main() {
 			int nxt = nx * M + ny;
 			if (G[nx][ny] == 'X') continue;
 			ops.push_back(mv[dir]);
+			ops.push_back(mv[dir^2]);
+			ops.push_back(mv[dir]);
+			ops.push_back(mv[dir^2]);
 			break;
 		}
 	}
