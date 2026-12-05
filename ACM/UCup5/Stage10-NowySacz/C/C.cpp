@@ -1047,6 +1047,7 @@ int main() {
 			if (cnd_i == max_cnd) {
 				i--;
 				// Query at time 
+				int64_t t = i == -1 ? vals[i].t + T : 
 			} else if (cnd_j == max_cnd) {
 				// Move to dp_val[j]
 			} else if (cnd_k == max_cnd) {
