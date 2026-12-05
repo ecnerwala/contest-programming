@@ -1008,6 +1008,7 @@ int main() {
 		int64_t l;
 	};
 	std::vector<val_t> vals(N);
+	for (auto& [t, l] : vals) std::cin >> t >> l;
 	struct instant_t {
 		int64_t cyc;
 		int64_t off;
