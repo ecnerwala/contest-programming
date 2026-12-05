@@ -1060,7 +1060,7 @@ int main() {
 					// we need to remove everything in nxt_t .. cur_t
 					int lo = int(nxt_t - nxt_t / T * T);
 					int hi = int(cur_t - nxt_t / T * T);
-					assert(lo < T && hi < T);
+					assert(lo < T && hi < 2*T);
 				}
 				cur_t = nxt_t;
 			};
