@@ -20,7 +20,7 @@ int main() {
 	const std::array<int, 4> my{0, -1, 0, +1};
 	const std::array<char, 4> mv{'G', 'L', 'D', 'P'};
 	std::string ops; ops.reserve(8 * V + 4);
-	[&](this auto&& self, int cur) -> int {
+	int v_st = [&](this auto&& self, int cur) -> int {
 		char c = G[cur/M][cur%M];
 		assert(c != 'X');
 		assert(!vis[cur]);
