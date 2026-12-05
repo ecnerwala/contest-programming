@@ -1204,6 +1204,7 @@ int main() {
 		std::vector<val_t> vals(N);
 		for (int i = 0; i < N; i++) {
 			vals[i].t = std::uniform_int_distribution<int64_t>(1, 300)(mt);
+			vals[i].l = std::uniform_int_distribution<int>(1, L)(mt);
 		}
 	}
 	int N; int64_t C, L, T;
