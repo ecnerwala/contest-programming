@@ -1064,6 +1064,8 @@ int main() {
 					if (hi >= T) {
 						clear_seg(lo, T);
 						clear_seg(0, hi - T);
+					} else {
+						clear_seg(lo, hi);
 					}
 				}
 				cur_t = nxt_t;
