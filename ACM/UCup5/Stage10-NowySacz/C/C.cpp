@@ -1056,6 +1056,9 @@ int main() {
 				}
 				assert(cur_tokens > 0);
 				assert(cur_t - nxt_t <= T);
+				if (cur_tokens > L-C) {
+					// we need to remove everything in nxt_t .. cur_t
+				}
 				cur_t = nxt_t;
 			};
 			if (cnd_i == max_cnd) {
