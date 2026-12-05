@@ -1025,7 +1025,7 @@ int main() {
 		const int INF = N+1;
 		std::vector<int> dp(MAX_T + 1, INF);
 		dp[MAX_T] = 0;
-		for (int i = MAX_T - T; i >= 0; i--) {
+		for (int64_t i = MAX_T - T; i >= 0; i--) {
 		}
 	};
 
