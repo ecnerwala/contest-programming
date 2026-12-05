@@ -25,6 +25,7 @@ int main() {
 			int ny = cur % M + (my[dir]);
 			if (!(0 <= nx && nx < N && 0 <= ny && ny < M)) continue;
 			int nxt = nx * M + ny;
+			if (G[nx][ny] == 'X' || vis[nxt]) continue;
 		}
 	};
 
