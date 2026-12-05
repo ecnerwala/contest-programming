@@ -43,6 +43,7 @@ int main() {
 			if (cur_prob >= locs[l].prob) {
 				// Now, we get some extra benefit for being early
 				ld p_late = pow_P(locs[l].t - t);
+				ld p_early = 1 - p_late;
 				bool prob_make = locs[l].t - cur_prob;
 			}
 		} else {
