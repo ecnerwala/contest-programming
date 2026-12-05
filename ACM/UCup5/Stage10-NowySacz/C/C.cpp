@@ -1208,7 +1208,8 @@ int main() {
 			vals[i].l = std::uniform_int_distribution<int64_t>(1, L)(mt);
 		}
 		auto slo = slow(N, C, L, T, vals);
-		auto res = slow(N, C, L, T, vals);
+		auto res = solve(N, C, L, T, vals);
+		assert(slo == res);
 	}
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
