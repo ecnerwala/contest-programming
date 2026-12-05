@@ -1032,6 +1032,7 @@ int main() {
 		}
 	}
 
+	std::vector<int> dp_val(N);
 	{
 		int64_t cur_t = vals[N-1].t + T;
 		int i = N, j = N, k = N;
@@ -1046,6 +1047,7 @@ int main() {
 			if (cnd_i == max_cnd) {
 				// Query at time 
 			} else if (cnd_j == max_cnd) {
+				// Move to in
 			} else if (cnd_k == max_cnd) {
 			} else assert(false);
 		}
