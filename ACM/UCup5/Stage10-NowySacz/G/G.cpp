@@ -17,6 +17,7 @@ int main() {
 	// returns how much extra this guy wants
 	[&](this auto&& self, int cur) -> int {
 		for (int dir = 0; dir < 4; dir++) {
+			cur / M + (mx[dir]);
 		}
 	};
 
