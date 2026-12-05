@@ -18,7 +18,6 @@ int main() {
 
 	int ans = 0;
 	for (int i = 0, j = 0; i < int(fix.size()); i = j) {
-		int val = 0;
 		while (j < int(fix.size()) && fix[j].first == fix[i].first) {
 			j++;
 		}
