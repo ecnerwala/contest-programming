@@ -5,7 +5,10 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N, T; std::cin >> N >> T;
-
+	for (int i = 0; i < N; i++) {
+		int t; std::cin >> t;
+		if (t > T) continue;
+	}
 
 	return 0;
 }
