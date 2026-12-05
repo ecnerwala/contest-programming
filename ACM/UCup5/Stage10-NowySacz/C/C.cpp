@@ -1103,6 +1103,8 @@ int main() {
 				if (i == -1) {
 					std::cout << cost << '\n';
 					break;
+				} else {
+					dp_val[i] = cost;
 				}
 			} else if (cnd_j == max_cnd) {
 				// Move to dp_val[j]
