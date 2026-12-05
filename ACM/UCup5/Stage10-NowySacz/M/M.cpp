@@ -25,12 +25,12 @@ int main() {
 	}
 	std::sort(evts.begin(), evts.end());
 	std::reverse(evts.begin(), evts.end());
-	struct stack_t {
+	struct loc_t {
 		int t;
 		ld prob;
 		ld tot_prob; // prob assuming you arrive at time t+1
 	};
-	std::vector<stack_t> locs(N, {E, 0, 0});
+	std::vector<loc_t> locs(N, {E, 0, 0});
 	locs[N-1] = {E, 1, 1};
 	std::vector<ld> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
