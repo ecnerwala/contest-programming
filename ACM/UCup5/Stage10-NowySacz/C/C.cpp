@@ -1195,6 +1195,9 @@ int main() {
 		}
 	};
 
+	std::mt19937 mt(480;)
+	while (true) {
+	}
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
 	std::vector<val_t> vals(N);
