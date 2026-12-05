@@ -1209,6 +1209,9 @@ int main() {
 		}
 		auto slo = slow(N, C, L, T, vals);
 		auto res = solve(N, C, L, T, vals);
+		if (slo != res) {
+			std::cerr << N << ' ' << C << ' ' << L << ' ' << T << '\n';
+		}
 		assert(slo == res);
 	}
 	int N; int64_t C, L, T;
