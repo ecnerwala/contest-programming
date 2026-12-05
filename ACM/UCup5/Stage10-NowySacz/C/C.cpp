@@ -1060,6 +1060,7 @@ int main() {
 					// we need to remove everything in nxt_t .. cur_t
 					int cyc = nxt_t / T;
 					int off = nxt_t % T;
+					[&]()
 				}
 				cur_t = nxt_t;
 			};
