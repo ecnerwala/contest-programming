@@ -1004,7 +1004,7 @@ int main() {
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
 	struct val_t {
-		int off;
+		int64_t off;
 		int64_t t;
 	};
 	std::vector<
