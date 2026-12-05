@@ -1056,6 +1056,7 @@ int main() {
 				// Move to dp_val[j]
 				j--;
 				int64_t nxt_t = vals[j].t;
+				assert(nxt_t < cur_t);
 			} else if (cnd_k == max_cnd) {
 				// Remove k from the range
 				k--;
