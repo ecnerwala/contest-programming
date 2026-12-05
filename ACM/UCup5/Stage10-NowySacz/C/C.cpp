@@ -1089,7 +1089,7 @@ int main() {
 				}
 				cur_t = nxt_t;
 			};
-			} else if (cnd_j == max_cnd) {
+			if (cnd_j == max_cnd) {
 				// Move to dp_val[j]
 				j--;
 				int64_t nxt_t = vals[j].t;
@@ -1153,6 +1153,7 @@ int main() {
 				} else {
 					dp_val[i] = cost;
 				}
+			} else assert(false);
 		}
 	}
 
