@@ -60,7 +60,7 @@ int main() {
 			}
 		}
 	}
-	ld p_late = pow_P(locs[l].t + 1 - t);
+	ld p_late = pow_P(locs[0].t + 1 - t);
 
 	return 0;
 }
