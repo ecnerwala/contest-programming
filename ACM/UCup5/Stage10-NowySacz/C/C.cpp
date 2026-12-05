@@ -1138,6 +1138,16 @@ int main() {
 					}
 					cur_t = nxt_t;
 				};
+				} else if (cnd_k == max_cnd) {
+					// Remove k from the range
+					k--;
+					int64_t nxt_t = vals[k].t - T;
+					std::cerr << "case k " << k << ' ' << nxt_t << '\n';
+					assert(nxt_t < cur_t);
+					move_to(nxt_t + 1);
+					cur_tokens -= vals[k].l;
+					// not necessary really
+					move_to(nxt_t);
 				if (cnd_j == max_cnd) {
 					// Move to dp_val[j]
 					j--;
@@ -1156,16 +1166,6 @@ int main() {
 					}
 					// set without calling move_to
 					cur_t = nxt_t;
-				} else if (cnd_k == max_cnd) {
-					// Remove k from the range
-					k--;
-					int64_t nxt_t = vals[k].t - T;
-					std::cerr << "case k " << k << ' ' << nxt_t << '\n';
-					assert(nxt_t < cur_t);
-					move_to(nxt_t + 1);
-					cur_tokens -= vals[k].l;
-					// not necessary really
-					move_to(nxt_t);
 				} else if (cnd_i == max_cnd) {
 					i--;
 					// Query at time 
