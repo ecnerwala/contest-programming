@@ -1076,10 +1076,8 @@ int main() {
 		for (int i = 0; i < N-1; i++) {
 			assert(vals[i].t < vals[i+1].t);
 		}
-		std::cerr << "new numbering" << '\n';
-		for (int i = 0; i < N; i++) {
-			std::cerr << vals[i].t << ' ' << vals[i].l << '\n';
-		}
+		//std::cerr << "new numbering" << '\n';
+		//for (int i = 0; i < N; i++) { std::cerr << vals[i].t << ' ' << vals[i].l << '\n'; }
 
 		wala::seg_tree::in_order_layout layout(N);
 		const int64_t INF = 1e18;
@@ -1142,7 +1140,7 @@ int main() {
 					// Remove k from the range
 					k--;
 					int64_t nxt_t = vals[k].t - T;
-					std::cerr << "case k " << k << ' ' << nxt_t << '\n';
+					//std::cerr << "case k " << k << ' ' << nxt_t << '\n';
 					assert(nxt_t < cur_t);
 					move_to(nxt_t + 1);
 					cur_tokens -= vals[k].l;
@@ -1150,7 +1148,7 @@ int main() {
 					// Move to dp_val[j]
 					j--;
 					int64_t nxt_t = vals[j].t;
-					std::cerr << "case j " << j << ' ' << nxt_t << '\n';
+					//std::cerr << "case j " << j << ' ' << nxt_t << '\n';
 					assert(nxt_t < cur_t);
 					move_to(nxt_t + 1);
 					// Now, just set ourselves 
@@ -1164,7 +1162,7 @@ int main() {
 					i--;
 					// Query at time 
 					int64_t nxt_t = i >= 0 ? vals[i].t + T : 0;
-					std::cerr << "case i " << i << ' ' << nxt_t << '\n';
+					//std::cerr << "case i " << i << ' ' << nxt_t << '\n';
 					assert(nxt_t <= cur_t);
 					move_to(nxt_t);
 					int64_t cost;
