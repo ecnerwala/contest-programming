@@ -1023,6 +1023,8 @@ int main() {
 			pref_toks[i+1] += pref_toks[i];
 		}
 		std::vector<int> dp(MAX_T + 1);
+		for (int i = MAX_T - T; i >= 0; i--) {
+		}
 	};
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
