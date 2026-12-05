@@ -1002,6 +1002,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N; int64_t C, L, T;
+	std::cin >> N >> C >> L >> T;
 
 	return 0;
 }
