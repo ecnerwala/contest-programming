@@ -28,7 +28,7 @@ int main() {
 	struct stack_t {
 		int t;
 		ld prob;
-		ld tot_prob; // prob assuming you arrive at time t
+		ld tot_prob; // prob assuming you arrive at time t+1
 	};
 	std::vector<stack_t> locs(N, {E, 0, 0});
 	locs[N-1] = {E, 1, 1};
