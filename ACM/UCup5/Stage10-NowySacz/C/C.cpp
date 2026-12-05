@@ -1063,8 +1063,10 @@ int main() {
 			});
 			T = 0;
 			for (int i = 0, j = 0; i < N; i = j) {
-				T++;
+				int64_t v = times[i].off;
+				while (j < N && times[j].off == times[i].off)
 				times[i].off = i;
+				T++;
 			}
 			for (int i = 0; i < N; i++) {
 				vals[times[i].idx].t = times[i].cyc * T + times[i].off;
