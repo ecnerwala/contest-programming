@@ -1200,6 +1200,7 @@ int main() {
 		int N = std::uniform_int_distribution<int>(1, 20)(mt);
 		int64_t L = std::uniform_int_distribution<int64_t>(2, 300)(mt);
 		int64_t C = std::uniform_int_distribution<int64_t>(1, L-1)(mt);
+		int64_t T = std::uniform_int_distribution<int64_t>(1, L-1)(mt);
 	}
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
