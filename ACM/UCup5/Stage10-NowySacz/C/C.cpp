@@ -1013,6 +1013,7 @@ int main() {
 		int64_t t, l; std::cin >> t >> l;
 		int64_t cyc = t / T;
 		int64_t val = t % T;
+		vals[i] = {val, cyc, l};
 	}
 
 	return 0;
