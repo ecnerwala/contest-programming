@@ -1022,7 +1022,8 @@ int main() {
 		vals[i].off = i;
 	}
 	T = N;
-	std::sort(vals.begin(), vals.end(), [&])
+	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
+	});
 
 	return 0;
 }
