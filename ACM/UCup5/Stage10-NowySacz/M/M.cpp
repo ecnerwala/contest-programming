@@ -9,7 +9,7 @@ int main() {
 	ld P; std::cin >> P;
 
 	for (int f = 0; f < M; f++) {
-		int a, b, s, t; std::cin >> a >> b >> s >> t; a--;
+		int a, b, s, t; std::cin >> a >> b >> s >> t; a--, b--;
 	}
 
 	return 0;
