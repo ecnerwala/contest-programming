@@ -1059,7 +1059,7 @@ int main() {
 				times[i] = {cyc, val, i};
 			}
 			std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
-				return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
+				return std::tie(a.off) < std::tie(b.off);
 			});
 			T = N;
 			for (int i = 0; i < N; i++) {
