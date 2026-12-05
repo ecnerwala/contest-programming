@@ -1089,7 +1089,35 @@ int main() {
 				}
 				cur_t = nxt_t;
 			};
-			if (cnd_i == max_cnd) {
+			} else if (cnd_j == max_cnd) {
+				// Move to dp_val[j]
+				j--;
+				int64_t nxt_t = vals[j].t;
+				std::cerr << "case j " << j << ' ' << nxt_t << '\n';
+				assert(nxt_t < cur_t);
+				move_to(nxt_t + 1);
+				// Now, just set ourselves 
+				cur_tokens += vals[j].l;
+				if (cur_tokens <= L && dp_val[j] != INF) {
+					auto a = layout.get_point(int(vals[j].t % T));
+					assert(seg[a] == INF);
+					// Add in the cost for all extra copies
+					seg[a] = dp_val[j] + (vals[j].t / T);
+					a.for_parents_up(update_node);
+				}
+				// set without calling move_to
+				cur_t = nxt_t;
+			} else if (cnd_k == max_cnd) {
+				// Remove k from the range
+				k--;
+				int64_t nxt_t = vals[k].t - T;
+				std::cerr << "case k " << k << ' ' << nxt_t << '\n';
+				assert(nxt_t < cur_t);
+				move_to(nxt_t + 1);
+				cur_tokens -= vals[k].l;
+				// not necessary really
+				move_to(nxt_t);
+			} else if (cnd_i == max_cnd) {
 				i--;
 				// Query at time 
 				int64_t nxt_t = i >= 0 ? vals[i].t + T : 0;
@@ -1125,35 +1153,6 @@ int main() {
 				} else {
 					dp_val[i] = cost;
 				}
-			} else if (cnd_j == max_cnd) {
-				// Move to dp_val[j]
-				j--;
-				int64_t nxt_t = vals[j].t;
-				std::cerr << "case j " << j << ' ' << nxt_t << '\n';
-				assert(nxt_t < cur_t);
-				move_to(nxt_t + 1);
-				// Now, just set ourselves 
-				cur_tokens += vals[j].l;
-				if (cur_tokens <= L && dp_val[j] != INF) {
-					auto a = layout.get_point(int(vals[j].t % T));
-					assert(seg[a] == INF);
-					// Add in the cost for all extra copies
-					seg[a] = dp_val[j] + (vals[j].t / T);
-					a.for_parents_up(update_node);
-				}
-				// set without calling move_to
-				cur_t = nxt_t;
-			} else if (cnd_k == max_cnd) {
-				// Remove k from the range
-				k--;
-				int64_t nxt_t = vals[k].t - T;
-				std::cerr << "case k " << k << ' ' << nxt_t << '\n';
-				assert(nxt_t < cur_t);
-				move_to(nxt_t + 1);
-				cur_tokens -= vals[k].l;
-				// not necessary really
-				move_to(nxt_t);
-			} else assert(false);
 		}
 	}
 
