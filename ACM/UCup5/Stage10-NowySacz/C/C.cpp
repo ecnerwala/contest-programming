@@ -1070,7 +1070,10 @@ int main() {
 		for (int i = 0; i < N-1; i++) {
 			assert(vals[i].t < vals[i+1].t);
 		}
+		std::cerr << "new numbering" << '\n';
+		for (int i = 0; i < N; i++) {
 			std::cerr << vals[i].t << ' ' << vals[i].l << '\n';
+		}
 
 		wala::seg_tree::in_order_layout layout(N);
 		const int64_t INF = 1e18;
