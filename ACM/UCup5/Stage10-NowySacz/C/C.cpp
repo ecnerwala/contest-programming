@@ -1004,7 +1004,7 @@ int main() {
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
 	for (int i = 0; i < N; i++) {
-		int t, l; std::cin >> t >> l;
+		int64_t t, l; std::cin >> t >> l;
 	}
 
 	return 0;
