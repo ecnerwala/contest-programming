@@ -1037,6 +1037,7 @@ int main() {
 				dp[i] = std::min(dp[i], dp[i+1] + extra);
 			}
 		}
+		return dp[0];
 	};
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
