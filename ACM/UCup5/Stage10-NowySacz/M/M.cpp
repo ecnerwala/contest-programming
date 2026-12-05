@@ -29,9 +29,7 @@ int main() {
 		t >>= 1;
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
-			if (cur_prob < locs[l].prob) {
-			}
-			while (!locs[l].empty() && cur_prob > ) {
+			if (cur_prob >= locs[l].prob) {
 			}
 		} else {
 			if (t > E) {
