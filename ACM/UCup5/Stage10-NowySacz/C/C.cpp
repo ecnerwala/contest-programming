@@ -1105,6 +1105,7 @@ int main() {
 					if (hi > T) {
 						layout.get_range(lo, int(T));
 					} else {
+						layout.get_range(lo, hi);
 					}
 				}
 
