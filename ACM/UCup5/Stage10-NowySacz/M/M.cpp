@@ -23,6 +23,7 @@ int main() {
 	std::vector<int> a(N, {E, 0});
 	std::vector<int> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
+		bool is_landing = t / 2;
 	}
 
 	return 0;
