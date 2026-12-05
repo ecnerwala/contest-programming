@@ -1045,9 +1045,10 @@ int main() {
 			// at most 1 max, since the things are distinct mod T
 			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
 			if (cnd_i == max_cnd) {
+				i--;
 				// Query at time 
 			} else if (cnd_j == max_cnd) {
-				// Move to in
+				// Move to dp_val[j]
 			} else if (cnd_k == max_cnd) {
 			} else assert(false);
 		}
