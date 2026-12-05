@@ -1045,7 +1045,7 @@ int main() {
 			int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
 			// at most 1 max, since the things are distinct mod T
 			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
-			auto move_to = [&]() {
+			auto move_to = [&](int nxt_t) {
 			};
 			if (cnd_i == max_cnd) {
 				i--;
