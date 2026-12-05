@@ -1035,7 +1035,8 @@ int main() {
 	{
 		int64_t cur_t = vals[N-1].t + T;
 		int i = N, j = N, k = N;
-		while (j < N && vals[j].t < cur_t + T) j++;
+		while (true) {
+		}
 	}
 
 	return 0;
