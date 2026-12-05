@@ -1182,6 +1182,7 @@ int main() {
 						int hi = int(t_hi - t_lo / T * T);
 						assert(lo < T && hi < 2 * T);
 						if (hi > T) {
+							auto c1 = query_seg(lo, int(T));
 							cost = std::min(query_seg(lo, int(T)), query_seg(0, int(hi - T)));
 						} else {
 							cost = query_seg(lo, hi);
