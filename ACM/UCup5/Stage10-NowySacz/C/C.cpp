@@ -1009,29 +1009,28 @@ int main() {
 	};
 	std::vector<val_t> vals(N);
 	for (auto& [t, l] : vals) std::cin >> t >> l;
-	struct instant_t {
-		int64_t cyc;
-		int64_t off;
-		int64_t idx;
-	};
-	std::vector<instant_t> times(N);
-	for (int i = 0; i < N; i++) {
-		int64_t t = vals[i].t;
-		int64_t cyc = t / T;
-		int64_t val = t % T;
-		times[i] = {cyc, val, i};
+	{
+		struct instant_t {
+			int64_t cyc;
+			int64_t off;
+			int64_t idx;
+		};
+		std::vector<instant_t> times(N);
+		for (int i = 0; i < N; i++) {
+			int64_t t = vals[i].t;
+			int64_t cyc = t / T;
+			int64_t val = t % T;
+			times[i] = {cyc, val, i};
+		}
+		std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
+			return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
+		});
+		T = N;
+		for (int i = 0; i < N; i++) {
+			times[i].off = i;
+			vals[times[i].idx].t = times[i].cyc * T + times[i].off;
+		}
 	}
-	std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
-		return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
-	});
-	T = N;
-	for (int i = 0; i < N; i++) {
-		times[i].off = i;
-		vals[times[i].idx].t = times[i].cyc * T + times[i].off;
-	}
-	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
-		return std::tie(a.cyc, a.off) < std::tie(b.cyc, b.off);
-	});
 
 	return 0;
 }
