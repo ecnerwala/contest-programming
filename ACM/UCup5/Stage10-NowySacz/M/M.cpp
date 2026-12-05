@@ -18,9 +18,6 @@ int main() {
 	std::reverse(evts.begin(), evts.end());
 	struct stack_t {
 	};
-	struct val_t {
-		ld prob;
-	};
 	std::vector<val_t> locs(N, {0.});
 	locs[N-1] = {E, 1.};
 	std::vector<int> flight_prob(M, 0);
