@@ -1018,6 +1018,9 @@ int main() {
 			pref_cnt[vals[i].t+1] += 1;
 			pref_toks[vals[i].t+1] += vals[i].l;
 		}
+		for (int i = 0; i < MAX_T; i++) {
+			dp[i+1] = dp[i];
+		}
 		std::vector<int> dp(MAX_T + 1);
 	};
 
