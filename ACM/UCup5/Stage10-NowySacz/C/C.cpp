@@ -1093,6 +1093,7 @@ int main() {
 				}();
 				if (j == N) {
 					cost = -1;
+				} else {
 				}
 
 				if (i == -1) {
