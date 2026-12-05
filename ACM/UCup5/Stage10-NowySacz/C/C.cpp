@@ -1037,6 +1037,7 @@ int main() {
 				dp[i] = std::min(dp[i], dp[i+1] + extra);
 			}
 		}
+		if (dp[0] == INF)
 		return dp[0];
 	};
 
