@@ -17,6 +17,9 @@ int main() {
 	std::sort(evts.begin(), evts.end());
 	std::reverse(evts.begin(), evts.end());
 	struct stack_t {
+		int t;
+		ld prob;
+		ld tot_prob;
 	};
 	std::vector<std::vector<stack_t>> locs(N);
 	locs[N-1] = {E, 1.};
@@ -30,6 +33,7 @@ int main() {
 			if (t > E) {
 				flight_prob[f] = 0;
 			} else {
+				locs[l].empty() ? 0, locs[l].
 				assert(t <= locs[l].cur_t);
 				locs[l].prob;
 			}
