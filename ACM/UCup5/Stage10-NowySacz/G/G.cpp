@@ -13,9 +13,10 @@ int main() {
 	}
 
 	const int V = N * M;
-	std::vector<int> vis(V);
+	std::vector<int> vis(V, 0);
 	// returns how much extra this guy wants
 	[&](this auto&& self, int cur) -> int {
+		for (int nxt : adj)
 	};
 
 	return 0;
