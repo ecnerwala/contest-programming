@@ -32,7 +32,7 @@ int main() {
 			vis[nxt] = true;
 		}
 		return v;
-	}(st);
+	}(R * M + C);
 
 	return 0;
 }
