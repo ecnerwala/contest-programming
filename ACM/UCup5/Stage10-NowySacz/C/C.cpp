@@ -1089,10 +1089,9 @@ int main() {
 				assert(nxt_t <= cur_t);
 				if (i != -1) assert(nxt_t < cur_t);
 				move_to(nxt_t);
-				int64_t cost = [&]() -> int64_t {
-				}();
+				int64_t cost;
 				if (j == N) {
-					cost = -1;
+					cost = 0;
 				} else {
 				}
 
