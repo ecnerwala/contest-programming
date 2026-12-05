@@ -1064,20 +1064,20 @@ int main() {
 				assert(nxt_t <= cur_t);
 				if (cur_tokens == 0) {
 					// don't need to do anything; strictly, could go delete everything
-					return;
-				}
-				assert(cur_tokens > 0);
-				assert(cur_t - nxt_t <= T);
-				if (cur_tokens > L-C) {
-					// we need to remove everything in nxt_t .. cur_t
-					int lo = int(nxt_t - nxt_t / T * T);
-					int hi = int(cur_t - nxt_t / T * T);
-					assert(lo < T && hi < 2*T);
-					if (hi > T) {
-						clear_seg(lo, int(T));
-						clear_seg(0, int(hi - T));
-					} else {
-						clear_seg(lo, hi);
+				} else {
+					assert(cur_tokens > 0);
+					assert(cur_t - nxt_t <= T);
+					if (cur_tokens > L-C) {
+						// we need to remove everything in nxt_t .. cur_t
+						int lo = int(nxt_t - nxt_t / T * T);
+						int hi = int(cur_t - nxt_t / T * T);
+						assert(lo < T && hi < 2*T);
+						if (hi > T) {
+							clear_seg(lo, int(T));
+							clear_seg(0, int(hi - T));
+						} else {
+							clear_seg(lo, hi);
+						}
 					}
 				}
 				cur_t = nxt_t;
