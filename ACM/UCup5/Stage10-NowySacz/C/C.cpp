@@ -1055,8 +1055,8 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				int64_t t = vals[i].t;
 				int64_t cyc = t / T;
-				int64_t val = t % T;
-				times[i] = {cyc, val, i};
+				int64_t off = t % T;
+				times[i] = {cyc, off, i};
 			}
 			std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
 				return a.off < b.off;
