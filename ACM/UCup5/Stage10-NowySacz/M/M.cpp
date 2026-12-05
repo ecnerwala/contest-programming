@@ -18,7 +18,6 @@ int main() {
 	std::reverse(evts.begin(), evts.end());
 	struct val_t {
 		int cur_t;
-		int cur_t;
 	};
 	std::vector<int> a(N);
 	for (auto [t, l, f] : evts) {
