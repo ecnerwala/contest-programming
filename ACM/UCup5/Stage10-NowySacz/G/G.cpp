@@ -4,7 +4,8 @@
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	int N, M; std::cin >> N >> M;
+	int N, M, R, C; std::cin >> N >> M >> R >> C;
+	std::vector<std::string> G(N);
 
 	return 0;
 }
