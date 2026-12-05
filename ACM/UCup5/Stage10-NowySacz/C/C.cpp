@@ -1025,7 +1025,6 @@ int main() {
 		return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
 	});
 	for (int i = 0; i < N; i++) {
-		vals[i].off = i;
 	}
 	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
 		return std::tie(a.cyc, a.off) < std::tie(b.cyc, b.off);
