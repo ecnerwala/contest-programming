@@ -25,6 +25,9 @@ int main() {
 	for (auto [t, l, f] : evts) {
 		bool is_start = t & 1;
 		t >>= 1;
+		if (is_start) {
+		} else {
+		}
 	}
 
 	return 0;
