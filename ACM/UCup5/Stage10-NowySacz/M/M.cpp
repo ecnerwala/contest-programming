@@ -9,6 +9,7 @@ int main() {
 	ld P; std::cin >> P;
 
 	struct evt_t {
+		int t;
 		int loc;
 	};
 	for (int f = 0; f < M; f++) {
