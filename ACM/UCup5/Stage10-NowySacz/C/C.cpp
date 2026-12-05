@@ -1117,6 +1117,7 @@ int main() {
 				cur_tokens += vals[j].l;
 				if (cur_tokens <= L && dp_val[j] != INF) {
 					int64_t cost = dp_val[j];
+					layout.get_point(vals[j].t % L);
 				}
 				// set without calling move_to
 				cur_t = nxt_t;
