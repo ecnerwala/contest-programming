@@ -12,12 +12,14 @@ int main() {
 		assert(int(r.size()) == M);
 	}
 
+	const int ST = (R * M + C);
 	const int V = N * M;
 	std::vector<int> vis(V, 0);
 	// returns how much extra this guy wants
 	const std::array<int, 4> mx{-1, 0, +1, 0};
 	const std::array<int, 4> my{0, -1, 0, +1};
 	[&](this auto&& self, int cur) -> int {
+		if (c)
 		char c = G[cur/M][cur%M];
 		assert(c != 'X');
 		assert(!vis[cur]);
@@ -32,7 +34,7 @@ int main() {
 			vis[nxt] = true;
 		}
 		return v;
-	}(R * M + C);
+	}(ST);
 
 	return 0;
 }
