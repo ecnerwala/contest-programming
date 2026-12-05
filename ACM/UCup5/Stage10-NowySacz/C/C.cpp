@@ -1052,6 +1052,9 @@ int main() {
 				assert(nxt_t <= cur_t);
 				if (cur_tokens == 0) {
 					// don't need to do anything; strictly, could go delete everything
+					return;
+				}
+				assert(cur_tokens >= 0);
 				} else if (cur_tokens > L - C) {
 					assert(cur_t - nxt_t)
 				} else {
