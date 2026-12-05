@@ -1034,7 +1034,7 @@ int main() {
 				dp[i] = dp[i+1];
 			}
 			if (val <= limit) {
-				dp[i] = std::min(dp[i], dp[i+1] )
+				dp[i] = std::min(dp[i], dp[i+1] + extra);
 			}
 		}
 	};
