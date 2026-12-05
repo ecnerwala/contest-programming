@@ -1031,6 +1031,7 @@ int main() {
 			int extra = (pref_cnt[i+1] - pref_cnt[i] == 0);
 			limit -= extra * C;
 			if (extra) {
+				dp[i] = dp[i+1];
 			}
 			if (val <= limit) {
 				dp[i] = std::min(dp[i], dp[i+1] )
