@@ -8,6 +8,7 @@ int main() {
 	for (int i = 0; i < N; i++) {
 		int t; std::cin >> t;
 		if (t > T) continue;
+		int num_distract = T+1 - t;
 	}
 
 	return 0;
