@@ -1060,6 +1060,7 @@ int main() {
 				// Remove k from the range
 				k--;
 				int64_t nxt_t = vals[k].t - T;
+				// move from cur_t -> nxt_t
 			} else assert(false);
 		}
 	}
