@@ -1016,6 +1016,8 @@ int main() {
 		std::vector<int64_t> pref_toks(MAX_T + 1);
 		for (int i = 0; i < T; i++) {
 		}
+		for (int i = 0; i < T; i++) {
+		}
 	};
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
