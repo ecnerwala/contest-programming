@@ -1022,7 +1022,8 @@ int main() {
 			pref_cnt[i+1] += pref_cnt[i];
 			pref_toks[i+1] += pref_toks[i];
 		}
-		std::vector<int> dp(MAX_T + 1);
+		const int INF = N+1;
+		std::vector<int> dp(MAX_T + 1, INF);
 		dp[MAX_T] = 0;
 		for (int i = MAX_T - T; i >= 0; i--) {
 		}
