@@ -1005,6 +1005,7 @@ int main() {
 	std::cin >> N >> C >> L >> T;
 	struct val_t {
 		int off;
+		int64_t t;
 	};
 	std::vector<
 	for (int i = 0; i < N; i++) {
