@@ -1031,6 +1031,8 @@ int main() {
 			if (pref_cnt[i+1] - pref_cnt[i] == 0) {
 				limit -= C;
 			}
+			if (val <= limit) {
+			}
 			if (pref_toks[i] -)
 		}
 	};
