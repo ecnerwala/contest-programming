@@ -13,7 +13,7 @@ int main() {
 	}
 
 	const int V = N * M;
-	std::vector<int> vis(N*M);
+	std::vector<int> vis(V);
 	[&](this auto&& self, int cur) -> int {
 	};
 
