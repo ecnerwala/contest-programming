@@ -38,7 +38,7 @@ int main() {
 				flight_prob[f] = 0;
 			} else {
 				assert(t <= locs[l].t);
-				locs[l].t - t
+				(locs[l].t - t)
 				flight_prob[f] = locs[l].tot_prob;
 			}
 		}
