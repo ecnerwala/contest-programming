@@ -1101,6 +1101,8 @@ int main() {
 				move_to(nxt_t + 1);
 				// Now, just set ourselves 
 				cur_tokens += vals[j].l;
+				if (cur_tokens <= L) {
+				}
 			} else if (cnd_k == max_cnd) {
 				// Remove k from the range
 				k--;
