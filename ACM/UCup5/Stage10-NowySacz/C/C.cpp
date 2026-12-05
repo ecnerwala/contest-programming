@@ -1101,6 +1101,7 @@ int main() {
 					assert(t_hi - t_lo <= T);
 					int lo = int(t_lo % T);
 					int hi = int(t_hi - t_lo / T * T);
+					assert(lo < T && hi < 2 * T);
 				}
 
 				if (i == -1) {
