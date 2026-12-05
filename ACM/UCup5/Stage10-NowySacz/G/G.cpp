@@ -34,6 +34,7 @@ int main() {
 			if (G[nx][ny] == 'X' || vis[nxt]) continue;
 			ops.push_back(mv[dir]);
 			int cnt = self(nxt);
+			// add on our trip into there
 			cnt++, cnt %= 3;
 			ops.push_back(mv[dir^2]);
 			v++, v %= 3;
