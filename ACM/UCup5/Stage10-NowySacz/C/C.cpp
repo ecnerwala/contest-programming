@@ -1118,6 +1118,7 @@ int main() {
 				if (cur_tokens <= L && dp_val[j] != INF) {
 					auto a = layout.get_point(int(vals[j].t % T));
 					assert(seg[a] == INF);
+					// Add in the cost for all extra copies
 					seg[a] = dp_val[j] + (vals[j].t / T);
 					a.for_parents_up(update_node);
 				}
