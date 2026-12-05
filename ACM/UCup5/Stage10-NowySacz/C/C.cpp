@@ -1043,7 +1043,9 @@ int main() {
 		rng.for_each([&](this auto&& self, auto a) -> void {
 			if (seg[a] == INF) return;
 			seg[a] = INF;
+			if (a > )
 		});
+		rng.for_parents_up(update_node);
 	};
 
 	std::vector<int64_t> dp_val(N);
