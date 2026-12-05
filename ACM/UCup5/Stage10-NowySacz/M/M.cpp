@@ -42,7 +42,7 @@ int main() {
 			ld cur_prob = flight_prob[f];
 			if (cur_prob >= locs[l].prob) {
 				// Now, we get some extra benefit for being early
-				ld p_late = pow_P(locs[l].t - t);
+				ld p_late = pow_P(locs[l].t + 1 - t);
 				ld p_early = 1 - p_late;
 				ld p_us = 1 - p_late;
 				bool prob_make = locs[l].t - cur_prob;
