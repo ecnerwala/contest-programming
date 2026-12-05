@@ -8,7 +8,7 @@ int main() {
 	int N, M, E; std::cin >> N >> M >> E;
 	ld P; std::cin >> P;
 
-	auto pow_P = [&](int l) -> ld {
+	auto pow_P = [&](this auto&& self, int l) -> ld {
 		assert(l >= 0);
 		ld r = 1;
 	};
