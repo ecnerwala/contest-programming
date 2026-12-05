@@ -1203,7 +1203,7 @@ int main() {
 		}
 	};
 
-	std::mt19937 mt(48);
+	std::mt19937 mt(49);
 	for (int z = 0; z < 10000; z++) {
 		std::cerr << "testing " << z << '\n';
 		int N = std::uniform_int_distribution<int>(1, 20)(mt);
