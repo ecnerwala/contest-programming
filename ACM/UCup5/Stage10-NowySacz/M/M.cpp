@@ -21,6 +21,7 @@ int main() {
 		ld prob;
 	};
 	std::vector<int> a(N, {E, 0});
+	std::vector<int> flight_prob(N);
 	for (auto [t, l, f] : evts) {
 	}
 
