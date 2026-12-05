@@ -12,7 +12,7 @@ int main() {
 	for (int f = 0; f < M; f++) {
 		int a, b, s, t; std::cin >> a >> b >> s >> t; a--, b--;
 		evts.push_back({2*a+0, s, f});
-		evts.push_back({2*a+1, s, f});
+		evts.push_back({2*b+1, s, f});
 	}
 
 	return 0;
