@@ -1138,7 +1138,7 @@ int main() {
 					}
 					cur_t = nxt_t;
 				};
-				} else if (cnd_k == max_cnd) {
+				if (cnd_k == max_cnd) {
 					// Remove k from the range
 					k--;
 					int64_t nxt_t = vals[k].t - T;
