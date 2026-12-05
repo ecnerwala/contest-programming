@@ -62,12 +62,7 @@ int main() {
 			std::cerr << f << ' ' << flight_prob[f] << '\n';
 		}
 	}
-	int l = 0;
-	int t = 0;
-	ld p_late = pow_P(locs[0].t + 1 - t);
-	ld p_early = 1 - p_late;
-	ld v = p_early * locs[l].prob + p_late * locs[l].tot_prob;
-	std::cout << std::fixed << std::setprecision(20) << v << '\n';
+	std::cout << std::fixed << std::setprecision(20) << locs[0].prob << '\n';
 
 	return 0;
 }
