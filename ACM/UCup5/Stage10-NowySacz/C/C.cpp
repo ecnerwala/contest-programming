@@ -1028,10 +1028,10 @@ int main() {
 		for (int64_t i = MAX_T - T; i >= 0; i--) {
 			int64_t val = pref_toks[i+T] - pref_toks[i];
 			int64_t limit = L;
-			if (pref_cnt[i+1] - pref_cnt[i] == 0) {
-				limit -= C;
-			}
+			int extra = (pref_cnt[i+1] - pref_cnt[i] == 0);
+			limit -= extra * C;
 			if (val <= limit) {
+				dp[i] = std::min(dp[i], )
 			}
 		}
 	};
