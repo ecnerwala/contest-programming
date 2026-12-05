@@ -1092,6 +1092,7 @@ int main() {
 				int64_t cost = [&]() -> int64_t {
 				}();
 				if (j == N) {
+					cost = -1;
 				}
 
 				if (i == -1) {
