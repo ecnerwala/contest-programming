@@ -1064,8 +1064,9 @@ int main() {
 			T = 0;
 			for (int i = 0, j = 0; i < N; i = j) {
 				int64_t v = times[i].off;
-				while (j < N && times[j].off == v)
-				times[i].off = i;
+				while (j < N && times[j].off == v) {
+					times[j++].off = T;
+				}
 				T++;
 			}
 			for (int i = 0; i < N; i++) {
