@@ -1006,12 +1006,6 @@ int main() {
 		int64_t l;
 	};
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> void {
-	};
-
-	int N; int64_t C, L, T;
-	std::cin >> N >> C >> L >> T;
-	std::vector<val_t> vals(N);
-	for (auto& [t, l] : vals) std::cin >> t >> l;
 	{
 		struct instant_t {
 			int64_t cyc;
@@ -1160,5 +1154,11 @@ int main() {
 		}
 	}
 
+	};
+
+	int N; int64_t C, L, T;
+	std::cin >> N >> C >> L >> T;
+	std::vector<val_t> vals(N);
+	for (auto& [t, l] : vals) std::cin >> t >> l;
 	return 0;
 }
