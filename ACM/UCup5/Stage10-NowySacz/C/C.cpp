@@ -1102,7 +1102,7 @@ int main() {
 
 				if (i == -1) {
 					if (cost == INF) std::cout << "NIE" << '\n';
-					std::cout << cost << '\n';
+					else std::cout << cost << '\n';
 					break;
 				} else {
 					dp_val[i] = cost;
