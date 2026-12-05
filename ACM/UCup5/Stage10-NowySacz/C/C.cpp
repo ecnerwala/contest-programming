@@ -1008,7 +1008,7 @@ int main() {
 		int64_t cyc;
 		int64_t l;
 	};
-	std::vector<
+	std::vector<val_t> vals(N);
 	for (int i = 0; i < N; i++) {
 		int64_t t, l; std::cin >> t >> l;
 		int64_t cyc = t / T;
