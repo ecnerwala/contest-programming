@@ -1108,7 +1108,6 @@ int main() {
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
 				cur_tokens -= vals[j].l;
-				// move from cur_t -> nxt_t
 			} else assert(false);
 		}
 	}
