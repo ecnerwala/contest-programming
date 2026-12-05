@@ -10,7 +10,11 @@ int main() {
 
 	auto pow_P = [&](this auto&& self, int l) -> ld {
 		assert(l >= 0);
-		ld r = 1;
+		if (l == 0) return 1;
+		if (l == 1) return P;
+		if (l & 1) return P * self(l-1);
+		ld r = self(l/2);
+		return r * r;
 	};
 
 	std::vector<std::tuple<int, int, int>> evts; evts.reserve(2*M+2);
