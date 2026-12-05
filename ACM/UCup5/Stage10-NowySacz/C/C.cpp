@@ -1054,7 +1054,7 @@ int main() {
 					// don't need to do anything; strictly, could go delete everything
 					return;
 				}
-				assert(cur_tokens >= 0);
+				assert(cur_tokens > 0);
 				cur_t = nxt_t;
 			};
 			if (cnd_i == max_cnd) {
