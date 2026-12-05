@@ -1005,6 +1005,7 @@ int main() {
 	std::cin >> N >> C >> L >> T;
 	for (int i = 0; i < N; i++) {
 		int64_t t, l; std::cin >> t >> l;
+		t / T;
 	}
 
 	return 0;
