@@ -8,5 +8,9 @@ int main() {
 	int N, M, E; std::cin >> N >> M >> E;
 	ld P; std::cin >> P;
 
+	for (int f = 0; f < M; f++) {
+		int a, b, s, t; std::cin >> a >> b >> s >> t; a--;
+	}
+
 	return 0;
 }
