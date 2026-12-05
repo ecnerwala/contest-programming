@@ -1103,6 +1103,7 @@ int main() {
 					int hi = int(t_hi - t_lo / T * T);
 					assert(lo < T && hi < 2 * T);
 					if (hi > T) {
+						layout.get_range();
 					} else {
 					}
 				}
