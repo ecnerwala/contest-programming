@@ -47,6 +47,8 @@ int main() {
 		}
 		return v;
 	}(ST);
+	if (v_st == 0) {
+	}
 
 	return 0;
 }
