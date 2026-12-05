@@ -1195,8 +1195,9 @@ int main() {
 		}
 	};
 
-	std::mt19937 mt(48):
+	std::mt19937 mt(48);
 	while (true) {
+		int N = std::uniform_int_distribution<int>(1, 20)(mt);
 	}
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
