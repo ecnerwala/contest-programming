@@ -1058,7 +1058,7 @@ int main() {
 
 	std::vector<int64_t> dp_val(N, INF);
 	{
-		int64_t cur_t = vals[N-1].t + T;
+		int64_t cur_t = vals[N-1].t + T + 1;
 		int i = N, j = N, k = N;
 		int64_t cur_tokens = 0;
 		while (true) {
