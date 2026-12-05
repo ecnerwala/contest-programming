@@ -1063,6 +1063,7 @@ int main() {
 			});
 			T = 0;
 			for (int i = 0, j = 0; i < N; i = j) {
+				T++;
 				times[i].off = i;
 			}
 			for (int i = 0; i < N; i++) {
