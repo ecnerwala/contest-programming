@@ -1195,7 +1195,7 @@ int main() {
 		}
 	};
 
-	std::mt19937 mt(480;)
+	std::mt19937 mt(48):
 	while (true) {
 	}
 	int N; int64_t C, L, T;
