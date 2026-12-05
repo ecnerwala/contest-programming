@@ -1000,6 +1000,13 @@ struct circular_layout {
 
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
+	int N; int64_t C, L, T;
+	std::cin >> N >> C >> L >> T;
+	struct val_t {
+		int64_t t;
+		int64_t l;
+	};
+	std::vector<val_t> vals(N);
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T) -> void {
 	};
