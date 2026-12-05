@@ -1006,6 +1006,9 @@ int main() {
 		int64_t l;
 	};
 	auto slow = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
+		for (int i = 0; i < N-1; i++) {
+			assert(vals[i].t < vals[i+1].t);
+		}
 		// Try every time T
 		int64_t MAX_T = vals[N-1].t + T;
 		std::vector<int> pref_cnt(MAX_T + 1);
