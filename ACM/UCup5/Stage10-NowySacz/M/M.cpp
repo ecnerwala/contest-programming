@@ -20,7 +20,7 @@ int main() {
 		int cur_t;
 		ld prob;
 	};
-	std::vector<int> a(N);
+	std::vector<int> a(N, {E, 0});
 	for (auto [t, l, f] : evts) {
 	}
 
