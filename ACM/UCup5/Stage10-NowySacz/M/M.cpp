@@ -32,6 +32,7 @@ int main() {
 		} else {
 			if (t > E) {
 				flight_prob[f] = 0;
+				continue;
 			}
 		}
 	}
