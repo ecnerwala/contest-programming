@@ -1038,7 +1038,11 @@ int main() {
 	auto update_node = [&](wala::seg_tree::point a) -> void {
 		seg[a] = std::min(seg[a.c(0)], seg[a.c(1)]);
 	};
-	auto clear_seg = [&]()
+	auto clear_seg = [&](int lo, int hi) -> void {
+		auto rng = layout.get_range(lo, hi);
+		rng.for_each([&](this auto&& self, auto a) -> void {
+		});
+	};
 
 	std::vector<int64_t> dp_val(N);
 	{
