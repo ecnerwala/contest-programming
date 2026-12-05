@@ -1027,6 +1027,7 @@ int main() {
 		dp[MAX_T] = 0;
 		for (int64_t i = MAX_T - T; i >= 0; i--) {
 			int64_t val = pref_toks[i+T] - pref_toks[i];
+			int64_t limit = L;
 			if (pref_cnt[i+1] - pref_cnt[i] == 1) {
 			}
 			if (pref_toks[i] -)
