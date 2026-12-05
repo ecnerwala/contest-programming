@@ -1074,8 +1074,8 @@ int main() {
 					int hi = int(cur_t - nxt_t / T * T);
 					assert(lo < T && hi < 2*T);
 					if (hi > T) {
-						clear_seg(lo, T);
-						clear_seg(0, hi - T);
+						clear_seg(lo, int(T));
+						clear_seg(0, int(hi - T));
 					} else {
 						clear_seg(lo, hi);
 					}
