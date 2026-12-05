@@ -1091,7 +1091,7 @@ int main() {
 				move_to(nxt_t);
 				int64_t cost = [&]() -> int64_t {
 				}();
-				if (j == N) {
+				if (j == k) {
 					cost = -1;
 				}
 
