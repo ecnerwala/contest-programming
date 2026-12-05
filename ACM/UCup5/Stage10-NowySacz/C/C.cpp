@@ -1046,16 +1046,19 @@ int main() {
 			if (cnd_i == max_cnd) {
 				i--;
 				// Query at time 
-				int64_t t = i == -1 ? vals[i].t + T : 0;
-				assert(t <= cur_t);
+				int64_t nxt_t = i == -1 ? vals[i].t + T : 0;
+				assert(nxt_t <= cur_t);
 				if (i == -1) {
 					break;
 				}
 			} else if (cnd_j == max_cnd) {
 				// Move to dp_val[j]
+				j--;
+				int64_t nxt_t = vals[j].t;
 			} else if (cnd_k == max_cnd) {
 				// Remove k from the range
 				k--;
+				int64_t nxt_t = vals[j].t;
 			} else assert(false);
 		}
 	}
