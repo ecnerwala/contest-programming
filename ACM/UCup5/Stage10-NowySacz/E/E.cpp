@@ -11,6 +11,9 @@ int main() {
 	for (int i = 0; i < N; i++) pref[i+1] = pref[i] + (A[i] == i);
 
 	std::vector<std::pair<int, int>> fix; fix.reserve(N);
+	for (int i = 0; i < N; i++) {
+		fix.push_back({i + A[i], std::abs(i - A[i])});
+	}
 
 	return 0;
 }
