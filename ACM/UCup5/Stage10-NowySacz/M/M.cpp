@@ -47,6 +47,7 @@ int main() {
 					ld p_early = 1 - p_late;
 					locs[l].tot_prob = p_early * locs[l].prob + p_late * locs[l].tot_prob;
 				}
+				locs[l].prob = cur_prob;
 			}
 		} else {
 			if (t > E) {
