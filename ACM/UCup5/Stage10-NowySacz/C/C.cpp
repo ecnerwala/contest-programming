@@ -1109,7 +1109,7 @@ int main() {
 				int64_t nxt_t = vals[k].t - T;
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
-				cur_tokens -= vals[j].l;
+				cur_tokens -= vals[k].l;
 			} else assert(false);
 		}
 	}
