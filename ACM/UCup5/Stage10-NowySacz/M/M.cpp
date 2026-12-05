@@ -21,6 +21,7 @@ int main() {
 		ld prob;
 	};
 	std::vector<val_t> locs(N, {E, 0.});
+	locs[N-1] = {E, 1.};
 	std::vector<int> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
 		bool is_start = t & 1;
