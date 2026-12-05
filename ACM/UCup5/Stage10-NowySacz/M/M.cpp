@@ -28,7 +28,7 @@ int main() {
 		bool is_start = t & 1;
 		t >>= 1;
 		if (is_start) {
-			// update 
+			ld cur_prob = flight_prob[t];
 		} else {
 		}
 	}
