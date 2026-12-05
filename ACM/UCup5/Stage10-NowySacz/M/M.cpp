@@ -45,6 +45,7 @@ int main() {
 				if (t < locs[l].t) {
 					ld p_late = pow_P(locs[l].t - t);
 					ld p_early = 1 - p_late;
+					locs[l].tot_prob = locs[l].prob + p_late * locs[l].tot_prob;
 					bool prob_make = locs[l].t - cur_prob;
 				}
 			}
