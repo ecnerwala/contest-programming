@@ -47,7 +47,7 @@ int main() {
 		}
 		return v;
 	}(ST);
-	if (v_st == 2) {
+	if (v_st == 1) {
 		// visit something 3 more times
 		int cur = ST;
 		for (int dir = 0; dir < 4; dir++) {
