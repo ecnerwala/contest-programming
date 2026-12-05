@@ -1047,6 +1047,9 @@ int main() {
 				i--;
 				// Query at time 
 				int64_t t = i == -1 ? vals[i].t + T : 
+				if (i == -1) {
+					break;
+				}
 			} else if (cnd_j == max_cnd) {
 				// Move to dp_val[j]
 			} else if (cnd_k == max_cnd) {
