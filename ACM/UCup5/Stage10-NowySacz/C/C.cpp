@@ -1007,6 +1007,7 @@ int main() {
 	};
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> void {
 	};
+
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
 	std::vector<val_t> vals(N);
