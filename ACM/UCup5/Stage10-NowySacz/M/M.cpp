@@ -40,13 +40,14 @@ int main() {
 		assert(t <= locs[l].t);
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
-			if (cur_prob >= locs[l].prob) {
+			if (cur_prob > locs[l].prob) {
 				// Now, we get some extra benefit for being early
 				if (t < locs[l].t) {
 					ld p_late = pow_P(locs[l].t - t);
 					ld p_early = 1 - p_late;
 					locs[l].tot_prob = p_early * locs[l].prob + p_late * locs[l].tot_prob;
 				}
+				locs[l].t = t;
 				locs[l].prob = cur_prob;
 			}
 		} else {
