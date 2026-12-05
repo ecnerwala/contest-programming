@@ -1156,7 +1156,7 @@ int main() {
 					// Now, just set ourselves 
 					cur_tokens += vals[j].l;
 					if (cur_tokens > L) {
-					if (cur_tokens <= L && dp_val[j] != INF) {
+					} else if (cur_tokens <= L && dp_val[j] != INF) {
 						auto a = layout.get_point(int(vals[j].t % T));
 						assert(seg[a] == INF);
 						// Add in the cost for all extra copies
