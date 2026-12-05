@@ -20,12 +20,14 @@ int main() {
 	[&](this auto&& self, int cur) -> int {
 		char c = G[cur/M][cur%M];
 		assert(c != 'X');
+		assert(!vis[cur]);
 		for (int dir = 0; dir < 4; dir++) {
 			int nx = cur / M + (mx[dir]);
 			int ny = cur % M + (my[dir]);
 			if (!(0 <= nx && nx < N && 0 <= ny && ny < M)) continue;
 			int nxt = nx * M + ny;
 			if (G[nx][ny] == 'X' || vis[nxt]) continue;
+			vis[nxt] = true;
 		}
 	};
 
