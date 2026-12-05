@@ -1059,8 +1059,7 @@ int main() {
 				if (cur_tokens > L-C) {
 					// we need to remove everything in nxt_t .. cur_t
 					int lo = int(nxt_t - nxt_t / T * T);
-					int cyc = nxt_t / T;
-					int off = nxt_t % T;
+					int hi = int(cur_t - nxt_t / T * T);
 				}
 				cur_t = nxt_t;
 			};
