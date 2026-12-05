@@ -1125,7 +1125,7 @@ int main() {
 					move_to(nxt_t + 1);
 					cur_tokens -= vals[k].l;
 					// not necessary really
-					move_to(nxt_t);
+					//move_to(nxt_t);
 				} else if (cnd_i == max_cnd) {
 					i--;
 					// Query at time 
