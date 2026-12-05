@@ -1032,7 +1032,12 @@ int main() {
 		}
 	}
 
-	for (int i = 0, j = 0; i < N; i++) {
+	{
+		int64_t cur_t = 0;
+		int i = 0, j = 0;
+		while (j < N && vals[j].t < cur_t + T) j++;
+		for (int i = 0, j = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
