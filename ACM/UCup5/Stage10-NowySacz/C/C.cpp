@@ -1042,8 +1042,8 @@ int main() {
 		auto rng = layout.get_range(lo, hi);
 		rng.for_each([&](this auto&& self, auto a) -> void {
 			if (seg[a] == INF) return;
+			if (a < layout.N) { self(a.c(0)), self(a.c(1)); }
 			seg[a] = INF;
-			if (a > )
 		});
 		rng.for_parents_up(update_node);
 	};
