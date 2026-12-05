@@ -1100,7 +1100,7 @@ int main() {
 					// Query the interval t_lo .. t_hi
 					assert(t_hi - t_lo <= T);
 					int lo = int(t_lo % T);
-					int hi = int(t_hi - t_lo
+					int hi = int(t_hi - t_lo / T * T);
 				}
 
 				if (i == -1) {
