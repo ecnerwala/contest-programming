@@ -30,6 +30,7 @@ int main() {
 		if (is_start) {
 			ld cur_prob = flight_prob[f];
 			if (cur_prob >= locs[l].prob) {
+				// Now, we get some extra benefit for being early
 			}
 		} else {
 			if (t > E) {
