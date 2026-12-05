@@ -1041,7 +1041,8 @@ int main() {
 	auto clear_seg = [&](int lo, int hi) -> void {
 		auto rng = layout.get_range(lo, hi);
 		rng.for_each([&](this auto&& self, auto a) -> void {
-			if (seg[a] == INF) continue;
+			if (seg[a] == INF) return;
+			seg[a] = INF;
 		});
 	};
 
