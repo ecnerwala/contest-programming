@@ -26,7 +26,6 @@ int main() {
 		assert(!vis[cur]);
 		vis[cur] = true;
 		int v = c - '0';
-		v++, v %= 3;
 		for (int dir = 0; dir < 4; dir++) {
 			int nx = cur / M + (mx[dir]);
 			int ny = cur % M + (my[dir]);
@@ -35,6 +34,7 @@ int main() {
 			if (G[nx][ny] == 'X' || vis[nxt]) continue;
 			ops.push_back(mv[dir]);
 			int cnt = self(nxt);
+			cnt++, cnt %= 3;
 			ops.push_back(mv[dir^2]);
 			v++, v %= 3;
 			while (cnt != 0) {
