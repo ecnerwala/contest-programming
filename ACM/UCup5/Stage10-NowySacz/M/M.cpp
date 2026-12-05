@@ -28,7 +28,7 @@ int main() {
 		bool is_start = t & 1;
 		t >>= 1;
 		if (is_start) {
-			ld cur_prob = flight_prob[t];
+			ld cur_prob = flight_prob[f];
 		} else {
 			if (t > E) {
 				flight_prob[f] = 0;
