@@ -1045,7 +1045,9 @@ int main() {
 			assert((cnd_i == max_cnd) + (cnd_j == max_cnd) + (cnd_k == max_cnd) == 1);
 			if (cnd_i == max_cnd) {
 				// Query at time 
-			}
+			} else if (cnd_j == max_cnd) {
+			} else if (cnd_k == max_cnd) {
+			} else assert(false);
 		}
 	}
 
