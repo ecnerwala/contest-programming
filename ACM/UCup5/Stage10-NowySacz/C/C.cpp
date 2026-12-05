@@ -1032,7 +1032,7 @@ int main() {
 		}
 	}
 
-	std::vector<int> dp_val(N);
+	std::vector<int64_t> dp_val(N);
 	{
 		int64_t cur_t = vals[N-1].t + T;
 		int i = N, j = N, k = N;
