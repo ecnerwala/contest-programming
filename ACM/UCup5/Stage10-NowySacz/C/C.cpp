@@ -1047,6 +1047,7 @@ int main() {
 				i--;
 				// Query at time 
 				int64_t t = i == -1 ? vals[i].t + T : 0;
+				assert(t <= cur_t);
 				if (i == -1) {
 					break;
 				}
