@@ -19,7 +19,6 @@ int main() {
 	const std::array<int, 4> mx{-1, 0, +1, 0};
 	const std::array<int, 4> my{0, -1, 0, +1};
 	[&](this auto&& self, int cur) -> int {
-		if (c)
 		char c = G[cur/M][cur%M];
 		assert(c != 'X');
 		assert(!vis[cur]);
