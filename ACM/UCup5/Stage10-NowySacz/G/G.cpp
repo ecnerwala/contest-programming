@@ -35,6 +35,7 @@ int main() {
 			if (G[nx][ny] == 'X' || vis[nxt]) continue;
 			ops.push_back(mv[dir]);
 			int cnt = self(nxt);
+			ops.push_back(mv[dir]);
 			while (cnt != 0) {
 			}
 		}
