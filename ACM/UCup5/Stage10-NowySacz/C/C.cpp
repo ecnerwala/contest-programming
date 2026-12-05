@@ -1093,6 +1093,7 @@ int main() {
 				if (j == N) {
 					cost = 0;
 				} else {
+					assert(j < N0;)
 				}
 
 				if (i == -1) {
