@@ -12,7 +12,7 @@ int main() {
 		assert(int(r.size()) == M);
 	}
 
-	int st = r * M + c;
+	int st = R * M + C;
 
 	return 0;
 }
