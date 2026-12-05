@@ -13,6 +13,8 @@ int main() {
 	}
 
 	int st = R * M + C;
+	[&](this auto&& self, int cur) -> void {
+	};
 
 	return 0;
 }
