@@ -1115,8 +1115,8 @@ int main() {
 				move_to(nxt_t + 1);
 				// Now, just set ourselves 
 				cur_tokens += vals[j].l;
-				if (cur_tokens <= L) {
-					int64_t cost = dp_val[j];
+				int64_t cost = dp_val[j];
+				if (cur_tokens <= L && dp_val[j] != INF) {
 				}
 				// set without calling move_to
 				cur_t = nxt_t;
