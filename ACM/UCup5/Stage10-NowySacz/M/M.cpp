@@ -20,12 +20,13 @@ int main() {
 		int cur_t;
 		ld prob;
 	};
-	std::vector<int> a(N, {E, 0});
+	std::vector<int> locs(N, {E, 0});
 	std::vector<int> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
 		bool is_start = t & 1;
 		t >>= 1;
 		if (is_start) {
+			// update 
 		} else {
 		}
 	}
