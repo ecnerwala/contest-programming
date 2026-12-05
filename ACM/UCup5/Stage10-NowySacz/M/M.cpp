@@ -22,7 +22,7 @@ int main() {
 		ld tot_prob;
 	};
 	std::vector<stack_t> locs(N, {E, 0, 0});
-	locs[N-1].push_back({E, 1, 1});
+	locs[N-1] = {E, 1, 1};
 	std::vector<ld> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
 		bool is_start = t & 1;
