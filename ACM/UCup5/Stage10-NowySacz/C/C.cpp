@@ -1148,7 +1148,7 @@ int main() {
 					cur_tokens -= vals[k].l;
 					// not necessary really
 					move_to(nxt_t);
-				if (cnd_j == max_cnd) {
+				} else if (cnd_j == max_cnd) {
 					// Move to dp_val[j]
 					j--;
 					int64_t nxt_t = vals[j].t;
