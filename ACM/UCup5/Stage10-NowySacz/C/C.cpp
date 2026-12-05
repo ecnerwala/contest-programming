@@ -1093,7 +1093,7 @@ int main() {
 				// Move to dp_val[j]
 				j--;
 				int64_t nxt_t = vals[j].t;
-				std::cerr << "case j " << j << ' ' << nxt_t << '\n';
+				//std::cerr << "case j " << j << ' ' << nxt_t << '\n';
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
 				// Now, just set ourselves 
@@ -1111,7 +1111,7 @@ int main() {
 				// Remove k from the range
 				k--;
 				int64_t nxt_t = vals[k].t - T;
-				std::cerr << "case k " << k << ' ' << nxt_t << '\n';
+				//std::cerr << "case k " << k << ' ' << nxt_t << '\n';
 				assert(nxt_t < cur_t);
 				move_to(nxt_t + 1);
 				cur_tokens -= vals[k].l;
@@ -1121,7 +1121,7 @@ int main() {
 				i--;
 				// Query at time 
 				int64_t nxt_t = i >= 0 ? vals[i].t + T : 0;
-				std::cerr << "case i " << i << ' ' << nxt_t << '\n';
+				//std::cerr << "case i " << i << ' ' << nxt_t << '\n';
 				assert(nxt_t <= cur_t);
 				if (i != -1) assert(nxt_t < cur_t);
 				move_to(nxt_t);
