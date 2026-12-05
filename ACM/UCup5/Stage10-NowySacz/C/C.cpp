@@ -1026,7 +1026,7 @@ int main() {
 	});
 	T = N;
 	for (int i = 0; i < N; i++) {
-		vals[times[i].idx].t = times[i].cyc * T + ;
+		vals[times[i].idx].t = times[i].cyc * T + i;
 	}
 	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
 		return std::tie(a.cyc, a.off) < std::tie(b.cyc, b.off);
