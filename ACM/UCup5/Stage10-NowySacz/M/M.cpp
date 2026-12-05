@@ -16,6 +16,7 @@ int main() {
 	}
 	std::sort(evts.begin(), evts.end());
 	std::reverse(evts.begin(), evts.end());
+	struct val_t;
 	std::vector<int> a(N);
 	for (auto [t, l, f] : evts) {
 	}
