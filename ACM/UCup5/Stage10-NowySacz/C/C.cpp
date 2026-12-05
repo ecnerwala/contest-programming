@@ -1050,6 +1050,8 @@ int main() {
 			} else if (cnd_j == max_cnd) {
 				// Move to dp_val[j]
 			} else if (cnd_k == max_cnd) {
+				// Remove k from the range
+				k--;
 			} else assert(false);
 		}
 	}
