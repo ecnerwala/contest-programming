@@ -1107,6 +1107,7 @@ int main() {
 					} else {
 						layout.get_range(lo, hi);
 					}
+					if (cost != INF) cost -= t_lo / T;
 				}
 
 				if (i == -1) {
