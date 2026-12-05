@@ -1018,6 +1018,7 @@ int main() {
 			pref_cnt[vals[i].t+1] += 1;
 			pref_toks[vals[i].t+1] += vals[i].l;
 		}
+		std::vector<int> dp(N);
 	};
 
 	auto solve = [&](int N, int64_t C, int64_t L, int64_t T, std::vector<val_t> vals) -> std::optional<int> {
