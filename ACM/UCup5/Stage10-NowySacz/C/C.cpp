@@ -1018,6 +1018,8 @@ int main() {
 	std::sort(vals.begin(), vals.end(), [&](auto a, auto b) -> bool {
 		return std::tie(a.off, a.cyc) < std::tie(b.off, b.cyc);
 	});
+	T = N;
+	std::sort(vals.begin(), vals.end(), [&])
 
 	return 0;
 }
