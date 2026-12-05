@@ -59,7 +59,6 @@ int main() {
 				ld p_early = 1 - p_late;
 				flight_prob[f] = p_early * locs[l].prob + p_late * locs[l].tot_prob;
 			}
-			std::cerr << f << ' ' << flight_prob[f] << '\n';
 		}
 	}
 	std::cout << std::fixed << std::setprecision(20) << locs[0].prob << '\n';
