@@ -1061,8 +1061,8 @@ int main() {
 			std::sort(times.begin(), times.end(), [&](auto a, auto b) -> bool {
 				return a.off < b.off;
 			});
-			T = N;
-			for (int i = 0; i < N; i++) {
+			T = 0;
+			for (int i = 0, j = 0; i < N; i = j) {
 				times[i].off = i;
 				vals[times[i].idx].t = times[i].cyc * T + times[i].off;
 			}
