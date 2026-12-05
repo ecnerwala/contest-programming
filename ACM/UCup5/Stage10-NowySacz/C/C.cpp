@@ -1008,7 +1008,7 @@ int main() {
 		int64_t l;
 	};
 	std::vector<val_t> vals(N);
-	struct val_t {
+	struct instant_t {
 		int64_t cyc;
 		int64_t off;
 		int64_t idx;
