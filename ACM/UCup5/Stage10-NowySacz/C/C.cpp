@@ -1155,14 +1155,8 @@ int main() {
 					move_to(nxt_t + 1);
 					// Now, just set ourselves 
 					cur_tokens += vals[j].l;
-					if (cur_tokens > L) {
-						auto a = layout.get_point(int(vals[j].t % T));
-					} else if (dp_val[j] != INF) {
-						auto a = layout.get_point(int(vals[j].t % T));
-						// Add in the cost for all extra copies
-						seg[a] = dp_val[j] + (vals[j].t / T);
-						a.for_parents_up(update_node);
-					}
+					auto a = layout.get_point(int(vals[j].t % T));
+					seg[a] = (cur_tokens <= L && dp_val[j] != INF) ? dp_val[j] + (vals[j].t / T) : INF;
 					// set without calling move_to
 					cur_t = nxt_t;
 				} else if (cnd_i == max_cnd) {
