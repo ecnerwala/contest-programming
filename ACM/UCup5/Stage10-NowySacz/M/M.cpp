@@ -19,7 +19,7 @@ int main() {
 	struct val_t {
 		ld prob;
 	};
-	std::vector<val_t> locs(N, {E, 0.});
+	std::vector<val_t> locs(N, {0.});
 	locs[N-1] = {E, 1.};
 	std::vector<int> flight_prob(M, 0);
 	for (auto [t, l, f] : evts) {
