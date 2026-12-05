@@ -1053,6 +1053,7 @@ int main() {
 				if (cur_tokens == 0) {
 					// don't need to do anything; strictly, could go delete them
 				} else if (cur_tokens >= L - C) {
+				} else {
 				}
 				cur_t = nxt_t;
 			};
