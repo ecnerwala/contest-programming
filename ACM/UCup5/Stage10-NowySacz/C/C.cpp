@@ -1036,7 +1036,7 @@ int main() {
 		int64_t cur_t = vals[N-1].t + T;
 		int i = N, j = N, k = N;
 		while (true) {
-			int64_t cnd_i = i ? vals[i-1].t + T : -2*T;
+			int64_t cnd_i = i ? vals[i-1].t + T : -T-1;
 			int64_t cnd_j = j ? vals[j-1].t : -3*T;
 			int64_t cnd_k = k ? vals[k-1].t - T : -3*T;
 			int64_t max_cnd = std::max({cnd_i, cnd_j, cnd_k});
