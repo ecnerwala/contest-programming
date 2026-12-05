@@ -1203,6 +1203,8 @@ int main() {
 		int64_t T = std::uniform_int_distribution<int64_t>(1, 300)(mt);
 		std::vector<val_t> vals(N);
 		for (int i = 0; i < N; i++) {
+			vals[i].t = std::uniform_int_distribution<int64_t>(1, 300)(mt);
+		}
 	}
 	int N; int64_t C, L, T;
 	std::cin >> N >> C >> L >> T;
