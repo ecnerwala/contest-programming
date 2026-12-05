@@ -64,6 +64,8 @@ int main() {
 	int t = 0;
 	ld p_late = pow_P(locs[0].t + 1 - 0);
 	ld p_early = 1 - p_late;
+	ld v = p_early * locs[l].prob + p_late * locs[l].tot_prob;
+	std::cout << fixed << setprecision(20) << v << '\n';
 
 	return 0;
 }
