@@ -49,6 +49,7 @@ int main() {
 	}(ST);
 	if (v_st == 2) {
 		// visit something 3 more times
+		int cur = st;
 		for (int dir = 0; dir < 4; dir++) {
 			int nx = cur / M + (mx[dir]);
 			int ny = cur % M + (my[dir]);
