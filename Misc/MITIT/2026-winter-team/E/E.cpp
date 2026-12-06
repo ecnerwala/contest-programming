@@ -684,6 +684,7 @@ int main() {
 			}
 			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
 		}
+		std::cout << tot_ans << '\n';
 	}
 
 	return 0;
