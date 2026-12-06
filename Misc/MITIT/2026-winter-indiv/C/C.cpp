@@ -899,6 +899,7 @@ int main() {
 				for (int k = 0; k < K; k++) {
 					for (int z = 0; z < 2; z++) {
 						if (dp[{i, k, z}] == -INF) continue;
+						int cur_x = dp[{i, k, z}];
 						for (int nz = 0; nz < 2; nz++) {
 							if (z == 1 && nz == 0) {
 								// we can kill the next guy
