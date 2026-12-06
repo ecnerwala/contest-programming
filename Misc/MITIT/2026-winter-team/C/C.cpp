@@ -1035,7 +1035,7 @@ int main() {
 			auto check_bound = [&](int j, int z) -> void {
 				if (z == visible[j].size()) return;
 				int k = visible[j][z];
-				assert(k >= i);
+				assert(k > i);
 			};
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
