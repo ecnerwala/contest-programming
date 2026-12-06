@@ -8,10 +8,9 @@ int main() {
 	while (T--) {
 		int N, M; std::cin >> N >> M;
 		std::vector<std::string> G(N);
-		for (auto& r : G) { std::cin >> r; assert(int(g.size()) == M); }
+		for (auto& r : G) { std::cin >> r; assert(int(r.size()) == M); }
 
 		// We do at most 1 op in each pair of adjacent rows
-		for (int i = 0; i < N; i++) {
 		}
 	}
 
