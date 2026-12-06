@@ -685,7 +685,7 @@ int main() {
 					// subtract one for each thing smaller
 					num cnt_bigger = 0;
 					layout.get_range(idx+1, layout.N).for_each([&](auto a) -> void {
-						cnt_bigger += seg_dff[a];
+						cnt_bigger += seg[a];
 					});
 					dff_val -= cnt_bigger;
 
