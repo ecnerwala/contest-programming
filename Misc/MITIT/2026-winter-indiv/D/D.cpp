@@ -19,6 +19,10 @@ int main() {
 		std::vector<double> d_bot(2*N, INF);
 		d_top[N-1] = 0;
 		for (int i = 0; i < N; i++) {
+			for (int j : adj[i]) {
+				if (d_top[j]) {
+				}
+			}
 		}
 		using ld = double;
 		min_pq<std::pair<ld, int>> pq;
