@@ -19,6 +19,8 @@ int main() {
 			for (int i = 0; i < int(v.size()); i++) {
 				std::cout << v[i] << " \n"[i+1==int(v.size())];
 			}
+		} else {
+			std::cout << -1 << '\n';
 		}
 	}
 
