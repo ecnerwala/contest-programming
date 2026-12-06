@@ -900,7 +900,7 @@ int main() {
 					for (int z = 0; z < 2; z++) {
 						if (dp[{i, k, z}] == -INF) continue;
 						int64_t cur_x = dp[{i, k, z}];
-						std::cerr << "can " << i << ' ' << k << ' ' << z << ' ' << cur_x << '\n';
+						//std::cerr << "can " << i << ' ' << k << ' ' << z << ' ' << cur_x << '\n';
 						for (int nz = 0; nz < 2; nz++) {
 							if (nz == 0) {
 								// we can't move further right than the next unkilled guy
@@ -909,7 +909,7 @@ int main() {
 								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D) {
 									j++;
 								}
-								std::cerr << "nxt a " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+								//std::cerr << "nxt a " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
@@ -917,7 +917,7 @@ int main() {
 								int64_t nxt_x = cur_x + 2 * S * D;
 								int j = i;
 								while (j < N && pos[j].x <= nxt_x) j++;
-								std::cerr << "nxt b " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+								//std::cerr << "nxt b " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
@@ -931,7 +931,7 @@ int main() {
 									cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
 									j++;
 								}
-								std::cerr << "nxt c " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+								//std::cerr << "nxt c " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 							}
 						}
