@@ -9,7 +9,9 @@ int main() {
 		int N, S, K, D; std::cin >> N >> S >> K >> D;
 		struct pos_t {
 			int x, s;
-		}
+		};
+		std::vector<pos_t> pos(N);
+		for (auto& [x, s] : pos) std::cin >> x >> s;
 	}
 
 	return 0;
