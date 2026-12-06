@@ -459,6 +459,7 @@ int main() {
 					}
 					{
 						auto a = layout.get_point(move);
+						const int INF = 3*N+3;
 						seg[a].mi = -3*N-1;
 						seg[a].ma = +3*N+1;
 						seg[a].tot = 0;
