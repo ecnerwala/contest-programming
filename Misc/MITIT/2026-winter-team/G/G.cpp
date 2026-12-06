@@ -9,11 +9,14 @@ int main() {
 		int N = int(leads.size());
 		assert(int(cards.size()) == 2*N);
 		char c = leads[0];
+		std::string nleads = leads.substr(1);
 		for (int i = 0; i < 2*N; i++) {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
+				std::vector<int> ncards = cards;
 				if (i+1 == 2*N) {
-					cards.erase(cards.end());
+					cards.pop_back();
+					cards.erase()
 				}
 			}
 		}
