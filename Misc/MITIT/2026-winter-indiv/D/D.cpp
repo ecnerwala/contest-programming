@@ -19,6 +19,8 @@ int main() {
 		std::vector<double> d_bot(2*N, INF);
 		d_top[N-1] = 0;
 		for (int i = 0; i < N; i++) {
+			int cnt_has = 0;
+			int cnt_missing = 0;
 			for (int j : adj[i]) {
 				if (d_top[j]) {
 				}
