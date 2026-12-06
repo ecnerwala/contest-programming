@@ -996,6 +996,7 @@ int main() {
 			pts[i].x = i;
 			std::cin >> pts[i].y;
 		}
+		wala::vec<wala::bounded_vec<int>> visible;
 		wala::tensor<bool, 2> visible({N, N});
 		for (int i = 0; i < N; i++) {
 			wala::bounded_vec<int> stk(wala::with_capacity{N});
