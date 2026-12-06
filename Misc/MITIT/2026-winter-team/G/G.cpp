@@ -429,7 +429,9 @@ int main() {
 							wala::seg_tree::point a(1);
 							while (a < layout.N) {
 								if (player == 1) {
-									// max
+									// ma
+								} else {
+									// mi
 								}
 							}
 						}
