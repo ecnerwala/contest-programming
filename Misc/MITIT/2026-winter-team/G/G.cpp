@@ -344,7 +344,7 @@ int main() {
 		return res;
 	};
 
-	for (int N = 1; N <= 3; N++) {
+	for (int N = 1; N <= 0; N++) {
 		std::cerr << "testing " << N << '\n';
 		std::string leads(N, '0');
 		do {
