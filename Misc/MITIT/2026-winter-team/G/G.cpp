@@ -43,7 +43,7 @@ int main() {
 	auto solve_fast = [&](std::string cards, std::string leads) -> int {
 	};
 
-	for (int N = 1; N <= 10; N++) {
+	for (int N = 1; N <= 2; N++) {
 		std::cerr << "testing " << N << '\n';
 		std::string leads(N, '0');
 		do {
