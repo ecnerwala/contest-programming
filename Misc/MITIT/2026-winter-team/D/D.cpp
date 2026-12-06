@@ -1319,7 +1319,9 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 			non_path_min = std::min(c[0]->non_path_min, c[1]->non_path_min);
 			all_min = std::min(c[0]->all_min, c[1]->all_min);
 		} else {
-			all_min = 
+			all_min = c[2]->all_min;
+			if (c[0]) non_path_min = std::min(non_path_min, c[0]->all_min);
+			if (c[1]) non_path_min = std::min(non_path_min, c[1]->all_min);
 		}
 	}
 };
