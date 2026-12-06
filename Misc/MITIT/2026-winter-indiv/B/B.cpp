@@ -35,7 +35,7 @@ int main() {
 					continue;
 				}
 				while (j < N-1 && prefs[j] == prefs[i]) j++;
-				// rows i..j
+				// rows i..j inclusive need some alternating thing
 			}
 		}() ? "YES" : "NO") << '\n';
 	}
