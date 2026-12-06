@@ -33,6 +33,7 @@ int main() {
 			}
 			ld cnd = (tot_has + (cnt_has + cnt_missing)) / cnt_has;
 			if (cnd < d_bot[i]) {
+				d_bot[i];
 			}
 		};
 		min_pq<std::pair<ld, int>> pq;
