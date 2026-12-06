@@ -1000,6 +1000,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			wala::bounded_vec<int> stk(wala::with_capacity{N});
 			for (int j = 0; j < i; j++) {
+				while (!stk.empty() && ) {
 			}
 		}
 	}
