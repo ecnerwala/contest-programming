@@ -377,8 +377,6 @@ int main() {
 				int res = int(pos % (2*L));
 				if (res < 0) res += 2 * L;
 				int64_t cyc = (pos - res) % (2 * L);
-				if (v == 0) {
-				}
 			}
 		}
 	}
