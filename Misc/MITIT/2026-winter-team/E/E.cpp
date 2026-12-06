@@ -12,7 +12,6 @@ int main() {
 			int64_t st = p;
 			int64_t en = p + D * v;
 		}
-		// We end at d + eps
 	}
 
 	return 0;
