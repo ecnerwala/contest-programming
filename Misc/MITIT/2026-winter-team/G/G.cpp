@@ -434,6 +434,7 @@ int main() {
 					if (ply == 0) {
 						prv_move = move;
 					} else {
+						assert(move != prv_move);
 						if ((move > prv_move) == (player == 1)) {
 							cur_score++;
 						}
