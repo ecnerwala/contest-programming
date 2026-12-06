@@ -699,6 +699,8 @@ int main() {
 				{
 					// Sum case
 					sum_val += num(cyc) * (N-1);
+
+					// Add one for each thing which adds to at least 2*L
 				}
 			}
 			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
