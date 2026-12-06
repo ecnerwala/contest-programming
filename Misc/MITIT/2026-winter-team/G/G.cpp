@@ -30,7 +30,7 @@ int main() {
 				}
 				int nval = self(ncards, nleads);
 				assert(c == '0' || c == '1');
-				nval += (c == '1') ^ (i + 1 == 2*N);
+				nval += (c == '0') ^ (i + 1 == 2*N);
 				nvals.insert(nval);
 			}
 		}
