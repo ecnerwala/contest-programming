@@ -679,7 +679,7 @@ int main() {
 				{
 					// Difference first
 					dff_val += num(cyc) * i;
-					dff_val -= num(cyc) * (N-i);
+					dff_val -= num(cyc) * (N-1-i);
 					// cyc - cyc_prv
 				}
 			}
