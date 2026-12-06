@@ -64,6 +64,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
+		std::vector<int> 
 	}
 
 	return 0;
