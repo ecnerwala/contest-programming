@@ -374,6 +374,7 @@ int main() {
 				assert(0 < p && p < L);
 				int64_t pos = p + z * D * v;
 				int l = pos % (2*L);
+				if (l < 0) l++;
 				if (v == 0) {
 				}
 			}
