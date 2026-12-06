@@ -928,6 +928,7 @@ int main() {
 									cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
 									j++;
 								}
+								setmax(dp[{j, k+1, nz}], nxt_x);
 							}
 						}
 					}
