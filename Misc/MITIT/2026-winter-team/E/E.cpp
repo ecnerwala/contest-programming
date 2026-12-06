@@ -356,6 +356,7 @@ int main() {
 		std::sort(pts.begin(), pts.end(), [&](auto a, auto b) -> bool { return a.v < b.v; });
 
 		// I care about everything 
+		std::vector<int> nums;
 
 		// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
 		// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L)
