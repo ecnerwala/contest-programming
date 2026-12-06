@@ -39,6 +39,7 @@ int main() {
 	};
 
 	for (int N = 1; N <= 10; N++) {
+		std::cerr << "testing " << N << '\n';
 		std::string leads(N, '0');
 		do {
 			std::string cards = std::string(N, '0') + std::string(N, '1');
