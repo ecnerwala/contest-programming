@@ -18,6 +18,7 @@ int main() {
 		char c = leads[0];
 		std::string nleads = leads.substr(1);
 		std::set<int> nvals;
+		if (leads.empty()) nvals.insert(0);
 		for (int i = 0; i < 2*N; i++) {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
