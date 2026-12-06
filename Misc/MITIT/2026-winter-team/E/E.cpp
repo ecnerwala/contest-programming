@@ -688,6 +688,7 @@ int main() {
 					layout.get_range(idx+1, layout.N).for_each([&](auto a) -> void {
 						cnt_bigger += seg_dff[a];
 					});
+					dff_val -= cnt_bigger;
 
 					dff_val -= num(cyc) * (N-1-i);
 					layout.get_point(idx).for_each([&](auto a) -> void {
