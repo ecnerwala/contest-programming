@@ -16,6 +16,11 @@ int main() {
 		{
 			N = 0;
 			for (int i = 0; i < int(pos.size()); i++) {
+				if (N > 0 && pos[i].x == pos[N-1].x) {
+					pos[N++] = pos[i];
+				} else {
+					pos[N-1]
+				}
 			}
 		}
 	}
