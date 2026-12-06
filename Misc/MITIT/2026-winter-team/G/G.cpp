@@ -44,6 +44,7 @@ int main() {
 		do {
 			std::string cards = std::string(N, '0') + std::string(N, '1');
 			do {
+				std::cerr << cards << ' ' << leads << '\n';
 				solve_game(cards, leads);
 			} while (std::next_permutation(cards.begin(), cards.end()));
 		} while ([&]() -> bool {
