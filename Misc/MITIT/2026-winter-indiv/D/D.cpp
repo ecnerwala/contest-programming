@@ -14,9 +14,10 @@ int main() {
 			adj[u].push_back(v);
 			adj[v].push_back(u);
 		}
-		const double INF = 1e99;
-		std::vector<std::optional<double>> d_top(2*N, std::nullopt);
-		std::vector<double> d_bot(2*N, INF);
+		using ld = double;
+		const ld INF = 1e99;
+		std::vector<std::optional<ld>> d_top(2*N, std::nullopt);
+		std::vector<ld> d_bot(2*N, INF);
 		d_top[N-1] = 0;
 		for (int i = 0; i < N; i++) {
 			int cnt_has = 0;
@@ -25,10 +26,10 @@ int main() {
 			for (int j : adj[i]) {
 				if (d_top[j]) {
 					cnt_has++;
+					tot_has += *d_top[j];
 				}
 			}
 		}
-		using ld = double;
 		min_pq<std::pair<ld, int>> pq;
 		pq.push({dist[2*N+0] = 0, 0});
 	}
