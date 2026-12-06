@@ -985,7 +985,7 @@ public:
 #endif // endregion
 
 struct frac_t {
-	int64_t n, d;
+	int64_t n = 0, d = 1;
 	friend auto operator <=> (frac_t a, frac_t b) -> void {
 	};
 };
