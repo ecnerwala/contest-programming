@@ -1083,7 +1083,7 @@ int main() {
 			int max_val = N;
 			std::sort(incrs.begin(), incrs.end());
 			for (auto a : incrs) {
-				if (cur_val <= -N) break;
+				if (max_val <= 0) break;
 			}
 		}
 
