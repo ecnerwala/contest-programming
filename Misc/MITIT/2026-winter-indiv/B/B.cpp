@@ -44,6 +44,7 @@ int main() {
 						if (G[a][b] == '1' && G[a+1][b] == '1') {
 							bool nonover = false;
 							for (auto v : ok) if (v != b) { nonover = true; break; }
+							if (nonover && nok.size() < 2) nok.push_back(b);
 						}
 					}
 					std::swap(ok, nok);
