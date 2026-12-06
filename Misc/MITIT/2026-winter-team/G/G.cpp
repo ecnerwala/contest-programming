@@ -401,7 +401,7 @@ int main() {
 				assert(cards[i] == '0' || cards[i] == '1');
 				int v = (cards[i] == '1' ? +1 : -1);
 				auto a = layout.get_point(i);
-				seg[]
+				seg[a].mi = seg[a].ma = seg[a].tot = v;
 			}
 		}
 
