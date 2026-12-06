@@ -407,7 +407,10 @@ int main() {
 				update_node(a);
 			}
 
-			for (int i = 0; i < N; i++) {
+			for (int turn = 0; turn < N; turn++) {
+				for (int z = 0; z < 2; z++) {
+					char player = z == 0 ? 
+				}
 			}
 		}
 
