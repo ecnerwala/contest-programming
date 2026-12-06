@@ -1014,7 +1014,6 @@ int main() {
 		}
 
 		wala::vec<int> idx(N, 0);
-
 		int ans = 0;
 		for (int i = 0; i < N; i++) {
 			// Try raising it
