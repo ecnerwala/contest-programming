@@ -12,7 +12,7 @@ int main() {
 			int64_t st = p;
 			int64_t en = p + D * v;
 		}
-		// st + st
+		// st1 + st2
 	}
 
 	return 0;
