@@ -29,6 +29,11 @@ int main() {
 				pq.push({d_bot[i] = cnd, i});
 			}
 		};
+		auto set_d = [&](int i, ld v) -> void {
+			if (d_top[i]) return;
+			d_top[i] = v;
+		}
+		d_top[N-1] = 0;
 		for (int i = 0; i < N; i++) {
 			update_cnds(i);
 		}
