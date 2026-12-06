@@ -15,9 +15,10 @@ int main() {
 			adj[v].push_back(u);
 		}
 		const double INF = 1e99;
-		std::vector<double> dist(N, INF);
+		std::vector<double> dist(2*N, INF);
 		using ld = double;
 		min_pq<std::pair<ld, int>> pq;
+		pq.push({dist[2*N+0] = 0, 0});
 	}
 
 	return 0;
