@@ -14,6 +14,7 @@ int main() {
 		}();
 		if (res) {
 			const auto& v = *res;
+			assert(!v.empty());
 			std::cout << v.size() << '\n';
 		}
 	}
