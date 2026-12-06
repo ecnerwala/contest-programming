@@ -1003,6 +1003,7 @@ int main() {
 				while (!stk.empty() && cross3(pts[stk.back()], pts[j], pts[i]) <= 0) {
 					stk.pop_back();
 				}
+				stk.push_back(j);
 			}
 		}
 	}
