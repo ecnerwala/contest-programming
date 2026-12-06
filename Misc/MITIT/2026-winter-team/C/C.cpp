@@ -1028,7 +1028,7 @@ int main() {
 			// We want to raise i
 			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 
-			wala::bounded_vec<frac_t> incrs(wala::with_capacity(N));
+			wala::bounded_vec<frac_t> incrs(wala::with_capacity{N});
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
 				if (idx[j] < visible[j].size() && visible[j][idx[j]] == i) {
