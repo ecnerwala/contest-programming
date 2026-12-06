@@ -1011,6 +1011,7 @@ int main() {
 			visible[i] = std::move(stk);
 		}
 
+		wala::vec<int> idx(N);
 		for (int i = 0; i < N; i++) {
 			// Try raising it
 			for (int j = 0; j < i; j++) {
