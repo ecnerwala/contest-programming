@@ -74,7 +74,8 @@ int main() {
 		{
 			std::string S; std::cin >> S;
 			for (int i = 0; i < N; i++) {
-				assert(S[i])
+				assert(S[i] == '0' || S[i] == '1');
+				leads[i] = S[i] - '0';
 			}
 		}
 		for (int i = 0; i < N; i++) {
