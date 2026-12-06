@@ -45,6 +45,13 @@ int main() {
 			int i = N-1;
 			while (true) {
 				if (i < 0) return false;
+				if (leads[i] == '1') {
+					leads[i] = '0';
+					i--;
+				} else {
+					leads[i] = '1';
+					return true;
+				}
 			}
 		}());
 	}
