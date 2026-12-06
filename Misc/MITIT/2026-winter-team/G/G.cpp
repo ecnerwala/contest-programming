@@ -410,6 +410,8 @@ int main() {
 				update_node(a);
 			}
 
+			int cur_score = 0;
+
 			for (int turn = 0; turn < N; turn++) {
 				int prv_move = -1;
 				for (int ply = 0; ply < 2; ply++) {
@@ -431,6 +433,7 @@ int main() {
 					// mark the move as used
 					if (ply == 0) {
 						prv_move = move;
+					} else {
 					}
 					{
 						auto a = layout.get_point(move);
