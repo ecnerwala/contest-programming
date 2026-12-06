@@ -703,13 +703,13 @@ int main() {
 					int cnt_bigger = 0;
 					layout.get_range(int(std::lower_bound(nums.begin(), nums.end(), 2*L-res) - nums.begin()), N).for_each(
 						[&](auto a) -> void {
-							cnt_bigger += seg_sum[a];
+							cnt_bigger += seg[a];
 						}
 					);
 					sum_val += cnt_bigger;
 				}
 				layout.get_point(idx).for_each([&](auto a) -> void {
-					seg_sum[a]++;
+					seg[a]++;
 				});
 			}
 			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
