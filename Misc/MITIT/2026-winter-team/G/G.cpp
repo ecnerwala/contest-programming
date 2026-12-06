@@ -400,8 +400,8 @@ int main() {
 			for (int i = 0; i < 2*N; i++) {
 				assert(cards[i] == '0' || cards[i] == '1');
 				int v = (cards[i] == '1' ? +1 : -1);
-				if (cards[i] == '1') {
-				}
+				auto a = layout.get_point(i);
+				seg[]
 			}
 		}
 
