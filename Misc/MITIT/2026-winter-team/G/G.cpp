@@ -386,6 +386,7 @@ int main() {
 		}
 
 		for (int iter = 0; iter < 2; iter++) {
+			std::array<std::set<int>, 2> cards;
 			wala::seg_tree::in_order_layout layout(2*N);
 			struct seg_t {
 				int mi, ma;
