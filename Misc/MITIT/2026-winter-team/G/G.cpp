@@ -448,6 +448,9 @@ int main() {
 					hands[player].erase(move);
 				}
 			}
+			if (iter == 0) {
+				std::cout << move << '\n;'
+			}
 		}
 
 		// Let's just play the game
