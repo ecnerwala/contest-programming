@@ -34,6 +34,7 @@ int main() {
 				nvals.insert(nval);
 			}
 		}
+		int res = (c == '0') ? nvals.b
 		auto [it, did_insert] = mem.insert({key, *nvals.begin()});
 		assert(did_insert);
 		return it->second;
