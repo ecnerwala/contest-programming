@@ -373,7 +373,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> cards(2*N, 0);
 		for (int i = 0; i < N; i++) {
-			int a; std::cin >> a;
+			int a; std::cin >> a; a--;
 			cards[a] = 1;
 		}
 		std::vector<int> leads(N);
