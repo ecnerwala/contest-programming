@@ -422,6 +422,8 @@ int main() {
 								it = hands[player].begin();
 							}
 							move = *it;
+						} else {
+							// ply == 0
 						}
 					} else {
 						std::cin >> move; move--;
