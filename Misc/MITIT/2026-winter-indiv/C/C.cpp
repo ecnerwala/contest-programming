@@ -911,6 +911,7 @@ int main() {
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
+							assert(nz == 1);
 							if (z == 0 && nz == 1) {
 								int64_t nxt_x = cur_x + 2 * S * D;
 								int j = i;
