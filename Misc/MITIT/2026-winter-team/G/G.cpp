@@ -388,9 +388,7 @@ int main() {
 		wala::seg_tree::in_order_layout layout(2*N);
 		struct seg_t {
 		};
-		std::vector<seg_t> segs;
-		segs[0].resize(layout.N*2);
-		segs[1].resize(layout.N*2);
+		std::vector<seg_t> segs(layout.N * 2);
 		for (int i = 0; i < N; i++) {
 		}
 
