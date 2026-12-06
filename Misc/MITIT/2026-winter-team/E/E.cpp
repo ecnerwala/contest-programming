@@ -10,7 +10,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			int p, v; std::cin >> p >> v;
 			int64_t st = p;
-			int64_t en = v + D * p;
+			int64_t en = p + D * v;
 		}
 		// We end at d + eps
 		// Each point just goes fro p_i -> p_*
