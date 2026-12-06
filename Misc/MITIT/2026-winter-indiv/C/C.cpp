@@ -892,7 +892,7 @@ int main() {
 		std::cout << ([&]() -> bool {
 			auto setmax = [&](auto& a, auto b) -> void { if (b > a) a = b; };
 
-			wala::vec<int> can_do(N+1, false);
+			wala::vec<int> can_do(N+1, -1);
 			can_do[0] = true;
 			for (int i = 0; i < N; i++) {
 				// rightwards alone
