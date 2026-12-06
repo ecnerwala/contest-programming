@@ -1091,6 +1091,7 @@ int main() {
 					if (max_val <= 0) break;
 				}
 				if (max_val <= 0) break;
+				cur_val++;
 			}
 		}
 
