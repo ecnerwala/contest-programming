@@ -1026,7 +1026,7 @@ int main() {
 					idx[j]++;
 					continue;
 				}
-				// Otherwise, we need to surpass this thing
+				// Otherwise, we need to surpass this point
 			}
 		}
 
