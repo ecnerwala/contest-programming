@@ -47,6 +47,7 @@ int main() {
 				set_d(j, v);
 			}
 		}
+		d_top[N]
 	}
 
 	return 0;
