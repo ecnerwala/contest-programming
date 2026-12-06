@@ -1045,7 +1045,7 @@ int main() {
 						int64_t(pts[j].y) * (pts[k].x - pts[j].x) +
 						int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[j].x
 					};
-					assert(lim >= frac_t{, 0});
+					assert(lim >= frac_t{1, 0});
 				}
 			}
 		}
