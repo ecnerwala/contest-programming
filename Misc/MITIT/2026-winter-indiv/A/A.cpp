@@ -5,6 +5,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int T; std::cin >> T;
+
 	while (T--) {
 		int N; std::cin >> N;
 		std::vector<int> A(N);
@@ -17,9 +18,10 @@ int main() {
 			std::vector<int> idx(N+1, -1);
 			std::vector<int> sgn(N+1, 0);
 			for (int i = 0; i < N; i++) {
-				int v = std::abs(i);
+				int v = std::abs(A[i]);
 				if (idx[v] != -1) return std::vector<int>({idx[v], i});
 				idx[v] = i;
+				sgn[v] = (A[i] > 0) - (A[i] < 0);
 			}
 		}();
 
