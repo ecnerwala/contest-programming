@@ -1024,6 +1024,8 @@ int main() {
 				}
 			}
 		}
+
+		int ans = base_ans;
 		std::cout << ans << '\n';
 	}
 
