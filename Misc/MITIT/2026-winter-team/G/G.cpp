@@ -432,6 +432,9 @@ int main() {
 					if (ply == 0) {
 						prv_move = move;
 					}
+					{
+						auto a = layout.get_point(move);
+					}
 					assert(hands[player].count(move));
 					hands[player].erase(move);
 				}
