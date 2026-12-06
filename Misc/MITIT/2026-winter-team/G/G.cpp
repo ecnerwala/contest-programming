@@ -430,7 +430,7 @@ int main() {
 							while (a < layout.N) {
 								if (player == 1) {
 									// ma
-									if (seg[a.c(0)].ma <= seg[a.c()])
+									if (seg[a.c(0)].ma >= seg[a.c()])
 								} else {
 									// mi
 								}
