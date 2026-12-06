@@ -1282,7 +1282,7 @@ struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
 #line 1283 __BASE_FILE__
 #endif // endregion
 
-struct my_top_tree_node : public top_tree_node_base<my_top_tree_node> {
+struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	int own_val = 0;
 	int all_min = 0;
 	int non_path_min = 0;
