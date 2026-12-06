@@ -18,6 +18,7 @@ int main() {
 		std::vector<std::optional<double>> d_top(2*N, std::nullopt);
 		std::vector<double> d_bot(2*N, INF);
 		d_top[N-1] = 0;
+		for (in t)
 		using ld = double;
 		min_pq<std::pair<ld, int>> pq;
 		pq.push({dist[2*N+0] = 0, 0});
