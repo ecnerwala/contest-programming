@@ -24,7 +24,7 @@ int main() {
 		std::vector<bool> vis(N, false);
 		min_pq<std::pair<ld, int>> pq;
 		auto update_cnds = [&](int i) -> void {
-			if (cnt_has[i] == 0) return;
+			assert(cnt_has[i]);
 			ld cnd = (tot_has[i] + int(adj[i].size())) / cnt_has[i];
 			std::cerr << "update_cnds " << i << ' ' << cnd << '\n';
 			if (cnd < d_bot[i]) {
