@@ -17,7 +17,7 @@ int main() {
 			std::vector<int> idx(N+1, -1);
 			for (int i = 0; i < N; i++) {
 				int v = std::abs(i);
-				if (idx[])
+				if (idx[v] == -1)
 			}
 		}();
 
