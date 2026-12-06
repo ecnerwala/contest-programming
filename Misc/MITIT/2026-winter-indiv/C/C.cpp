@@ -890,6 +890,7 @@ int main() {
 		}
 
 		std::cout << ([&]() -> bool {
+			auto setmax = [&](auto& a, auto b) -> void { if (b > a) a = b; };
 			const int64_t INF = 1e18;
 			wala::tensor<int64_t, 3> dp({N+1, K+1, 2}, -INF);
 			dp[{0, 0, 0}] = -INF+1;
@@ -900,6 +901,7 @@ int main() {
 						for (int nz = 0; nz < 2; nz++) {
 							if (z == 1 && nz == 0) {
 								// we can kill the next guy
+								setmax(dp[{i+1, }])
 							}
 							for (int j = i+1; j < N; j++) {
 							}
