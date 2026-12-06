@@ -368,9 +368,6 @@ int main() {
 		}());
 	}
 
-	auto play_game = [&]() -> void {
-	};
-
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
