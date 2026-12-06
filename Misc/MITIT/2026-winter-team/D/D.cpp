@@ -1343,7 +1343,7 @@ int main() {
 	}
 	int Q; std::cin >> Q;
 	while (Q--) {
-		int x, y; std::cin >> x >> y;
+		int x, y; std::cin >> x >> y; x--, y--;
 		auto p = get_path(&nodes[x], &nodes[y]);
 		std::cout << p->non_path_min + 1 << '\n';
 	}
