@@ -37,7 +37,8 @@ int main() {
 				tot_has[j] += v;
 				update_cnds(j);
 			}
-		}
+		};
+		set_d(N-1, 0);
 		for (int i = 0; i < N; i++) {
 			update_cnds(i);
 		}
