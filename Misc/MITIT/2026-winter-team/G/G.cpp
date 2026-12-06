@@ -38,6 +38,10 @@ int main() {
 		return it->second;
 	};
 
+	for (int N = 1; N <= 10; N++) {
+		for (int i = 0; i < N; i++) {
+		}
+	}
 	for (int i = 0; i < N; i++) {
 	}
 
