@@ -1045,6 +1045,8 @@ int main() {
 					};
 					assert(lim >= frac_t{pts[i].y, 1});
 				}
+
+				// Now, worry about breakages to things to the right
 			}
 		}
 
