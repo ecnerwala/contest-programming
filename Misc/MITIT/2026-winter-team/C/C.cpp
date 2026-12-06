@@ -1084,6 +1084,7 @@ int main() {
 			std::sort(incrs.begin(), incrs.end());
 			for (auto a : incrs) {
 				while (!pq.empty() && std::get<0>(pq.top()) <= a) {
+					pq.pop();
 				}
 				if (max_val <= 0) break;
 			}
