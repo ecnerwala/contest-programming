@@ -12,6 +12,7 @@ int main() {
 		for (int i = 0; i < 2*N; i++) {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
+				cards[(i+1)%(2*N)];
 			}
 		}
 	};
