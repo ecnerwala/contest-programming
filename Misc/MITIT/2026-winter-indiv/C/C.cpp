@@ -8,7 +8,7 @@ int main() {
 	while (T--) {
 		int N; int64_t S; int K; int64_t D; std::cin >> N >> S >> K >> D;
 		struct pos_t {
-			int x, s;
+			int64_t x, s;
 		};
 		std::vector<pos_t> pos(N);
 		for (auto& [x, s] : pos) std::cin >> x >> s;
