@@ -356,18 +356,20 @@ int main() {
 		std::sort(pts.begin(), pts.end(), [&](auto a, auto b) -> bool { return a.v < b.v; });
 
 		// I care about everything 
-		std::vector<int> nums; nums.reserve(2*N);
-		for (int i = 0; i < N; i++) {
-			nums.push_back();
-		}
+		for (int z = 0; z < 2; z++) {
+			std::vector<int> nums; nums.reserve(2*N);
+			for (int i = 0; i < N; i++) {
+				nums.push_back();
+			}
 
-		// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
-		// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L) (st1 never equals st2), floor is right because they're alwyas increasing, so hitting a line is good
-		for (int i = 0; i < N; i++) {
-			auto [p, v] = pts[i];
-			assert(0 < p && p < L);
-			int64_t st = p;
-			int64_t en = p + D * v;
+			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
+			// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L) (st1 never equals st2), floor is right because they're alwyas increasing, so hitting a line is good
+			for (int i = 0; i < N; i++) {
+				auto [p, v] = pts[i];
+				assert(0 < p && p < L);
+				int64_t st = p;
+				int64_t en = p + D * v;
+			}
 		}
 	}
 
