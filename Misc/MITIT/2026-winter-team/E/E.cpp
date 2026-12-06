@@ -665,6 +665,8 @@ int main() {
 
 			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
 			// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L) (st1 never equals st2), floor is right because they're alwyas increasing, so hitting a line is good
+			num sum_val = 0;
+			num dff_val = 0;
 			for (int i = 0; i < N; i++) {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
@@ -680,6 +682,7 @@ int main() {
 					// cyc - cyc_prv
 				}
 			}
+			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
 		}
 	}
 
