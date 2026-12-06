@@ -915,6 +915,7 @@ int main() {
 								continue;
 							}
 							assert(z == nz);
+							if (z == 0 && nz == 0) {
 							}
 						}
 					}
