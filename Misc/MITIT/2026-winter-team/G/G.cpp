@@ -5,9 +5,13 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	// 1 is +1, 0 is -1
-	std::map<std::pair<std::string, std::string>> mem;
+	std::map<std::pair<std::string, std::string>, int> mem;
 	auto solve_game = [&](this auto&& self, std::string cards, std::string leads) -> int {
 		auto key = std::make_pair(leads, cards);
+		{
+			auto it = mem.find(key);
+			if (it != mem.end()) return mem[it];
+		}
 
 		int N = int(leads.size());
 		assert(int(cards.size()) == 2*N);
