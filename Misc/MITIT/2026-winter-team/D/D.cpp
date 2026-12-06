@@ -1336,6 +1336,9 @@ int main() {
 		nodes[i].is_path = nodes[i].is_vert = true;
 		nodes[i].update();
 	}
+	for (int e = 0; e < N-1; e++) {
+		auto e = &nodes[N + e];
+	}
 
 	return 0;
 }
