@@ -38,7 +38,8 @@ int main() {
 				// rows i..j inclusive need some alternating thing
 				for (int a = i; a < j; a++) {
 					for (int b = 0; b < M; b++) {
-						if ()
+						if (G[a][b] == '1' && G[a+1][b] == '1') {
+						}
 					}
 				}
 			}
