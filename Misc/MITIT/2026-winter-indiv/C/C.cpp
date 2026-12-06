@@ -908,7 +908,7 @@ int main() {
 					int64_t cap = pos[i].x - pos[i].s * D + S * D;
 					int j = i+1;
 					while (j < N && pos[j].x <= cap) {
-						cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
+						cap = std::min(cap, pos[j].x - pos[j].s * D + S * D);
 						j++;
 					}
 					can_do[j] = std::min(can_do[j], can_do[i] + 1);
