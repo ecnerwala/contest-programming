@@ -449,7 +449,7 @@ int main() {
 				}
 			}
 			if (iter == 0) {
-				std::cout << move << '\n;'
+				std::cout << move << '\n';
 			}
 		}
 
