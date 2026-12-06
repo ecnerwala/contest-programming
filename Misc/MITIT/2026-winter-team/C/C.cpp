@@ -1079,6 +1079,7 @@ int main() {
 					incrs.push_back(lim);
 				}
 			}
+			std::sort(incrs.begin(), incrs.end());
 		}
 
 		std::cout << base_ans + ans << '\n';
