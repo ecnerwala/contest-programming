@@ -33,6 +33,8 @@ int main() {
 				best = std::max(best, std::tuple<int, int, int>{cnt, j, k});
 			}
 		}
+		auto [_, j, k] = best;
+		std::cout << j << ' ' << k << '\n';
 	}
 
 	return 0;
