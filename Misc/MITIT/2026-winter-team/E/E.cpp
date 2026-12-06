@@ -12,7 +12,7 @@ int main() {
 			int64_t st = p;
 			int64_t en = p + D * v;
 		}
-		// floor((st1 + st2) / L)
+		// floor((st1 + st2) / L) .. floor((en1 + en2) / L)
 	}
 
 	return 0;
