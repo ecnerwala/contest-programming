@@ -1017,7 +1017,7 @@ int main() {
 			// Try raising it
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
-				if (visible[j]) {
+				if (idx[j] < visible[j].size() && visible[j][idx[j]] == i) {
 				}
 			}
 		}
