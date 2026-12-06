@@ -1061,6 +1061,8 @@ int main() {
 				// Now, worry about breakages to things to the right
 				check_bound(j, idx[j]);
 			}
+			for (int k = i+1; k < N; k++) {
+			}
 		}
 
 		std::cout << base_ans + ans << '\n';
