@@ -403,6 +403,9 @@ int main() {
 				auto a = layout.get_point(i);
 				seg[a].mi = seg[a].ma = seg[a].tot = v;
 			}
+			for (wala::seg_tree::point a(layout.N-1); a > 0; a--) {
+				update_node(a);
+			}
 		}
 
 		// Let's just play the game
