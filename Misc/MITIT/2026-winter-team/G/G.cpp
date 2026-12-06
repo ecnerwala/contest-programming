@@ -431,7 +431,7 @@ int main() {
 								if (player == 1) {
 									// ma
 									if (seg[a.c(0)].ma >= seg[a.c(0)].tot + seg[a.c(1)].ma) a = a.c(0);
-									else a = a.c(0);
+									else a = a.c(1);
 								} else {
 									// mi
 								}
