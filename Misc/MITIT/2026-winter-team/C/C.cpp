@@ -1040,6 +1040,7 @@ int main() {
 					int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[j].x
 				};
 				assert(lim >= frac_t{pts[i].y, 1});
+				pq.push({lim, j, z});
 			};
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
