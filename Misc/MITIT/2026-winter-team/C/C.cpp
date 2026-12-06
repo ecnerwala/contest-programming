@@ -1068,6 +1068,7 @@ int main() {
 					assert(k-i >= 2);
 					assert(idx[k]+1 < visible[k].size());
 					int l = visible[k][idx[k]+1];
+					// When do we become visible
 				}
 			}
 		}
