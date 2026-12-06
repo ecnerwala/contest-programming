@@ -7,7 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
-		int64_t L; std::cin >> L;
+		int L; std::cin >> L;
 		// We end at d + eps
 		// Each point just goes fro p_i -> p_*
 	}
