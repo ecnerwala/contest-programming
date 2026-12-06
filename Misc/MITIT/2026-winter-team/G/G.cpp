@@ -403,6 +403,7 @@ int main() {
 				int v = (cards[i] == 1 ? +1 : -1);
 				auto a = layout.get_point(i);
 				seg[a].mi = seg[a].ma = seg[a].tot = v;
+				hands[cards[i]].insert(i);
 			}
 			for (wala::seg_tree::point a(layout.N-1); a > 0; a--) {
 				update_node(a);
