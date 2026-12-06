@@ -915,8 +915,7 @@ int main() {
 						cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
 						j++;
 					}
-					//std::cerr << "nxt c " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
-					setmax(dp[{j, k+1, nz}], nxt_x);
+					can_do[j] = std::min(can_do[j], can_do[i] + 1);
 				}
 				// right and left together
 				{
