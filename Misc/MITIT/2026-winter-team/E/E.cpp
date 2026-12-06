@@ -9,8 +9,8 @@ int main() {
 		int N, L; int64_t D; std::cin >> N >> L >> D;
 		struct pt_t {
 			int p, v;
-		}
-		std::vector<std::pair<int, int>> pts(N);
+		};
+		std::vector<pt_t> pts(N);
 		for (auto& [p, v] : pts) std::cin >> p >> v;
 		std::sort(pts.begin(0))
 		for (int i = 0; i < N; i++) {
