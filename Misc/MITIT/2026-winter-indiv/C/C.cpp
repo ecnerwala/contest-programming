@@ -919,7 +919,6 @@ int main() {
 								while (j < N && pos[j].x <= nxt_x) j++;
 								//std::cerr << "nxt b " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
-								continue;
 							}
 							assert(z == 1 && nz == 1);
 							{
