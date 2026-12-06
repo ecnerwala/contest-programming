@@ -704,7 +704,7 @@ int main() {
 					int cnt_bigger = 0;
 					layout.get_range(int(std::lower_bound(nums.begin(), nums.end(), 2*L-res) - nums.begin()), N).for_each(
 						[&](auto a) -> void {
-							cnt_bigger += seg[a];
+							cnt_bigger += seg_sum[a];
 						};
 					);
 					sum_val += cnt_bigger;
