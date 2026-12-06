@@ -32,6 +32,7 @@ int main() {
 			// If they're all the same sign, then no
 			for (int i = N; i >= 1; i--) {
 				assert(idx[i] != -1);
+				sgn[i] *= sgn[1];
 			}
 		}();
 
