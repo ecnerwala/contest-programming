@@ -908,9 +908,9 @@ int main() {
 								continue;
 							}
 							if (z == 0 && nz == 1) {
-								cur_x + 2 * S * D;
+								int64_t nxt_x = cur_x + 2 * S * D;
 								int j = i;
-								while (j < N && pos[j].x < cur_x) j++;
+								while (j < N && pos[j].x <= nxt_x) j++;
 								continue;
 							}
 							assert(z == nz);
