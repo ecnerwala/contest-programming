@@ -898,6 +898,7 @@ int main() {
 				// rightwards alone
 				// right and left together
 			}
+			return can_do[N] <= K;
 			const int64_t INF = 1e18;
 			wala::tensor<int64_t, 3> dp({N+1, K+1, 2}, -INF);
 			dp[{0, 0, 1}] = -INF+1;
