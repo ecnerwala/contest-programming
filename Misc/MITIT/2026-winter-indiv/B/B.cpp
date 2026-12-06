@@ -12,7 +12,7 @@ int main() {
 
 		// We do at most 1 op in each pair of adjacent rows
 		std::cout << ([&]() -> bool {
-			std::vector<int> prefs(N);
+			std::vector<int> prefs(N-1);
 			{
 				int tot = 0;
 				for (int i = 0; i < N; i++) {
@@ -20,8 +20,11 @@ int main() {
 						assert(v == '0' || v == '1');
 						tot ^= v - '0';
 					}
+					prefs[i] = tot;
 				}
-				prefs[i] = tot;
+				if (tot) {
+					return false;
+				}
 			}
 		}() ? "YES" : "NO") << '\n';
 	}
