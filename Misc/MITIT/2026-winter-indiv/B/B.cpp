@@ -22,12 +22,11 @@ int main() {
 					}
 					if (i == N-1) {
 						if (tot) return false;
+					} else {
+						prefs[i] = tot;
 					}
-					prefs[i] = tot;
 				}
-				if (tot) {
-					return false;
-				}
+				assert(!tot);
 			}
 		}() ? "YES" : "NO") << '\n';
 	}
