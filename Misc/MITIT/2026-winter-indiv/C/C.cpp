@@ -900,6 +900,7 @@ int main() {
 					for (int z = 0; z < 2; z++) {
 						if (dp[{i, k, z}] == -INF) continue;
 						int64_t cur_x = dp[{i, k, z}];
+						std::cerr << "can " << i << ' ' << k << ' ' << z << ' ' << cur_x << '\n';
 						for (int nz = 0; nz < 2; nz++) {
 							if (nz == 0) {
 								// we can't move further right than the next unkilled guy
