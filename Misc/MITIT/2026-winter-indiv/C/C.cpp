@@ -903,12 +903,13 @@ int main() {
 					}
 					can_do[j] = std::min(can_do[j], can_do[i] + 1);
 				}
+				// right and left together
 				{
 					int64_t cur_x = pos[i].x;
 					int j = i+1;
 					while (j < N && pos[j].x <= cur_x + 2 * S * D) j++;
+					can_do[j] = std::min(can_do[j], can_do[i] + 2);
 				}
-				// right and left together
 			}
 			return can_do[N] <= K;
 			const int64_t INF = 1e18;
