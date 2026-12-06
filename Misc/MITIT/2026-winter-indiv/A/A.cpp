@@ -12,7 +12,7 @@ int main() {
 
 		auto res = [&]() -> std::optional<std::vector<int>> {
 			for (int i = 0; i < N; i++) {
-				if (A[i] == 0) return std::vector<int>({0});
+				if (A[i] == 0) return std::vector<int>({i});
 			}
 		}();
 
