@@ -905,6 +905,9 @@ int main() {
 					}
 					can_do[j] = std::min(can_do[j], can_do[i] + 1);
 				}
+				// leftwards alone
+				{
+				}
 				// right and left together
 				{
 					int64_t cur_x = pos[i].x;
