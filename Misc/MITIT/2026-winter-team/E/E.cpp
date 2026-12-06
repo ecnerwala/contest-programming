@@ -689,7 +689,9 @@ int main() {
 						cnt_bigger += seg_dff[a];
 					});
 					dff_val -= num(cyc) * (N-1-i);
-					layout.
+					layout.get_point(idx).for_each([&](auto a) -> void {
+						seg_dff[a]++;
+					});
 				}
 
 				{
