@@ -408,6 +408,7 @@ int main() {
 			}
 
 			for (int turn = 0; turn < N; turn++) {
+				int prv_move = -1;
 				for (int z = 0; z < 2; z++) {
 					int player = leads[turn] ^ z;
 					int move;
