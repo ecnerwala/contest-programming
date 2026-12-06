@@ -418,7 +418,7 @@ int main() {
 					}
 					// mark the move as used
 					if (z == 0) {
-						prv_move = move
+						prv_move = move;
 					}
 				}
 			}
