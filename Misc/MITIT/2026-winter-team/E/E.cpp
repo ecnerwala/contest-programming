@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, L; int64_t D; std::cin >> N >> L >> D;
+		std::vector<std::pair<int, int>> pts(N);
 		for (int i = 0; i < N; i++) {
 			int p, v; std::cin >> p >> v;
 			int64_t st = p;
