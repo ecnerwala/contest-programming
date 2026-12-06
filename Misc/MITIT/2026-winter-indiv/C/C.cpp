@@ -895,9 +895,11 @@ int main() {
 			dp[{0, 0, 0}] = -INF+1;
 			for (int i = 0; i < N; i++) {
 				for (int k = 0; k < K; k++) {
-					if (dp[{i, k}] == -INF) continue;
-					for (int j = i+1; j < N; j++) {
-					}
+					for (int z = 0; z < 2; z++) {
+						if (dp[{i, k, z}] == -INF) continue;
+						for (int j = i+1; j < N; j++) {
+						}
+					]
 				}
 			}
 			for (int k = 0; k <= K; k++) if (dp[{N, k, 0}] != -INF || dp[{N, k, 1}] != -INF) return true;
