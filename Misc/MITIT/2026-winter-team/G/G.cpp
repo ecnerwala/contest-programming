@@ -432,6 +432,8 @@ int main() {
 					if (ply == 0) {
 						prv_move = move;
 					}
+					assert(hands[player].find(move));
+					hands[player].erase(move);
 				}
 			}
 		}
