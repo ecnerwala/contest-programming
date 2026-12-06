@@ -412,16 +412,17 @@ int main() {
 
 			for (int turn = 0; turn < N; turn++) {
 				int prv_move = -1;
-				for (int z = 0; z < 2; z++) {
-					int player = leads[turn] ^ z;
+				for (int ply = 0; ply < 2; ply++) {
+					int player = leads[turn] ^ ply;
 					int move;
 					if (iter == 0 || player == 1) {
-						if (z == 1) {
+						if (ply == 1) {
+						}
 					} else {
 						std::cin >> move; move--;
 					}
 					// mark the move as used
-					if (z == 0) {
+					if (ply == 0) {
 						prv_move = move;
 					}
 				}
