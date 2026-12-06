@@ -389,7 +389,7 @@ int main() {
 		struct seg_t {
 		};
 		std::vector<seg_t> segs(layout.N * 2);
-		for (int i = 0; i < N; i++) {
+		for (int i = 0; i < 2*N; i++) {
 		}
 
 		// Let's just play the game
