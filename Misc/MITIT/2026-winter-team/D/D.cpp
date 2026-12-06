@@ -1284,6 +1284,8 @@ struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
 
 struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
 	int own_val = 0;
+	int path_min = 0;
+	int non_path_min = 0;
 	bool lazy_flip_path = false;
 
 	void do_flip_path() {
