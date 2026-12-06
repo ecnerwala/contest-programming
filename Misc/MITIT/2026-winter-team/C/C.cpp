@@ -1073,6 +1073,7 @@ int main() {
 						int64_t(pts[k].y) * (pts[k].x - pts[l].x) -
 						int64_t(pts[k].y - pts[l].y) * int64_t(pts[k].x - pts[i].x), pts[k].x - pts[l].x
 					};
+					assert(lim >= frac_t{pts[i].y, 1});
 				}
 			}
 		}
