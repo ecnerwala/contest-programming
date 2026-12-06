@@ -888,6 +888,9 @@ int main() {
 			}
 			pos.shrink_to(N);
 		}
+
+		{
+		}
 	}
 
 	return 0;
