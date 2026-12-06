@@ -19,7 +19,10 @@ int main() {
 			std::vector<int> sgn(N+1, 0);
 			for (int i = 0; i < N; i++) {
 				int v = std::abs(A[i]);
-				if (idx[v] != -1) return std::vector<int>({idx[v], i});
+				int s = (A[i] > 0) - (A[i] < 0);
+				if (idx[v] != -1) {
+					return std::vector<int>({idx[v], i});
+				}
 				idx[v] = i;
 				sgn[v] = (A[i] > 0) - (A[i] < 0);
 			}
