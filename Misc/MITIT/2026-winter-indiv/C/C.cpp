@@ -907,16 +907,16 @@ int main() {
 				}
 				// leftwards alone
 				{
-							int64_t cap = pos[i].x - pos[i].s * D + S * D;
-							int64_t nxt_x = pos[i].x;
-							int j = i+1;
-							while (j < N && pos[j].x <= cap) {
-								nxt_x = pos[j].x;
-								cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
-								j++;
-							}
-							//std::cerr << "nxt c " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
-							setmax(dp[{j, k+1, nz}], nxt_x);
+					int64_t cap = pos[i].x - pos[i].s * D + S * D;
+					int64_t nxt_x = pos[i].x;
+					int j = i+1;
+					while (j < N && pos[j].x <= cap) {
+						nxt_x = pos[j].x;
+						cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
+						j++;
+					}
+					//std::cerr << "nxt c " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+					setmax(dp[{j, k+1, nz}], nxt_x);
 				}
 				// right and left together
 				{
