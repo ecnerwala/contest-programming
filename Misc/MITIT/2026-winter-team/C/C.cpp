@@ -1005,6 +1005,12 @@ int main() {
 				}
 				stk.push_back(j);
 			}
+			while (!stk.empty()) {
+				int j = stk.back();
+				visible[{j, i}] = true;
+				visible[{i, j}] = true;
+				stk.pop_back();
+			}
 		}
 	}
 
