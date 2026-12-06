@@ -922,6 +922,7 @@ int main() {
 							int64_t cap = pos[i].x + pos[i].s * D - S * D;
 							int j = i;
 							while (pos[j].x <= cap) {
+								j++;
 							}
 						}
 					}
