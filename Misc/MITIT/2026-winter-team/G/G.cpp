@@ -66,6 +66,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> A(2*N);
 		std::vector<int> S(N);
+		for (auto& a : A) 
 	}
 
 	return 0;
