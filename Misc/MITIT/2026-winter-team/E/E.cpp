@@ -651,7 +651,7 @@ int main() {
 		num tot_ans = 0;
 		// I care about everything 
 		for (int z = 0; z < 2; z++) {
-			std::cerr << z << '\n';
+			std::cerr << "z = " << z << '\n';
 			std::vector<int> nums; nums.reserve(N);
 			for (int i = 0; i < N; i++) {
 				auto [p, v] = pts[i];
