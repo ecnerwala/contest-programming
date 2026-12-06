@@ -1337,7 +1337,7 @@ int main() {
 		nodes[i].update();
 	}
 	for (int e = 0; e < N-1; e++) {
-		auto e = &nodes[N + e];
+		auto n = &nodes[N + e];
 	}
 
 	return 0;
