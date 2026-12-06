@@ -397,6 +397,8 @@ int main() {
 			seg[a].ma = std::max(seg[a.c(0)].ma, seg[a.c(0)].tot + seg[a.c(1)].ma);
 		};
 		for (int i = 0; i < 2*N; i++) {
+			if (cards[i] == '0') {
+			}
 		}
 
 		// Let's just play the game
