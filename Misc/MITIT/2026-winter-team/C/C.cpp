@@ -1047,6 +1047,8 @@ int main() {
 				}
 
 				// Now, worry about breakages to things to the right
+				{
+				}
 			}
 		}
 
