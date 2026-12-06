@@ -14,7 +14,7 @@ int main() {
 		for (auto& [x, s] : pos) std::cin >> x >> s;
 		std::sort(pos.begin(), pos.end(), [&](auto a, auto b) -> bool { return a.x < b.x; });
 		{
-			int N = 0;
+			N = 0;
 			for (int i = 0; i < int(pos.size()); i++) {
 			}
 		}
