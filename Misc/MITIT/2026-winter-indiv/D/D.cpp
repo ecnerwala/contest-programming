@@ -15,7 +15,7 @@ int main() {
 			adj[v].push_back(u);
 		}
 		const double INF = 1e99;
-		std::vector<double> d_top(2*N, INF);
+		std::vector<std::optional<double>> d_top(2*N, std::nullopt);
 		std::vector<double> d_bot(2*N, INF);
 		using ld = double;
 		min_pq<std::pair<ld, int>> pq;
