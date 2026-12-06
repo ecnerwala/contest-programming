@@ -909,6 +909,7 @@ int main() {
 								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D) {
 									j++;
 								}
+								std::cerr << "nxt " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
