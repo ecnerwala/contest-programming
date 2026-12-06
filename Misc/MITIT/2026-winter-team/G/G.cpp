@@ -81,6 +81,8 @@ int main() {
 				leads[i] = S[i] - '0';
 			}
 		}
+
+		std::set<int> my_cards(N);
 	}
 
 	return 0;
