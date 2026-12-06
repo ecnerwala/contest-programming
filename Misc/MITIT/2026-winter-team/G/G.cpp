@@ -13,8 +13,9 @@ int main() {
 		for (int i = 0; i < 2*N; i++) {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
-				std::vector<int> ncards = cards;
+				std::string ncards;
 				if (i+1 == 2*N) {
+					ncards = cards.substr(1, 2*N-2);
 					cards.pop_back();
 					cards.erase()
 				}
