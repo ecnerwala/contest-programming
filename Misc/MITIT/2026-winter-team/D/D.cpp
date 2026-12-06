@@ -1317,6 +1317,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 			all_min = std::min(own_val, non_path_min);
 		} else if (is_path) {
 		} else {
+			all_min = 
 		}
 	}
 };
