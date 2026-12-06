@@ -388,6 +388,7 @@ int main() {
 		wala::seg_tree::in_order_layout layout(2*N);
 		struct seg_t {
 			int v;
+			int mi, ma;
 		};
 		std::vector<seg_t> segs(layout.N * 2);
 		for (int i = 0; i < 2*N; i++) {
