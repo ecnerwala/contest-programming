@@ -904,8 +904,6 @@ int main() {
 								// we can kill the next guy
 								setmax(dp[{i+1, k+1, nz}], pos[i].x);
 							}
-							for (int j = i+1; j < N; j++) {
-							}
 						}
 					}
 				}
