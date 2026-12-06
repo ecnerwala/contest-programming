@@ -896,6 +896,8 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				for (int k = 0; k < K; k++) {
 					if (dp[{i, k}] == -INF) continue;
+					for (int j = i+1; j < N; j++) {
+					}
 				}
 			}
 			for (int k = 0; k <= K; k++) if (dp[{N, k}]) return true;
