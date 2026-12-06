@@ -662,6 +662,8 @@ int main() {
 			nums.resize(std::unique(nums.begin(), nums.end()) - nums.begin());
 
 			wala::seg_tree::in_order_layout layout(int(nums.size()));
+			std::vector<int> seg_dff(layout.N*2);
+			std::vector<int> seg_sum(layout.N*2);
 
 			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
 			// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L) (st1 never equals st2), floor is right because they're alwyas increasing, so hitting a line is good
@@ -680,6 +682,7 @@ int main() {
 					// Difference case
 					dff_val += num(cyc) * i;
 					dff_val -= num(cyc) * (N-1-i);
+					// subtract one for each thing smaller
 					int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 					auto rng = layout.get_range(idx+1, layout.N);
 				}
