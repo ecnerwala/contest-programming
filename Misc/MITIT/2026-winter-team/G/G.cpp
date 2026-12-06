@@ -432,7 +432,7 @@ int main() {
 					if (ply == 0) {
 						prv_move = move;
 					}
-					assert(hands[player].find(move));
+					assert(hands[player].count(move));
 					hands[player].erase(move);
 				}
 			}
