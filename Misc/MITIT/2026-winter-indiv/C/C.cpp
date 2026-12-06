@@ -891,6 +891,7 @@ int main() {
 
 		const int64_t INF = 1e18;
 		wala::tensor<int64_t, 2> dp({N+1, K+1}, -INF);
+		dp[{0, 0}] = -INF-1;
 	}
 
 	return 0;
