@@ -680,7 +680,6 @@ int main() {
 					// Difference case
 					dff_val += num(cyc) * i;
 					dff_val -= num(cyc) * (N-1-i);
-					// cyc - cyc_prv
 				}
 			}
 			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
