@@ -918,8 +918,7 @@ int main() {
 							if (z == 0 && nz == 0) {
 								// point rightwards
 								int j = i;
-								while (pos[j].x + pos[j].s * D <= cur_x + S * D) {
-								}
+								while (j < N && pos[j].x + pos[j].s * D <= cur_x + S * D) j++;
 							}
 						}
 					}
