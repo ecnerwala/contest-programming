@@ -681,7 +681,7 @@ int main() {
 					dff_val += num(cyc) * i;
 					dff_val -= num(cyc) * (N-1-i);
 					int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
-					layout.get_range(std::loewru)
+					layout.get_range(idx+1, layout.N);
 				}
 
 				{
