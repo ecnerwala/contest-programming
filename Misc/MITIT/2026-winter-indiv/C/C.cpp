@@ -891,6 +891,7 @@ int main() {
 
 		std::cout << ([&]() -> bool {
 			auto setmax = [&](auto& a, auto b) -> void { if (b > a) a = b; };
+
 			const int64_t INF = 1e18;
 			wala::tensor<int64_t, 3> dp({N+1, K+1, 2}, -INF);
 			dp[{0, 0, 0}] = -INF+1;
