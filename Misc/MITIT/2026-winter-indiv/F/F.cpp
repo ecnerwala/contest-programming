@@ -23,7 +23,7 @@ int main() {
 			}
 		}
 
-		std::tuple<int, int, int> best(N);
+		std::tuple<int, int, int> best{pref[N] > pref[0], 0, N};
 		for (int k = 1; k <= N; k++) {
 			for (int j = 1; j <= k; k++) {
 				for (int i = j; i < N; i += k) {
