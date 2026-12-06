@@ -41,9 +41,6 @@ int main() {
 		return res;
 	};
 
-	auto solve_fast = [&](std::string cards, std::string leads) -> int {
-	};
-
 	for (int N = 1; N <= 3; N++) {
 		std::cerr << "testing " << N << '\n';
 		std::string leads(N, '0');
