@@ -891,8 +891,6 @@ int main() {
 		}
 
 		std::cout << ([&]() -> bool {
-			auto setmax = [&](auto& a, auto b) -> void { if (b > a) a = b; };
-
 			wala::vec<int> can_do(N+1, K+1);
 			can_do[0] = 0;
 			for (int i = 0; i < N; i++) {
