@@ -399,6 +399,8 @@ int main() {
 			};
 			for (int i = 0; i < 2*N; i++) {
 				assert(cards[i] == '0' || cards[i] == '1');
+				if (cards[i] == '1') {
+				}
 			}
 		}
 
