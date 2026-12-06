@@ -903,7 +903,10 @@ int main() {
 						for (int nz = 0; nz < 2; nz++) {
 							if (nz == 0) {
 								// we can't move further right than the next unkilled guy
-								assert(pos[i].x > cur_x);
+								assert(pos[i].x >= cur_x);
+								int nxt_x
+								int j = i+1;
+								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D)
 								setmax(dp[{i+1, k+1, nz}], pos[i].x);
 								continue;
 							}
