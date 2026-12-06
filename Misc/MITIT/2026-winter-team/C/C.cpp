@@ -1069,6 +1069,10 @@ int main() {
 					assert(idx[k]+1 < visible[k].size());
 					int l = visible[k][idx[k]+1];
 					// When do we become visible
+					frac_t lim = frac_t{
+						int64_t(pts[j].y) * (pts[k].x - pts[j].x) +
+						int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[j].x
+					};
 				}
 			}
 		}
