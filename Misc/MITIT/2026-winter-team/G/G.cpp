@@ -427,6 +427,8 @@ int main() {
 						} else {
 							// ply == 0
 							wala::seg_tree::point a(1);
+							while (a < layout.N) {
+							}
 						}
 						if (iter == 1) {
 							std::cout << move+1 << '\n' << std::flush;
