@@ -685,7 +685,7 @@ int main() {
 					int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 					num cnt_bigger = 0;
 					layout.get_range(idx+1, layout.N).for_each([&](auto a) -> void {
-						cnt_bigger
+						cnt_bigger += seg[a];
 					});
 					dff_val -= num(cyc) * (N-1-i);
 				}
