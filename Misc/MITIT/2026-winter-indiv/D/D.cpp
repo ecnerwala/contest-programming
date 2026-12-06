@@ -6,7 +6,7 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		int Nm M; std::cin >> N >> M;
+		int N, M; std::cin >> N >> M;
 	}
 
 	return 0;
