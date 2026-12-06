@@ -1001,6 +1001,7 @@ int main() {
 			wala::bounded_vec<int> stk(wala::with_capacity{N});
 			for (int j = 0; j < i; j++) {
 				while (!stk.empty() && ) {
+				}
 			}
 		}
 	}
