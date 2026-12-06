@@ -1065,6 +1065,7 @@ int main() {
 				if (idx[k] < visible[k].size() && visible[k][idx[k]] == i) {
 					idx[k]++;
 				} else {
+					assert(k-i >= 2);
 					if (idx[k]+1 < visible[k].size()) {
 					}
 				}
