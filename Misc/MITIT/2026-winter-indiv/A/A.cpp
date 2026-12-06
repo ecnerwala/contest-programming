@@ -14,6 +14,9 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				if (A[i] == 0) return std::vector<int>({i});
 			}
+			std::vector<int> idx(N);
+			for (int i = 0; i < N; i++) {
+			}
 		}();
 
 		if (res) {
