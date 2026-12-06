@@ -47,7 +47,7 @@ int main() {
 				set_d(j, v);
 			}
 		}
-		std::cout << std::fixed << std::setprecision(20) << d_top[0] << '\n';
+		std::cout << std::fixed << std::setprecision(20) << *d_top[0] << '\n';
 	}
 
 	return 0;
