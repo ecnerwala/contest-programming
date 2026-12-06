@@ -1021,6 +1021,7 @@ int main() {
 				// we want the previous guy
 				if (idx[j] < visible[j].size() && visible[j][idx[j]] == i) {
 					// visible to this guy, so do nothing
+					idx[j]++;
 				}
 			}
 		}
