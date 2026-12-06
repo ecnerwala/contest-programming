@@ -69,10 +69,13 @@ int main() {
 		std::vector<int> leads(N);
 		for (int i = 0; i < N; i++) {
 			int a; std::cin >> a;
-			cards[a]++;
+			cards[a] = 1;
 		}
 		{
-			std::string S; std::cin >> ;
+			std::string S; std::cin >> S;
+			for (int i = 0; i < N; i++) {
+				assert(S[i])
+			}
 		}
 		for (int i = 0; i < N; i++) {
 		}
