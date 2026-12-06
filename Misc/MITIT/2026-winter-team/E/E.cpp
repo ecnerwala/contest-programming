@@ -678,6 +678,8 @@ int main() {
 				if (res < 0) res += 2 * L;
 				int64_t cyc = (pos - res) % (2 * L);
 
+				std::cerr << "pos = " << pos << '\n';
+
 				int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 
 				{
