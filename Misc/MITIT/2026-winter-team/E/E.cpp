@@ -362,7 +362,7 @@ int main() {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
 				int64_t pos = p + z * D * v;
-				nums.push_back(pos % (2 * L));
+				nums.push_back(int(pos % (2 * L)));
 			}
 			std::sort(nums.begin(), nums.end());
 			nums.resize(std::unique(nums.begin(), nums.end()) - nums.begin());
@@ -373,7 +373,7 @@ int main() {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
 				int64_t pos = p + z * D * v;
-				int64_t l = pos % (2*L);
+				int l = pos % (2*L);
 				if (v == 0) {
 				}
 			}
