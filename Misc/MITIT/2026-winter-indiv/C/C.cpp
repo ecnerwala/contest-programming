@@ -8,14 +8,10 @@ int main() {
 	while (T--) {
 		int N; int64_t S; int K; int64_t D; std::cin >> N >> S >> K >> D;
 		struct pos_t {
-			int64_t lo, hi;
+			int64_t x, s;
 		};
 		std::vector<pos_t> pos(N);
-		for (auto& [lo, hi] : pos) {
-			int64_t x, s; std::cin >> x >> s;
-			lo = x - s * D;
-			hi = x + s * D;
-		}
+		for (auto& [x, s] : pos) std::cin >> x >> s;
 		std::sort(pos.begin(), pos.end(), [&](auto a, auto b) -> bool { return a.x < b.x; });
 		{
 			N = 0;
