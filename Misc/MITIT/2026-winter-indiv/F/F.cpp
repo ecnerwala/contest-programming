@@ -9,6 +9,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> A(N);
 		for (auto& a : A) { std::cin >> a; }
+		std::vector<int> P(N+1);
 		{
 			std::vector<std::pair<int64_t, int>> prefs(N+1);
 			prefs[0] = {0, 0};
@@ -17,6 +18,9 @@ int main() {
 				prefs[i+1].second = prefs[i].second - 1;
 			}
 			std::sort(prefs.begin(), prefs.end());
+			for (int i = 0; i <= N; i++) {
+				P[-prefs[i].second] = i;
+			}
 		}
 	}
 
