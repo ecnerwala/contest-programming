@@ -38,6 +38,9 @@ int main() {
 		return it->second;
 	};
 
+	auto solve_fast = [&](std::string cards, std::string leads) -> int {
+	};
+
 	for (int N = 1; N <= 10; N++) {
 		std::cerr << "testing " << N << '\n';
 		std::string leads(N, '0');
