@@ -359,6 +359,9 @@ int main() {
 		for (int z = 0; z < 2; z++) {
 			std::vector<int> nums; nums.reserve(N);
 			for (int i = 0; i < N; i++) {
+				auto [p, v] = pts[i];
+				assert(0 < p && p < L);
+				int64_t pos = p + z * D * v;
 			}
 
 			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
@@ -366,6 +369,7 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
+				int64_t pos = p + z * D * v;
 				int64_t st = p;
 				int64_t en = p + D * v;
 			}
