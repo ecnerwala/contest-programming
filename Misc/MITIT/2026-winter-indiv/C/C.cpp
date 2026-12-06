@@ -899,6 +899,7 @@ int main() {
 						if (dp[{i, k, z}] == -INF) continue;
 						for (int nz = 0; nz < 2; nz++) {
 							if (z == 1 && nz == 0) {
+								// we can kill the next guy
 							}
 							for (int j = i+1; j < N; j++) {
 							}
