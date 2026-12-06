@@ -27,6 +27,8 @@ int main() {
 				if (d_top[j]) {
 					cnt_has++;
 					tot_has += *d_top[j];
+				} else {
+					cnt_missing++;
 				}
 			}
 		}
