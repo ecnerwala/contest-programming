@@ -918,13 +918,6 @@ int main() {
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
-							assert(z == nz);
-							if (z == 0 && nz == 0) {
-								// point rightwards
-								int j = i;
-								while (j < N && pos[j].x + pos[j].s * D <= cur_x + S * D) j++;
-								if (j == N) return true;
-							}
 						}
 					}
 				}
