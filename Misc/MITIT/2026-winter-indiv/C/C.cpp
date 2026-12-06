@@ -901,6 +901,7 @@ int main() {
 					int j = i+1;
 					while (j < N && pos[j].x <= ) {
 					}
+					can_do[j] = std::min(can_do[j], can_do[i] + 1);
 					for (int j = i; j < N; j++) {
 					}
 				}
