@@ -30,6 +30,7 @@ int main() {
 				for (int i = j; i < N; i += k) {
 					cnt += P[std::min(N, i+k)] > P[i];
 				}
+				best = std::max(best, std::tuple<int, int, int>{});
 			}
 		}
 	}
