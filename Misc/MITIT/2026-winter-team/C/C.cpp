@@ -1030,7 +1030,7 @@ int main() {
 				{
 					assert(idx[j] < visible[j].size());
 					int k = visible[j][idx[j]];
-					assert(k < i);
+					assert(j < k && k < i);
 				}
 			}
 		}
