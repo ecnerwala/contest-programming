@@ -1050,6 +1050,7 @@ int main() {
 				} else {
 					// Otherwise, we can surpass this
 					assert(idx[j] < visible[j].size());
+					assert(idx[j] > 0);
 					int k = visible[j][idx[j]];
 					assert(j < k && k < i);
 					frac_t lim = frac_t{
