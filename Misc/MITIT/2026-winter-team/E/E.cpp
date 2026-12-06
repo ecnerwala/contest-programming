@@ -357,7 +357,7 @@ int main() {
 
 		// I care about everything 
 		for (int z = 0; z < 2; z++) {
-			std::vector<int> nums; nums.reserve(2*N);
+			std::vector<int> nums; nums.reserve(N);
 			for (int i = 0; i < N; i++) {
 			}
 
