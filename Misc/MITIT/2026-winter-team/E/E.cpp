@@ -7,6 +7,8 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
+
+		// Number of full cycles
 	}
 
 	return 0;
