@@ -1027,6 +1027,7 @@ int main() {
 					continue;
 				}
 				// Otherwise, we need to surpass this point
+				assert(idx[j] < visible[j].size());
 				{
 				}
 			}
