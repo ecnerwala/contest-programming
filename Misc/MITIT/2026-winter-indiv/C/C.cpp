@@ -889,7 +889,6 @@ int main() {
 			pos.shrink_to(N);
 		}
 
-		wala::tensor<int, 2> dp({N+1, K+1}, -1);
 	}
 
 	return 0;
