@@ -6,7 +6,8 @@ int main() {
 
 	// 1 is +1, 0 is -1
 	auto solve_game = [&](std::vector<int> cards, std::vector<int> leads) -> int {
-		int N = int(leads.size9);
+		int N = int(leads.size());
+		assert(int(cards.size()) == 2*N);
 	};
 
 	int T; std::cin >> T;
