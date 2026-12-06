@@ -998,7 +998,6 @@ int main() {
 		}
 		wala::vec<wala::bounded_vec<int>> visible(N);
 		for (int i = 0; i < N; i++) {
-			visible[i] = wala::bounded_vec<int>(wala::with_capacity(N));
 			wala::bounded_vec<int> stk(wala::with_capacity{N});
 			for (int j = 0; j < i; j++) {
 				while (!stk.empty() && cross3(pts[stk.back()], pts[j], pts[i]) <= 0) {
@@ -1006,6 +1005,7 @@ int main() {
 				}
 				stk.push_back(j);
 			}
+			visible[i] = std::move(stk);
 			while (!stk.empty()) {
 				int j = stk.back();
 				visible[j]
