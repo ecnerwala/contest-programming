@@ -906,8 +906,7 @@ int main() {
 				{
 					int64_t cur_x = pos[i].x;
 					int j = i+1;
-					while (j < N && pos[j].x <= cur_x + 2 * S * D) {
-					}
+					while (j < N && pos[j].x <= cur_x + 2 * S * D) j++;
 				}
 				// right and left together
 			}
