@@ -12,7 +12,7 @@ int main() {
 		};
 		std::vector<pos_t> pos(N);
 		for (auto& [lo, hi] : pos) {
-			int x, s; std::cin >> x >> s;
+			int64_t x, s; std::cin >> x >> s;
 			std::cin >> x >> s;
 		}
 		std::sort(pos.begin(), pos.end(), [&](auto a, auto b) -> bool { return a.x < b.x; });
