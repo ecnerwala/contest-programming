@@ -1085,6 +1085,10 @@ int main() {
 			for (auto a : incrs) {
 				while (!pq.empty() && std::get<0>(pq.top()) <= a) {
 					auto [_, j, z] = pq.top(); pq.pop();
+					check_bound(j, z+1);
+					cur_val--;
+					max_val--;
+					if (max_val <= 0) break;
 				}
 				if (max_val <= 0) break;
 			}
