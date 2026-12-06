@@ -8,6 +8,7 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 
+		// We end at d + eps
 		// We start at x
 	}
 
