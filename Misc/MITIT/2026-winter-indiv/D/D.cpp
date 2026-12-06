@@ -18,7 +18,7 @@ int main() {
 		const ld INF = 1e99;
 		std::vector<std::optional<ld>> d_top(N, std::nullopt);
 		std::vector<ld> d_bot(N, INF);
-		std::vector<bool> vis(N, INF);
+		std::vector<bool> vis(N, false);
 		d_top[N-1] = 0;
 		min_pq<std::pair<ld, int>> pq;
 		auto update_cnds = [&](int i) -> void {
