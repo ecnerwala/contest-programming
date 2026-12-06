@@ -11,6 +11,7 @@ int main() {
 		for (auto& r : G) { std::cin >> r; assert(int(r.size()) == M); }
 
 		// We do at most 1 op in each pair of adjacent rows
+		std::vector<int> prefs(N);
 		for (int i = 0; i < N; i++) {
 			int tot = 0;
 			for (auto v : G[i]) {
