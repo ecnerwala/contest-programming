@@ -25,7 +25,7 @@ int main() {
 					return std::vector<int>({idx[v], i});
 				}
 				idx[v] = i;
-				sgn[v] = (A[i] > 0) - (A[i] < 0);
+				sgn[v] = s;
 			}
 		}();
 
