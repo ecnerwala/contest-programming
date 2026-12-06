@@ -23,10 +23,8 @@ int main() {
 			}
 		}
 
-		std::cout << 1 << ' ' << 1 << '\n';
-		continue;
 		std::tuple<int, int, int> best{P[N] > P[0], N, N};
-		for (int k = 1; k < N; k++) {
+		for (int k = 2; k < N; k++) {
 			if (std::get<0>(best) >= 2 + N / k) break;
 			for (int j = 1; j <= k; j++) {
 				int cnt = P[j] > P[0];
