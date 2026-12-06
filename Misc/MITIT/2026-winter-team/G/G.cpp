@@ -17,6 +17,7 @@ int main() {
 		assert(int(cards.size()) == 2*N);
 		char c = leads[0];
 		std::string nleads = leads.substr(1);
+		std::set<int> nvals;
 		for (int i = 0; i < 2*N; i++) {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
@@ -26,6 +27,7 @@ int main() {
 				} else {
 					ncards = cards.substr(0, i) + cards.substr(i+2);
 				}
+				int nval = self(ncards, nleads);
 			}
 		}
 	};
