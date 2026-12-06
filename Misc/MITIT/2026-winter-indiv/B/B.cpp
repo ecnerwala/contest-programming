@@ -51,6 +51,7 @@ int main() {
 					if (ok.empty()) return false;
 				}
 			}
+			return true;
 		}() ? "YES" : "NO") << '\n';
 	}
 
