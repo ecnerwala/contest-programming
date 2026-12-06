@@ -38,7 +38,7 @@ int main() {
 			}
 		};
 		for (int i = 0; i < N; i++) {
-			update_cnds[i];
+			update_cnds(i);
 		}
 	}
 
