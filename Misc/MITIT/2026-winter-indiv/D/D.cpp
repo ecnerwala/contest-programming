@@ -33,6 +33,7 @@ int main() {
 			if (d_top[i]) return;
 			d_top[i] = v;
 			for (int j : adj[i]) {
+				tot_jas[j] += v;
 			}
 		}
 		d_top[N-1] = 0;
