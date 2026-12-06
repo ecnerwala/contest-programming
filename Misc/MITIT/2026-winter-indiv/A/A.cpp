@@ -21,6 +21,7 @@ int main() {
 				int v = std::abs(A[i]);
 				int s = (A[i] > 0) - (A[i] < 0);
 				if (idx[v] != -1) {
+					assert(sgn[v] == -s);
 					return std::vector<int>({idx[v], i});
 				}
 				idx[v] = i;
