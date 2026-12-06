@@ -28,6 +28,7 @@ int main() {
 			for (int j = 1; j <= k; k++) {
 				int cnt = P[j] > P[0];
 				for (int i = j; i < N; i += k) {
+					cnt += P[std::min(N, i+k)] > P[];
 				}
 			}
 		}
