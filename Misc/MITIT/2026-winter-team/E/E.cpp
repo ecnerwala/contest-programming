@@ -358,6 +358,7 @@ int main() {
 		// I care about everything 
 
 		// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
+		// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L)
 		for (int i = 0; i < N; i++) {
 			auto [p, v] = pts[i];
 			assert(0 < p && p < L);
