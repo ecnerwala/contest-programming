@@ -28,6 +28,7 @@ int main() {
 					ncards = cards.substr(0, i) + cards.substr(i+2);
 				}
 				int nval = self(ncards, nleads);
+				nvals.insert(nval);
 			}
 		}
 	};
