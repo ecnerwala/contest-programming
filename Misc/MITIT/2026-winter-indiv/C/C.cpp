@@ -899,7 +899,7 @@ int main() {
 				{
 					int64_t cur_x = pos[i].x;
 					int j = i+1;
-					while (j < N && pos[j].x <= ) {
+					while (j < N && pos[j].x + pos[j].s * D <= cur_x + S * D) {
 					}
 					can_do[j] = std::min(can_do[j], can_do[i] + 1);
 				}
