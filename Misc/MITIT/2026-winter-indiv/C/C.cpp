@@ -17,11 +17,12 @@ int main() {
 			N = 0;
 			for (int i = 0; i < int(pos.size()); i++) {
 				if (N > 0 && pos[i].x == pos[N-1].x) {
-					pos[N++] = pos[i];
+					pos[N-1].s = std::max(pos[N-1].s, pos[i].s);
 				} else {
-					pos[N-1]
+					pos[N++] = pos[i];
 				}
 			}
+			pos.resize(N);
 		}
 	}
 
