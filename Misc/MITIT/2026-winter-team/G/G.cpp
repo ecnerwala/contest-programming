@@ -43,7 +43,6 @@ int main() {
 		do {
 			std::string cards = std::string(N, '0') + std::string(N, '1');
 			do {
-
 			} while (std::next_permutation(cards.begin(), cards.end()));
 		} while ([&]() -> bool {
 			int i = N-1;
