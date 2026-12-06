@@ -894,7 +894,7 @@ int main() {
 
 			const int64_t INF = 1e18;
 			wala::tensor<int64_t, 3> dp({N+1, K+1, 2}, -INF);
-			dp[{0, 0, 0}] = -INF+1;
+			dp[{0, 0, 1}] = -INF+1;
 			for (int i = 0; i < N; i++) {
 				for (int k = 0; k < K; k++) {
 					for (int z = 0; z < 2; z++) {
