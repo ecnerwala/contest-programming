@@ -6,7 +6,7 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		int N; int64_t S, K, D; std::cin >> N >> S >> K >> D;
+		int N; int64_t S; int K; int64_t D; std::cin >> N >> S >> K >> D;
 		struct pos_t {
 			int x, s;
 		};
