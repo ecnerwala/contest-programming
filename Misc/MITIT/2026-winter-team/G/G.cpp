@@ -413,7 +413,7 @@ int main() {
 					int move;
 					if (iter == 0 || player == 1) {
 					} else {
-						int move;
+						std::cin >> move; move--;
 					}
 				}
 			}
