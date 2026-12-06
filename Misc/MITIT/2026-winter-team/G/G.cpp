@@ -430,6 +430,8 @@ int main() {
 					} else {
 						std::cin >> move; move--;
 					}
+					if (iter == 1) {
+					}
 					// mark the move as used
 					if (ply == 0) {
 						prv_move = move;
