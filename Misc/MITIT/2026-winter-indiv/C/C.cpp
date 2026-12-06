@@ -887,6 +887,7 @@ int main() {
 				}
 			}
 			pos.shrink_to(N);
+			for (int i = 0; i+1 < N; i++) assert(pos[i].x < pos[i+1].x);
 		}
 
 		std::cout << ([&]() -> bool {
