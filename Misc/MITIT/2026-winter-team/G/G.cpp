@@ -39,8 +39,7 @@ int main() {
 	};
 
 	for (int N = 1; N <= 10; N++) {
-		for (int i = 0; i < N; i++) {
-		}
+		std::string leads(N, '0');
 	}
 	for (int i = 0; i < N; i++) {
 	}
