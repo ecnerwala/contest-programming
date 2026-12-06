@@ -417,6 +417,9 @@ int main() {
 						std::cin >> move; move--;
 					}
 					// mark the move as used
+					if (z == 0) {
+						prv_move = move
+					}
 				}
 			}
 		}
