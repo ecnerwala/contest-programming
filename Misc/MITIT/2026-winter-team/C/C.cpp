@@ -1082,6 +1082,7 @@ int main() {
 			int cur_val = 0;
 			std::sort(incrs.begin(), incrs.end());
 			for (auto a : incrs) {
+				if (cur_val <= -N) break;
 			}
 		}
 
