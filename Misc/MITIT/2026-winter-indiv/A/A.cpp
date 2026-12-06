@@ -40,6 +40,9 @@ int main() {
 					return std::vector<int>({idx[1], idx[i], idx[i+1]});
 				}
 			}
+			if (N == 2) {
+				return std::nullopt;
+			}
 		}();
 
 		if (res) {
