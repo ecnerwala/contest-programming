@@ -37,7 +37,9 @@ int main() {
 				pq.push({d_bot[i] = cnd, i});
 			}
 		};
-		pq.push({dist[2*N+0] = 0, 0});
+		for (int i = 0; i < N; i++) {
+			update_cnds[i];
+		}
 	}
 
 	return 0;
