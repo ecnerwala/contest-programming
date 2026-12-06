@@ -663,6 +663,8 @@ int main() {
 
 			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
 			// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L) (st1 never equals st2), floor is right because they're alwyas increasing, so hitting a line is good
+			using num = modnum<998244353>;
+			num 
 			for (int i = 0; i < N; i++) {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
