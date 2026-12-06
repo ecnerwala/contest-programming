@@ -1330,7 +1330,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N; std::cin >> N;
-	wala::vec<my_top_tree_node> a;
+	wala::vec<my_top_tree_node> nodes(2 * N - 1);
 
 	return 0;
 }
