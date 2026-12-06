@@ -43,6 +43,7 @@ int main() {
 						if (G[a][b] == '1' && G[a+1][b] == '1') {
 						}
 					}
+					ok = std::move(nok);
 				}
 			}
 		}() ? "YES" : "NO") << '\n';
