@@ -1016,6 +1016,7 @@ int main() {
 		wala::vec<int> idx(N, 0);
 		int ans = 0;
 		for (int i = 0; i < N; i++) {
+			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 			// Try raising it
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
@@ -1026,7 +1027,6 @@ int main() {
 				}
 				// Otherwise, we need to
 			}
-			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 		}
 
 		std::cout << base_ans + ans << '\n';
