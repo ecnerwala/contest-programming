@@ -28,7 +28,7 @@ int main() {
 				sgn[v] = s;
 			}
 
-			// Now, we have +- k for all k from 1..N
+			// Now, we have +- k for all k from 1..N, is there a subset that equals 0?
 		}();
 
 		if (res) {
