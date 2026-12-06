@@ -1032,6 +1032,7 @@ int main() {
 
 			wala::bounded_vec<frac_t> incrs(wala::with_capacity{N});
 			auto check_bound = [&](int j, int z) -> void {
+				if (z == visible[j].size()) break;
 			};
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
