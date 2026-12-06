@@ -365,7 +365,7 @@ int main() {
 				nums.push_back(pos % (2 * L));
 			}
 			std::sort(nums.begin(), nums.end());
-			int v = int(std::unique(nums.begin(), nums.end()) - nums.begin());
+			nums.resize(std::unique(nums.begin(), nums.end()) - nums.begin());
 
 			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
 			// floor((st2 - st1) / 2*L) .. floor((en2 - en1) / 2*L) (st1 never equals st2), floor is right because they're alwyas increasing, so hitting a line is good
