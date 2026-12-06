@@ -680,7 +680,7 @@ int main() {
 					// Difference case
 					dff_val += num(cyc) * i;
 					dff_val -= num(cyc) * (N-1-i);
-					int idx = std::lower_bound(nums.begin(), nums.end(), 0);
+					int idx = std::lower_bound(nums.begin(), nums.end(), res);
 					layout.get_range(std::loewru)
 				}
 
