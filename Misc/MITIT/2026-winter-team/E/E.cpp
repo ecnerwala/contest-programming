@@ -362,6 +362,7 @@ int main() {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
 				int64_t pos = p + z * D * v;
+				nums.push_back(pos % (2 * L));
 			}
 
 			// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
