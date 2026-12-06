@@ -1083,6 +1083,8 @@ int main() {
 			int max_val = N;
 			std::sort(incrs.begin(), incrs.end());
 			for (auto a : incrs) {
+				while (!pq.empty() && std::get<0>(pq.top()) <= a) {
+				}
 				if (max_val <= 0) break;
 			}
 		}
