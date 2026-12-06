@@ -387,6 +387,8 @@ int main() {
 
 		wala::seg_tree::in_order_layout layout(2*N);
 		std::array<std::vector<int>, 2> segs;
+		segs[0].resize(layout.N*2);
+		segs[1].resize(layout.N*2);
 
 		// Let's just play the game
 		for (int i = 0; i < N; i++) {
