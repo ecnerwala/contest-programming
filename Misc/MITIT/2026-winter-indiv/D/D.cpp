@@ -41,6 +41,10 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			update_cnds(i);
 		}
+		while (!pq.empty()) {
+			auto [v, i] = pq.top(); pq.pop();
+			if (vis[i]) continue;
+		}
 	}
 
 	return 0;
