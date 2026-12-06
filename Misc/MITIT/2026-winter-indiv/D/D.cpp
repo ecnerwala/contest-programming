@@ -45,6 +45,8 @@ int main() {
 			auto [v, i] = pq.top(); pq.pop();
 			if (vis[i]) continue;
 			vis[i] = true;
+			for (int j : adj[i]) {
+			}
 		}
 	}
 
