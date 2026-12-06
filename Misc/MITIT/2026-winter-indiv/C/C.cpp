@@ -919,7 +919,9 @@ int main() {
 								continue;
 							}
 							assert(z == 1 && nz == 1);
-							int j = i+1;
+							int j = i;
+							int64_t cap = 0;
+							while ()
 						}
 					}
 				}
