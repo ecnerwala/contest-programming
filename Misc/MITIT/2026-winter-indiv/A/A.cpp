@@ -15,6 +15,7 @@ int main() {
 				if (A[i] == 0) return std::vector<int>({i});
 			}
 			std::vector<int> idx(N+1, -1);
+			std::vector<int> sgn(N+1, 0);
 			for (int i = 0; i < N; i++) {
 				int v = std::abs(i);
 				if (idx[v] != -1) return std::vector<int>({idx[v], i});
