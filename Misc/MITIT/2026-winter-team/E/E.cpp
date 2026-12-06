@@ -707,6 +707,7 @@ int main() {
 							cnt_bigger += seg[a];
 						};
 					);
+					sum_val += cnt_bigger;
 					layout.get_point(idx).for_each([&](auto a) -> void {
 						seg_dff[a]++;
 					});
