@@ -7,8 +7,11 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, M; std::cin >> N >> M;
+		std::vector<std::string> G(N);
 
 		// We do at most 1 op in each pair of adjacent rows
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
