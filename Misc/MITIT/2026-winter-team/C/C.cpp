@@ -1040,7 +1040,7 @@ int main() {
 					assert(idx[j] < visible[j].size());
 					int k = visible[j][idx[j]];
 					assert(j < k && k < i);
-					lim = frac_t{int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[k].x};
+					lim = frac_t{int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[j].x};
 				}
 			}
 		}
