@@ -398,6 +398,7 @@ int main() {
 				seg[a].ma = std::max(seg[a.c(0)].ma, seg[a.c(0)].tot + seg[a.c(1)].ma);
 			};
 			for (int i = 0; i < 2*N; i++) {
+				assert(cards[i] == '0' || cards[i] == '1');
 				if (cards[i] == '1') {
 				}
 			}
