@@ -415,6 +415,7 @@ int main() {
 					} else {
 						std::cin >> move; move--;
 					}
+					// mark the move as used
 				}
 			}
 		}
