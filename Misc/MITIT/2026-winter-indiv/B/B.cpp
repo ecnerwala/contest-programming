@@ -21,6 +21,7 @@ int main() {
 						tot ^= v - '0';
 					}
 				}
+				prefs[i] = tot;
 			}
 		}() ? "YES" : "NO") << '\n';
 	}
