@@ -683,8 +683,11 @@ int main() {
 					dff_val += num(cyc) * i;
 					// subtract one for each thing smaller
 					int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
+					num cnt_bigger = 0;
 					auto rng = layout.get_range(idx+1, layout.N);
-					rng.for_each([&](auto a, auto))
+					rng.for_each([&](auto a) -> void {
+						cnt_bigger
+					});
 					dff_val -= num(cyc) * (N-1-i);
 				}
 
