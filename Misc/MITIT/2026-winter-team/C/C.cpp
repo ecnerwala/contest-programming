@@ -996,6 +996,7 @@ int main() {
 			pts[i].x = i;
 			std::cin >> pts[i].y;
 		}
+		int base_ans = 0;
 		wala::vec<wala::bounded_vec<int>> visible(N);
 		for (int i = 0; i < N; i++) {
 			wala::bounded_vec<int> stk(wala::with_capacity{N});
@@ -1005,6 +1006,7 @@ int main() {
 				}
 				stk.push_back(j);
 			}
+			base_ans += stk.size();
 			for (int j : stk) {
 				visible[j].push_back(i);
 			}
