@@ -13,7 +13,7 @@ int main() {
 			int64_t en = p + D * v;
 		}
 		// We end at d + eps
-		// Each point just goes fro p_i -> p_*
+		// Each point just goes from p_i -> p_*
 	}
 
 	return 0;
