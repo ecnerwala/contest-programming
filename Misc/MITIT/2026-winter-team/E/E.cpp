@@ -9,7 +9,7 @@ int main() {
 		int N; std::cin >> N;
 
 		// We end at d + eps
-		// We start at x
+		// Each point just goes fro p_i -> p_*
 	}
 
 	return 0;
