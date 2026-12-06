@@ -1031,6 +1031,7 @@ int main() {
 			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 
 			wala::bounded_vec<frac_t> incrs(wala::with_capacity{N});
+			min_pq<std::tuple<frac_t, int, int>> pq;
 			auto check_bound = [&](int j, int z) -> void {
 				if (z == visible[j].size()) return;
 			};
