@@ -892,7 +892,8 @@ int main() {
 		std::cout << ([&]() -> bool {
 			auto setmax = [&](auto& a, auto b) -> void { if (b > a) a = b; };
 
-			wala::vec<bool> can_do(N+1);
+			wala::vec<bool> can_do(N+1, false);
+			can_do[0] = true;
 			for (int i = 0; i < N; i++) {
 			}
 			const int64_t INF = 1e18;
