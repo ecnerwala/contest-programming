@@ -42,8 +42,7 @@ int main() {
 			}
 		};
 		set_d(N-1, 0);
-		d_bot[N-1] = 0;
-		pq.push({0, N-1});
+		pq.push({d_bot[N-1] = 0, N-1});
 		while (!pq.empty()) {
 			auto [v, i] = pq.top(); pq.pop();
 			if (vis[i]) continue;
