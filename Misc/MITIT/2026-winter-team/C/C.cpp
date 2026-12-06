@@ -1018,7 +1018,6 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 
-			// Try raising it
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
 				if (idx[j] < visible[j].size() && visible[j][idx[j]] == i) {
