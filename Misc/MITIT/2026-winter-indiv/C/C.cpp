@@ -11,7 +11,10 @@ int main() {
 			int64_t lo, hi;
 		};
 		std::vector<pos_t> pos(N);
-		for (auto& [x, s] : pos) std::cin >> x >> s;
+		for (auto& [lo, hi] : pos) {
+			int x, s; std::cin >> x >> s;
+			std::cin >> x >> s;
+		}
 		std::sort(pos.begin(), pos.end(), [&](auto a, auto b) -> bool { return a.x < b.x; });
 		{
 			N = 0;
