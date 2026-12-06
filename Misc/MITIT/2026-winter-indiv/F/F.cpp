@@ -10,7 +10,6 @@ int main() {
 		std::vector<int> A(N);
 		for (auto& a : A) { std::cin >> a; }
 		std::vector<std::pair<int64_t, int>> prefs(N);
-		std::vector<int64_t> pref(N+1);
 		for (int i = 0; i < N; i++) pref[i+1] = pref[i] + A[i];
 	}
 
