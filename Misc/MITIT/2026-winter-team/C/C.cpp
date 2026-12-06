@@ -1092,6 +1092,7 @@ int main() {
 				}
 				if (max_val <= 0) break;
 				cur_val++;
+				ans = std::max(ans, cur_val);
 			}
 		}
 
