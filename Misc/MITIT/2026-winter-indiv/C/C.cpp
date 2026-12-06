@@ -919,9 +919,10 @@ int main() {
 								continue;
 							}
 							assert(z == 1 && nz == 1);
-							int j = i;
 							int64_t cap = pos[i].x + pos[i].s * D - S * D;
-							while ()
+							int j = i;
+							while (pos[j].x <= cap) {
+							}
 						}
 					}
 				}
