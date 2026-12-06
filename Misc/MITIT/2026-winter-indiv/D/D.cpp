@@ -44,6 +44,7 @@ int main() {
 		while (!pq.empty()) {
 			auto [v, i] = pq.top(); pq.pop();
 			if (vis[i]) continue;
+			vis[i] = true;
 		}
 	}
 
