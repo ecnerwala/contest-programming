@@ -32,6 +32,8 @@ int main() {
 		auto set_d = [&](int i, ld v) -> void {
 			if (d_top[i]) return;
 			d_top[i] = v;
+			for (int j : adj[i]) {
+			}
 		}
 		d_top[N-1] = 0;
 		for (int i = 0; i < N; i++) {
