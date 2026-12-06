@@ -1333,6 +1333,8 @@ int main() {
 	wala::vec<my_top_tree_node> nodes(2 * N - 1);
 	for (int i = 0; i < N; i++) {
 		nodes[i].own_val = i;
+		nodes[i].is_path = nodes[i].is_vert = true;
+		nodes[i].update();
 	}
 
 	return 0;
