@@ -10,8 +10,12 @@ int main() {
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
 
-		[&]() -> std::optional<std::vector<int>> {
-		};
+		auto res = [&]() -> std::optional<std::vector<int>> {
+		}();
+		if (res) {
+			const auto& v = *res;
+			std::cout << v.size() << '\n';
+		}
 	}
 
 	return 0;
