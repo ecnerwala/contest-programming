@@ -708,10 +708,10 @@ int main() {
 						}
 					);
 					sum_val += cnt_bigger;
+				}
 					layout.get_point(idx).for_each([&](auto a) -> void {
 						seg_sum[a]++;
 					});
-				}
 			}
 			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
 		}
