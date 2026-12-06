@@ -1051,7 +1051,7 @@ int main() {
 					// Otherwise, we can surpass this
 					assert(idx[j] < visible[j].size());
 					assert(idx[j] > 0);
-					int k = visible[j][idx[j]];
+					int k = visible[j][idx[j]-1];
 					assert(j < k && k < i);
 					frac_t lim = frac_t{
 						int64_t(pts[j].y) * (pts[k].x - pts[j].x) +
