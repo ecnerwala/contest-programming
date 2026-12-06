@@ -908,7 +908,7 @@ int main() {
 								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D) {
 									j++;
 								}
-								setmax(dp[{i+1, k+1, nz}], pos[i].x);
+								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
 							if (z == 0 && nz == 1) {
