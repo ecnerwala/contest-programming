@@ -905,6 +905,7 @@ int main() {
 								// we can kill the next guy
 								assert(pos[i].x > cur_x);
 								setmax(dp[{i+1, k+1, nz}], cur_x);
+								continue;
 							}
 						}
 					}
