@@ -2,6 +2,8 @@
 #include <cassert>
 
 struct game_player {
+	std::string S;
+	std::string A;
 };
 
 int main() {
