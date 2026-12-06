@@ -8,6 +8,7 @@ int main() {
 	std::map<std::pair<std::string, std::string>> mem;
 	auto solve_game = [&](this auto&& self, std::string cards, std::string leads) -> int {
 		auto key = std::make_pair(leads, cards);
+
 		int N = int(leads.size());
 		assert(int(cards.size()) == 2*N);
 		char c = leads[0];
