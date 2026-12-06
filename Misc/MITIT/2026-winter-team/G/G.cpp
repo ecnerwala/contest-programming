@@ -399,8 +399,8 @@ int main() {
 				seg[a].ma = std::max(seg[a.c(0)].ma, seg[a.c(0)].tot + seg[a.c(1)].ma);
 			};
 			for (int i = 0; i < 2*N; i++) {
-				assert(cards[i] == '0' || cards[i] == '1');
-				int v = (cards[i] == '1' ? +1 : -1);
+				assert(cards[i] == 0 || cards[i] == 1);
+				int v = (cards[i] == 1 ? +1 : -1);
 				auto a = layout.get_point(i);
 				seg[a].mi = seg[a].ma = seg[a].tot = v;
 			}
