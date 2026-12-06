@@ -923,7 +923,7 @@ int main() {
 							}
 							assert(z == 1 && nz == 1);
 							{
-								int64_t cap = pos[i].x + pos[i].s * D - S * D;
+								int64_t cap = pos[i].x - pos[i].s * D + S * D;
 								int64_t nxt_x = pos[i].x;
 								int j = i+1;
 								while (j < N && pos[j].x <= cap) {
