@@ -21,6 +21,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			int cnt_has = 0;
 			int cnt_missing = 0;
+			ld tot_has = 0;
 			for (int j : adj[i]) {
 				if (d_top[j]) {
 					cnt_has++;
