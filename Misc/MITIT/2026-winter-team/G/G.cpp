@@ -33,7 +33,9 @@ int main() {
 			}
 		}
 		assert(nvals.size() == 1);
-		auto [it, _] = mem.insert({key, *nvals.begin()});
+		auto [it, did_insert] = mem.insert({key, *nvals.begin()});
+		assert(did_insert);
+		return it->second;
 		return *nvals.begin();
 	};
 
