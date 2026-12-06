@@ -459,7 +459,9 @@ int main() {
 					}
 					{
 						auto a = layout.get_point(move);
-						seg[a].mi = seg[a].ma = seg[a].tot = 0;
+						seg[a].mi = -3*N-1;
+						seg[a].ma = +3*N+1;
+						seg[a].tot = 0;
 						a.for_parents_up(update_node);
 					}
 					assert(hands[player].count(move));
