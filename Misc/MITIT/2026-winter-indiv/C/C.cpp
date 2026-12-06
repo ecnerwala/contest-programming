@@ -930,8 +930,8 @@ int main() {
 									nxt_x = pos[j].x;
 									cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
 									j++;
-								std::cerr << "nxt " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								}
+								std::cerr << "nxt " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 							}
 						}
