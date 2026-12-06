@@ -1067,7 +1067,7 @@ int main() {
 				} else {
 					assert(k-i >= 2);
 					assert(idx[k]+1 < visible[k].size());
-					int l = idx[k];
+					int l = visible[k][idx[k]+1];
 				}
 			}
 		}
