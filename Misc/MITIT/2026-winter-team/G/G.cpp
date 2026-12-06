@@ -41,6 +41,10 @@ int main() {
 	for (int N = 1; N <= 10; N++) {
 		std::string leads(N, '0');
 		do {
+			std::string cards = std::string(N, '0') + std::string(N, '1');
+			do {
+
+			} while (std::next_permutation(cards.begin(), cards.end()));
 		} while ([&]() -> bool {
 			int i = N-1;
 			while (true) {
