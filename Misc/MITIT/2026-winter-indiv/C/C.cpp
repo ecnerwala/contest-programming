@@ -907,8 +907,8 @@ int main() {
 				}
 				// leftwards alone
 				{
-					int64_t cap = pos[i].x - pos[i].s * D + S * D;
 					int64_t nxt_x = pos[i].x;
+					int64_t cap = pos[i].x - pos[i].s * D + S * D;
 					int j = i+1;
 					while (j < N && pos[j].x <= cap) {
 						nxt_x = pos[j].x;
