@@ -919,6 +919,7 @@ int main() {
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
+							assert(z == 0 && nz == 0);
 						}
 					}
 				}
