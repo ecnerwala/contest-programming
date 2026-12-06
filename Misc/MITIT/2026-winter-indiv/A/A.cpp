@@ -27,6 +27,8 @@ int main() {
 				idx[v] = i;
 				sgn[v] = s;
 			}
+
+			// Now, we have +- k for all k
 		}();
 
 		if (res) {
