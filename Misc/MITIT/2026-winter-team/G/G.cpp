@@ -385,19 +385,21 @@ int main() {
 			}
 		}
 
-		wala::seg_tree::in_order_layout layout(2*N);
-		struct seg_t {
-			int mi, ma;
-			int tot;
-		};
-		std::vector<seg_t> seg(layout.N * 2);
-		auto update_node = [&](wala::seg_tree::point a) -> void {
-			seg[a].tot = seg[a.c(0)].tot + seg[a.c(1)].tot;
-			seg[a].mi = std::min(seg[a.c(0)].mi, seg[a.c(0)].tot + seg[a.c(1)].mi);
-			seg[a].ma = std::max(seg[a.c(0)].ma, seg[a.c(0)].tot + seg[a.c(1)].ma);
-		};
-		for (int i = 0; i < 2*N; i++) {
-			if (cards[i] == '0') {
+		for (int iter = 0; iter < 2; iter++) {
+			wala::seg_tree::in_order_layout layout(2*N);
+			struct seg_t {
+				int mi, ma;
+				int tot;
+			};
+			std::vector<seg_t> seg(layout.N * 2);
+			auto update_node = [&](wala::seg_tree::point a) -> void {
+				seg[a].tot = seg[a.c(0)].tot + seg[a.c(1)].tot;
+				seg[a].mi = std::min(seg[a.c(0)].mi, seg[a.c(0)].tot + seg[a.c(1)].mi);
+				seg[a].ma = std::max(seg[a.c(0)].ma, seg[a.c(0)].tot + seg[a.c(1)].ma);
+			};
+			for (int i = 0; i < 2*N; i++) {
+				if (cards[i] == '1') {
+				}
 			}
 		}
 
