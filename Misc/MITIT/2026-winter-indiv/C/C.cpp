@@ -886,7 +886,7 @@ int main() {
 					pos[N++] = pos[i];
 				}
 			}
-			pos.resize(N);
+			pos.shrink_to(N);
 		}
 	}
 
