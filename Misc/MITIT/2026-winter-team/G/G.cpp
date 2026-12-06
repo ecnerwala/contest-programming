@@ -78,8 +78,6 @@ int main() {
 				leads[i] = S[i] - '0';
 			}
 		}
-		for (int i = 0; i < N; i++) {
-		}
 	}
 
 	return 0;
