@@ -426,7 +426,7 @@ int main() {
 							move = *it;
 						} else {
 							// ply == 0
-							wala::seg_tree::point a();
+							wala::seg_tree::point a(1);
 						}
 						if (iter == 1) {
 							std::cout << move+1 << '\n' << std::flush;
