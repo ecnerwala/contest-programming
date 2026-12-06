@@ -30,6 +30,9 @@ int main() {
 
 			// Now, we have +- k for all k from 1..N, is there a subset that equals 0?
 			// If they're all the same sign, then no
+			for (int i = N; i >= 1; i--) {
+				assert(idx[i] != -1);
+			}
 		}();
 
 		if (res) {
