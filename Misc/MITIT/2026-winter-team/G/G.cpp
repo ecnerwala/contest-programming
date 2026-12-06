@@ -40,6 +40,8 @@ int main() {
 
 	for (int N = 1; N <= 10; N++) {
 		std::string leads(N, '0');
+		do {
+		} while (incr_leads());
 	}
 	for (int i = 0; i < N; i++) {
 	}
