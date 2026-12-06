@@ -674,6 +674,7 @@ int main() {
 
 				{
 					// Difference first
+					// cyc - cyc_prv
 				}
 			}
 		}
