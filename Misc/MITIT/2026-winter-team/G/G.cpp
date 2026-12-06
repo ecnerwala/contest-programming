@@ -452,10 +452,6 @@ int main() {
 				std::cout << cur_score << '\n' << std::flush;
 			}
 		}
-
-		// Let's just play the game
-		for (int i = 0; i < N; i++) {
-		}
 	}
 
 	return 0;
