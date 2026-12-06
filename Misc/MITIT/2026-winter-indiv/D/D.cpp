@@ -45,9 +45,9 @@ int main() {
 			auto [v, i] = pq.top(); pq.pop();
 			if (vis[i]) continue;
 			vis[i] = true;
-			set_d(i, v);
+			set_d(i, v + 1);
 			for (int j : adj[i]) {
-				set_d(j, v);
+				set_d(j, v + 1);
 			}
 		}
 		std::cout << std::fixed << std::setprecision(20) << *d_top[0] << '\n';
