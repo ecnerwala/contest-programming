@@ -12,7 +12,7 @@ int main() {
 		};
 		std::vector<pt_t> pts(N);
 		for (auto& [p, v] : pts) std::cin >> p >> v;
-		std::sort(pts.begin(0))
+		std::sort(pts.begin(), pts.end(), [&](auto a, auto b) -> void { a.v < b.v; });
 		for (int i = 0; i < N; i++) {
 			auto [p, v] = pts[i];
 			int64_t st = p;
