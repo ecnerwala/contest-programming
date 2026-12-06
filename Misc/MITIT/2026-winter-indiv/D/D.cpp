@@ -14,9 +14,10 @@ int main() {
 			adj[u].push_back(v);
 			adj[v].push_back(u);
 		}
-		std::vector<int> dist(N);
+		const double INF = 1e99;
+		std::vector<double> dist(N, INF);
 		using ld = double;
-		min_pq<std::pair<ld, int>>;
+		min_pq<std::pair<ld, int>> pq;
 	}
 
 	return 0;
