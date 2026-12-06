@@ -889,8 +889,8 @@ int main() {
 			pos.shrink_to(N);
 		}
 
-		const int INF = 1e18;
-		wala::tensor<int, 2> dp({N+1, K+1}, -1);
+		const int64_t INF = 1e18;
+		wala::tensor<int64_t, 2> dp({N+1, K+1}, -INF);
 	}
 
 	return 0;
