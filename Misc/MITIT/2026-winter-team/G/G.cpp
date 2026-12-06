@@ -17,6 +17,7 @@ int main() {
 				if (i+1 == 2*N) {
 					ncards = cards.substr(1, 2*N-2);
 				} else {
+					ncards = cards.substr(0, i) + cards.substr(i+2);
 				}
 			}
 		}
