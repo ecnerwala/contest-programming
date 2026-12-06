@@ -41,7 +41,12 @@ int main() {
 	for (int N = 1; N <= 10; N++) {
 		std::string leads(N, '0');
 		do {
-		} while (incr_leads());
+		} while ([&]() -> bool {
+			int i = N-1;
+			while (true) {
+				if (i < 0) return false;
+			}
+		}());
 	}
 	for (int i = 0; i < N; i++) {
 	}
