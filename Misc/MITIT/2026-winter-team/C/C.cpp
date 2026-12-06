@@ -1028,7 +1028,6 @@ int main() {
 		int ans = 0;
 		for (int i = 0; i < N; i++) {
 			// We want to raise i
-			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 
 			wala::bounded_vec<frac_t> incrs(wala::with_capacity{N});
 			min_pq<std::tuple<frac_t, int, int>> pq;
