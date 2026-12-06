@@ -7,7 +7,6 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, S, K, D; std::cin >> N >> S >> K >> D;
-		std::vector<int>
 	}
 
 	return 0;
