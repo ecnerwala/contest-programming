@@ -434,7 +434,7 @@ int main() {
 									else a = a.c(1);
 								} else {
 									// mi
-									if (seg[a.c(0)].ma >= seg[a.c(0)].tot + seg[a.c(1)].ma) a = a.c(0);
+									if (seg[a.c(0)].mi <= seg[a.c(0)].tot + seg[a.c(1)].mi) a = a.c(0);
 									else a = a.c(1);
 								}
 							}
