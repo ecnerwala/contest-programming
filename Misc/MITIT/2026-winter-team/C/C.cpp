@@ -829,6 +829,8 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
+		using pt_t = wala::Point<int, int64_t>;
+		std::vector<
 	}
 
 	return 0;
