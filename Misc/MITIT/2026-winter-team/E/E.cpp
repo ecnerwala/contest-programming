@@ -373,6 +373,7 @@ int main() {
 				auto [p, v] = pts[i];
 				assert(0 < p && p < L);
 				int64_t pos = p + z * D * v;
+
 				int res = int(pos % (2*L));
 				if (res < 0) res += 2 * L;
 				int64_t cyc = (pos - res) % (2 * L);
