@@ -833,6 +833,7 @@ int main() {
 		wala::vec<pt_t> pts(N);
 		for (int i = 0; i < N; i++) {
 			pts[i].x = i;
+			std::cin >> pts[i].y;
 		}
 	}
 
