@@ -906,6 +906,7 @@ int main() {
 								int64_t nxt_x = pos[i].x;
 								int j = i+1;
 								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D) {
+									j++;
 								}
 								setmax(dp[{i+1, k+1, nz}], pos[i].x);
 								continue;
