@@ -389,6 +389,7 @@ int main() {
 		struct seg_t {
 			int v;
 			int mi, ma;
+			int tot;
 		};
 		std::vector<seg_t> segs(layout.N * 2);
 		for (int i = 0; i < 2*N; i++) {
