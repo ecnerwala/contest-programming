@@ -679,6 +679,9 @@ int main() {
 				int64_t cyc = (pos - res) % (2 * L);
 
 				std::cerr << "pos = " << pos << '\n';
+				std::cerr << "res = " << res << '\n';
+				std::cerr << "cyc = " << cyc << '\n';
+				std::cerr << "idx = " << idx << '\n';
 
 				int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 
