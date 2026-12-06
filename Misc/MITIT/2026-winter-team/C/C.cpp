@@ -988,7 +988,7 @@ struct frac_t {
 	int64_t n = 0, d = 1;
 	frac_t() {}
 	frac_t(int64_t n_, int64_t d_) : n(n_), d(d_) { assert(d > 0); }
-	friend auto operator <=> (frac_t a, frac_t b) -> void {
+	friend auto operator <=> (frac_t a, frac_t b) {
 		return a.n * b.d <=> b.n * a.d;
 	};
 };
