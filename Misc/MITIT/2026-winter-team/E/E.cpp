@@ -9,6 +9,8 @@ int main() {
 		int N, L; int64_t D; std::cin >> N >> L >> D;
 		for (int i = 0; i < N; i++) {
 			int p, v; std::cin >> p >> v;
+			int64_t st = p;
+			int64_t en = v + d * p;
 		}
 		// We end at d + eps
 		// Each point just goes fro p_i -> p_*
