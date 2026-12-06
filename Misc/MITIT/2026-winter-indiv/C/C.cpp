@@ -911,7 +911,7 @@ int main() {
 								int64_t nxt_x = cur_x + 2 * S * D;
 								int j = i;
 								while (j < N && pos[j].x <= nxt_x) j++;
-								setmax(dp[{j, k+1}])
+								setmax(dp[{j, k+1, nz}])
 								continue;
 							}
 							assert(z == nz);
