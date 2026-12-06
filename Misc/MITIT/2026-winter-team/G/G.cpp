@@ -7,6 +7,7 @@ int main() {
 	// 1 is +1, 0 is -1
 	std::map<std::pair<std::string, std::string>, int> mem;
 	auto solve_game = [&](this auto&& self, std::string cards, std::string leads) -> int {
+		if (leads.empty()) return 0;
 		auto key = std::make_pair(leads, cards);
 		{
 			auto it = mem.find(key);
@@ -18,7 +19,6 @@ int main() {
 		char c = leads[0];
 		std::string nleads = leads.substr(1);
 		std::set<int> nvals;
-		if (leads.empty()) nvals.insert(0);
 		for (int i = 0; i < 2*N; i++) {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
