@@ -43,6 +43,9 @@ int main() {
 			if (N == 2) {
 				return std::nullopt;
 			}
+			if (N == 3) {
+				return std::nullopt;
+			}
 		}();
 
 		if (res) {
