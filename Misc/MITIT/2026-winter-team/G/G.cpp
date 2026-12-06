@@ -308,8 +308,8 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	// 1 is +1, 0 is -1
-	std::map<std::pair<std::string, std::string>, int> mem;
-	auto solve_game = [&](this auto&& self, std::string cards, std::string leads) -> int {
+	std::map<std::pair<std::vector<int>, std::vector<int>>, int> mem;
+	auto solve_game = [&](this auto&& self, std::vector<int> cards, std::vector<int> leads) -> int {
 		if (leads.empty()) return 0;
 		auto key = std::make_pair(leads, cards);
 		{
