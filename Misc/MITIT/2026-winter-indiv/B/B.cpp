@@ -12,6 +12,9 @@ int main() {
 
 		// We do at most 1 op in each pair of adjacent rows
 		for (int i = 0; i < N; i++) {
+			for (auto v : G[i]) {
+				if (v == '1')
+			}
 		}
 	}
 
