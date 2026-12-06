@@ -1312,7 +1312,8 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	void update() {
 		if (is_vert) {
 			non_path_min = INF;
-			if (c[0])
+			if (c[0]) non_path_min = std::min(non_path_min, c[0]->all_min);
+			if (c[1]) non_path_min = std::min(non_path_min, c[1]->all_min);
 			all_min = std::min(own_val, non_path_min);
 		} else if (is_path) {
 		} else {
