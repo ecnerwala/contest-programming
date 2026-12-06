@@ -924,42 +924,6 @@ int main() {
 				}
 			}
 			return can_do[N] <= K;
-			const int64_t INF = 1e18;
-			wala::tensor<int64_t, 3> dp({N+1, K+1, 2}, -INF);
-			dp[{0, 0, 1}] = -INF+1;
-			for (int i = 0; i < N; i++) {
-				for (int k = 0; k < K; k++) {
-					for (int z = 0; z < 2; z++) {
-						if (dp[{i, k, z}] == -INF) continue;
-						int64_t cur_x = dp[{i, k, z}];
-						//std::cerr << "can " << i << ' ' << k << ' ' << z << ' ' << cur_x << '\n';
-						for (int nz = 0; nz < 2; nz++) {
-							if (nz == 0) {
-								// we can't move further right than the next unkilled guy
-								int64_t nxt_x = pos[i].x;
-								int j = i+1;
-								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D) {
-									j++;
-								}
-								//std::cerr << "nxt a " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
-								setmax(dp[{j, k+1, nz}], nxt_x);
-								continue;
-							}
-							if (z == 0 && nz == 1) {
-								int64_t nxt_x = cur_x + 2 * S * D;
-								int j = i;
-								while (j < N && pos[j].x <= nxt_x) j++;
-								//std::cerr << "nxt b " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
-								setmax(dp[{j, k+1, nz}], nxt_x);
-							}
-							if (nz == 1) {
-							}
-						}
-					}
-				}
-			}
-			for (int k = 0; k <= K; k++) if (dp[{N, k, 0}] != -INF || dp[{N, k, 1}] != -INF) return true;
-			return false;
 		}() ? "YES" : "NO") << '\n';
 	}
 
