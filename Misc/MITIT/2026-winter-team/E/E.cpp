@@ -680,9 +680,9 @@ int main() {
 
 				int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 
-				std::cerr << "pos = " << pos << '\n';
-				std::cerr << "res = " << res << '\n';
-				std::cerr << "cyc = " << cyc << '\n';
+				std::cerr << "pos = " << pos << ' ';
+				std::cerr << "res = " << res << ' ';
+				std::cerr << "cyc = " << cyc << ' ';
 				std::cerr << "idx = " << idx << '\n';
 
 
