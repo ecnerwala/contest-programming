@@ -438,6 +438,7 @@ int main() {
 									else a = a.c(1);
 								}
 							}
+							move = layout.get_leaf_index(a);
 						}
 						if (iter == 1) {
 							std::cout << move+1 << '\n' << std::flush;
