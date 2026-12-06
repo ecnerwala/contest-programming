@@ -30,11 +30,12 @@ int main() {
 			}
 			// take a run of odds
 			{
-				for (int i = 0, j = 0; i < N; i = j) {
+				for (int i = 0, j = 0; i < N-1; i = j) {
 					if (prefs[i] == 0) {
 						j = i+1;
 						continue;
 					}
+					while (j < N-1 && prefs[j] )
 				}
 			}
 		}() ? "YES" : "NO") << '\n';
