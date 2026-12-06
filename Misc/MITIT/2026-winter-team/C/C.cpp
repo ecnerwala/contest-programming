@@ -1015,6 +1015,7 @@ int main() {
 
 		wala::vec<int> idx(N, 0);
 
+		int ans = 0;
 		for (int i = 0; i < N; i++) {
 			// Try raising it
 			for (int j = 0; j < i; j++) {
@@ -1025,8 +1026,7 @@ int main() {
 			}
 		}
 
-		int ans = base_ans;
-		std::cout << ans << '\n';
+		std::cout << base_ans + ans << '\n';
 	}
 
 	return 0;
