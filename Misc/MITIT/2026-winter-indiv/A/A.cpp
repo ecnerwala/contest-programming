@@ -48,6 +48,7 @@ int main() {
 			if (sgn[3] == +1) return std::nullopt; // -2 is the only negative
 			int b = N;
 			while (sgn[b-1] == +1) b--;
+			return std::vector<int>({idx[1], idx[2], idx[b-1], idx[b]});
 		}();
 
 		if (res) {
