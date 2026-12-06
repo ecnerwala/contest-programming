@@ -427,10 +427,10 @@ int main() {
 						} else {
 							// ply == 0
 						}
+						if (iter == 1) {
+						}
 					} else {
 						std::cin >> move; move--;
-					}
-					if (iter == 1) {
 					}
 					// mark the move as used
 					if (ply == 0) {
