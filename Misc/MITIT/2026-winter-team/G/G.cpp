@@ -38,6 +38,29 @@ int main() {
 		return it->second;
 	};
 
+	for (int N = 1; N <= 10; N++) {
+		std::cerr << "testing " << N << '\n';
+		std::string leads(N, '0');
+		do {
+			std::string cards = std::string(N, '0') + std::string(N, '1');
+			do {
+				solve_game(cards, leads);
+			} while (std::next_permutation(cards.begin(), cards.end()));
+		} while ([&]() -> bool {
+			int i = N-1;
+			while (true) {
+				if (i < 0) return false;
+				if (leads[i] == '1') {
+					leads[i] = '0';
+					i--;
+				} else {
+					leads[i] = '1';
+					return true;
+				}
+			}
+		}());
+	}
+
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
