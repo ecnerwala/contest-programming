@@ -673,6 +673,7 @@ int main() {
 				int64_t cyc = (pos - res) % (2 * L);
 
 				{
+					// Difference first
 				}
 			}
 		}
