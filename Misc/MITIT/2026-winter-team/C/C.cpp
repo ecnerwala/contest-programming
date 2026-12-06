@@ -1056,6 +1056,7 @@ int main() {
 						int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[j].x
 					};
 					assert(lim >= frac_t{pts[i].y, 1});
+					incrs.push_back(lim);
 				}
 
 				// Now, worry about breakages to things to the right
@@ -1074,6 +1075,7 @@ int main() {
 						int64_t(pts[k].y - pts[l].y) * int64_t(pts[k].x - pts[i].x), pts[k].x - pts[l].x
 					};
 					assert(lim >= frac_t{pts[i].y, 1});
+					incrs.push_back(lim);
 				}
 			}
 		}
