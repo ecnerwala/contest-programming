@@ -19,7 +19,7 @@ int main() {
 		std::vector<std::optional<ld>> d_top(2*N, std::nullopt);
 		std::vector<ld> d_bot(2*N, INF);
 		d_top[N-1] = 0;
-		for (int i = 0; i < N; i++) {
+		auto update_cnds = [&](int i) -> void {
 			int cnt_has = 0;
 			int cnt_missing = 0;
 			ld tot_has = 0;
