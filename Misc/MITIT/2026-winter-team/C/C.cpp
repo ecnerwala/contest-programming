@@ -1001,6 +1001,7 @@ int main() {
 			wala::bounded_vec<int> stk(wala::with_capacity{N});
 			for (int j = 0; j < i; j++) {
 				while (!stk.empty() && cross3(pts[stk.back()], pts[j], pts[i]) <= 0) {
+					stk.pop_back(;)
 				}
 			}
 		}
