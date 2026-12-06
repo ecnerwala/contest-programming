@@ -37,6 +37,7 @@ int main() {
 		if (nvals.size() != 1) {
 			std::cerr << "bad " << cards << ' ' << leads << '\n';
 			for (auto v : nvals) std::cerr << v << '\n';
+			assert(false);
 		}
 		auto [it, did_insert] = mem.insert({key, *nvals.begin()});
 		assert(did_insert);
