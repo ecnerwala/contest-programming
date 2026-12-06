@@ -392,6 +392,8 @@ int main() {
 			int tot;
 		};
 		std::vector<seg_t> segs(layout.N * 2);
+		auto update_node = [&](wala::seg_tree::point a) -> void {
+		};
 		for (int i = 0; i < 2*N; i++) {
 		}
 
