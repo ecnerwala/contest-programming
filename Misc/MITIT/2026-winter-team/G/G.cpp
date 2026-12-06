@@ -4,6 +4,9 @@
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	auto solve_game = [&](std::vector<int> cards, std::vector<int> leads) {
+	};
+
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
