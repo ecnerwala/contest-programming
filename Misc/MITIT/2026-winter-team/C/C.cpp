@@ -1041,6 +1041,7 @@ int main() {
 					int k = visible[j][idx[j]];
 					assert(j < k && k < i);
 					frac_t lim = frac_t{
+						int64_t(pts[j]) * (pts[k].x - pts[j].x) +
 						int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].x - pts[j].x
 					};
 				}
