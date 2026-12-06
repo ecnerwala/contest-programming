@@ -8,7 +8,6 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, M; std::cin >> N >> M;
-		std::cerr << "case " << N << ' ' << M << '\n';
 		std::vector<std::vector<int>> adj(N);
 		for (int z = 0; z < M; z++) {
 			int u, v; std::cin >> u >> v; u--, v--;
