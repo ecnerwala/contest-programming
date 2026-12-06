@@ -28,7 +28,7 @@ int main() {
 				sgn[v] = s;
 			}
 
-			// Now, we have +- k for all k
+			// Now, we have +- k for all k from 1..N
 		}();
 
 		if (res) {
