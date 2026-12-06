@@ -889,13 +889,17 @@ int main() {
 			pos.shrink_to(N);
 		}
 
-		const int64_t INF = 1e18;
-		wala::tensor<int64_t, 2> dp({N+1, K+1}, -INF);
-		dp[{0, 0}] = -INF+1;
-		for (int i = 0; i < N; i++) {
-			for (int k = 0; k < K; k++) {
+		std::cout << ([&]() -> bool {
+			const int64_t INF = 1e18;
+			wala::tensor<int64_t, 2> dp({N+1, K+1}, -INF);
+			dp[{0, 0}] = -INF+1;
+			for (int i = 0; i < N; i++) {
+				for (int k = 0; k < K; k++) {
+				}
 			}
-		}
+			for (int k = 0; k <= K; k++) if (dp[{N, k}]) return true;
+			return false;
+		}() ? "YES" : "NO") << '\n';
 	}
 
 	return 0;
