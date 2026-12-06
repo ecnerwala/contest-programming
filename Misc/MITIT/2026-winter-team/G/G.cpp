@@ -410,7 +410,10 @@ int main() {
 			for (int turn = 0; turn < N; turn++) {
 				for (int z = 0; z < 2; z++) {
 					int player = leads[turn] ^ z;
+					int move;
 					if (iter == 0 || player == 1) {
+					} else {
+						int move;
 					}
 				}
 			}
