@@ -435,6 +435,7 @@ int main() {
 					{
 						auto a = layout.get_point(move);
 						seg[a].mi = seg[a].ma = seg[a].tot = 0;
+						a.for_parents_up(update_node);
 					}
 					assert(hands[player].count(move));
 					hands[player].erase(move);
