@@ -19,6 +19,7 @@ int main() {
 		std::vector<std::optional<ld>> d_top(2*N, std::nullopt);
 		std::vector<ld> d_bot(2*N, INF);
 		d_top[N-1] = 0;
+		min_pq<std::pair<ld, int>> pq;
 		auto update_cnds = [&](int i) -> void {
 			int cnt_has = 0;
 			int cnt_missing = 0;
@@ -36,7 +37,6 @@ int main() {
 				pq.push({d_bot[i] = cnd, i});
 			}
 		};
-		min_pq<std::pair<ld, int>> pq;
 		pq.push({dist[2*N+0] = 0, 0});
 	}
 
