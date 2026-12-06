@@ -1062,6 +1062,10 @@ int main() {
 				check_bound(j, idx[j]);
 			}
 			for (int k = i+1; k < N; k++) {
+				if (idx[k] < visible[k].size() && visible[k][idx[k]] == i) {
+					idx[k]++;
+				} else {
+				}
 			}
 		}
 
