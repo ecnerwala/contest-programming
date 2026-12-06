@@ -434,6 +434,7 @@ int main() {
 					if (ply == 0) {
 						prv_move = move;
 					} else {
+						cur_score += move > prv_move;
 					}
 					{
 						auto a = layout.get_point(move);
