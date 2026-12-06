@@ -24,18 +24,7 @@ int main() {
 		d_top[N-1] = 0;
 		min_pq<std::pair<ld, int>> pq;
 		auto update_cnds = [&](int i) -> void {
-			int cnt_has = 0;
-			int cnt_missing = 0;
-			ld tot_has = 0;
-			for (int j : adj[i]) {
-				if (d_top[j]) {
-					cnt_has++;
-					tot_has += *d_top[j];
-				} else {
-					cnt_missing++;
-				}
-			}
-			ld cnd = (tot_has + (cnt_has + cnt_missing)) / cnt_has;
+			ld cnd = (tot_has[i] + int(adj[i].size())) / cnt_has;
 			if (cnd < d_bot[i]) {
 				pq.push({d_bot[i] = cnd, i});
 			}
