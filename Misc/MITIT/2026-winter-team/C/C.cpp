@@ -996,7 +996,7 @@ int main() {
 			pts[i].x = i;
 			std::cin >> pts[i].y;
 		}
-		wala::tensor<bool, 2> visible(N);
+		wala::tensor<bool, 2> visible({N, N});
 	}
 
 	return 0;
