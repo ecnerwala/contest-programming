@@ -677,7 +677,7 @@ int main() {
 				int64_t cyc = (pos - res) % (2 * L);
 
 				{
-					// Difference first
+					// Difference case
 					dff_val += num(cyc) * i;
 					dff_val -= num(cyc) * (N-1-i);
 					// cyc - cyc_prv
