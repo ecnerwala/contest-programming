@@ -45,7 +45,7 @@ int main() {
 			}
 			if (sgn[2] == +1) return std::nullopt;
 			if (sgn[N] == -1) return std::nullopt;
-			if (sgn[3] == +1) return std::nullopt;
+			if (sgn[3] == +1) return std::nullopt; // -2 is the only negative
 		}();
 
 		if (res) {
