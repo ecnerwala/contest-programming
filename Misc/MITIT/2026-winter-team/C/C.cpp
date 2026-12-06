@@ -830,7 +830,7 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		using pt_t = wala::Point<int, int64_t>;
-		std::vector<
+		wala::vec<pt_t> pts(N)
 	}
 
 	return 0;
