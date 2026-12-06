@@ -1341,6 +1341,9 @@ int main() {
 		auto n = &nodes[N + e];
 		link(n, &nodes[v], &nodes[u]);
 	}
+	int Q; std::cin >> Q;
+	while (Q--) {
+	}
 
 	return 0;
 }
