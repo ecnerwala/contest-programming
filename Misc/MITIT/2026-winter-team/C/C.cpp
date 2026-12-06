@@ -1016,6 +1016,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			// Try raising it
 			for (int j = 0; j < i; j++) {
+				// we want the previous guy
 			}
 		}
 	}
