@@ -11,7 +11,11 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 
 		auto res = [&]() -> std::optional<std::vector<int>> {
+			for (int i = 0; i < N; i++) {
+				if (A[i] == 0) return std::vector<int>({0});
+			}
 		}();
+
 		if (res) {
 			const auto& v = *res;
 			assert(!v.empty());
