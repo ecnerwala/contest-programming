@@ -34,6 +34,7 @@ int main() {
 				assert(idx[i] != -1);
 				sgn[i] *= sgn[1];
 			}
+			assert(sgn[1] == 1);
 		}();
 
 		if (res) {
