@@ -25,16 +25,13 @@ int main() {
 		auto update_cnds = [&](int i) -> void {
 			std::cerr << "update_cnds " << i << '\n';
 			if (cnt_has[i] == 0) return;
-			ld cnd = tot_has[i] / cnt_has[i];
+			ld cnd = (tot_has[i] + int(adj[i].size())) / cnt_has[i];
 			if (cnd < d_bot[i]) {
 				pq.push({d_bot[i] = cnd, i});
 			}
 		};
 		auto set_d = [&](int i, ld v) -> void {
-			if (d_top[i]) {
-				assert(v >= *d_top[i]);
-				return;
-			}
+			if (d_top[i]) return;
 			std::cerr << "set_d " << i << ' ' << v << '\n';
 			d_top[i] = v;
 			for (int j : adj[i]) {
@@ -48,9 +45,9 @@ int main() {
 			auto [v, i] = pq.top(); pq.pop();
 			if (vis[i]) continue;
 			vis[i] = true;
-			set_d(i, v + 1);
+			set_d(i, v);
 			for (int j : adj[i]) {
-				set_d(j, v + 1);
+				set_d(j, v);
 			}
 		}
 		std::cout << std::fixed << std::setprecision(20) << *d_top[0] << '\n';
