@@ -29,6 +29,7 @@ int main() {
 					ncards = cards.substr(0, i) + cards.substr(i+2);
 				}
 				int nval = self(ncards, nleads);
+				assert(c == '0' || c == '1');
 				nval += (c == '1') ^ (i + 1 == 2*N);
 				nvals.insert(nval);
 			}
