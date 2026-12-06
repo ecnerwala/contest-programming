@@ -903,6 +903,8 @@ int main() {
 					}
 					can_do[j] = std::min(can_do[j], can_do[i] + 1);
 				}
+				{
+				}
 				// right and left together
 			}
 			return can_do[N] <= K;
