@@ -1031,7 +1031,7 @@ int main() {
 					assert(idx[j] < visible[j].size());
 					int k = visible[j][idx[j]];
 					assert(j < k && k < i);
-					int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x)
+					frac{int64_t(pts[k].y - pts[j].y) * int64_t(pts[i].x - pts[j].x), pts[k].y - pts[j].y};
 				}
 			}
 		}
