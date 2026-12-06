@@ -902,7 +902,7 @@ int main() {
 						for (int nz = 0; nz < 2; nz++) {
 							if (z == 1 && nz == 0) {
 								// we can kill the next guy
-								setmax(dp[{i+1, k+1, nz}], )
+								setmax(dp[{i+1, k+1, nz}], pos[i].x);
 							}
 							for (int j = i+1; j < N; j++) {
 							}
