@@ -13,6 +13,7 @@ int main() {
 			adj[u].push_back(v);
 			adj[v].push_back(u);
 		}
+		std::vector<int> dist(N);
 	}
 
 	return 0;
