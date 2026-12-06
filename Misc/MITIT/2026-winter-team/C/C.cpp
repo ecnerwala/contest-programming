@@ -1064,7 +1064,6 @@ int main() {
 			for (int k = i+1; k < N; k++) {
 				if (idx[k] < visible[k].size() && visible[k][idx[k]] == i) {
 					idx[k]++;
-				} else {
 				}
 			}
 		}
