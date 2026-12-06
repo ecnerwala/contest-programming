@@ -919,6 +919,7 @@ int main() {
 								// point rightwards
 								int j = i;
 								while (j < N && pos[j].x + pos[j].s * D <= cur_x + S * D) j++;
+								j+1;
 							}
 						}
 					}
