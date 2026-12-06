@@ -10,6 +10,8 @@ int main() {
 		assert(int(cards.size()) == 2*N);
 		char c = leads[0];
 		for (int i = 0; i < 2*N; i++) {
+			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
+			}
 		}
 	};
 
