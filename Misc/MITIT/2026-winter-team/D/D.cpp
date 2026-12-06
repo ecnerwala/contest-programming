@@ -1283,6 +1283,7 @@ struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
 #endif // endregion
 
 struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
+	int own_val = 0;
 	bool lazy_flip_path = false;
 
 	void do_flip_path() {
