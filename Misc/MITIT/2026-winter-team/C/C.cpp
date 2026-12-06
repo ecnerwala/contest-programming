@@ -1036,7 +1036,7 @@ int main() {
 					continue;
 				}
 				// Otherwise, we need to surpass this point
-				std::vector<frac_t>;
+				wala::vec<frac_t>;
 				{
 					assert(idx[j] < visible[j].size());
 					int k = visible[j][idx[j]];
