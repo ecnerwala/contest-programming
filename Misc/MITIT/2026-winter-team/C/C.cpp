@@ -984,6 +984,7 @@ public:
 #line 985 __BASE_FILE__
 #endif // endregion
 
+template <typename T> using min_pq = std::priority_queue<T, std::vector<T>, std::greater<T>>;
 struct frac_t {
 	int64_t n = 0, d = 1;
 	frac_t() {}
