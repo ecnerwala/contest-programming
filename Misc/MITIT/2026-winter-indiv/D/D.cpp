@@ -24,7 +24,7 @@ int main() {
 		d_top[N-1] = 0;
 		min_pq<std::pair<ld, int>> pq;
 		auto update_cnds = [&](int i) -> void {
-			ld cnd = (tot_has[i] + int(adj[i].size())) / cnt_has;
+			ld cnd = (tot_has[i] + int(adj[i].size())) / cnt_has[i];
 			if (cnd < d_bot[i]) {
 				pq.push({d_bot[i] = cnd, i});
 			}
