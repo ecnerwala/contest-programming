@@ -44,6 +44,7 @@ int main() {
 				return std::nullopt;
 			}
 			if (sgn[2] == +1) return std::nullopt;
+			if (sgn[N] == -1) return std::nullopt;
 		}();
 
 		if (res) {
