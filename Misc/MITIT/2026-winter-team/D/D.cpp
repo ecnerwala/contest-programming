@@ -1337,7 +1337,9 @@ int main() {
 		nodes[i].update();
 	}
 	for (int e = 0; e < N-1; e++) {
+		int u, v; std::cin >> u >> v; u--, v--;
 		auto n = &nodes[N + e];
+		link(n, &nodes[v], &nodes[u]);
 	}
 
 	return 0;
