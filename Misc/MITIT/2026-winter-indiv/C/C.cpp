@@ -908,6 +908,7 @@ int main() {
 								continue;
 							}
 							if (z == 0 && nz == 1) {
+								cur_x + 2 * S * D;
 								continue;
 							}
 							assert(z == nz);
