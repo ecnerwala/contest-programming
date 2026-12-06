@@ -1034,6 +1034,7 @@ int main() {
 			min_pq<std::tuple<frac_t, int, int>> pq;
 			auto check_bound = [&](int j, int z) -> void {
 				if (z == visible[j].size()) return;
+				int k = visible[j][z];
 			};
 			for (int j = 0; j < i; j++) {
 				// we want the previous guy
