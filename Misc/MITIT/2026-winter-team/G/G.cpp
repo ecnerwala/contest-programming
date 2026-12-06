@@ -38,6 +38,9 @@ int main() {
 		return it->second;
 	};
 
+	for (int i = 0; i < N; i++) {
+	}
+
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
