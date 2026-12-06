@@ -393,7 +393,7 @@ int main() {
 		std::vector<seg_t> seg(layout.N * 2);
 		auto update_node = [&](wala::seg_tree::point a) -> void {
 			seg[a].tot = seg[a.c(0)].tot + seg[a.c(1)].tot;
-			seg[a].mi = std::min(seg[a.c(0)].mi)
+			seg[a].mi = std::min(seg[a.c(0)].mi, seg[a.c(0)].tot + seg[a.c(1)]);
 		};
 		for (int i = 0; i < 2*N; i++) {
 		}
