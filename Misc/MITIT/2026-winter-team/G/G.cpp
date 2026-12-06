@@ -427,6 +427,7 @@ int main() {
 						} else {
 							// ply == 0
 							wala::seg_tree::point a(1);
+							assert(seg[a].tot == 0);
 							while (a < layout.N) {
 								if (player == 1) {
 									// ma
