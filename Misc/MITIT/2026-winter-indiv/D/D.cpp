@@ -23,7 +23,7 @@ int main() {
 			int cnt_missing = 0;
 			for (int j : adj[i]) {
 				if (d_top[j]) {
-					cnt_has
+					cnt_has++;
 				}
 			}
 		}
