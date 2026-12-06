@@ -68,6 +68,7 @@ int main() {
 		std::vector<int> leads(N);
 		for (int i = 0; i < N; i++) {
 			int a; std::cin >> a;
+			cards[a]++;
 		}
 	}
 
