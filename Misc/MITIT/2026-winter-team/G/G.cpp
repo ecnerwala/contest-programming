@@ -406,6 +406,9 @@ int main() {
 			for (wala::seg_tree::point a(layout.N-1); a > 0; a--) {
 				update_node(a);
 			}
+
+			for (int i = 0; i < N; i++) {
+			}
 		}
 
 		// Let's just play the game
