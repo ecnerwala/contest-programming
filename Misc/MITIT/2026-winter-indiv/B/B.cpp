@@ -28,6 +28,11 @@ int main() {
 				}
 				assert(!tot);
 			}
+			// take a run of odds
+			{
+				for (int i = 0, j = 0; i < N; i = j) {
+				}
+			}
 		}() ? "YES" : "NO") << '\n';
 	}
 
