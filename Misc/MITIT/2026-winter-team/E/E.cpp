@@ -358,6 +358,7 @@ int main() {
 		// I care about everything 
 		std::vector<int> nums; nums.reserve(2*N);
 		for (int i = 0; i < N; i++) {
+			nums.push_back();
 		}
 
 		// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
