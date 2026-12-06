@@ -32,7 +32,7 @@ int main() {
 				}
 			}
 			ld cnd = (tot_has + (cnt_has + cnt_missing)) / cnt_has;
-		}
+		};
 		min_pq<std::pair<ld, int>> pq;
 		pq.push({dist[2*N+0] = 0, 0});
 	}
