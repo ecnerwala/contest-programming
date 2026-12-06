@@ -13,12 +13,12 @@ int main() {
 		std::vector<pt_t> pts(N);
 		for (auto& [p, v] : pts) std::cin >> p >> v;
 		std::sort(pts.begin(), pts.end(), [&](auto a, auto b) -> bool { return a.v < b.v; });
+		// floor((st1 + st2) / L) .. floor((en1 + en2) / L)
 		for (int i = 0; i < N; i++) {
 			auto [p, v] = pts[i];
 			int64_t st = p;
 			int64_t en = p + D * v;
 		}
-		// floor((st1 + st2) / L) .. floor((en1 + en2) / L)
 	}
 
 	return 0;
