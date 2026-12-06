@@ -82,6 +82,7 @@ int main() {
 			}
 		}
 
+		// Let's just play the game
 		for (int i = 0; i < N; i++) {
 		}
 	}
