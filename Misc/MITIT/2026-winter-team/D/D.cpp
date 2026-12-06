@@ -1282,6 +1282,7 @@ struct sample_top_tree_node : public top_tree_node_base<sample_top_tree_node> {
 #line 1283 __BASE_FILE__
 #endif // endregion
 
+const int INF = 1e9;
 struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	int own_val = 0;
 	int all_min = 0;
@@ -1310,6 +1311,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	// when accessing grandchildren information.
 	void update() {
 		if (is_vert) {
+			non_path_min = 
 		} else if (is_path) {
 		} else {
 		}
