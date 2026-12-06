@@ -24,6 +24,8 @@ int main() {
 		}
 
 		for (int k = 1; k <= N; k++) {
+			for (int j = 0; j < k; k++) {
+			}
 		}
 	}
 
