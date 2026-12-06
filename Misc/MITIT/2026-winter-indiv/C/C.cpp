@@ -893,7 +893,7 @@ int main() {
 			auto setmax = [&](auto& a, auto b) -> void { if (b > a) a = b; };
 
 			wala::vec<int> can_do(N+1, -1);
-			can_do[0] = true;
+			can_do[0] = -1;
 			for (int i = 0; i < N; i++) {
 				// rightwards alone
 				// right and left together
