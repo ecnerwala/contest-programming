@@ -35,7 +35,8 @@ int main() {
 						j = i+1;
 						continue;
 					}
-					while (j < N-1 && prefs[j] )
+					while (j < N-1 && prefs[j] == prefs[i]) {
+					}
 				}
 			}
 		}() ? "YES" : "NO") << '\n';
