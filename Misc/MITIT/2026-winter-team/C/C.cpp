@@ -1054,8 +1054,7 @@ int main() {
 
 				// Now, worry about breakages to things to the right
 				{
-					if (idx[j] < visible[j].size()) {
-					}
+					check_bound(j, idx[j]);
 				}
 			}
 		}
