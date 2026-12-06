@@ -917,6 +917,7 @@ int main() {
 							assert(z == nz);
 							if (z == 0 && nz == 0) {
 								// point rightwards
+								int j = 0;
 							}
 						}
 					}
