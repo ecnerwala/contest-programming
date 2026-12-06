@@ -1331,6 +1331,9 @@ int main() {
 
 	int N; std::cin >> N;
 	wala::vec<my_top_tree_node> nodes(2 * N - 1);
+	for (int i = 0; i < N; i++) {
+		nodes[i].own_val = i;
+	}
 
 	return 0;
 }
