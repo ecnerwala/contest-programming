@@ -36,7 +36,6 @@ int main() {
 		auto [it, did_insert] = mem.insert({key, *nvals.begin()});
 		assert(did_insert);
 		return it->second;
-		return *nvals.begin();
 	};
 
 	int T; std::cin >> T;
