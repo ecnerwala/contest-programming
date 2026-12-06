@@ -677,17 +677,18 @@ int main() {
 				int res = int(pos % (2*L));
 				if (res < 0) res += 2 * L;
 				int64_t cyc = (pos - res) % (2 * L);
+					int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 
 				{
 					// Difference case
 					dff_val += num(cyc) * i;
 					// subtract one for each thing smaller
-					int idx = int(std::lower_bound(nums.begin(), nums.end(), res) - nums.begin());
 					num cnt_bigger = 0;
 					layout.get_range(idx+1, layout.N).for_each([&](auto a) -> void {
 						cnt_bigger += seg_dff[a];
 					});
 					dff_val -= num(cyc) * (N-1-i);
+					layout.
 				}
 
 				{
