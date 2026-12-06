@@ -13,6 +13,7 @@ int main() {
 			if (cards[i] == c && cards[(i+1)%(2*N)] != c) {
 				// try deleting this pair
 				if (i+1 == 2*N) {
+					cards.erase(cards.end());
 				}
 			}
 		}
