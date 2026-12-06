@@ -417,6 +417,7 @@ int main() {
 					int move;
 					if (iter == 0 || player == 1) {
 						if (ply == 1) {
+							auto it = std::lower_bound(hands[player].begin(), hands[player].end());
 						}
 					} else {
 						std::cin >> move; move--;
