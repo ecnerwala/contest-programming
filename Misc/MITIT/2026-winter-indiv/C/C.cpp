@@ -892,7 +892,7 @@ int main() {
 		std::cout << ([&]() -> bool {
 			const int64_t INF = 1e18;
 			wala::tensor<int64_t, 3> dp({N+1, K+1, 2}, -INF);
-			dp[{0, 0}] = -INF+1;
+			dp[{0, 0, 0}] = -INF+1;
 			for (int i = 0; i < N; i++) {
 				for (int k = 0; k < K; k++) {
 					if (dp[{i, k}] == -INF) continue;
@@ -900,7 +900,7 @@ int main() {
 					}
 				}
 			}
-			for (int k = 0; k <= K; k++) if (dp[{N, k}]) return true;
+			for (int k = 0; k <= K; k++) if (dp[{N, k, 0}] != -INF || dp[{N, k, 1}] != -INF) return true;
 			return false;
 		}() ? "YES" : "NO") << '\n';
 	}
