@@ -65,12 +65,12 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
-		std::vector<int> cards(2*N);
-		std::vector<int> leads(N);
+		std::vector<int> cards(2*N, 0);
 		for (int i = 0; i < N; i++) {
 			int a; std::cin >> a;
 			cards[a] = 1;
 		}
+		std::vector<int> leads(N);
 		{
 			std::string S; std::cin >> S;
 			for (int i = 0; i < N; i++) {
