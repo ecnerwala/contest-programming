@@ -1022,6 +1022,7 @@ int main() {
 				if (idx[j] < visible[j].size() && visible[j][idx[j]] == i) {
 					// visible to this guy, so do nothing
 					idx[j]++;
+					continue;
 				}
 			}
 		}
