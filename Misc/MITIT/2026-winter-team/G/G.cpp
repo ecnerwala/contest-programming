@@ -70,6 +70,8 @@ int main() {
 			int a; std::cin >> a;
 			cards[a]++;
 		}
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
