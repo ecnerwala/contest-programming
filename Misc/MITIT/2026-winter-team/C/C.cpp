@@ -1069,7 +1069,7 @@ int main() {
 					idx[k]++;
 				} else {
 					assert(k-i >= 2);
-					assert(idx[k]+1 < visible[k].size());
+					assert(idx[k] < visible[k].size());
 					int l = visible[k][idx[k]];
 					// When do we become visible
 					frac_t lim = frac_t{
