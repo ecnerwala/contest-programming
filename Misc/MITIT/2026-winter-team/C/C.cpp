@@ -1066,6 +1066,7 @@ int main() {
 					idx[k]++;
 				} else {
 					assert(k-i >= 2);
+					assert(idx[k]+1 < visible[k].size());
 					if (idx[k]+1 < visible[k].size()) {
 					}
 				}
