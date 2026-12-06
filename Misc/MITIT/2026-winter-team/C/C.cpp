@@ -1035,6 +1035,7 @@ int main() {
 					// already visible to this guy, so do nothing
 					idx[j]++;
 				} else {
+					// Otherwise, we can surpass this
 					assert(idx[j] < visible[j].size());
 					int k = visible[j][idx[j]];
 					assert(j < k && k < i);
