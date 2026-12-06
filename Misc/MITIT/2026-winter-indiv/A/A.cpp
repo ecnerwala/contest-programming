@@ -16,6 +16,9 @@ int main() {
 			const auto& v = *res;
 			assert(!v.empty());
 			std::cout << v.size() << '\n';
+			for (int i = 0; i < int(v.size()); i++) {
+				std::cout << v[i] << " \n"[i+1==int(v.size())];
+			}
 		}
 	}
 
