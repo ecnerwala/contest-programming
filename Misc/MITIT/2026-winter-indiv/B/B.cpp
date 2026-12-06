@@ -37,6 +37,7 @@ int main() {
 				while (j < N-1 && prefs[j] == prefs[i]) j++;
 				// rows i..j inclusive need some alternating thing
 				std::vector<int> ok; ok.reserve(2); ok.push_back(-1);
+				std::vector<int> nok; nok.reserve(2);
 				for (int a = i; a < j; a++) {
 					for (int b = 0; b < M; b++) {
 						if (G[a][b] == '1' && G[a+1][b] == '1') {
