@@ -909,7 +909,7 @@ int main() {
 								while (j < N && pos[j].x + pos[j].s * D <= nxt_x + S * D) {
 									j++;
 								}
-								std::cerr << "nxt " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+								std::cerr << "nxt a " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
@@ -917,7 +917,7 @@ int main() {
 								int64_t nxt_x = cur_x + 2 * S * D;
 								int j = i;
 								while (j < N && pos[j].x <= nxt_x) j++;
-								std::cerr << "nxt " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+								std::cerr << "nxt b " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 								continue;
 							}
@@ -931,7 +931,7 @@ int main() {
 									cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
 									j++;
 								}
-								std::cerr << "nxt " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
+								std::cerr << "nxt c " << j << ' ' << k+1 << ' ' << nz << ' ' << nxt_x << '\n';
 								setmax(dp[{j, k+1, nz}], nxt_x);
 							}
 						}
