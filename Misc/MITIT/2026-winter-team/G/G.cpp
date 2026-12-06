@@ -16,6 +16,7 @@ int main() {
 				std::string ncards;
 				if (i+1 == 2*N) {
 					ncards = cards.substr(1, 2*N-2);
+				} else {
 				}
 			}
 		}
