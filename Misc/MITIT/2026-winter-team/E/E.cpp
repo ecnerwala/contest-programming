@@ -678,7 +678,7 @@ int main() {
 
 				{
 					// Difference first
-					num(cyc) * i;
+					diff_val += num(cyc) * i;
 					// cyc - cyc_prv
 				}
 			}
