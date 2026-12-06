@@ -701,6 +701,7 @@ int main() {
 					sum_val += num(cyc) * (N-1);
 
 					// Add one for each thing which adds to at least 2*L
+					std::lower_bound(nums.begin(), nums.end(), 2*L-res);
 					layout.get_point(idx).for_each([&](auto a) -> void {
 						seg_dff[a]++;
 					});
