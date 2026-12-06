@@ -10,7 +10,7 @@ int main() {
 		auto key = std::make_pair(leads, cards);
 		{
 			auto it = mem.find(key);
-			if (it != mem.end()) return mem[it];
+			if (it != mem.end()) return it->second;
 		}
 
 		int N = int(leads.size());
