@@ -917,7 +917,8 @@ int main() {
 							assert(z == nz);
 							if (z == 0 && nz == 0) {
 								// point rightwards
-								int j = 0;
+								int j = i;
+								while (pos[j].x + pos[j].s * D)
 							}
 						}
 					}
