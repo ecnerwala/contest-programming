@@ -20,6 +20,9 @@ int main() {
 						assert(v == '0' || v == '1');
 						tot ^= v - '0';
 					}
+					if (i == N-1) {
+						if (tot) return false;
+					}
 					prefs[i] = tot;
 				}
 				if (tot) {
