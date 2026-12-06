@@ -43,7 +43,7 @@ int main() {
 			if (N <= 3) {
 				return std::nullopt;
 			}
-			if (sgn[2] == +1) return std::nullotp;
+			if (sgn[2] == +1) return std::nullopt;
 		}();
 
 		if (res) {
