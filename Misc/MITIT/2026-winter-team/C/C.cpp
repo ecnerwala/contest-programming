@@ -1005,6 +1005,8 @@ int main() {
 				}
 				stk.push_back(j);
 			}
+			for (int j : stk) {
+			}
 			visible[i] = std::move(stk);
 			while (!stk.empty()) {
 				int j = stk.back();
