@@ -419,6 +419,7 @@ int main() {
 						if (ply == 1) {
 							auto it = std::lower_bound(hands[player].begin(), hands[player].end(), prv_move);
 							if (it == hands[player].end()) {
+								it = hands[player.begin()];
 							}
 						}
 					} else {
