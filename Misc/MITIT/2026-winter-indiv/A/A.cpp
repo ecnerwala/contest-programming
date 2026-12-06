@@ -18,6 +18,7 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				int v = std::abs(i);
 				if (idx[v] != -1) return std::vector<int>({idx[v], i});
+				idx[v] = i;
 			}
 		}();
 
