@@ -438,6 +438,7 @@ int main() {
 									else a = a.c(1);
 								}
 							}
+							assert(seg[a].tot != 0);
 							move = layout.get_leaf_index(a);
 						}
 						if (iter == 1) {
