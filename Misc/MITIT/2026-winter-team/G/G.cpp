@@ -416,6 +416,7 @@ int main() {
 					int player = leads[turn] ^ z;
 					int move;
 					if (iter == 0 || player == 1) {
+						if (z == 1) {
 					} else {
 						std::cin >> move; move--;
 					}
