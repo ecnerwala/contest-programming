@@ -409,7 +409,7 @@ int main() {
 
 			for (int turn = 0; turn < N; turn++) {
 				for (int z = 0; z < 2; z++) {
-					char player = z == 0 ? leads[turn] : (leads[turn]^1);
+					int player = leads[turn] ^ z;
 				}
 			}
 		}
