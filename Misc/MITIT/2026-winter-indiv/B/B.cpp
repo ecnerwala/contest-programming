@@ -39,11 +39,12 @@ int main() {
 				std::vector<int> ok; ok.reserve(2); ok.push_back(-1);
 				std::vector<int> nok; nok.reserve(2);
 				for (int a = i; a < j; a++) {
+					nok.clear();
 					for (int b = 0; b < M; b++) {
 						if (G[a][b] == '1' && G[a+1][b] == '1') {
 						}
 					}
-					ok = std::move(nok);
+					std::swap(ok, nok);
 				}
 			}
 		}() ? "YES" : "NO") << '\n';
