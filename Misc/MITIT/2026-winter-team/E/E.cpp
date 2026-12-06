@@ -6,8 +6,11 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		int N; std::cin >> N;
-		int L; std::cin >> L;
+		int N, L; int64_t D; std::cin >> N >> L >> D;
+		for (int i = 0; i < N; i++) {
+			int p; std::cin >> p;
+			int v; std::cin >> v;
+		}
 		// We end at d + eps
 		// Each point just goes fro p_i -> p_*
 	}
