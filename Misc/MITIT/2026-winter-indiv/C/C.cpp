@@ -921,7 +921,7 @@ int main() {
 							assert(z == 1 && nz == 1);
 							{
 								int64_t cap = pos[i].x + pos[i].s * D - S * D;
-								int64_t nxt_x = cur_x;
+								int64_t nxt_x = pos[i].x;
 								int j = i;
 								while (pos[j].x <= cap) {
 									cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
