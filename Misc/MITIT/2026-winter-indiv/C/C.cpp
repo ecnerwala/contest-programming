@@ -907,6 +907,8 @@ int main() {
 								setmax(dp[{i+1, k+1, nz}], cur_x);
 								continue;
 							}
+							if (z == 0 && nz == 1) {
+							}
 						}
 					}
 				}
