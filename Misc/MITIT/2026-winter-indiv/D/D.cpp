@@ -8,6 +8,11 @@ int main() {
 	while (T--) {
 		int N, M; std::cin >> N >> M;
 		std::vector<std::vector<int>> adj(N);
+		for (int z = 0; z < M; z++) {
+			int u, v; std::cin >> u >> v; u--, v--;
+			adj[u].push_back(v);
+			adj[v].push_back(u);
+		}
 	}
 
 	return 0;
