@@ -901,7 +901,7 @@ int main() {
 						if (dp[{i, k, z}] == -INF) continue;
 						int64_t cur_x = dp[{i, k, z}];
 						for (int nz = 0; nz < 2; nz++) {
-							if (z == 1 && nz == 0) {
+							if (nz == 0) {
 								// we can kill the next guy
 								assert(pos[i].x > cur_x);
 								setmax(dp[{i+1, k+1, nz}], pos[i].x);
