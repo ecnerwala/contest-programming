@@ -360,6 +360,7 @@ int main() {
 		// floor((st1 + st2) / 2*L) .. floor((en1 + en2) / 2*L)
 		for (int i = 0; i < N; i++) {
 			auto [p, v] = pts[i];
+			assert(0 < p && p < L);
 			int64_t st = p;
 			int64_t en = p + D * v;
 		}
