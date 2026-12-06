@@ -1079,6 +1079,7 @@ int main() {
 					incrs.push_back(lim);
 				}
 			}
+			int cur_val = 0;
 			std::sort(incrs.begin(), incrs.end());
 		}
 
