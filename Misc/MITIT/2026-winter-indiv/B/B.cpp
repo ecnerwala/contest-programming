@@ -48,6 +48,7 @@ int main() {
 						}
 					}
 					std::swap(ok, nok);
+					if (ok.empty()) return false;
 				}
 			}
 		}() ? "YES" : "NO") << '\n';
