@@ -35,6 +35,11 @@ int main() {
 				sgn[i] *= sgn[1];
 			}
 			assert(sgn[1] == +1);
+			for (int i = 2; i+1 <= N; i++) {
+				if (sgn[i] == +1 && sgn[i+1] == -1) {
+					return std::vector<int>({idx[1], idx[i], idx[i+1]});
+				}
+			}
 		}();
 
 		if (res) {
