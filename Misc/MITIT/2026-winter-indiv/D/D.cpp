@@ -31,7 +31,10 @@ int main() {
 			}
 		};
 		auto set_d = [&](int i, ld v) -> void {
-			if (d_top[i]) return;
+			if (d_top[i]) {
+				assert(v >= *d_top[i]);
+				return;
+			}
 			std::cerr << "set_d " << i << ' ' << v << '\n';
 			d_top[i] = v;
 			for (int j : adj[i]) {
