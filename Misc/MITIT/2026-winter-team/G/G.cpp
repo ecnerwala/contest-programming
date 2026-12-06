@@ -389,6 +389,7 @@ int main() {
 		std::array<std::vector<int>, 2> segs;
 		segs[0].resize(layout.N*2);
 		segs[1].resize(layout.N*2);
+		for (int i = 0; i < N; i++) {
 
 		// Let's just play the game
 		for (int i = 0; i < N; i++) {
