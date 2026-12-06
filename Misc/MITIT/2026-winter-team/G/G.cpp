@@ -31,6 +31,7 @@ int main() {
 				nvals.insert(nval);
 			}
 		}
+		assert(nvals.size() == 1);
 	};
 
 	int T; std::cin >> T;
