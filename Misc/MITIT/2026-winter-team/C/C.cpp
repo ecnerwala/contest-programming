@@ -1081,6 +1081,8 @@ int main() {
 			}
 			int cur_val = 0;
 			std::sort(incrs.begin(), incrs.end());
+			for (auto a : incrs) {
+			}
 		}
 
 		std::cout << base_ans + ans << '\n';
