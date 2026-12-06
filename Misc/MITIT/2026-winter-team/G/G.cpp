@@ -65,6 +65,7 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		std::vector<int> A(2*N);
+		std::vector<int> S(N);
 	}
 
 	return 0;
