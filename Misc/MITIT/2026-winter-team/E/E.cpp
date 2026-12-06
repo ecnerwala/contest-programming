@@ -716,6 +716,7 @@ int main() {
 					seg[a]++;
 				});
 			}
+			std::cerr << sum_val << ' ' << dff_val << '\n';
 			tot_ans += (sum_val + dff_val) * (z ? 1 : -1);
 		}
 		std::cout << tot_ans << '\n';
