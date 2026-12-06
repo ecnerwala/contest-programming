@@ -44,6 +44,7 @@ int main() {
 			if (vis[i]) continue;
 			vis[i] = true;
 			for (int j : adj[i]) {
+				set_d(j, v);
 			}
 		}
 	}
