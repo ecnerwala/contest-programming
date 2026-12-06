@@ -11,6 +11,9 @@ int main() {
 		for (auto& a : A) { std::cin >> a; }
 		std::vector<std::pair<int64_t, int>> prefs(N+1);
 		{
+			for (int i = 0; i < N; i++) {
+				prefs[i+1].first = prefs[i].first + 1
+			}
 		}
 		for (int i = 0; i < N; i++) pref[i+1] = pref[i] + A[i];
 	}
