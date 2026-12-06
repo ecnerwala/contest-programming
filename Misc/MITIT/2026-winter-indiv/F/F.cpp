@@ -25,7 +25,7 @@ int main() {
 
 		std::tuple<int, int, int> best{P[N] > P[0], N, N};
 		for (int k = 1; k < N; k++) {
-			for (int j = 1; j <= k; k++) {
+			for (int j = 1; j <= k; j++) {
 				int cnt = P[j] > P[0];
 				for (int i = j; i < N; i += k) {
 					cnt += P[std::min(N, i+k)] > P[i];
