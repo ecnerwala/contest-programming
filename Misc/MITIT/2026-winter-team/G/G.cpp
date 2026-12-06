@@ -8,7 +8,9 @@ int main() {
 	auto solve_game = [&](std::string cards, std::string leads) -> int {
 		int N = int(leads.size());
 		assert(int(cards.size()) == 2*N);
-		int c = leads[0];
+		char c = leads[0];
+		for (int i = 0; i < 2*N; i++) {
+		}
 	};
 
 	int T; std::cin >> T;
