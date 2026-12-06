@@ -1311,7 +1311,7 @@ struct my_top_tree_node : public wala::top_tree_node_base<my_top_tree_node> {
 	// when accessing grandchildren information.
 	void update() {
 		if (is_vert) {
-			non_path_min = 
+			non_path_min = INF;
 		} else if (is_path) {
 		} else {
 		}
