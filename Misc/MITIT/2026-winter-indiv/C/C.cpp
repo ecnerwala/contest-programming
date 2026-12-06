@@ -874,7 +874,7 @@ int main() {
 		struct pos_t {
 			int64_t x, s;
 		};
-		std::vector<pos_t> pos(N);
+		wala::bounded_vec<pos_t> pos(N);
 		for (auto& [x, s] : pos) std::cin >> x >> s;
 		std::sort(pos.begin(), pos.end(), [&](auto a, auto b) -> bool { return a.x < b.x; });
 		{
