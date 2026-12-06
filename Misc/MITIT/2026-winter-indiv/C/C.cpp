@@ -908,6 +908,7 @@ int main() {
 								continue;
 							}
 							if (z == 0 && nz == 1) {
+								continue;
 							}
 							assert(z == nz);
 						}
