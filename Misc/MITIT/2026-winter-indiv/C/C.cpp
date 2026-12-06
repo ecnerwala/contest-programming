@@ -924,6 +924,7 @@ int main() {
 								int64_t nxt_x = pos[i].x;
 								int j = i+1;
 								while (pos[j].x <= cap) {
+									nxt_x = pos[j].x;
 									cap = std::min(cap, pos[j].x + pos[j].s * D - S * D);
 									j++;
 								}
