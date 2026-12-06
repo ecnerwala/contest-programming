@@ -36,6 +36,11 @@ int main() {
 				}
 				while (j < N-1 && prefs[j] == prefs[i]) j++;
 				// rows i..j inclusive need some alternating thing
+				for (int a = i; a < j; a++) {
+					for (int b = 0; b < M; b++) {
+						if ()
+					}
+				}
 			}
 		}() ? "YES" : "NO") << '\n';
 	}
