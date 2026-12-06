@@ -1026,6 +1026,7 @@ int main() {
 				}
 				// Otherwise, we need to
 			}
+			while (idx[i] < visible[i].size() && visible[i][idx[i]] < i) idx[i]++;
 		}
 
 		std::cout << base_ans + ans << '\n';
