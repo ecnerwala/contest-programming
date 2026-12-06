@@ -21,7 +21,6 @@ int main() {
 		std::vector<ld> tot_has(N, 0);
 		std::vector<int> cnt_has(N, 0);
 		std::vector<bool> vis(N, false);
-		d_top[N-1] = 0;
 		min_pq<std::pair<ld, int>> pq;
 		auto update_cnds = [&](int i) -> void {
 			if (cnt_has[i] == 0) return;
