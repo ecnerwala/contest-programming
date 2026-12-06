@@ -698,7 +698,7 @@ int main() {
 
 					// Add one for each thing which adds to at least 2*L
 					int cnt_bigger = 0;
-					layout.get_range(int(std::lower_bound(nums.begin(), nums.end(), 2*L-res) - nums.begin()), N).for_each(
+					layout.get_range(int(std::lower_bound(nums.begin(), nums.end(), 2*L-res) - nums.begin()), layout.N).for_each(
 						[&](auto a) -> void {
 							cnt_bigger += seg[a];
 						}
