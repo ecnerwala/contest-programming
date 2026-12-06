@@ -26,14 +26,12 @@ int main() {
 		auto update_cnds = [&](int i) -> void {
 			assert(cnt_has[i]);
 			ld cnd = (tot_has[i] + int(adj[i].size())) / cnt_has[i];
-			std::cerr << "update_cnds " << i << ' ' << cnd << '\n';
 			if (cnd < d_bot[i]) {
 				pq.push({d_bot[i] = cnd, i});
 			}
 		};
 		auto set_d = [&](int i, ld v) -> void {
 			if (d_top[i]) return;
-			std::cerr << "set_d " << i << ' ' << v << '\n';
 			d_top[i] = v;
 			for (int j : adj[i]) {
 				cnt_has[j]++;
