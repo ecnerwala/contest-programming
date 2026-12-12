@@ -24,6 +24,7 @@ int main() {
 	};
 
 	bool good = true;
+	// par[a] = {b, d}
 	auto merge = [&](int a, int b, int d) -> void {
 		get_par(a, d);
 		d = -d;
