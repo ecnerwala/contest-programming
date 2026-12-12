@@ -39,7 +39,7 @@ int main() {
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 			assert(lo <= hi);
 			if (lo == hi) return;
-			// Split it into 2 parts
+			// First, evaluate the current range
 		}(0, 0, int(evts.size()));
 	}
 
