@@ -39,6 +39,7 @@ int main() {
 			std::swap(a, b);
 			d = -d;
 		}
+		par[a] = {b, d};
 	};
 
 	for (int e = 0; e < M; e++) {
