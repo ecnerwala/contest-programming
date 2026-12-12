@@ -2984,6 +2984,7 @@ int main() {
 		}
 		ways *= ifact[n];
 		pref_ways[n] = ways;
+		pref_ways_rot[n] = ways * num(n);
 	}
 
 	return 0;
