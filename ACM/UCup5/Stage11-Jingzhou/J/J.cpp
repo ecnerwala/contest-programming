@@ -14,6 +14,7 @@ int main() {
 	auto get_par = [&](int& a, int& d) -> void {
 		while (par[a].p >= 0) {
 			if (par[par[a].p].p >= 0) {
+				par[a].diff += par[par[a].p].diff;
 			}
 			par[a]
 			d += par[a].diff;
