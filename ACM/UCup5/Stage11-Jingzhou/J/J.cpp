@@ -33,6 +33,10 @@ int main() {
 			if (d) good = false;
 			return;
 		}
+		if (par[a].p > par[b].p) {
+			std::swap(a, b);
+			d = -d;
+		}
 	};
 
 	for (int e = 0; e < M; e++) {
