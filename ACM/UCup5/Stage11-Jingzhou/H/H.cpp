@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int K; std::cin >> K;
+		using i128 =__int128_t;
 	}
 
 	return 0;
