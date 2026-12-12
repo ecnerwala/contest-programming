@@ -1049,7 +1049,7 @@ int main() {
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
-			num w = 1;
+			num w = choose();
 			ways += (a & 1) ? -w : w;
 		}
 	}
