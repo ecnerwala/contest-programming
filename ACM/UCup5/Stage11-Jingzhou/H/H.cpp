@@ -10,6 +10,7 @@ int main() {
 		using i128 = __int128_t;
 		std::vector<int> L(K);
 		for (auto& l : L) std::cin >> l;
+		std::vector<int> locs;
 		for (int k = 0; k < K; k++) {
 			i128 pos = 0;
 			for (int i = 0; i < L[k]; i++) {
