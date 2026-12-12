@@ -8,7 +8,10 @@ int main() {
 	while (T--) {
 		int K; std::cin >> K;
 		using i128 = __int128_t;
-		std::vector<int> N(K);
+		std::vector<int> L(K);
+		for (auto& l : L) std::cin >> l;
+		for (int k = 0; k < K; k++) {
+		}
 	}
 
 	return 0;
