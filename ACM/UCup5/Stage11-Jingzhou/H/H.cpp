@@ -31,6 +31,8 @@ int main() {
 				evts.push_back({pos, false, a});
 			}
 		}
+		std::sort(evts.begin(), evts.end(), [&](auto a) -> void {
+		});
 	}
 
 	return 0;
