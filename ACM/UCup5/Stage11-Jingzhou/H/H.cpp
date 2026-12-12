@@ -37,6 +37,7 @@ int main() {
 		});
 		std::vector<evt_t> buf(2 * TOT_L);
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
+			// Split it into 2 parts
 		}(0, 0, int(evts.size()));
 	}
 
