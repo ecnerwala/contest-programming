@@ -11,6 +11,8 @@ int main() {
 		int diff;
 	};
 	std::vector<par_t> par(N, {-1, 0});
+	auto get_par = [&](int& a, int& d) -> void {
+	};
 
 	for (int e = 0; e < M; e++) {
 		int u, v, a, b; std::cin >> u >> v >> a >> b;
