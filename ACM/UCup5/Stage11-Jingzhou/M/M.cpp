@@ -1044,6 +1044,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N, M, K; std::cin >> M >> K;
+
 	using num = wala::modnum<998244353>;
 
 	return 0;
