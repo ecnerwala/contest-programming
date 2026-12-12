@@ -23,13 +23,15 @@ int main() {
 		}
 	};
 
-	bool good = false;
+	bool good = true;
 	auto merge = [&](int a, int b, int d) -> bool {
 		get_par(a, d);
 		d = -d;
 		get_par(b, d);
 		d = -d;
-		if (a == b) 
+		if (a == b) {
+			if (!good) continue;
+		}
 	};
 
 	for (int e = 0; e < M; e++) {
