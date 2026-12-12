@@ -1046,6 +1046,8 @@ int main() {
 	int N, M, K; std::cin >> M >> K;
 
 	using num = wala::modnum<998244353>;
+	for (int i = 1; i <= N; i++) {
+	}
 
 	return 0;
 }
