@@ -28,6 +28,7 @@ int main() {
 				int a = __builtin_ctzll(v_);
 				evts.push_back({0, true, a});
 				pos += a;
+				evts.push_back({0, true, a});
 			}
 		}
 	}
