@@ -26,6 +26,7 @@ int main() {
 		get_par(a, d);
 		d = -d;
 		get_par(b, d);
+		d = -d;
 	};
 
 	for (int e = 0; e < M; e++) {
