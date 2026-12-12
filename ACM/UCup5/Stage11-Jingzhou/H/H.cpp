@@ -11,6 +11,9 @@ int main() {
 		std::vector<int> L(K);
 		for (auto& l : L) std::cin >> l;
 		for (int k = 0; k < K; k++) {
+			i128 pos = 0;
+			for (int i = 0; i < L[k]; i++) {
+			}
 		}
 	}
 
