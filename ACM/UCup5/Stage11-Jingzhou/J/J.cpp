@@ -23,6 +23,7 @@ int main() {
 		}
 	};
 	auto merge = [&](int a, int b, int d) -> void {
+		get_par(a, d);
 	};
 
 	for (int e = 0; e < M; e++) {
