@@ -34,6 +34,8 @@ int main() {
 		std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> bool {
 			return a.p < b.p;
 		});
+		[&](this auto&& self, int cur) -> void {
+		};
 	}
 
 	return 0;
