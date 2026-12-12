@@ -8,8 +8,9 @@ int main() {
 
 	struct par_t {
 		int p;
+		int diff;
 	};
-	std::vector<std::pair
+	std::vector<par_t> par(N);
 
 	for (int e = 0; e < M; e++) {
 		int u, v, a, b; std::cin >> u >> v >> a >> b;
