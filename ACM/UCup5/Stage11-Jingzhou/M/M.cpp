@@ -1048,7 +1048,7 @@ int main() {
 
 	for (int n = 1; n <= N; n++) {
 		for (int a = 0; a <= n; a++) {
-			num w = 0;
+			num w = 1;
 			w = (a & 1) ? -w : w;
 		}
 	}
