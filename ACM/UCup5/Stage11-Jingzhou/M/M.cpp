@@ -1047,9 +1047,10 @@ int main() {
 	using num = wala::modnum<998244353>;
 
 	for (int n = 1; n <= N; n++) {
+		num ways = 0;
 		for (int a = 0; a <= n; a++) {
 			num w = 1;
-			w = (a & 1) ? -w : w;
+			ways += (a & 1) ? -w : w;
 		}
 	}
 
