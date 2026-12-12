@@ -2972,6 +2972,7 @@ int main() {
 	for (int i = V; i >= 1; i--) ifact[i-1] = ifact[i] * num(i);
 
 	trunc pref_ways(N+1);
+	trunc pref_ways_rot(N+1);
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
@@ -2982,6 +2983,7 @@ int main() {
 			ways += (a & 1) ? -w : w;
 		}
 		ways *= ifact[n];
+		pref_ways[]
 	}
 
 	return 0;
