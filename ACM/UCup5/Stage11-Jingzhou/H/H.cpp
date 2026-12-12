@@ -42,20 +42,20 @@ int main() {
 			// First, evaluate the current range
 			{
 				// Now, split them
-				int a = lo, b = hi;
+				int nhi = lo, nlo = hi;
 				for (int k = lo; k < hi; k++) {
 					if (evts[k].a <= cur_a) continue;
 					bool dir = evts[k].p & 1;
 					evts[k].p >>= 1;
 					if (dir) {
 						// go right
-						buf[--b] = evts[k];
+						buf[--nlo] = evts[k];
 					} else {
-						buf[a++] = evts[k];
+						buf[nhi++] = evts[k];
 					}
 				}
-				self(cur_a + 1, lo, a);
-				self(cur_a + 1, b, hi);
+				self(cur_a + 1, lo, nhi);
+				self(cur_a + 1, nlo, hi);
 			}
 		}(0, 0, int(evts.size()));
 	}
