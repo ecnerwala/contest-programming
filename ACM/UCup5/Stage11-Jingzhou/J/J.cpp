@@ -48,7 +48,7 @@ int main() {
 		u--, v--;
 		// a == 0 means first op == v
 		// b == 0 means last op == u
-		// if a - b == 1, then v - u == 1
+		// if b - a == 1, then v - u == 1
 		merge(u, v, a - b);
 	}
 
