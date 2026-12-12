@@ -40,6 +40,10 @@ int main() {
 			assert(lo <= hi);
 			if (lo == hi) return;
 			// First, evaluate the current range
+			{
+				// Now, split them
+				int a = lo, b = hi;
+			}
 		}(0, 0, int(evts.size()));
 	}
 
