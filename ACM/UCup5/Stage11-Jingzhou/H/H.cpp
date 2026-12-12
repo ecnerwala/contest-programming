@@ -48,6 +48,7 @@ int main() {
 					assert(evts[k].p >= pos);
 					ans += std::min(cnt, K - cnt) * (evts[k].p - pos);
 					pos = evts[k].p;
+					cnt += evts[k].st ? 1 : -1;
 				}
 			}
 			{
