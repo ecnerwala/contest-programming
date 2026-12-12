@@ -1047,7 +1047,11 @@ int main() {
 	using num = wala::modnum<998244353>;
 
 	const int V = N * (M+1);
-	wala::vec<n
+	wala::vec<num> fact(V+1);
+	fact[0] = 1;
+	for (int i = 1; i <= V; i++) fact[i] = fact[i-1] * num(i);
+	wala::vec<num> ifact(V+1);
+
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
