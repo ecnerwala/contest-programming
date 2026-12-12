@@ -26,8 +26,8 @@ int main() {
 			for (int i = 0; i < L[k]; i++) {
 				int64_t v_; std::cin >> v_;
 				int a = __builtin_ctzll(v_);
+				evts.push_back({, true});
 				pos += a;
-				locs
 			}
 		}
 	}
