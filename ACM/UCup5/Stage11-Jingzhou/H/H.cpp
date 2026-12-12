@@ -50,7 +50,7 @@ int main() {
 						// go right
 					}
 				}
-				self(cur_a + 1, )
+				self(cur_a, )
 			}
 		}(0, 0, int(evts.size()));
 	}
