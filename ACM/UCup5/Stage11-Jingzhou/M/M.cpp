@@ -1043,9 +1043,9 @@ template <typename T> struct growable_vec : private bounded_vec<T> {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	int N, M, K; std::cin >> M >> K;
-
+	int N, M, K; std::cin >> N >> M >> K;
 	using num = wala::modnum<998244353>;
+
 	for (int i = 1; i <= N; i++) {
 	}
 
