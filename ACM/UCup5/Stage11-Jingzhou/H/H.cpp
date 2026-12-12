@@ -17,6 +17,7 @@ int main() {
 		struct evt_t {
 			i128 p;
 			bool st;
+			int cap;
 		};
 		std::vector<int> locs;
 		locs.reserve(2 * TOT_L);
