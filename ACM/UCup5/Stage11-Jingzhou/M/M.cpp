@@ -1063,6 +1063,7 @@ int main() {
 			num w = fact[v + n-1] * ifact[v];
 			ways += (a & 1) ? -w : w;
 		}
+		ways *= ifact[n];
 	}
 
 	return 0;
