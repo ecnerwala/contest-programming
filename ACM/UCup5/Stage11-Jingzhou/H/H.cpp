@@ -43,6 +43,8 @@ int main() {
 			{
 				// Now, split them
 				int a = lo, b = hi;
+				for (int k = lo; k < hi; k++) {
+				}
 			}
 		}(0, 0, int(evts.size()));
 	}
