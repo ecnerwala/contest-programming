@@ -15,7 +15,7 @@ int main() {
 		while (par[a].p >= 0) {
 			int p = par[a].p;
 			if (par[p].p >= 0) {
-				par[a].diff += par[par[a].p].diff;
+				par[a].diff += par[p].diff;
 			}
 			par[a]
 			d += par[a].diff;
