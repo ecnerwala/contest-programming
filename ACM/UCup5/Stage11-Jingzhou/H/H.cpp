@@ -41,7 +41,8 @@ int main() {
 			assert(a >= 0);
 			std::string res;
 			while (a) {
-				res += '0' - (a % 10);
+				res += '0' + (a % 10);
+				a /= 10;
 			}
 			if (res.empty()) res += '0';
 			std::reverse(res.begin(), res.end());
