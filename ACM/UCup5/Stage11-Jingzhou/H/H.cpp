@@ -44,7 +44,7 @@ int main() {
 				int cnt = 0;
 				i128 pos = 0;
 				for (int k = lo; k < hi; k++) {
-					assert(evts[k].pos >= 0);
+					assert(evts[k].p >= pos);
 				}
 			}
 			{
