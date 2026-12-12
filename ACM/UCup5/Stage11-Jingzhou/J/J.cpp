@@ -13,6 +13,8 @@ int main() {
 	std::vector<par_t> par(N, {-1, 0});
 	auto get_par = [&](int& a, int& d) -> void {
 		while (par[a].p >= 0) {
+			if (par[par[a].p].p >= 0) {
+			}
 			par[a]
 			d += par[a].diff;
 		}
