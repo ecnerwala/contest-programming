@@ -49,7 +49,8 @@ int main() {
 						// go right
 					}
 				}
-				self(cur_a + 1, )
+				self(cur_a + 1, lo, a);
+				self(cur_a + 1, b, hi);
 			}
 		}(0, 0, int(evts.size()));
 	}
