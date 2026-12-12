@@ -37,6 +37,8 @@ int main() {
 		});
 		std::vector<evt_t> buf(2 * TOT_L);
 		i128 ans = 0;
+		auto to_string = [](i128 a) -> std::string {
+		};
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 			assert(lo <= hi);
 			if (lo == hi) return;
