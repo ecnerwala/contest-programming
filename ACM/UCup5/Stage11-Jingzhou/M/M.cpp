@@ -1054,6 +1054,7 @@ int main() {
 	ifact[V] = inv(fact[V]);
 	for (int i = V; i >= 1; i--) ifact[i-1] = ifact[i] * num(i);
 
+	wala::vec<num> pref_ways(N+1);
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
