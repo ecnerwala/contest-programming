@@ -22,11 +22,13 @@ int main() {
 			a = p;
 		}
 	};
-	auto merge = [&](int a, int b, int d) -> void {
+	bool good = false;
+	auto merge = [&](int a, int b, int d) -> bool {
 		get_par(a, d);
 		d = -d;
 		get_par(b, d);
 		d = -d;
+		if (a == b) 
 	};
 
 	for (int e = 0; e < M; e++) {
