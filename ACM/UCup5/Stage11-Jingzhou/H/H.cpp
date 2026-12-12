@@ -46,6 +46,7 @@ int main() {
 				for (int k = lo; k < hi; k++) {
 					if (evts[k].p & 1) {
 						// go right
+						--b;
 					}
 				}
 			}
