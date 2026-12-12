@@ -1048,7 +1048,8 @@ int main() {
 
 	for (int n = 1; n <= N; n++) {
 		for (int a = 0; a <= n; a++) {
-			// we have a guys which are >= n
+			num w = 0;
+			w = (a & 1) ? -w : w;
 		}
 	}
 
