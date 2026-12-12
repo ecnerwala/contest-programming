@@ -1049,6 +1049,7 @@ int main() {
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
+			// the baseline value is (-M) * n + a * ()
 			num w = choose();
 			ways += (a & 1) ? -w : w;
 		}
