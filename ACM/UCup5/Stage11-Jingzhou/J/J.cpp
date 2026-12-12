@@ -26,6 +26,7 @@ int main() {
 	bool good = true;
 	// does the equivalent of par[a] = {b, d};
 	auto merge = [&](int a, int b, int d) -> void {
+		d = -d;
 		get_par(a, d);
 		d = -d;
 		get_par(b, d);
