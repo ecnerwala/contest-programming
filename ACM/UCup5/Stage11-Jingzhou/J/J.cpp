@@ -8,6 +8,8 @@ int main() {
 	for (int e = 0; e < M; e++) {
 		int u, v, a, b; std::cin >> u >> v >> a >> b;
 		u--, v--;
+		// a == 0 means first op == v
+		// b == 0 means last op == u
 	}
 
 	return 0;
