@@ -44,6 +44,9 @@ int main() {
 				// Now, split them
 				int a = lo, b = hi;
 				for (int k = lo; k < hi; k++) {
+					if (evts[k].p & 1) {
+						// go right
+					}
 				}
 			}
 		}(0, 0, int(evts.size()));
