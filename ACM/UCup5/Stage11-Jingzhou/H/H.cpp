@@ -36,6 +36,7 @@ int main() {
 			return a.p < b.p;
 		});
 		std::vector<evt_t> buf(2 * TOT_L);
+		i128 ans = 0;
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 			assert(lo <= hi);
 			if (lo == hi) return;
@@ -45,6 +46,7 @@ int main() {
 				i128 pos = 0;
 				for (int k = lo; k < hi; k++) {
 					assert(evts[k].p >= pos);
+					ans += std::min(cnt, K - cnt) * (evts[k].p - pos);
 				}
 			}
 			{
