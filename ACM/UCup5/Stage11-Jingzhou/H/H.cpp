@@ -20,7 +20,7 @@ int main() {
 			int a;
 		};
 		std::vector<evt_t> evts;
-		locs.reserve(2 * TOT_L);
+		evts.reserve(2 * TOT_L);
 		for (int k = 0; k < K; k++) {
 			i128 pos = 0;
 			for (int i = 0; i < L[k]; i++) {
