@@ -54,6 +54,7 @@ int main() {
 						buf[nhi++] = evts[k];
 					}
 				}
+				for (int k = lo; k < nhi; k++) evts[k] = buf[k];
 				self(cur_a + 1, lo, nhi);
 				self(cur_a + 1, nlo, hi);
 			}
