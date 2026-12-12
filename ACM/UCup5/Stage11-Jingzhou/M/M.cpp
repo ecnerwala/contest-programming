@@ -1052,7 +1052,7 @@ int main() {
 			// the baseline value is
 			int v = 1 + M * n - a * (2 * M + 1);
 			if (v < 0) break;
-			num w = choose();
+			num w = fact[v + n-1];
 			ways += (a & 1) ? -w : w;
 		}
 	}
