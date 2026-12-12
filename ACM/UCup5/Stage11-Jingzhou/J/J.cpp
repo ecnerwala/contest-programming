@@ -10,7 +10,7 @@ int main() {
 		int p;
 		int diff;
 	};
-	std::vector<par_t> par(N);
+	std::vector<par_t> par(N, {-1, 0});
 
 	for (int e = 0; e < M; e++) {
 		int u, v, a, b; std::cin >> u >> v >> a >> b;
