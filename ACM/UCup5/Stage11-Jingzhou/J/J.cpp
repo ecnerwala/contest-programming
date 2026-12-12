@@ -51,6 +51,11 @@ int main() {
 		// then cnt[u] == cnt[v] + a - b
 		merge(u, v, a - b);
 	}
+	for (int i = 0; i < N; i++) {
+		int a = i;
+		int d = 0;
+		get_par(a, d);
+	}
 
 	return 0;
 }
