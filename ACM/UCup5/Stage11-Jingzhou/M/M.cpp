@@ -2983,7 +2983,7 @@ int main() {
 			ways += (a & 1) ? -w : w;
 		}
 		ways *= ifact[n];
-		pref_ways[]
+		pref_ways[n] = ways;
 	}
 
 	return 0;
