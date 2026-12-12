@@ -12,6 +12,8 @@ int main() {
 		// b == 0 means last op == u
 		if (a == b) {
 			// do them the same amount
+		} else if (a > b) {
+			// do v by 1 more than u
 		}
 	}
 
