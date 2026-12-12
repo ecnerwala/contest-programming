@@ -37,7 +37,7 @@ int main() {
 		});
 		std::vector<evt_t> buf(2 * TOT_L);
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
-			if (lo == hi) break;
+			if (lo == hi) return;
 			if (cur_a > 0) {
 			}
 			// Split it into 2 parts
