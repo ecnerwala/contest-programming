@@ -42,7 +42,6 @@ int main() {
 			// First, evaluate the current range
 			{
 				// Now, split them
-				cur_a++;
 				int a = lo, b = hi;
 				for (int k = lo; k < hi; k++) {
 					if (evts[k].a <= cur_a) continue;
@@ -50,7 +49,7 @@ int main() {
 						// go right
 					}
 				}
-				self(cur_a, )
+				self(cur_a + 1, )
 			}
 		}(0, 0, int(evts.size()));
 	}
