@@ -6,6 +6,11 @@ int main() {
 
 	int N, M; std::cin >> N >> M;
 
+	struct par_t {
+		int p;
+	};
+	std::vector<std::pair
+
 	for (int e = 0; e < M; e++) {
 		int u, v, a, b; std::cin >> u >> v >> a >> b;
 		u--, v--;
