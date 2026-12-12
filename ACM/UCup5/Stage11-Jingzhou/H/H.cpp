@@ -41,6 +41,7 @@ int main() {
 			if (lo == hi) return;
 			{
 				// First, evaluate the current range
+				i128 cnt = 0;
 			}
 			{
 				// Now, split them
