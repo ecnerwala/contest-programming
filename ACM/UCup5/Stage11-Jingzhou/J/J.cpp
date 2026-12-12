@@ -51,7 +51,7 @@ int main() {
 		// then cnt[u] == cnt[v] + a - b
 		merge(u, v, a - b);
 	}
-	std::vector<int> mi(N)
+	std::vector<int> mi(N, 0);
 	for (int i = 0; i < N; i++) {
 		int a = i;
 		int d = 0;
