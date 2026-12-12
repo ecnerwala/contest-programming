@@ -2986,7 +2986,7 @@ int main() {
 		pref_ways[n] = ways;
 		pref_ways_rot[n] = ways * num(n);
 	}
-	ps_pow(pref_ways);
+	ps_pow(pref_ways, K-1);
 
 	return 0;
 }
