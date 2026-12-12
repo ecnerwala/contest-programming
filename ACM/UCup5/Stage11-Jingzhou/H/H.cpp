@@ -40,7 +40,11 @@ int main() {
 		auto to_string = [](i128 a) -> std::string {
 			assert(a >= 0);
 			std::string res;
-			if (res.)
+			while (a) {
+				res += '0' - (a % 10);
+			}
+			if (res.empty()) res += '0';
+			std::reverse(res.begin(), res.end());
 		};
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 			assert(lo <= hi);
