@@ -31,6 +31,7 @@ int main() {
 				evts.push_back({pos, false, a});
 			}
 		}
+		assert(int(evts.size()) == 2 * TOT_L);
 		std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> bool {
 			return a.p < b.p;
 		});
