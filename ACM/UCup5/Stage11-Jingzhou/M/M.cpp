@@ -1046,7 +1046,10 @@ int main() {
 	int N, M, K; std::cin >> N >> M >> K;
 	using num = wala::modnum<998244353>;
 
-	for (int i = 1; i <= N; i++) {
+	for (int n = 1; n <= N; n++) {
+		for (int a = 0; a <= n; a++) {
+			// we have a guys which are >= n
+		}
 	}
 
 	return 0;
