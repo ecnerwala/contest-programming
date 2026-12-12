@@ -13,6 +13,7 @@ int main() {
 		for (int k = 0; k < K; k++) {
 			i128 pos = 0;
 			for (int i = 0; i < L[k]; i++) {
+				int64_t v_; std::cin >> v_;
 			}
 		}
 	}
