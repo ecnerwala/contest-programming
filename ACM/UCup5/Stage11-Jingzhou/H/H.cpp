@@ -14,6 +14,7 @@ int main() {
 			i128 pos = 0;
 			for (int i = 0; i < L[k]; i++) {
 				int64_t v_; std::cin >> v_;
+				__builtin_ctz(v);
 				i128 v = v_;
 			}
 		}
