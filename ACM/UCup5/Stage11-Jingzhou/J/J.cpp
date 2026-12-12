@@ -22,6 +22,8 @@ int main() {
 			a = p;
 		}
 	};
+	auto merge = [&](int a, int b, int d) -> void {
+	};
 
 	for (int e = 0; e < M; e++) {
 		int u, v, a, b; std::cin >> u >> v >> a >> b;
