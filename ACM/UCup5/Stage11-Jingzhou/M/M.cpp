@@ -2983,7 +2983,7 @@ int main() {
 			ways += (a & 1) ? -w : w;
 		}
 		ways *= ifact[n];
-		std::cerr << n << ' ' << ways << '\n';
+		std::cerr << n << ' ' << ways * num(n) << '\n';
 		pref_ways[n] = ways;
 		pref_ways_rot[n] = ways * num(n);
 	}
