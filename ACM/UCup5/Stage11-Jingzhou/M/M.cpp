@@ -1050,7 +1050,7 @@ int main() {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
 			// the baseline value is
-			1 + M * n - a * (2 * M + 1)
+			int v = 1 + M * n - a * (2 * M + 1);
 			num w = choose();
 			ways += (a & 1) ? -w : w;
 		}
