@@ -14,7 +14,7 @@ int main() {
 			// do them the same amount
 		} else if (a > b) {
 			// do v by 1 more than u
-		}
+		} else if ()
 	}
 
 	return 0;
