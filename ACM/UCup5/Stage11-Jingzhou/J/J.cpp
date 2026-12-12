@@ -35,7 +35,7 @@ int main() {
 			if (d) good = false;
 			return;
 		}
-		if (par[a].p > par[b].p) {
+		if (par[a].p < par[b].p) {
 			std::swap(a, b);
 			d = -d;
 		}
