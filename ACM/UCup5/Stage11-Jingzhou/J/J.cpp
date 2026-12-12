@@ -56,6 +56,7 @@ int main() {
 		int a = i;
 		int d = 0;
 		get_par(a, d);
+		mi[a] = std::min(mi[a], d);
 	}
 
 	return 0;
