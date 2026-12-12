@@ -14,6 +14,8 @@ int main() {
 			std::cin >> l;
 			TOT_L += l;
 		}
+		struct evt_t {
+		};
 		std::vector<int> locs;
 		locs.reserve(2 * TOT_L);
 		for (int k = 0; k < K; k++) {
@@ -22,6 +24,7 @@ int main() {
 				int64_t v_; std::cin >> v_;
 				int a = __builtin_ctzll(v_);
 				pos += a;
+				locs
 			}
 		}
 	}
