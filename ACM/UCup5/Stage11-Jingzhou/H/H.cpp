@@ -35,6 +35,7 @@ int main() {
 		std::sort(evts.begin(), evts.end(), [&](auto a, auto b) -> bool {
 			return a.p < b.p;
 		});
+		std::vector<evt_t> buf(2 * TOT_L);
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 		}(0, 0, int(evts.size()));
 	}
