@@ -49,6 +49,7 @@ int main() {
 					evts[k].p >>= 1;
 					if (dir) {
 						// go right
+						buf[hi--] = ;
 					}
 				}
 				self(cur_a + 1, lo, a);
