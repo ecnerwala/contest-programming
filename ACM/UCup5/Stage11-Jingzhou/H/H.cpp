@@ -9,7 +9,11 @@ int main() {
 		int K; std::cin >> K;
 		using i128 = __int128_t;
 		std::vector<int> L(K);
-		for (auto& l : L) std::cin >> l;
+		int TOT_L = 0;
+		for (auto& l : L) {
+			std::cin >> l;
+			TOT_L += l;
+		}
 		std::vector<int> locs;
 		for (int k = 0; k < K; k++) {
 			i128 pos = 0;
