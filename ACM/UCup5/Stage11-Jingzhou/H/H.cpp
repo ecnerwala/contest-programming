@@ -41,7 +41,7 @@ int main() {
 			assert(a >= 0);
 			std::string res;
 			while (a) {
-				res += '0' + (a % 10);
+				res += char('0' + (a % 10));
 				a /= 10;
 			}
 			if (res.empty()) res += '0';
