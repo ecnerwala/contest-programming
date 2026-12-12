@@ -2987,6 +2987,7 @@ int main() {
 		pref_ways_rot[n] = ways * num(n);
 	}
 	auto res = pref_ways_rot * ps_pow(pref_ways, K-1);
+	std::cout << res[N] << '\n';
 
 	return 0;
 }
