@@ -37,11 +37,6 @@ int main() {
 		u--, v--;
 		// a == 0 means first op == v
 		// b == 0 means last op == u
-		if (a == b) {
-			// do them the same amount
-		} else if (a > b) {
-			// do v by 1 more than u
-		} else if ()
 	}
 
 	return 0;
