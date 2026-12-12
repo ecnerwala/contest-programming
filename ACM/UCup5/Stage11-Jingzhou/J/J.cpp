@@ -51,21 +51,25 @@ int main() {
 		// then cnt[u] == cnt[v] + a - b
 		merge(u, v, a - b);
 	}
-	std::vector<int> mi(N, 0);
-	for (int i = 0; i < N; i++) {
-		int a = i;
-		int d = 0;
-		get_par(a, d);
-		mi[a] = std::min(mi[a], d);
+	if (good) {
+		std::vector<int> mi(N, 0);
+		for (int i = 0; i < N; i++) {
+			int a = i;
+			int d = 0;
+			get_par(a, d);
+			mi[a] = std::min(mi[a], d);
+		}
+		int64_t ans = 0;
+		for (int i = 0; i < N; i++) {
+			int a = i;
+			int d = 0;
+			get_par(a, d);
+			ans += d - mi[a];
+		}
+		std::cout << ans << '\n';
+	} else {
+		std::cout << -1 << '\n';
 	}
-	int64_t ans = 0;
-	for (int i = 0; i < N; i++) {
-		int a = i;
-		int d = 0;
-		get_par(a, d);
-		ans += d - mi[a];
-	}
-	std::cout << ans << '\n';
 
 	return 0;
 }
