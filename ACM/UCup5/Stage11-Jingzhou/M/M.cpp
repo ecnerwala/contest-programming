@@ -2960,6 +2960,8 @@ int main() {
 
 	int N, M, K; std::cin >> N >> M >> K;
 	using num = wala::modnum<998244353>;
+	using E = wala::fft::engines::ntt<num>;
+	using trunc = wala::series::trunc<E>;
 
 	const int V = N * (M+1);
 	wala::vec<num> fact(V+1);
