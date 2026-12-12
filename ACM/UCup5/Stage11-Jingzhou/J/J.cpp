@@ -16,6 +16,7 @@ int main() {
 			int p = par[a].p;
 			if (par[p].p >= 0) {
 				par[a].diff += par[p].diff;
+				par[a].p = p;
 			}
 			par[a]
 			d += par[a].diff;
