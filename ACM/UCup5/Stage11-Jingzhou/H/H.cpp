@@ -46,6 +46,7 @@ int main() {
 			}
 			if (res.empty()) res += '0';
 			std::reverse(res.begin(), res.end());
+			return res;
 		};
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 			assert(lo <= hi);
