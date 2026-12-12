@@ -58,12 +58,14 @@ int main() {
 		get_par(a, d);
 		mi[a] = std::min(mi[a], d);
 	}
+	int64_t ans = 0;
 	for (int i = 0; i < N; i++) {
 		int a = i;
 		int d = 0;
 		get_par(a, d);
-		d + mi[a];
+		ans += d + mi[a];
 	}
+	std::cout << ans << '\n'
 
 	return 0;
 }
