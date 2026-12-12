@@ -24,10 +24,10 @@ int main() {
 		for (int k = 0; k < K; k++) {
 			i128 pos = 0;
 			for (int i = 0; i < L[k]; i++) {
-				int64_t v_; std::cin >> v_;
-				int a = __builtin_ctzll(v_);
+				int64_t v; std::cin >> v;
+				int a = __builtin_ctzll(v);
 				evts.push_back({pos, true, a});
-				pos += a;
+				pos += v;
 				evts.push_back({pos, false, a});
 			}
 		}
