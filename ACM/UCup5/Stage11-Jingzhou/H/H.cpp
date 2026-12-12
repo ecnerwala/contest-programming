@@ -78,7 +78,7 @@ int main() {
 					}
 				}
 				for (int k = lo; k < nhi; k++) evts[k] = buf[k];
-				for (int k = nlo; k < hi; k++) evts[k] = buf[hi - nlo - k];
+				for (int k = nlo; k < hi; k++) evts[k] = buf[hi + nlo - 1 - k];
 				self(cur_a + 1, lo, nhi);
 				self(cur_a + 1, nlo, hi);
 			}
