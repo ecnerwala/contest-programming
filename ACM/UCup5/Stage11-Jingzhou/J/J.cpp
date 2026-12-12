@@ -22,6 +22,7 @@ int main() {
 			a = p;
 		}
 	};
+
 	bool good = false;
 	auto merge = [&](int a, int b, int d) -> bool {
 		get_par(a, d);
