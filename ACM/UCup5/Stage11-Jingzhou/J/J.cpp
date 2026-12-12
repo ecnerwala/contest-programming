@@ -19,7 +19,7 @@ int main() {
 				par[a].p = par[p].p;
 			}
 			d += par[a].diff;
-			a = p;
+			a = par[a].p;
 		}
 	};
 
