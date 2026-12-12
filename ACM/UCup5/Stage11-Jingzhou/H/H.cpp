@@ -39,7 +39,9 @@ int main() {
 		[&](this auto&& self, int cur_a, int lo, int hi) -> void {
 			assert(lo <= hi);
 			if (lo == hi) return;
-			// First, evaluate the current range
+			{
+				// First, evaluate the current range
+			}
 			{
 				// Now, split them
 				int nhi = lo, nlo = hi;
