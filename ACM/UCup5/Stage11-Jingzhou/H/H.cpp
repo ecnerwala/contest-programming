@@ -72,6 +72,7 @@ int main() {
 				self(cur_a + 1, nlo, hi);
 			}
 		}(0, 0, int(evts.size()));
+		std::cout << ans << '\n';
 	}
 
 	return 0;
