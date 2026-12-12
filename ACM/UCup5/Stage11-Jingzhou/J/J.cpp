@@ -65,7 +65,7 @@ int main() {
 		get_par(a, d);
 		ans += d + mi[a];
 	}
-	std::cout << ans << '\n'
+	std::cout << ans << '\n';
 
 	return 0;
 }
