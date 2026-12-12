@@ -63,7 +63,7 @@ int main() {
 		int a = i;
 		int d = 0;
 		get_par(a, d);
-		ans += d + mi[a];
+		ans += d - mi[a];
 	}
 	std::cout << ans << '\n';
 
