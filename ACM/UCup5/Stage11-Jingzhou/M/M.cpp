@@ -1051,6 +1051,7 @@ int main() {
 	fact[0] = 1;
 	for (int i = 1; i <= V; i++) fact[i] = fact[i-1] * num(i);
 	wala::vec<num> ifact(V+1);
+	for (int i = 1; i <= V; i++) fact[i] = fact[i-1] * num(i);
 
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
