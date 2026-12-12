@@ -50,6 +50,7 @@ int main() {
 					pos = evts[k].p;
 					cnt += evts[k].st ? 1 : -1;
 				}
+				assert(cnt == 0);
 			}
 			{
 				// Now, split them
