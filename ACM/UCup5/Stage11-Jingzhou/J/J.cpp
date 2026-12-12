@@ -30,6 +30,7 @@ int main() {
 		get_par(b, d);
 		d = -d;
 		if (a == b) {
+			if (d) good = false;
 			return;
 		}
 	};
