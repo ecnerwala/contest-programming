@@ -58,6 +58,8 @@ int main() {
 		get_par(a, d);
 		mi[a] = std::min(mi[a], d);
 	}
+	for (int i = 0; i < N; i++) {
+	}
 
 	return 0;
 }
