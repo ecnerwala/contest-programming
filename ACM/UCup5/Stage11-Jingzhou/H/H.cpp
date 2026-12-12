@@ -16,7 +16,6 @@ int main() {
 		}
 		struct evt_t {
 			i128 p;
-			bool st;
 			int a;
 		};
 		std::vector<evt_t> evts;
