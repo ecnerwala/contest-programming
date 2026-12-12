@@ -45,6 +45,7 @@ int main() {
 				int a = lo, b = hi;
 				for (int k = lo; k < hi; k++) {
 					if (evts[k].a <= cur_a) continue;
+					bool dir = evts[k].p & 1;
 					if (evts[k].p & 1) {
 						// go right
 					}
