@@ -49,7 +49,9 @@ int main() {
 					evts[k].p >>= 1;
 					if (dir) {
 						// go right
-						buf[--hi] = evts[k];
+						buf[--b] = evts[k];
+					} else {
+						buf[a++] = evts[k];
 					}
 				}
 				self(cur_a + 1, lo, a);
