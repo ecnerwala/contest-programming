@@ -1046,6 +1046,8 @@ int main() {
 	int N, M, K; std::cin >> N >> M >> K;
 	using num = wala::modnum<998244353>;
 
+	const int V = N * (M+1);
+	wala::vec<n
 	for (int n = 1; n <= N; n++) {
 		num ways = 0;
 		for (int a = 0; a <= n; a++) {
