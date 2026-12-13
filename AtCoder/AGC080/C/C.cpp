@@ -124,7 +124,10 @@ int main() {
 			std::vector<int> P(N);
 			std::iota(P.begin(), P.end(), 0);
 			do {
-				solve(P);
+				auto res = solve(P);
+				if (res) {
+					assert(int(res->size()) <= N * N);
+				}
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
