@@ -8,6 +8,9 @@ int main() {
 		std::vector<int> P(1 << N);
 		std::iota(P.begin(), P.end(), 0);
 		do {
+			std::vector<int> s = P;
+			for (int i = 1; i < (1 << N); i++) {
+			}
 		} while (std::next_permutation(P.begin() + 1, P.end()));
 	}
 
