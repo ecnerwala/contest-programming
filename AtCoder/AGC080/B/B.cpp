@@ -11,6 +11,7 @@ int main() {
 			return {3, 1, 2};
 		}
 		if (N & 1) {
+			self(N-1);
 		}
 	};
 
