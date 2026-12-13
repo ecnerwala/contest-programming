@@ -10,6 +10,8 @@ int main() {
 		do {
 			std::vector<int> s = P;
 			for (int i = 1; i < (1 << (N-1)); i++) {
+				s[2*i] += s[i];
+				s[2*i+1] += s[i];
 			}
 		} while (std::next_permutation(P.begin() + 1, P.end()));
 	}
