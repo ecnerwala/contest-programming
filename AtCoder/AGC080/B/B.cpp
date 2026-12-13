@@ -26,8 +26,9 @@ int main() {
 		} else {
 			const auto ch = self(N-2);
 			std::vector<int> ans(1 << N);
-			ans[1] = 1 << (N-1);
-			ans[2] = 1 << (N-1);
+			ans[1] = (1 << (N-1)) - 1;
+			ans[2] = ans[1];
+			ans[3] = 1 << (N-1);
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
 				}
