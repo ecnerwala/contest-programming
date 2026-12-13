@@ -98,7 +98,7 @@ int main() {
 		return ops;
 	};
 
-	for (int N = 1; N <= 7; N++) {
+	for (int N = 1; N <= 0; N++) {
 		std::cerr << "testing " << N << '\n';
 		std::map<std::vector<int>, int> dist;
 		std::vector<std::vector<int>> q;
