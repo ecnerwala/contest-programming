@@ -13,7 +13,7 @@ int main() {
 		}
 		std::vector<std::array<int, 2>> res; res.reserve(N * N);
 
-		// First, we set up the decreasing suffix
+		// First, we set up the suffix of P[i] == N-1-i
 
 		return std::move(res);
 	};
