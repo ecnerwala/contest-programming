@@ -14,6 +14,7 @@ int main() {
 			dist[P] = 0;
 		}
 		for (int z = 0; z < int(q.size()); z++) {
+			std::vector<int> P = q[z];
 			int d = dist[q[z]];
 		}
 	}
