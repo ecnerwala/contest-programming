@@ -52,7 +52,7 @@ int main() {
 		std::vector<int> P = solve(N);
 		auto a = P;
 		std::sort(a.begin() + 1, a.end());
-		for (int i = 0; i < (1 << N); i++) assert(a[i] == i):
+		for (int i = 0; i < (1 << N); i++) assert(a[i] == i);
 		std::vector<int64_t> s(P.begin(), P.end());
 		//for (auto v : P) { std::cerr << v << ' '; } std::cerr << '\n';
 		for (int i = 1; i < (1 << (N-1)); i++) {
