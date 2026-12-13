@@ -19,8 +19,9 @@ int main() {
 				v = std::max(v, A[a] - S[a - (1 << i)]);
 			}
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
-				S[a] = S[a - (1 << i)] + V[i];
+				S[a] = S[a - (1 << i)] + v;
 			}
+			V[i] = v;
 		}
 
 	}
