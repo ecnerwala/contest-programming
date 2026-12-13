@@ -13,7 +13,8 @@ int main() {
 				s[2*i] += s[i];
 				s[2*i+1] += s[i];
 			}
-			std::min_element(s.begin() + (1 << (N-1)), s.end());
+			int mi = *std::min_element(s.begin() + (1 << (N-1)), s.end());
+			int ma = *std::max_element(s.begin() + (1 << (N-1)), s.end());
 		} while (std::next_permutation(P.begin() + 1, P.end()));
 	}
 
