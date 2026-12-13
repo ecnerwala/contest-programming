@@ -14,7 +14,7 @@ int main() {
 			std::vector<int> ans((1 << N) - 1);
 			res[0] = 1 << (N-1);
 			for (int i = 0; i < (1 << (N-1)) - 1; i++) {
-				__builtin_clz(i) & 1;
+				__builtin_clz(i+1) & 1;
 			}
 			return res;
 		}
