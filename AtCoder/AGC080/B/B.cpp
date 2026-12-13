@@ -13,8 +13,10 @@ int main() {
 			auto res = self(N-1);
 			std::vector<int> ans((1 << N) - 1);
 			res[0] = 1 << (N-1);
+			for (int l = 0; l < N-1; l++) {
+			}
 			for (int i = 0; i < (1 << (N-1)) - 1; i++) {
-				__builtin_clz(i+1) & 1;
+				[k(__builtin_clz(i+1) & 1) + i];
 			}
 			return res;
 		}
