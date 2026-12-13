@@ -86,6 +86,7 @@ int main() {
 			}
 		}
 		assert(P[N-1] == N-1);
+		int L = N/2;
 
 		return ops;
 	};
