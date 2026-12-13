@@ -39,8 +39,8 @@ int main() {
 					}
 					ans[(4 << l) + i] = v + a;
 					ans[(5 << l) + i] = v + b;
-					ans[(6 << l) + i] = v + ;
-					ans[(7 << l) + i] = v + ;
+					ans[(6 << l) + i] = v + c;
+					ans[(7 << l) + i] = v + d;
 				}
 			}
 		}
