@@ -39,6 +39,7 @@ int main() {
 				} else {
 					// Swap the suffixes
 					for (int i = L-1; i >= 0; i--) {
+						swap_vals(i, N-1-i);
 					}
 				}
 			}
