@@ -18,6 +18,8 @@ int main() {
 		// Is getting the suffix to P[i] easier? or is it the same? Seems kinda same...
 		// I think we want suffix == capped
 
+		for (int i = 0; i < N; i++) {
+		}
 		return std::move(res);
 	};
 
