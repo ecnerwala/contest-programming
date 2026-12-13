@@ -44,6 +44,7 @@ int main() {
 				}
 			}
 			if (2 * L + 1 == N) {
+				break;
 			}
 		}
 
