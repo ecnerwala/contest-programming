@@ -21,6 +21,7 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				int nmi = mi, nma = ma;
 				for (int j = i+1; j < N; j++) {
+					if (P[i] > std::min(nmi, P[j]))
 
 					nmi = std::min(nmi, P[j]);
 					nma = std::max(nma, P[j]);
