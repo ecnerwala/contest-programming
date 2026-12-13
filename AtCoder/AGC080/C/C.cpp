@@ -28,6 +28,8 @@ int main() {
 			} else {
 				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
 				if (std::abs(P[N-1] - P[N-L-1]) == L) {
+					// Do nothing
+				} else {
 				}
 			}
 		}
