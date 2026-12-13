@@ -80,6 +80,7 @@ int main() {
 			assert(L == (N + 1) / 2);
 		}
 		if (P[N-1] != N-1) {
+			int L = N/2;
 			for (int i = L-1; i >= 0; i--) {
 			}
 		}
