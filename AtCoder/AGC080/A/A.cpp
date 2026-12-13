@@ -12,12 +12,12 @@ int main() {
 		assert(!A[0]);
 
 		std::vector<int> S(1 << N);
-		std::vector<int> v(N);
+		std::vector<int> V(N);
 		for (int i = N-1; i >= 0; i--) {
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
 			}
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
-				S[a] = S[a - (1 << i)] + v[i];
+				S[a] = S[a - (1 << i)] + V[i];
 			}
 		}
 
