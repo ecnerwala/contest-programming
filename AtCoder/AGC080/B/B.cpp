@@ -39,6 +39,7 @@ int main() {
 					assert(1 <= v && v <= L);
 					int a = v; int b = v + 3 * L + 3;
 					int c = (L + 1 - v) + L;
+					assert(L + 1 <= c && c <= L + L);
 					int d = (L + 1 - v) + 2 * L + 3;
 					if (l & 1) {
 						std::swap(a, b), std::swap(c, d);
