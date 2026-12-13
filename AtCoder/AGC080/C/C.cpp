@@ -31,27 +31,29 @@ int main() {
 		int L = 1;
 		while (2 * L < N) {
 			assert(P[N-1] == 0 || P[N-1] == N-1);
-			if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
+			{
 				bool hi = P[N-1] == N-1;
-				int v = hi ? N-1-L : L;
-				for (int i = L-1; i >= 0; i--) {
-					int ov = hi ? i : N-1-i;
-					if (invP[v] < invP[ov]) {
-						swap_vals(v, ov);
-					}
-				}
-			} else {
-				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
-				if (std::abs(P[N-1] - P[N-L-1]) == L) {
-					// Do nothing
-				} else {
-					// Swap the suffixes
+				if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
+					int v = hi ? N-1-L : L;
 					for (int i = L-1; i >= 0; i--) {
-						swap_vals(i, N-1-i);
+						int ov = hi ? i : N-1-i;
+						if (invP[v] < invP[ov]) {
+							swap_vals(v, ov);
+						}
+					}
+				} else {
+					assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
+					if (std::abs(P[N-1] - P[N-L-1]) == L) {
+						// Do nothing
+					} else {
+						// Swap the suffixes
+						for (int i = L-1; i >= 0; i--) {
+							swap_vals(i, N-1-i);
+						}
 					}
 				}
+				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
 			}
-			assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
 			if (2 * L + 1 == N) {
 				L++;
 				break;
