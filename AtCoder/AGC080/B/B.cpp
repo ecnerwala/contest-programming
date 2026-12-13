@@ -33,8 +33,8 @@ int main() {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
 					ans[(4 << l) + i] = v + ;
-					ans[(5 << l) + i]
-					ans[(5 << l) + i]
+					ans[(5 << l) + i] = v + ;
+					ans[(5 << l) + i] = v + ;
 				}
 			}
 		}
