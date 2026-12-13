@@ -68,26 +68,6 @@ int main() {
 		std::cout << P[i] << " \n"[i+1==(1<<N)];
 	}
 
-	for (int N = 2; N <= 4; N++) {
-		std::vector<int> P(1 << N);
-		std::iota(P.begin(), P.end(), 0);
-		int best = 1 << N;
-		do {
-			std::vector<int> s = P;
-			for (int i = 1; i < (1 << (N-1)); i++) {
-				s[2*i] += s[i];
-				s[2*i+1] += s[i];
-			}
-			int mi = *std::min_element(s.begin() + (1 << (N-1)), s.end());
-			int ma = *std::max_element(s.begin() + (1 << (N-1)), s.end());
-			if (ma - mi == 1) {
-				for (int i = 1; i < (1 << N); i++) { std::cerr << P[i] << ' '; } std::cerr << '\n';
-			}
-			best = std::min(best, ma - mi);
-		} while (std::next_permutation(P.begin() + 1, P.end()));
-		std::cerr << best << '\n';
-	}
-
 	return 0;
 }
 
