@@ -18,6 +18,7 @@ int main() {
 		// Is getting the suffix to P[i] easier? or is it the same? Seems kinda same...
 		// I think we want suffix == capped
 		std::vector<int> invP(N);
+		for (int i = 0; i < N; i++) invP[P[i]] = i;
 
 		return std::move(res);
 	};
