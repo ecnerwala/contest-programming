@@ -63,6 +63,7 @@ int main() {
 			}
 			L++;
 		}
+		assert(L == (N + 1) / 2);
 
 		return ops;
 	};
