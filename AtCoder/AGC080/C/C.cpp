@@ -58,8 +58,6 @@ int main() {
 				L++;
 				break;
 			}
-			{
-			}
 		}
 
 		return ops;
