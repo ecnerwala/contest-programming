@@ -36,6 +36,7 @@ int main() {
 		int mi = *std::min_element(s.begin() + (1 << (N-1)), s.end());
 		int ma = *std::max_element(s.begin() + (1 << (N-1)), s.end());
 		std::cerr << ma << ' ' << mi << '\n';
+		assert(ma - mi == 0);
 	}
 
 	for (int N = 2; N <= 4; N++) {
