@@ -26,3 +26,5 @@ int main() {
 
 	return 0;
 }
+
+// When N is odd, we can augment something of height 
