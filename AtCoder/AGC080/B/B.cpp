@@ -50,7 +50,7 @@ int main() {
 	};
 	for (int N = 2; N <= 20; N++) {
 		std::vector<int> P = solve(N);
-		std::vector<int> s = P;
+		std::vector<int64_t> s = P;
 		//for (auto v : P) { std::cerr << v << ' '; } std::cerr << '\n';
 		for (int i = 1; i < (1 << (N-1)); i++) {
 			s[2*i] += s[i];
