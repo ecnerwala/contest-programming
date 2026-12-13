@@ -14,6 +14,7 @@ int main() {
 		std::vector<std::array<int, 2>> res; res.reserve(N * N);
 
 		// First, we set up the suffix of P[i] == N-1-i
+		// Then, we just move N-1 to the end through all mins, then N-2, then N-3, ...
 
 		return std::move(res);
 	};
