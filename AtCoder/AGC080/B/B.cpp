@@ -10,9 +10,9 @@ int main() {
 			return {0, 3, 1, 2};
 		}
 		if (N & 1) {
-			auto res = self(N-1);
+			auto ch = self(N-1);
 			std::vector<int> ans(1 << N);
-			res[1] = 1 << (N-1);
+			ans[1] = 1 << (N-1);
 			for (int l = 0; l < N-1; l++) {
 				for (int i = (1 << l); i < (2 << l); i++) {
 				}
