@@ -62,6 +62,12 @@ int main() {
 		assert(ma - mi == 1);
 	}
 
+	int N; std::cin >> N;
+	auto P = solve(N);
+	for (int i = 1; i < (1 << N); i++) {
+		std::cout << P[i] << " \n"[i+1==(1<<N)];
+	}
+
 	for (int N = 2; N <= 4; N++) {
 		std::vector<int> P(1 << N);
 		std::iota(P.begin(), P.end(), 0);
