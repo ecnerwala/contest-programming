@@ -82,7 +82,7 @@ int main() {
 		if (P[N-1] != N-1) {
 			int L = N/2;
 			for (int i = L-1; i >= 0; i--) {
-				swap_vals(hi, N-1-);
+				swap_vals(i, N-1-i);
 			}
 		}
 
