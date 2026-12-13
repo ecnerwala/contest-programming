@@ -34,6 +34,9 @@ int main() {
 			if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
 				bool hi = P[N-1] == N-1;
 				int v = hi ? N-1-L : L;
+				for (int i = L-1; i >= 0; i--) {
+					while (invP[v] >= )
+				}
 			} else {
 				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
 				if (std::abs(P[N-1] - P[N-L-1]) == L) {
