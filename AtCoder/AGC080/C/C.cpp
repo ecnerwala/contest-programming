@@ -22,6 +22,8 @@ int main() {
 				int nmi = mi, nma = ma;
 				for (int j = i+1; j < N; j++) {
 					if ((P[j] < mi || P[j] > ma) && (P[i] < std::min(nmi, P[j]) || P[i] > std::max(nma, P[j]))) {
+						std::vector<int> nP = P;
+						std::swap(nP[i], nP[j]);
 					}
 
 					nmi = std::min(nmi, P[j]);
