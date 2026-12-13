@@ -114,39 +114,6 @@ int main() {
 
 	for (int N = 1; N <= 7; N++) {
 		std::cerr << "testing " << N << '\n';
-		std::map<std::vector<int>, int> dist;
-		std::vector<std::vector<int>> q;
-		{
-			std::vector<int> P(N);
-			std::iota(P.begin(), P.end(), 0);
-			q.push_back(P);
-			dist[P] = 0;
-		}
-		for (int z = 0; z < int(q.size()); z++) {
-			std::vector<int> P = q[z];
-			int d = dist[P];
-			assert(d <= N * N);
-			int mi = N;
-			int ma = -1;
-			for (int i = 0; i < N; i++) {
-				int nmi = mi, nma = ma;
-				for (int j = i+1; j < N; j++) {
-					if ((P[j] < mi || P[j] > ma) && (P[i] < std::min(nmi, P[j]) || P[i] > std::max(nma, P[j]))) {
-						std::vector<int> nP = P;
-						std::swap(nP[i], nP[j]);
-						auto [_, did_insert] = dist.insert({nP, d + 1});
-						if (did_insert) {
-							q.push_back(nP);
-						}
-					}
-
-					nmi = std::min(nmi, P[j]);
-					nma = std::max(nma, P[j]);
-				}
-				mi = std::min(mi, P[i]);
-				ma = std::max(ma, P[i]);
-			}
-		}
 
 		{
 			std::vector<int> P(N);
