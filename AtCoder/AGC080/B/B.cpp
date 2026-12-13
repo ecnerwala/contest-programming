@@ -25,7 +25,6 @@ int main() {
 			return ans;
 		} else {
 			const auto ch = self(N-2);
-			return res;
 		}
 	};
 	for (int N = 2; N <= 20; N++) {
