@@ -24,7 +24,7 @@ int main() {
 			}
 			return ans;
 		} else {
-			auto res = self(N-2);
+			const auto ch = self(N-2);
 			return res;
 		}
 	};
