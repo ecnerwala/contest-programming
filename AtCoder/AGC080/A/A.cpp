@@ -13,7 +13,6 @@ int main() {
 
 		int64_t ans = 0;
 		std::vector<int64_t> S(1 << N);
-		std::vector<int64_t> V(N);
 		for (int i = N-1; i >= 0; i--) {
 			int64_t v = 0;
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
@@ -22,7 +21,6 @@ int main() {
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
 				S[a] = S[a - (1 << i)] + v;
 			}
-			V[i] = v;
 			ans += v << i;
 		}
 	}
