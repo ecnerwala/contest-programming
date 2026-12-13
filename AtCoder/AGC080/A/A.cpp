@@ -23,7 +23,6 @@ int main() {
 			}
 			V[i] = v;
 		}
-
 	}
 
 	return 0;
