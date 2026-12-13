@@ -33,7 +33,7 @@ int main() {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
 					int a = v, b = v + (3 << (N-2)) - 1;
-					int c = v + (1 << (N-2)) - 1, d = v + (3 << (N-2)) - 1;
+					int c = (1 << (N-2))v + (1 << (N-2)) - 1, d = v + (3 << (N-2)) - 1;
 					if (l & 1) {
 						std::swap(a, b), std::swap(c, d);
 					}
