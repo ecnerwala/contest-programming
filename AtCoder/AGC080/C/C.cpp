@@ -58,8 +58,10 @@ int main() {
 				L++;
 				break;
 			}
+			{
+				bool hi = P[N-1] == N-1;
+			}
 			L++;
-			bool hi = P[N-1] == N-1;
 		}
 
 		return ops;
