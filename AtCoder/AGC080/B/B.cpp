@@ -26,6 +26,8 @@ int main() {
 			return res;
 		}
 	};
+	for (int N = 2; N <= 20; N++) {
+	}
 
 	for (int N = 2; N <= 4; N++) {
 		std::vector<int> P(1 << N);
