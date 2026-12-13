@@ -34,7 +34,7 @@ int main() {
 					int v = ch[(1 << l) + i];
 					const int L = (1 << (N-2)) - 1;
 					assert(1 <= v && v <= L);
-					int a = v, b = v + 3 + L
+					int a = v, b = v + 3 * L + 3;
 					int c = (1 << (N-2)) + 1 - v + (1 << (N-2)) - 1;
 					int d = (1 << (N-2)) + 1 - v + 2 * ((1 << (N-2)) - 1) + 3;
 					if (l & 1) {
