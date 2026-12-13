@@ -5,6 +5,10 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	for (int N = 2; N <= 4; N++) {
+		std::vector<int> P(1 << N);
+		std::iota(P.begin(), P.end(), 0);
+		do {
+		} while (std::next_permutation(P.begin() + 1, P.end()));
 	}
 
 	return 0;
