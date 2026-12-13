@@ -23,6 +23,7 @@ int main() {
 			}
 			ans += v << i;
 		}
+		std::cout << ans << '\n';
 	}
 
 	return 0;
