@@ -34,6 +34,7 @@ int main() {
 					int v = ch[(1 << l) + i];
 					int a = v, b = v + (3 << (N-2)) - 1;
 					int c = (1 << (N-2)) + 1 - v + (1 << (N-2)) - 1;
+					int d = (1 << (N-2)) + 1 - v + (1 << (N-2)) - 1;
 					int d = v + (3 << (N-2)) - 1;
 					if (l & 1) {
 						std::swap(a, b), std::swap(c, d);
