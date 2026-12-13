@@ -60,6 +60,8 @@ int main() {
 			}
 			{
 				bool hi = P[N-1] == N-1;
+				for (int i = 0; i < N; i++) {
+				}
 			}
 			L++;
 		}
