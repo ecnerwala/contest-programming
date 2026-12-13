@@ -30,7 +30,7 @@ int main() {
 			ans[1] = (1 << (N-1)) + 1;
 			ans[2] = (1 << (N-1)) + 0;
 			ans[3] = (1 << (N-1)) - 1;
-			assert(ans[2] == 2 * L + 1);
+			assert(ans[2] == 2 * L + 2);
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
