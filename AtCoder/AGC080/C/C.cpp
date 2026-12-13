@@ -11,6 +11,7 @@ int main() {
 			std::vector<int> P(N);
 			std::iota(P.begin(), P.end(), 0);
 			q.push_back(P);
+			dist[P] = 0;
 		}
 		for (int z = 0; z < int(q.size()); z++) {
 		}
