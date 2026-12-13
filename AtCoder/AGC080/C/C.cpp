@@ -28,55 +28,57 @@ int main() {
 		};
 
 		// Our goal is to get [0,L) and [N-L,N) both in outwards order, one as the suffix and the other as a subsequence
-		int L = 1;
-		while (2 * L < N) {
-			assert(P[N-1] == 0 || P[N-1] == N-1);
-			{
-				bool hi = P[N-1] == N-1;
-				if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
-					int v = hi ? N-1-L : L;
+		{
+			int L = 1;
+			while (2 * L < N) {
+				assert(P[N-1] == 0 || P[N-1] == N-1);
+				{
+					bool hi = P[N-1] == N-1;
+					if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
+						int v = hi ? N-1-L : L;
+						for (int i = L-1; i >= 0; i--) {
+							int ov = hi ? i : N-1-i;
+							if (invP[v] < invP[ov]) {
+								swap_vals(v, ov);
+							}
+						}
+					} else {
+						assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
+						if (std::abs(P[N-1] - P[N-L-1]) == L) {
+							// Do nothing
+						} else {
+							// Swap the suffixes
+							for (int i = L-1; i >= 0; i--) {
+								swap_vals(i, N-1-i);
+							}
+						}
+					}
+					assert(P[N-L-1] == hi ? N-1-L : L);
+				}
+				if (2 * L + 1 == N) {
+					L++;
+					break;
+				}
+				{
+					bool hi = P[N-1] == N-1;
 					for (int i = L-1; i >= 0; i--) {
-						int ov = hi ? i : N-1-i;
+						swap_vals(hi ? N-i-2 : i+1, hi ? i : N-i-1);
+					}
+					for (int i = 0; i < L; i++) {
+						int v = hi ? N-2-i : i+1;
+						int ov = hi ? L : N-1-L;
 						if (invP[v] < invP[ov]) {
 							swap_vals(v, ov);
 						}
 					}
-				} else {
-					assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
-					if (std::abs(P[N-1] - P[N-L-1]) == L) {
-						// Do nothing
-					} else {
-						// Swap the suffixes
-						for (int i = L-1; i >= 0; i--) {
-							swap_vals(i, N-1-i);
-						}
+					for (int i = L-1; i >= 0; i--) {
+						swap_vals(hi ? N-i-2 : i+1, hi ? i : N-i-1);
 					}
 				}
-				assert(P[N-L-1] == hi ? N-1-L : L);
-			}
-			if (2 * L + 1 == N) {
 				L++;
-				break;
 			}
-			{
-				bool hi = P[N-1] == N-1;
-				for (int i = L-1; i >= 0; i--) {
-					swap_vals(hi ? N-i-2 : i+1, hi ? i : N-i-1);
-				}
-				for (int i = 0; i < L; i++) {
-					int v = hi ? N-2-i : i+1;
-					int ov = hi ? L : N-1-L;
-					if (invP[v] < invP[ov]) {
-						swap_vals(v, ov);
-					}
-				}
-				for (int i = L-1; i >= 0; i--) {
-					swap_vals(hi ? N-i-2 : i+1, hi ? i : N-i-1);
-				}
-			}
-			L++;
+			assert(L == (N + 1) / 2);
 		}
-		assert(L == (N + 1) / 2);
 		if (P[N-1] != N-1) {
 		}
 
