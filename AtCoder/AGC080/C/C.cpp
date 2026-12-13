@@ -147,7 +147,7 @@ int main() {
 		}
 	}
 
-	for (int N = 1; N <= 7; N++) {
+	for (int N = 1; N <= 10; N++) {
 		std::cerr << "testing " << N << '\n';
 
 		{
@@ -161,6 +161,8 @@ int main() {
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
+
+	int T; std::cin >> T;
 
 	return 0;
 }
