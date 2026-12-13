@@ -43,8 +43,8 @@ int main() {
 					}
 				}
 			}
-			if (2 * L + 1 == N) {
 				L++;
+			if (2 * L + 1 == N) {
 				break;
 			}
 		}
