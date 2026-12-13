@@ -13,7 +13,7 @@ int main() {
 			auto ch = self(N-1);
 			std::vector<int> ans(1 << N);
 			ans[1] = 1 << (N-1);
-			for (int l = 0; l < N-2; l++) {
+			for (int l = 0; l < N-1; l++) {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
 					std::cerr << v << '\n';
