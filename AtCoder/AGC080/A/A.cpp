@@ -11,6 +11,7 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 		assert(!A[0]);
 
+		int64_t ans = 0;
 		std::vector<int64_t> S(1 << N);
 		std::vector<int64_t> V(N);
 		for (int i = N-1; i >= 0; i--) {
@@ -22,6 +23,7 @@ int main() {
 				S[a] = S[a - (1 << i)] + v;
 			}
 			V[i] = v;
+			ans += v << i;
 		}
 	}
 
