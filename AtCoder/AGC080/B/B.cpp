@@ -27,6 +27,7 @@ int main() {
 		}
 	};
 	for (int N = 2; N <= 20; N++) {
+		std::vector<int> P = solve(N);
 	}
 
 	for (int N = 2; N <= 4; N++) {
