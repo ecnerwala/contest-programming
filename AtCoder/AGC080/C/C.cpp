@@ -33,7 +33,7 @@ int main() {
 			assert(P[N-1] == 0 || P[N-1] == N-1);
 			if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
 				bool hi = P[N-1] == N-1;
-				int v = hi ? N-L-1 : L;
+				int v = hi ? N-1-L : L;
 			} else {
 				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
 				if (std::abs(P[N-1] - P[N-L-1]) == L) {
