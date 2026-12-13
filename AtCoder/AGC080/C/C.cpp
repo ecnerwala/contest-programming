@@ -169,10 +169,13 @@ int main() {
 		for (auto& p : P) { std::cin >> p; p--; }
 		auto res = solve(P);
 		if (res) {
+			std::cout << "Yes" << '\n';
 			std::cout << res->size() << '\n';
 			for (auto [i, j] : *res) {
 				std::cout << i+1 << ' ' << j+1 << '\n';
 			}
+		} else {
+			std::cout << "No" << '\n';
 		}
 	}
 
