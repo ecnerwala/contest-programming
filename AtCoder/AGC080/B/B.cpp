@@ -7,7 +7,7 @@ int main() {
 	auto solve = [&](int N) -> std::vector<int> {
 		if (N == 1) {
 			return {1};
-		}
+		} else if (N == )
 	};
 	for (int i = 0; i < N; i++) {
 	}
