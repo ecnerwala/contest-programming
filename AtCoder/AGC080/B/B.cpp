@@ -15,7 +15,8 @@ int main() {
 			ans[1] = 1 << (N-1);
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
-					(1 << (l+1)) + i;
+					int v = ch[(1 << l) + i];
+						(1 << (l+1)) + i;
 				}
 			}
 			return ans;
