@@ -44,7 +44,7 @@ int main() {
 				}
 			}
 			L++;
-			if (2 * L >= N) {
+			if (2 * L > N) {
 				break;
 			}
 		}
