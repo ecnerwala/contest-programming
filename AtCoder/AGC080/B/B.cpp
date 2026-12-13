@@ -20,6 +20,7 @@ int main() {
 			return res;
 		} else {
 			auto res = self(N-2);
+			return res;
 		}
 	};
 
