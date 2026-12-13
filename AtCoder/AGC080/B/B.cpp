@@ -32,7 +32,7 @@ int main() {
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
 					ans[(2 << l) + i]
-					ans[(2 << l) + i]
+					ans[(3 << l) + i]
 				}
 			}
 		}
