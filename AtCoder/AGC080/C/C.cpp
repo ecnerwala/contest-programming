@@ -11,6 +11,7 @@ int main() {
 				return std::nullopt;
 			}
 		}
+		std::vector<std::array<int, 2>> res; res.reserve(N * N);
 	};
 
 	for (int N = 1; N <= 7; N++) {
