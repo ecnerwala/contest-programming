@@ -111,6 +111,7 @@ int main() {
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
+
 	for (int N = 1; N <= 7; N++) {
 		std::cerr << "testing " << N << '\n';
 		std::map<std::vector<int>, int> dist;
