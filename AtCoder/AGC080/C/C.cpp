@@ -23,6 +23,7 @@ int main() {
 		// Our goal is to get [0,L) and [N-L,N) both in outwards order, one as the suffix and the other as a subsequence
 		int L = 1;
 		while (2 * L < N) {
+			assert(P[N-1] == 0 || P[N-1] == N-1);
 		}
 
 		return std::move(res);
