@@ -163,6 +163,11 @@ int main() {
 	}
 
 	int T; std::cin >> T;
+	while (T--) {
+		int N; std::cin >> N;
+		std::vector<int> P(N);
+		for (auto& p : P) { std::cin >> p; p--; }
+	}
 
 	return 0;
 }
