@@ -12,6 +12,7 @@ int main() {
 		}
 		if (N & 1) {
 			auto res = self(N-1);
+			std::vector<int> ans((1 << N) - 1);
 		}
 	};
 
