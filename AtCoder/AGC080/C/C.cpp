@@ -77,6 +77,8 @@ int main() {
 			L++;
 		}
 		assert(L == (N + 1) / 2);
+		if (P[N-1] != N-1) {
+		}
 
 		return ops;
 	};
