@@ -30,6 +30,7 @@ int main() {
 				if (std::abs(P[N-1] - P[N-L-1]) == L) {
 					// Do nothing
 				} else {
+					// Swap the suffixes
 				}
 			}
 		}
