@@ -17,9 +17,6 @@ int main() {
 				for (int i = (1 << l); i < (2 << l); i++) {
 				}
 			}
-			for (int i = 0; i < (1 << (N-1)) - 1; i++) {
-				[k(__builtin_clz(i+1) & 1) + i];
-			}
 			return res;
 		}
 	};
