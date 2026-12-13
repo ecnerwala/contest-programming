@@ -14,8 +14,9 @@ int main() {
 		std::vector<int> S(1 << N);
 		std::vector<int> V(N);
 		for (int i = N-1; i >= 0; i--) {
+			int v = 0;
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
-				std::max(A[a] - S[a - (1 << i)]);
+				v = std::max(v, A[a] - S[a - (1 << i)]);
 			}
 			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
 				S[a] = S[a - (1 << i)] + V[i];
