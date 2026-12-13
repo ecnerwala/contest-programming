@@ -32,8 +32,9 @@ int main() {
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
-					int L = (1 << (N-2)) - 1;
-					int a = v, b = v + 3 + (L;)
+					const int L = (1 << (N-2)) - 1;
+					assert(1 <= v && v <= L);
+					int a = v, b = v + 3 + L
 					int c = (1 << (N-2)) + 1 - v + (1 << (N-2)) - 1;
 					int d = (1 << (N-2)) + 1 - v + 2 * ((1 << (N-2)) - 1) + 3;
 					if (l & 1) {
