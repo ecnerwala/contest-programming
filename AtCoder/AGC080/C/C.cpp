@@ -38,6 +38,8 @@ int main() {
 					// Do nothing
 				} else {
 					// Swap the suffixes
+					for (int i = L-1; i >= 0; i--) {
+					}
 				}
 			}
 		}
