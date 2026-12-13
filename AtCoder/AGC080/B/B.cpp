@@ -31,8 +31,9 @@ int main() {
 			ans[3] = (1 << (N-1)) - 1;
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
-					ans[(2 << l) + i]
-					ans[(3 << l) + i]
+					ans[(4 << l) + i] = ;
+					ans[(5 << l) + i]
+					ans[(5 << l) + i]
 				}
 			}
 		}
