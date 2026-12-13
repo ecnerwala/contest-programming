@@ -48,7 +48,7 @@ int main() {
 			return ans;
 		}
 	};
-	for (int N = 2; N <= 20; N++) {
+	for (int N = 2; N <= 0; N++) {
 		std::vector<int> P = solve(N);
 		auto a = P;
 		std::sort(a.begin() + 1, a.end());
