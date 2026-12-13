@@ -51,6 +51,7 @@ int main() {
 					}
 				}
 			}
+			assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
 			if (2 * L + 1 == N) {
 				L++;
 				break;
