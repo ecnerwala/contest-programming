@@ -11,10 +11,9 @@ int main() {
 			return {1, };
 		}
 		if (N & 1) {
+
 		}
 	};
-	for (int i = 0; i < N; i++) {
-	}
 
 	for (int N = 2; N <= 4; N++) {
 		std::vector<int> P(1 << N);
