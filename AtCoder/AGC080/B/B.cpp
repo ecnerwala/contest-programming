@@ -7,7 +7,7 @@ int main() {
 	auto solve = [&](this auto&& self, int N) -> std::vector<int> {
 		assert(N >= 2);
 		if (N == 2) {
-			return {3, 1, 2};
+			return {0, 3, 1, 2};
 		}
 		if (N & 1) {
 			auto res = self(N-1);
