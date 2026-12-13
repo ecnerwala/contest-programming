@@ -17,6 +17,7 @@ int main() {
 		// Then, we just move N-1 to the end through all mins, then N-2, then N-3, ...
 		// Is getting the suffix to P[i] easier? or is it the same? Seems kinda same...
 		// I think we want suffix == capped
+		std::vector<int> invP(N);
 
 		return std::move(res);
 	};
