@@ -24,6 +24,9 @@ int main() {
 					if ((P[j] < mi || P[j] > ma) && (P[i] < std::min(nmi, P[j]) || P[i] > std::max(nma, P[j]))) {
 						std::vector<int> nP = P;
 						std::swap(nP[i], nP[j]);
+						auto [_, did_insert] = dist.insert({nP, d + 1});
+						if (did_insert) {
+						}
 					}
 
 					nmi = std::min(nmi, P[j]);
