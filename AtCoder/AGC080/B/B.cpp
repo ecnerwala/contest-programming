@@ -33,8 +33,12 @@ int main() {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
 					int a = v, b = v + (3 << (N-2)) - 1;
-					ans[(4 << l) + i] = v + ;
-					ans[(5 << l) + i] = v + ;
+					int c = v, d = v + (3 << (N-2)) - 1;
+					if (l & 1) {
+						std::swap(a, b), std::swap(c, d);
+					}
+					ans[(4 << l) + i] = v + a;
+					ans[(5 << l) + i] = v + b;
 					ans[(6 << l) + i] = v + ;
 					ans[(7 << l) + i] = v + ;
 				}
