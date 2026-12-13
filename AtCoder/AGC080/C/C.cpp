@@ -119,11 +119,7 @@ int main() {
 			std::vector<int> P(N);
 			std::iota(P.begin(), P.end(), 0);
 			do {
-				bool is_good = true;
-				for (int i = 0; i < N; i++) {
-					is_good = is_good && (P[i] >= i || P[i] <= N-1-i);
-				}
-				assert(is_good == dist.count(P));
+				solve(P);
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
