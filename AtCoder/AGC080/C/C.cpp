@@ -47,7 +47,7 @@ int main() {
 				for (int i = 0; i < N; i++) {
 					is_good = is_good && (P[i] >= i || P[i] <= N-1-i);
 				}
-				assert(is_good == (dist.count(P)));
+				assert(is_good == dist.count(P)));
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
