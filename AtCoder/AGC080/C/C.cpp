@@ -167,6 +167,13 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> P(N);
 		for (auto& p : P) { std::cin >> p; p--; }
+		auto res = solve(P);
+		if (res) {
+			std::cout << res->size() << '\n';
+			for (auto [i, j] : *res) {
+				std::cout << i+1 << ' ' << j+1 << '\n';
+			}
+		}
 	}
 
 	return 0;
