@@ -7,6 +7,7 @@ int main() {
 	for (int N = 2; N <= 4; N++) {
 		std::vector<int> P(1 << N);
 		std::iota(P.begin(), P.end(), 0);
+		int best = 1 << N;
 		do {
 			std::vector<int> s = P;
 			for (int i = 1; i < (1 << (N-1)); i++) {
