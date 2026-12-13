@@ -11,7 +11,7 @@ int main() {
 				return std::nullopt;
 			}
 		}
-		std::vector<std::array<int, 2>> res; res.reserve(N * N);
+		std::vector<std::array<int, 2>> ops; ops.reserve(N * N);
 
 		// First, we set up the suffix of P[i] == N-1-i
 		// Then, we just move N-1 to the end through all mins, then N-2, then N-3, ...
@@ -20,6 +20,7 @@ int main() {
 		std::vector<int> invP(N, -1);
 		for (int i = 0; i < N; i++) invP[P[i]] = i;
 		auto swap_vals = [&](int v1, int v2) -> void {
+			assert(v1 != v2);
 			int i = invP[v1], j = invP[v2];
 			ops.push_back({i, j});
 		};
@@ -39,7 +40,7 @@ int main() {
 			}
 		}
 
-		return std::move(res);
+		return std::move(ops);
 	};
 
 	for (int N = 1; N <= 7; N++) {
