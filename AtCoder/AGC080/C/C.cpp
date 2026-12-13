@@ -67,6 +67,7 @@ int main() {
 					int v = hi ? N-2-i : i+1;
 					int ov = hi ? L : N-1-L;
 					if (invP[v] < invP[ov]) {
+						swap_vals(v, ov);
 					}
 				}
 			}
