@@ -85,6 +85,7 @@ int main() {
 				swap_vals(i, N-1-i);
 			}
 		}
+		assert(P[N-1] == N-1);
 
 		return ops;
 	};
