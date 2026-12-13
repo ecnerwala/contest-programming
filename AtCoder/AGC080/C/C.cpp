@@ -27,6 +27,8 @@ int main() {
 					nmi = std::min(nmi, P[j]);
 					nma = std::max(nma, P[j]);
 				}
+				mi = std::min(mi, P[i]);
+				ma = std::max(ma, P[i]);
 			}
 		}
 	}
