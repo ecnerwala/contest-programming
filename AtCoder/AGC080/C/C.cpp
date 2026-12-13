@@ -11,6 +11,8 @@ int main() {
 			std::iota(P.begin(), P.end(), 0);
 			q.push_back(P);
 		}
+		for (int z = 0; z < int(q.size()); z++) {
+		}
 	}
 
 	return 0;
