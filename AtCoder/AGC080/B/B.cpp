@@ -29,6 +29,7 @@ int main() {
 	for (int N = 2; N <= 20; N++) {
 		std::vector<int> P = solve(N);
 		std::vector<int> s = P;
+		for (auto v : P) std::cerr << v << '\n';
 		for (int i = 1; i < (1 << (N-1)); i++) {
 			s[2*i] += s[i];
 			s[2*i+1] += s[i];
