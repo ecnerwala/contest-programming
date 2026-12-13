@@ -21,6 +21,7 @@ int main() {
 		for (int i = 0; i < N; i++) invP[P[i]] = i;
 		auto swap_vals = [&](int v1, int v2) -> void {
 			int i = invP[v1], j = invP[v2];
+			ops.push_back({i, j});
 		};
 
 		// Our goal is to get [0,L) and [N-L,N) both in outwards order, one as the suffix and the other as a subsequence
