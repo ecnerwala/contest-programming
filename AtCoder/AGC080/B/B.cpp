@@ -11,7 +11,6 @@ int main() {
 			return {1, };
 		}
 		if (N & 1) {
-
 		}
 	};
 
