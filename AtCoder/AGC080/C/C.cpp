@@ -42,6 +42,10 @@ int main() {
 			std::vector<int> P(N);
 			std::iota(P.begin(), P.end(), 0);
 			do {
+				bool is_good = false;
+				for (int i = 0; i < N; i++) {
+					P[i] <
+				}
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
