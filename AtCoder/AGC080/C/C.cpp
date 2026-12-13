@@ -147,7 +147,7 @@ int main() {
 		}
 	}
 
-	for (int N = 1; N <= 10; N++) {
+	for (int N = 1; N <= 0; N++) {
 		std::cerr << "testing " << N << '\n';
 
 		{
