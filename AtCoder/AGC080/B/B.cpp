@@ -9,7 +9,7 @@ int main() {
 		std::iota(P.begin(), P.end(), 0);
 		do {
 			std::vector<int> s = P;
-			for (int i = 1; i < (1 << N); i++) {
+			for (int i = 1; i < (1 << (N-1)); i++) {
 			}
 		} while (std::next_permutation(P.begin() + 1, P.end()));
 	}
