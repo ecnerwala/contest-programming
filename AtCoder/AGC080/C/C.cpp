@@ -27,6 +27,7 @@ int main() {
 			if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
 			} else {
 				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
+				if (P[N-L-1])
 			}
 		}
 
