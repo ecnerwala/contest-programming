@@ -12,7 +12,7 @@ int main() {
 			}
 		}
 		std::vector<std::array<int, 2>> res; res.reserve(N * N);
-		return res;
+		return std::move(res);
 	};
 
 	for (int N = 1; N <= 7; N++) {
