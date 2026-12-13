@@ -8,7 +8,7 @@ int main() {
 		if (N == 1) {
 			return {1};
 		} else if (N == 2) {
-			return {1, N};
+			return {3, 1, 2};
 		}
 		if (N & 1) {
 		}
