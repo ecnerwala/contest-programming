@@ -6,6 +6,8 @@ int main() {
 
 	[&](int N) -> void {
 		[&](this auto&& self, std::vector<int> P) {
+			for (int i = 0; i < N; i++) {
+			}
 		};
 	}();
 
