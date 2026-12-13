@@ -26,10 +26,11 @@ int main() {
 		} else {
 			const auto ch = self(N-2);
 			std::vector<int> ans(1 << N);
-					const int L = (1 << (N-2)) - 1;
+			const int L = (1 << (N-2)) - 1;
 			ans[1] = (1 << (N-1)) + 1;
 			ans[2] = (1 << (N-1)) + 0;
 			ans[3] = (1 << (N-1)) - 1;
+			assert(2 * L + 1);
 			for (int l = 0; l < N-2; l++) {
 				for (int i = 0; i < (1 << l); i++) {
 					int v = ch[(1 << l) + i];
