@@ -37,6 +37,12 @@ int main() {
 				ma = std::max(ma, P[i]);
 			}
 		}
+
+		{
+			std::vector<int> P(N);
+			do {
+			} while (std::next_permutation(P.begin(), P.end());
+		}
 	}
 
 	return 0;
