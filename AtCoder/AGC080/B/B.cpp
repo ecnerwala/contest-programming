@@ -27,4 +27,4 @@ int main() {
 	return 0;
 }
 
-// When N is odd, we can augment something of height 
+// When N is odd, we can take 2 copies of height N-1, and add 2^(N-1) to every other row on the LHS / RHS
