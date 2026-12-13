@@ -20,6 +20,8 @@ int main() {
 		std::vector<int> invP(N, -1);
 		for (int i = 0; i < N; i++) invP[P[i]] = i;
 
+		int L = 1;
+
 		return std::move(res);
 	};
 
