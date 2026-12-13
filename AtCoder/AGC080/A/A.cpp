@@ -7,6 +7,9 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
+		std::vector<int> A(1 << N);
+		for (auto& a : A) std::cin >> a;
+		assert(!A[0]);
 
 	}
 
