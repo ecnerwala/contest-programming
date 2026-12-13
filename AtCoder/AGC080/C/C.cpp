@@ -15,7 +15,7 @@ int main() {
 
 		// First, we set up the suffix of P[i] == N-1-i
 		// Then, we just move N-1 to the end through all mins, then N-2, then N-3, ...
-		// Is getting the suffix to P[i] easier? or is it the same?
+		// Is getting the suffix to P[i] easier? or is it the same? Seems kinda same...
 
 		return std::move(res);
 	};
