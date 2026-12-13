@@ -52,7 +52,7 @@ int main() {
 						}
 					}
 				}
-				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
+				assert(P[N-L-1] == hi ? N-1-L : L);
 			}
 			if (2 * L + 1 == N) {
 				L++;
