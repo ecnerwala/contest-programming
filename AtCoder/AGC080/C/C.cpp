@@ -5,10 +5,12 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	auto solve = [&](std::vector<int> P) -> std::optional<std::vector<std::array<int, 2>>> {
-		int N = int(P.size()):
-			for (int i = 0; i < N; i++) {
-				is_good = is_good && (P[i] >= i || P[i] <= N-1-i);
+		int N = int(P.size());
+		for (int i = 0; i < N; i++) {
+			if (P[i] < i && P[i] > N-1-i) {
+				return std::nullopt;
 			}
+		}
 	};
 
 	for (int N = 1; N <= 7; N++) {
