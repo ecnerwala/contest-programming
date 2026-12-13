@@ -44,6 +44,7 @@ int main() {
 					ans[(7 << l) + i] = v + d;
 				}
 			}
+			return ans;
 		}
 	};
 	for (int N = 2; N <= 20; N++) {
