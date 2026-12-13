@@ -20,6 +20,7 @@ int main() {
 		std::vector<int> invP(N, -1);
 		for (int i = 0; i < N; i++) invP[P[i]] = i;
 
+		// Our goal is to get 0..L and N-L..N both in order
 		int L = 1;
 
 		return std::move(res);
