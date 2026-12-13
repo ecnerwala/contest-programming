@@ -41,7 +41,7 @@ int main() {
 		{
 			std::vector<int> P(N);
 			do {
-			} while (std::next_permutation(P.begin(), P.end());
+			} while (std::next_permutation(P.begin(), P.end()));
 		}
 	}
 
