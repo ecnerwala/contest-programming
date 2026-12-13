@@ -16,7 +16,9 @@ int main() {
 			}
 			int mi = *std::min_element(s.begin() + (1 << (N-1)), s.end());
 			int ma = *std::max_element(s.begin() + (1 << (N-1)), s.end());
+			best = std::min(best, ma - mi);
 		} while (std::next_permutation(P.begin() + 1, P.end()));
+		std::cerr << best << '\n';
 	}
 
 	return 0;
