@@ -40,6 +40,7 @@ int main() {
 
 		{
 			std::vector<int> P(N);
+			std::iota(P.begin(), P.end(), 0);
 			do {
 			} while (std::next_permutation(P.begin(), P.end()));
 		}
