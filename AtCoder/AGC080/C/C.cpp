@@ -10,10 +10,6 @@ int main() {
 			std::vector<int> P(N);
 			std::iota(P.begin(), P.end(), 0);
 		}
-		[&](this auto&& self, std::vector<int> P) {
-			for (int i = 0; i < N; i++) {
-			}
-		};
 	}
 
 	return 0;
