@@ -10,6 +10,8 @@ int main() {
 		} else if (N == 2) {
 			return {1, };
 		}
+		if (N & 1) {
+		}
 	};
 	for (int i = 0; i < N; i++) {
 	}
