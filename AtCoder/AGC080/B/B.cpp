@@ -12,7 +12,7 @@ int main() {
 		if (N & 1) {
 			auto res = self(N-1);
 			std::vector<int> ans((1 << N) - 1);
-			res[0] = (1 << N) - 1;
+			res[0] = 1 << (N-1);
 			for (int i = 0; i < (1 << (N-1)) - 1; i++) {
 			}
 			return res;
