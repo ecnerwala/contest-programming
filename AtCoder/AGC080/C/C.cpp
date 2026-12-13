@@ -5,6 +5,8 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	[&](int N) -> void {
+		[&](this auto&& self, std::vector<int> P) {
+		};
 	}();
 
 	return 0;
