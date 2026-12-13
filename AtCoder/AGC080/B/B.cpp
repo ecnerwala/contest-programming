@@ -44,10 +44,10 @@ int main() {
 					if (l & 1) {
 						std::swap(a, b), std::swap(c, d);
 					}
-					ans[(4 << l) + i] = v + c;
-					ans[(5 << l) + i] = v + d;
-					ans[(6 << l) + i] = v + a;
-					ans[(7 << l) + i] = v + b;
+					ans[(4 << l) + i] = c;
+					ans[(5 << l) + i] = d;
+					ans[(6 << l) + i] = a;
+					ans[(7 << l) + i] = b;
 				}
 			}
 			return ans;
