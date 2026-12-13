@@ -56,8 +56,8 @@ int main() {
 			s[2*i] += s[i];
 			s[2*i+1] += s[i];
 		}
-		int mi = *std::min_element(s.begin() + (1 << (N-1)), s.end());
-		int ma = *std::max_element(s.begin() + (1 << (N-1)), s.end());
+		auto mi = *std::min_element(s.begin() + (1 << (N-1)), s.end());
+		auto ma = *std::max_element(s.begin() + (1 << (N-1)), s.end());
 		std::cerr << ma << ' ' << mi << '\n';
 		assert(ma - mi == 1);
 	}
