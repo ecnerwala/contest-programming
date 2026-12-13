@@ -92,6 +92,7 @@ int main() {
 				swap_vals(i, L-1-i);
 			}
 		}
+
 		for (int i = 0; i < N; i++) assert(P[i] == i);
 
 		return ops;
