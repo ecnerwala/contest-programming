@@ -17,7 +17,7 @@ int main() {
 				for (int i = (1 << l); i < (2 << l); i++) {
 				}
 			}
-			return res;
+			return ans;
 		} else {
 			auto res = self(N-2);
 			return res;
