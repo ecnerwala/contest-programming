@@ -65,7 +65,7 @@ int main() {
 				}
 				for (int i = 0; i < L; i++) {
 					int v = hi ? N-2-i : i+1;
-					int ov = hi ? L : N-1-L ;
+					int ov = hi ? L : N-1-L;
 					if (invP[hi ?])
 				}
 			}
