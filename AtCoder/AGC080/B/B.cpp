@@ -50,6 +50,8 @@ int main() {
 	};
 	for (int N = 2; N <= 20; N++) {
 		std::vector<int> P = solve(N);
+		auto a = P;
+		std::sort(a.begin(), a.end());
 		std::vector<int64_t> s(P.begin(), P.end());
 		//for (auto v : P) { std::cerr << v << ' '; } std::cerr << '\n';
 		for (int i = 1; i < (1 << (N-1)); i++) {
