@@ -5,6 +5,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	for (int N = 1; N <= 10; N++) {
+		std::map<std::vector<int>, int> dist;
 		std::vector<std::vector<int>> q;
 		{
 			std::vector<int> P(N);
