@@ -61,6 +61,7 @@ int main() {
 			{
 				bool hi = P[N-1] == N-1;
 				for (int i = L-1; i >= 0; i--) {
+					swap_vals(hi ? N-L)
 				}
 			}
 			L++;
