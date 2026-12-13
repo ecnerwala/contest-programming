@@ -88,7 +88,7 @@ int main() {
 		assert(P[N-1] == N-1);
 		{
 			int L = N/2;
-			for (int i = L/2 - 1; i >= 0; i++) {
+			for (int i = L/2 - 1; i >= 0; i--) {
 				swap_vals(i, L-1-i);
 			}
 		}
