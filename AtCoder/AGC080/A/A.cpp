@@ -11,7 +11,9 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 		assert(!A[0]);
 
-		for (int i = 0; i < N; i++) {
+		for (int i = N-1; i >= 0; i--) {
+			for (int a = (1 << i); a < (1 << N); a += (2 << i)) {
+			}
 		}
 
 	}
