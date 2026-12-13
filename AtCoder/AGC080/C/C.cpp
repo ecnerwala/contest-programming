@@ -60,7 +60,7 @@ int main() {
 			}
 		}
 
-		return std::move(ops);
+		return ops;
 	};
 
 	for (int N = 1; N <= 7; N++) {
