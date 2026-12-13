@@ -15,7 +15,7 @@ int main() {
 			ans[1] = 1 << (N-1);
 			for (int l = 0; l < N-1; l++) {
 				for (int i = 0; i < (1 << l); i++) {
-					std::cerr << (1 << l) + i << ' ' << v << '\n';
+					std::cerr << (1 << l) + i << ' ';
 					int v = ch[(1 << l) + i];
 					std::cerr << (1 << l) + i << ' ' << v << '\n';
 					ch[(1 << (l+1)) + i] = v + (l&1) * ((1 << (N-1)) + 1);
