@@ -4,7 +4,7 @@
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	auto solve = [&](int N) -> std::vector<int> {
+	auto solve = [&](this auto&& self, int N) -> std::vector<int> {
 		if (N == 1) {
 			return {1};
 		} else if (N == 2) {
