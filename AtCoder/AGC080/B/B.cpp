@@ -10,7 +10,7 @@ int main() {
 			return {0, 3, 1, 2};
 		}
 		if (N & 1) {
-			auto ch = self(N-1);
+			const auto ch = self(N-1);
 			std::vector<int> ans(1 << N);
 			ans[1] = 1 << (N-1);
 			for (int l = 0; l < N-1; l++) {
@@ -18,8 +18,8 @@ int main() {
 					std::cerr << (1 << l) + i << ' ';
 					int v = ch[(1 << l) + i];
 					std::cerr << (1 << l) + i << ' ' << v << '\n';
-					ch[(1 << (l+1)) + i] = v + (l&1) * ((1 << (N-1)) + 1);
-					ch[(1 << (l+1)) + (1 << l) + i] = v + (!(l&1)) * ((1 << (N-1)) + 1);
+					ans[(1 << (l+1)) + i] = v + (l&1) * ((1 << (N-1)) + 1);
+					ans[(1 << (l+1)) + (1 << l) + i] = v + (!(l&1)) * ((1 << (N-1)) + 1);
 				}
 			}
 			return ans;
