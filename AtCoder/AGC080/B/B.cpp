@@ -25,7 +25,7 @@ int main() {
 			return ans;
 		} else {
 			const auto ch = self(N-2);
-			for (int l = 0; l < N-1; l++) {
+			for (int l = 0; l < N-2; l++) {
 			}
 		}
 	};
