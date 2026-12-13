@@ -26,6 +26,7 @@ int main() {
 						std::swap(nP[i], nP[j]);
 						auto [_, did_insert] = dist.insert({nP, d + 1});
 						if (did_insert) {
+							q.push_back(nP);
 						}
 					}
 
