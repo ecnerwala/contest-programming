@@ -14,6 +14,8 @@ int main() {
 			std::vector<int> ans(1 << N);
 			res[1] = 1 << (N-1);
 			for (int l = 0; l < N-1; l++) {
+				for (int i = (1 << l); i < (2 << l); i++) {
+				}
 			}
 			for (int i = 0; i < (1 << (N-1)) - 1; i++) {
 				[k(__builtin_clz(i+1) & 1) + i];
