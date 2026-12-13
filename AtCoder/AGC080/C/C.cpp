@@ -22,6 +22,8 @@ int main() {
 
 		// Our goal is to get [0,L) and [N-L,N) both in outwards order, one as the suffix and the other as a subsequence
 		int L = 1;
+		while (2 * L <= N) {
+		}
 
 		return std::move(res);
 	};
