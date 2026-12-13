@@ -64,7 +64,7 @@ int main() {
 					swap_vals(hi ? N-i-2 : i+1, hi ? i : N-i-1);
 				}
 				for (int i = 0; i < L; i++) {
-					int v = hi ? N-1-i : ;
+					int v = hi ? N-2-i : i+1;
 					if (invP[hi ?])
 				}
 			}
