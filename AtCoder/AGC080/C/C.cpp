@@ -16,7 +16,10 @@ int main() {
 		for (int z = 0; z < int(q.size()); z++) {
 			std::vector<int> P = q[z];
 			int d = dist[P];
-			for (int )
+			for (int i = 0; i < N; i++) {
+				for (int j = i+1; j < N; j++) {
+				}
+			}
 		}
 	}
 
