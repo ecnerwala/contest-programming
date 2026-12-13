@@ -23,6 +23,7 @@ int main() {
 			assert(v1 != v2);
 			int i = invP[v1], j = invP[v2];
 			ops.push_back({i, j});
+			std::swap(P[i], P[j]);
 		};
 
 		// Our goal is to get [0,L) and [N-L,N) both in outwards order, one as the suffix and the other as a subsequence
