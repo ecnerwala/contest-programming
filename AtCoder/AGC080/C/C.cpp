@@ -13,6 +13,8 @@ int main() {
 		}
 		std::vector<std::array<int, 2>> res; res.reserve(N * N);
 
+		// First, we set up the decreasing suffix
+
 		return std::move(res);
 	};
 
