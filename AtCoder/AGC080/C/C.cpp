@@ -24,6 +24,11 @@ int main() {
 		int L = 1;
 		while (2 * L < N) {
 			assert(P[N-1] == 0 || P[N-1] == N-1);
+			if (P[N-L-1] == 0 || P[N-L-1] == N-1) {
+			} else {
+				assert(P[N-L-1] == L || P[N-L-1] == N-L-1);
+
+			}
 		}
 
 		return std::move(res);
