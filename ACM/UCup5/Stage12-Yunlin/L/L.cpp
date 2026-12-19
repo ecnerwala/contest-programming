@@ -2984,10 +2984,6 @@ int main() {
 					v *= num(N);
 				}
 				v *= 1 - num_small / num(N);
-				std::cerr << "roots "; for (auto d : roots) { std::cerr << d << ' '; } std::cerr << '\n';
-				std::cerr << "non_roots "; for (auto d : non_roots) { std::cerr << d << ' '; } std::cerr << '\n';
-				std::cerr << "cur_nprime " << cur_nprime << '\n';
-				std::cerr << v << '\n';
 				v *= fact(N) / fact(N - cur_nprime);
 				std::cerr << v << '\n';
 				for (int d : roots) {
