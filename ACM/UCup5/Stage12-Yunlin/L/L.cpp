@@ -2958,6 +2958,7 @@ S::engine_t::value_type kth_term_of_linear_recurrence(
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	int N, K, M; std::cin >> N >> K >> M;
 	for (int i = 0; i < n; i++) {
 	}
 
