@@ -2979,6 +2979,7 @@ int main() {
 		for (int d = 2; d <= K; d++) {
 			non_root_vals[d-1] = ifact[d-1] * num(N);
 		}
+		using ps2 = wala::vec<num, 2>;
 		auto v1 = ps_pow(root_vals + non_root_vals, M);
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
