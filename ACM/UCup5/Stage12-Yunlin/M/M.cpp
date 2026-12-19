@@ -1211,7 +1211,7 @@ int main() {
 		std::cin >> S[z];
 	}
 
-	std::array<std::vector<std::array<int, 2>>, 2> S;
+	std::array<std::vector<std::array<int, 2>>, 2> nxt;
 
 	return 0;
 }
