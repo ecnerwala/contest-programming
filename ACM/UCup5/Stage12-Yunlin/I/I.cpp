@@ -1437,6 +1437,7 @@ int main() {
 				return res;
 			}
 			int nh = sa.lcp[cur >> 1];
+			assert(nh >= h);
 			auto c0 = self(ct[cur].c[0], nh);
 			auto c1 = self(ct[cur].c[1], nh);
 			std::array<int, 2> res{c0[0] + c1[0], c0[1] + c1[1]};
