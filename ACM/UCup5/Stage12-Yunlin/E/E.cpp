@@ -6,6 +6,7 @@ int main() {
 
 	std::string S;
 	std::cin >> S;
+	int N = int(S.size());
 	for (int i = 0; i < N; i++) {
 	}
 
