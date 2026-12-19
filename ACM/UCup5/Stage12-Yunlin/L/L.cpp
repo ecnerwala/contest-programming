@@ -2966,8 +2966,8 @@ int main() {
 			return r;
 		};
 
-		[&](this auto&& self, int cur, int cur_sum, int cnt_non_root, int cur_nprime) -> num {
-			if (cur_nprime > N) return;
+		return [&](this auto&& self, int cur, int cur_sum, int cnt_non_root, int cur_nprime) -> num {
+			if (cur_nprime > N) return 0;
 			if (cur == M) {
 			}
 		}(0, 0, 0);
