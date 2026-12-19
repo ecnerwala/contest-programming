@@ -1249,18 +1249,13 @@ int main() {
 			}
 			{
 				num a = dp[{i, j, 1}];
-				for (int z = 0; z < 2; z++) {
-					int ni = nxt[0][i][z];
-					int nj = nxt[1][j][z];
-					if (ni == -1 || nj == -1) continue;
-					dp[{ni, nj, 0}] += a;
-				}
-
-				{
-					int ni = nxt[0][i][1];
-					int nj = nxt[1][j][0];
-					if (ni == -1 || nj == -1) continue;
-					dp[{ni, nj, 1}] += a;
+				for (int zi = 0; zi < 2; zi++) {
+					for (int zj = 0; zj < 2; zj++) {
+						int ni = nxt[0][i][zi];
+						int nj = nxt[1][j][zj];
+						if (ni == -1 || nj == -1) continue;
+						dp[{ni, nj, 0}] += a;
+					}
 				}
 			}
 			{
