@@ -2983,6 +2983,7 @@ int main() {
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
 			return {a[0] * b[0], a[0] * b[1] + b[1] * a[0]};
 		};
+		ps2 r{ps(N+1, 0), ps(N+1, 0)};
 		auto v1 = ps_pow(root_vals + non_root_vals, M);
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
