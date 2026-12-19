@@ -12,7 +12,7 @@ int main() {
 		if (S[i] == 'n') n_locs.push_back(i);
 	}
 	{
-		std::array<int, 4> cnt; cnt.fill(0);
+		std::array<int, 5> cnt; cnt.fill(0);
 		for (int i = 0; i < N; i++) {
 			if (S[i] == 'y') {
 				cnt[0]++;
@@ -20,7 +20,7 @@ int main() {
 				if (cnt[0]) {cnt[0]--, cnt[1]++;}
 			} else if (S[i] == 'n') {
 				if (cnt[1]) {
-					cnt[1]--, cnt[2]++;
+					cnt[1]--;
 					// mark the last guy as capital N
 					assert(n_locs.back() >= i);
 					S[n_locs.back()] = 'N';
