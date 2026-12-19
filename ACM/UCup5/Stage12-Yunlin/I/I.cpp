@@ -1432,8 +1432,9 @@ int main() {
 			if (!(cur & 1)) {
 				// we're at a leaf
 				std::array<int, 2> res{0, 0};
-				res[sa.sa[cur/2] >= l];
+				res[sa.sa[cur >> 1] >= l];
 			}
+			int h = sa.lcp[cur >> 1]
 		}(ct.root, 0);
 
 		int64_t ans = 0;
