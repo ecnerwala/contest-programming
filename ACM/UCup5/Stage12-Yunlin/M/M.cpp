@@ -1235,9 +1235,9 @@ int main() {
 					dp[{ni, nj, 0}] += a;
 				}
 
-				for (int z = 0; z < 2; z++) {
-					int ni = nxt[0][i][z];
-					int nj = nxt[1][j][!z];
+				{
+					int ni = nxt[0][i][0];
+					int nj = nxt[1][j][1];
 					if (ni == -1 || nj == -1) continue;
 					dp[{ni, nj, 1}] += a;
 				}
