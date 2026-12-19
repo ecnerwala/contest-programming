@@ -2974,11 +2974,14 @@ int main() {
 			assert(cur_nprime <= N);
 			if (cur == M) {
 				num v = 1;
+				int cur_nprime = 0;
 				for (int d : roots) {
+					cur_nprime += d;
 					v *= inv(fact(d));
 				}
 				int num_small = 0;
 				for (int d : non_roots) {
+					cur_nprime += d-1;
 					num_small += d-1;
 					v *= inv(fact(d-1));
 					v *= num(N);
