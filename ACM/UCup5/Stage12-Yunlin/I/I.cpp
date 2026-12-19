@@ -1460,6 +1460,7 @@ int main() {
 
 		// empty substrings
 		ans += int64_t(l) * int64_t(l+1) / 2;
+		return ans;
 	};
 	int lo = 0;
 	while (lo < N && S[0][lo] == S[1][lo]) lo++;
