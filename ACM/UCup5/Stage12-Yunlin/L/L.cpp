@@ -2984,8 +2984,8 @@ int main() {
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
 			ans += v1[cur_nprime] * ifact[N - cur_nprime];
 		}
+		ans *= num(N);
 
-		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
 		std::vector<int> non_roots; non_roots.reserve(M);
 		[&](this auto&& self, int cur, int cur_nprime) -> void {
