@@ -2970,7 +2970,7 @@ int main() {
 
 		ps root_vals(N+1);
 		for (int d = 2; d <= K; d++) {
-			root_vals[d]
+			root_vals[d] += 
 		}
 		ps non_root_vals(N+1);
 		for (int d = 2; d <= K; d++) {
