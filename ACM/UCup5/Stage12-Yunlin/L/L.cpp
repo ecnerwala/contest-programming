@@ -2969,8 +2969,7 @@ int main() {
 		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
 		std::vector<int> non_roots; non_roots.reserve(M);
-		[&](this auto&& self, int cur, int cur_sum_deg, int cur_nprime) -> void {
-			if (cur_sum_deg > N) return;
+		[&](this auto&& self, int cur, int cur_nprime) -> void {
 			if (cur_nprime > N) return;
 			if (cur == M) {
 				num v = 1;
