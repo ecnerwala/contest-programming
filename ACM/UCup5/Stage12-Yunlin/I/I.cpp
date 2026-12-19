@@ -1426,6 +1426,7 @@ int main() {
 	int hi = N-1;
 	while (hi >= 0 && S[0][hi] == S[1][hi]) hi--;
 	hi++;
+	int64_t ans = cnt_substrings(0, N) - cnt_substrings(0, N);
 
 	return 0;
 }
