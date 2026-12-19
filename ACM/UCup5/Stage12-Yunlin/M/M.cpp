@@ -1234,9 +1234,10 @@ int main() {
 					if (ni == -1 || nj == -1) continue;
 					dp[{ni, nj, 0}] += a;
 				}
+
 				for (int z = 0; z < 2; z++) {
 					int ni = nxt[0][i][z];
-					int nj = nxt[1][j][z];
+					int nj = nxt[1][j][!z];
 					if (ni == -1 || nj == -1) continue;
 					dp[{ni, nj, 0}] += a;
 				}
