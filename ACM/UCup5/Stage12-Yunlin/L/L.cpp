@@ -2979,6 +2979,7 @@ int main() {
 				}
 				int num_small = 0;
 				for (int d : non_roots) {
+					num_small += d-1;
 					v *= inv(fact(d-1));
 					v *= num(N);
 				}
