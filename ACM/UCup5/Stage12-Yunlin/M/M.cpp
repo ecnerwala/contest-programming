@@ -1205,6 +1205,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N, M; std::cin >> N >> M;
+	std::array<std::string, 2> S;
 	std::string S; S.reserve(N); std::cin >> S;
 	std::string T; T.reserve(M); std::cin >> T;
 
