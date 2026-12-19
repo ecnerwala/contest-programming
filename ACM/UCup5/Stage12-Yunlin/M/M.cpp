@@ -1263,6 +1263,9 @@ int main() {
 					dp[{ni, nj, 1}] += a;
 				}
 			}
+			{
+				num a = dp[{i, j, 1}] + dp[{i, j, 2}];
+			}
 		}
 	}
 
