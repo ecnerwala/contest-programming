@@ -1229,6 +1229,8 @@ int main() {
 			{
 				num a = dp[{i, j, 0}];
 				for (int z = 0; z < 2; z++) {
+					int ni = nxt[0][i][z];
+					int nj = nxt[0][i][z];
 					if (nxt[0][i][z] != -1 && nxt[1][i][z] != -1) {
 					}
 				}
