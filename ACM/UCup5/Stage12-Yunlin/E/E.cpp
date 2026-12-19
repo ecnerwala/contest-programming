@@ -8,6 +8,7 @@ int main() {
 	std::cin >> S;
 	std::cerr << S << '\n';
 	int N = int(S.size());
+		std::cerr << N << '\n';
 	{
 		std::vector<int> n_locs; n_locs.reserve(N);
 		for (int i = 0; i < N; i++) {
