@@ -2990,7 +2990,7 @@ int main() {
 			if (M & b) r = mul(r, base);
 			base = mul(base, base);
 		}
-		assert(r[0] == ps_pow(, M));
+		assert(r[0] == ps_pow(vals, M));
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
 			ans += (r[0][cur_nprime] * num(N) - r[1][cur_nprime]) * ifact[N - cur_nprime];
