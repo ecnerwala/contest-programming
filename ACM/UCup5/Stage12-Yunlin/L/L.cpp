@@ -2971,6 +2971,7 @@ int main() {
 		std::vector<int> non_roots; non_roots.reserve(M);
 		[&](this auto&& self, int cur, int cur_nprime) -> void {
 			if (cur_nprime > N) return;
+			assert(cur_nprime <= N);
 			if (cur == M) {
 				num v = 1;
 				for (int d : roots) {
