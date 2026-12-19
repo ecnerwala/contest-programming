@@ -3006,7 +3006,7 @@ int main() {
 					v *= ifact[d-1];
 					v *= num(N);
 				}
-				v *= num(N) - num_small;
+				v *= - num_small;
 				v *= ifact[N-cur_nprime];
 				ans += v;
 			} else {
