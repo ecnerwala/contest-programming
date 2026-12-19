@@ -1452,6 +1452,8 @@ int main() {
 				if (S[0][i] == S[1][i]) {
 					v++;
 					ans -= v;
+				} else {
+					v = 0;
 				}
 			}
 		}
