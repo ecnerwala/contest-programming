@@ -2984,7 +2984,7 @@ int main() {
 					v *= num(N);
 				}
 				v *= fact(cur_nprime);
-				num v2 = v * cur_nprime / num(N);
+				num v2 = v * num_small / num(N);
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
