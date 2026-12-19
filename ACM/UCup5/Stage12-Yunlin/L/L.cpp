@@ -2983,9 +2983,9 @@ int main() {
 						roots.pop_back();
 					}
 					{
-						roots.push_back(d);
+						non_roots.push_back(d);
 						self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
-						roots.pop_back();
+						non_roots.pop_back();
 					}
 				}
 			}
