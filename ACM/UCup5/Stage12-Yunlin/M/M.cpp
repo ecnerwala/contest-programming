@@ -1210,8 +1210,6 @@ int main() {
 		S[z].reserve(N[z]);
 		std::cin >> S[z];
 	}
-	std::string S; S.reserve(N); std::cin >> S;
-	std::string T; T.reserve(M); std::cin >> T;
 
 	return 0;
 }
