@@ -2977,7 +2977,7 @@ int main() {
 		}
 		ps non_root_vals(N+1);
 		for (int d = 2; d <= K; d++) {
-			non_root_vals[d-1]
+			non_root_vals[d-1] = ifact[d-1];
 		}
 
 		num ans = 0;
