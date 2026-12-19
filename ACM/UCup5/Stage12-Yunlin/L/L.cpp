@@ -2962,7 +2962,7 @@ int main() {
 	[&](this auto&& self, int cur, int cur_sum) -> num {
 		if (cur == M) {
 		}
-	}(0);
+	}(0, 0, 0);
 
 	return 0;
 }
