@@ -2981,6 +2981,7 @@ int main() {
 		}
 		using ps2 = std::array<ps, 2>;
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
+			return {a[0] * b[0], a[0] * b[1] + b[1] * a[0]};
 		};
 		auto v1 = ps_pow(root_vals + non_root_vals, M);
 		num ans = 0;
