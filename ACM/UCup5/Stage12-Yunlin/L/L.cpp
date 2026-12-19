@@ -2968,6 +2968,8 @@ int main() {
 		using E = wala::fft::engines::ntt<num>;
 		using ps = wala::series::trunc<E>;
 
+		ps root_vals = 
+
 		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
 		std::vector<int> non_roots; non_roots.reserve(M);
