@@ -1423,6 +1423,8 @@ int main() {
 		int l = hi - lo;
 		std::string tmp; tmp.reserve(2 * (hi - lo) + 2);
 		for (int i = lo; i < hi; i++) tmp += S[0][i];
+		tmp += char('a' - 1);
+		for (int i = lo; i < hi; i++) tmp += S[1][i];
 		int64_t ans = 0;
 		ans += int64_t(l) * int64_t(l+1) / 2;
 	};
