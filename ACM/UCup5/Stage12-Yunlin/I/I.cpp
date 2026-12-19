@@ -1422,6 +1422,9 @@ int main() {
 		if (lo >= hi) return 0;
 		int l = hi - lo;
 		std::string tmp; tmp.reserve(2 * (hi - lo) + 2);
+		for (int i = lo; i < hi; i++) tmp += S[0][i];
+		int64_t ans = 0;
+		ans += int64_t(l) * int64_t(l+1) / 2;
 	};
 	int lo = 0;
 	while (lo < N && S[0][lo] == S[1][lo]) lo++;
