@@ -2965,6 +2965,7 @@ int main() {
 			for (int i = 1; i <= k; i++) r *= i;
 			return r;
 		};
+		std::vector<num> fact(N);
 
 		using E = wala::fft::engines::ntt<num>;
 		using ps = wala::series::trunc<E>;
