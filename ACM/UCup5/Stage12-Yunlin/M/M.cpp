@@ -1270,5 +1270,12 @@ int main() {
 		}
 	}
 
+	num ans = 0;
+	for (int i = 0; i <= N[0]; i++) {
+		for (int j = 0; j <= N[1]; j++) {
+			ans += dp[{i, j, 2}];
+		}
+	}
+	std::cout << ans << '\n';
 	return 0;
 }
