@@ -2961,11 +2961,6 @@ int main() {
 	using num = wala::modnum<998244353>;
 	auto solve = [&](int N, int K, int M) -> num {
 		assert(M <= N-1);
-		auto fact = [&](int k) -> num {
-			num r = 1;
-			for (int i = 1; i <= k; i++) r *= i;
-			return r;
-		};
 		wala::vec<num> fact(N+1);
 		fact[0] = 1;
 		for (int i = 1; i <= N; i++) fact[i] = fact[i-1] * num(i);
