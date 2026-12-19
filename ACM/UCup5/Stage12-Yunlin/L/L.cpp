@@ -2966,6 +2966,9 @@ int main() {
 			return r;
 		};
 
+		using E = wala::fft::engines::ntt<num>;
+		wala::
+
 		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
 		std::vector<int> non_roots; non_roots.reserve(M);
