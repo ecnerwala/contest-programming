@@ -2974,11 +2974,11 @@ int main() {
 		ps vals(N+1, 0);
 		ps vals1(N+1, 0);
 		for (int d = 2; d <= K; d++) {
-			vals[0][d] += ifact[d] * num(1-d);
+			vals[d] += ifact[d] * num(1-d);
 		}
 		for (int d = 2; d <= K; d++) {
-			vals[0][d-1] += ifact[d-1] * num(N);
-			vals[1][d-1] += ifact[d-2] * num(N);
+			vals[d-1] += ifact[d-1] * num(N);
+			vals[d-1] += ifact[d-2] * num(N);
 		}
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
 			return {a[0] * b[0], a[0] * b[1] + a[1] * b[0]};
