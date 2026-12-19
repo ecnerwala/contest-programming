@@ -2992,12 +2992,13 @@ int main() {
 		}
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
-			ans += (r[0][cur_nprime] * num(N) - r[1][cur_nprime] * 0) * ifact[N - cur_nprime];
+			ans += (r[0][cur_nprime] * num(N) - r[1][cur_nprime]) * ifact[N - cur_nprime];
 		}
 
 		std::vector<int> roots; roots.reserve(M);
 		std::vector<int> non_roots; non_roots.reserve(M);
 		[&](this auto&& self, int cur, int cur_nprime) -> void {
+			return;
 			if (cur_nprime > N) return;
 			assert(cur_nprime <= N);
 			if (cur == M) {
