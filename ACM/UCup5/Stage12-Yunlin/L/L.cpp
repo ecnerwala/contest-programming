@@ -2961,7 +2961,7 @@ int main() {
 	using num = wala::modnum<998244353>;
 	auto solve = [&](int N, int K, int M) -> num {
 		[&](this auto&& self, int cur, int cur_sum, int cur_nprime) -> num {
-			if (cur_nprime > N) breka;
+			if (cur_nprime > N) break;
 			if (cur == M) {
 			}
 		}(0, 0, 0);
