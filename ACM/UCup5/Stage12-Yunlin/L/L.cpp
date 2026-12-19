@@ -2971,7 +2971,8 @@ int main() {
 		using E = wala::fft::engines::ntt<num>;
 		using ps = wala::series::trunc<E>;
 
-		ps vals{ps(N+1, 0), ps(N+1, 0)};
+		ps vals(N+1, 0);
+		ps vals1(N+1, 0)};
 		for (int d = 2; d <= K; d++) {
 			vals[0][d] += ifact[d] * num(1-d);
 		}
