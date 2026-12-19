@@ -1451,7 +1451,7 @@ int main() {
 			for (int i = lo; i < hi; i++) {
 				if (S[0][i] == S[1][i]) {
 					v++;
-					ans += v;
+					ans -= v;
 				}
 			}
 		}
