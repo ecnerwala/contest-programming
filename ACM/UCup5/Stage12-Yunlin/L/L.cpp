@@ -2970,7 +2970,7 @@ int main() {
 			if (cur_nprime > N) return 0;
 			if (cur == M) {
 			}
-		}(0, 0, 0);
+		}(0, 0, 0, 0);
 	};
 
 	int N, K, M; std::cin >> N >> K >> M;
