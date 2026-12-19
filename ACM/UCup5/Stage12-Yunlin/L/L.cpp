@@ -2986,17 +2986,17 @@ int main() {
 				for (int d = 2; d <= K; d++) {
 					{
 						roots.push_back(d);
-						self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
+						self(cur+1, cur_nprime + d);
 						roots.pop_back();
 					}
 					{
 						non_roots.push_back(d);
-						self(cur+1, cur_sum_deg + d - 1, cur_nprime + d - 1);
+						self(cur+1, cur_nprime + d - 1);
 						non_roots.pop_back();
 					}
 				}
 			}
-		}(0, 0, 0);
+		}(0, 0);
 	};
 
 	int N, K, M; std::cin >> N >> K >> M;
