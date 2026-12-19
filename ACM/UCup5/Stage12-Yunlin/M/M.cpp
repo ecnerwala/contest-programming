@@ -1211,9 +1211,9 @@ int main() {
 		std::cin >> S[z];
 	}
 
-	std::array<std::vector<std::array<int, 2>>, 2> nxt;
+	std::array<wala::vec<std::array<int, 2>>, 2> nxt;
 	for (int z = 0; z < 2; z++) {
-		nxt[z].reserve(N[z]+1);
+		nxt[z] = wala::vec<std::array<int, 2>>(N[z]+1);
 		nxt[z][N[z]] = {-1, -1};
 		for (int i = N[z]-1; i >= 0; i--) {
 			nxt[z][i] = nxt[z][i+1];
@@ -1221,8 +1221,8 @@ int main() {
 		}
 	}
 
-	using num = modnum<998244353>;
-	tensor<
+	using num = wala::modnum<998244353>;
+	wala::tensor<
 
 	return 0;
 }
