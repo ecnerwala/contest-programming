@@ -1431,6 +1431,7 @@ int main() {
 		[&](this auto&& self, int cur, int h) -> std::array<int, 2> {
 			if (!(cur & 1)) {
 				// we're at a leaf
+				std::array<int, 2> res;
 			}
 		}(ct.root, 0);
 
