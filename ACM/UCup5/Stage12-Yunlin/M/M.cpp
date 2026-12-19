@@ -1247,6 +1247,22 @@ int main() {
 					dp[{ni, nj, 1}] += a;
 				}
 			}
+			{
+				num a = dp[{i, j, 0}];
+				for (int z = 0; z < 2; z++) {
+					int ni = nxt[0][i][z];
+					int nj = nxt[1][j][z];
+					if (ni == -1 || nj == -1) continue;
+					dp[{ni, nj, 0}] += a;
+				}
+
+				{
+					int ni = nxt[0][i][1];
+					int nj = nxt[1][j][0];
+					if (ni == -1 || nj == -1) continue;
+					dp[{ni, nj, 1}] += a;
+				}
+			}
 		}
 	}
 
