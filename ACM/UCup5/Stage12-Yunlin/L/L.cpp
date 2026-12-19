@@ -2982,7 +2982,11 @@ int main() {
 					v *= num(N);
 				}
 				v *= fact(cur_nprime);
-				num v2 = 0;
+				num v2 = 1;
+				for (int d : roots) {
+					v2 *= 1-d;
+					v2 *= inv(fact(d));
+				}
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
