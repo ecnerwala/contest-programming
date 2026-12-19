@@ -3001,6 +3001,7 @@ int main() {
 				}
 			}
 		}(0, 0);
+		return ans;
 	};
 
 	int N, K, M; std::cin >> N >> K >> M;
