@@ -7,6 +7,7 @@ int main() {
 	std::string S;
 	std::cin >> S;
 	int N = int(S.size());
+	std::vector<int> n_locs(N);
 	for (int i = 0; i < N; i++) {
 	}
 
