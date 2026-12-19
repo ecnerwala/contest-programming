@@ -14,6 +14,9 @@ int main() {
 	std::array<int, 4> cnt; cnt.fill(0);
 	for (int i = 0; i < N; i++) {
 		if (S[i] == 'y') {
+			cnt[0]++;
+		} else if (S[i] == 'u') {
+			if (cnt[0]) {cnt[0]--, cnt[1]++;}
 		}
 	}
 	for (int i = 0; i < N; i++) {
