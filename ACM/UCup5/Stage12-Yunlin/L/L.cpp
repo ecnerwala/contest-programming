@@ -2977,6 +2977,7 @@ int main() {
 				int cur_nprime = 0;
 				for (int d : roots) {
 					cur_nprime += d;
+					v *= 1-d;
 					v *= inv(fact(d));
 				}
 				int num_small = 0;
@@ -2989,7 +2990,6 @@ int main() {
 				v *= 1 - num_small / num(N);
 				v *= fact(N) / fact(N - cur_nprime);
 				for (int d : roots) {
-					v *= 1-d;
 				}
 				ans += v;
 			} else {
