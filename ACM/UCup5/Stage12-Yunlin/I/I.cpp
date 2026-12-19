@@ -1426,7 +1426,8 @@ int main() {
 		tmp += char('a' - 1);
 		for (int i = lo; i < hi; i++) tmp += S[1][i];
 
-		auto sa = SuffixArrayLCP::shift_and_construct(tmp);
+		auto sa = wala::SuffixArrayLCP::shift_and_construct(tmp);
+		auto ct = wala::CartesianTree::build_min_tree(sa.lcp);
 
 		int64_t ans = 0;
 		ans += int64_t(l) * int64_t(l+1) / 2;
