@@ -1214,6 +1214,7 @@ int main() {
 	std::array<std::vector<std::array<int, 2>>, 2> nxt;
 	for (int z = 0; z < 2; z++) {
 		nxt[z].reserve(N[z]+1);
+		nxt[z][N[z]] = {-1, -1};
 	}
 
 	return 0;
