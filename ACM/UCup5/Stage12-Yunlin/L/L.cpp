@@ -2987,8 +2987,8 @@ int main() {
 					v *= num(N);
 				}
 				v *= fact(cur_nprime);
-				v -= v * num_small / num(N);
-				v *= fact(N) / fact(N - cur_nprime);
+				v *= num(N) - num_small;
+				v *= fact(N-1) / fact(N - cur_nprime);
 				std::cerr << "roots "; for (auto d : roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << "non_roots "; for (auto d : non_roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << "cur_nprime " << cur_nprime << '\n';
