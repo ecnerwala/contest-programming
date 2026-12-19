@@ -2979,8 +2979,9 @@ int main() {
 					v *= inv(fact(d-1));
 				}
 				for (int d : non_roots) {
-					v *= 1;
+					v *= 
 				}
+				n - cur_nprime;
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
