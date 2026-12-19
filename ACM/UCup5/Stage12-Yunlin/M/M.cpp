@@ -1210,6 +1210,7 @@ int main() {
 		S[z].reserve(N[z]);
 		std::cin >> S[z];
 	}
+
 	std::array<std::vector<int>, 2> S;
 
 	return 0;
