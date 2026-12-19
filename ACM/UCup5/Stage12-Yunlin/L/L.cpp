@@ -2959,7 +2959,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	int N, K, M; std::cin >> N >> K >> M;
-	[&](this auto&& self, int cur) -> void {
+	[&](this auto&& self, int cur, int cur_sum = 0) -> void {
 	};
 
 	return 0;
