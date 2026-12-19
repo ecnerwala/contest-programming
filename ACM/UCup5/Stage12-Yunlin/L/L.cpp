@@ -2969,6 +2969,8 @@ int main() {
 		using ps = wala::series::trunc<E>;
 
 		ps root_vals(N+1);
+		for (int i = 0; i <= N; i++) {
+		}
 
 		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
