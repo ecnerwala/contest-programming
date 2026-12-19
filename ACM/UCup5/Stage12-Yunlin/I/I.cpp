@@ -1435,7 +1435,7 @@ int main() {
 				res[sa.sa[cur >> 1] > l]++;
 				return res;
 			}
-			int h = sa.lcp[cur >> 1];
+			int nh = sa.lcp[cur >> 1];
 		}(ct.root, 0);
 
 		int64_t ans = 0;
