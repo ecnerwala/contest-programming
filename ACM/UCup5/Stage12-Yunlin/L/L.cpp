@@ -2991,7 +2991,7 @@ int main() {
 		}
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
-			ans += v1[cur_nprime] * ifact[N - cur_nprime];
+			ans += vals[0][cur_nprime] * ifact[N - cur_nprime];
 		}
 		ans *= num(N);
 
