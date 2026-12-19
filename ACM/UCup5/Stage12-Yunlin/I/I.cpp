@@ -1420,6 +1420,7 @@ int main() {
 	// count matching substrings at not the same location; empty only counts for 1/2
 	auto cnt_substrings = [&](int lo, int hi) -> int64_t {
 		if (lo >= hi) return 0;
+		std::string tmp;
 	};
 	int lo = 0;
 	while (lo < N && S[0][lo] == S[1][lo]) lo++;
