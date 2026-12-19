@@ -1260,7 +1260,6 @@ int main() {
 			}
 			{
 				num a = dp[{i, j, 1}] + dp[{i, j, 2}];
-				num a = dp[{i, j, 1}];
 				for (int zi = 0; zi < 2; zi++) {
 					for (int zj = 0; zj < 2; zj++) {
 						int ni = nxt[0][i][zi];
