@@ -1429,6 +1429,8 @@ int main() {
 		auto sa = wala::SuffixArrayLCP::shift_and_construct(tmp);
 		auto ct = wala::CartesianTree::build_min_tree(sa.lcp);
 		[&](this auto&& self, int cur, int h) -> void {
+			if (cur & 1) {
+			}
 		}(ct.root, 0);
 
 		int64_t ans = 0;
