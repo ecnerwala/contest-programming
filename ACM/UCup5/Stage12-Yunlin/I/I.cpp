@@ -1417,7 +1417,7 @@ int main() {
 	S[1].reserve(N);
 	std::cin >> S[0] >> S[1];
 
-	// count matching nonempty substrings at not the same location
+	// count matching substrings at not the same location
 	auto cnt_substrings = [&](int lo, int hi) -> int64_t {
 		if (lo >= hi) return 0;
 	};
