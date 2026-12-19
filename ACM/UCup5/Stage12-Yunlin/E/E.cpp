@@ -12,6 +12,8 @@ int main() {
 		if (S[i] == 'n') n_locs.push_back(i);
 	}
 	for (int i = 0; i < N; i++) {
+		if (S[i] == 'y') {
+		}
 	}
 	for (int i = 0; i < N; i++) {
 	}
