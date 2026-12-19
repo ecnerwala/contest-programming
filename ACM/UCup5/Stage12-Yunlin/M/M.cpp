@@ -1237,7 +1237,7 @@ int main() {
 					int ni = nxt[0][i][z];
 					int nj = nxt[1][j][z];
 					if (ni == -1 || nj == -1) continue;
-					if (a) std::cerr << i << ',' << j << ' ' << ni << ',' << nj << ' ' << a << '\n';
+					if (a != 0) std::cerr << i << ',' << j << ' ' << ni << ',' << nj << ' ' << a << '\n';
 					dp[{ni, nj, 0}] += a;
 				}
 
