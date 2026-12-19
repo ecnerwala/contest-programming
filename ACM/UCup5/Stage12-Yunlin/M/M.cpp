@@ -1264,7 +1264,7 @@ int main() {
 					int ni = i;
 					int nj = nxt[1][j][zj];
 					if (ni == -1 || nj == -1) continue;
-					dp[{ni, nj, 1}] += a;
+					dp[{ni, nj, 2}] += a;
 				}
 			}
 		}
