@@ -2965,7 +2965,9 @@ int main() {
 			}
 		}(0, 0, 0);
 	};
+
 	int N, K, M; std::cin >> N >> K >> M;
+	std::cout << solve(N, K, M) << '\n';
 
 
 	return 0;
