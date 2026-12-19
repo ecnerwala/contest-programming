@@ -2980,6 +2980,7 @@ int main() {
 				}
 				for (int d : non_roots) {
 					v *= inv(fact(d-1));
+					v *= num(n);
 				}
 				n - cur_nprime;
 			} else {
