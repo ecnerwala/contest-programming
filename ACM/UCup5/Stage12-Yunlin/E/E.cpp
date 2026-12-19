@@ -9,6 +9,7 @@ int main() {
 	int N = int(S.size());
 	std::vector<int> n_locs; n_locs.reserve(N);
 	for (int i = 0; i < N; i++) {
+		if (S[i] == 'n') n_locs.push_back(i);
 	}
 	for (int i = 0; i < N; i++) {
 	}
