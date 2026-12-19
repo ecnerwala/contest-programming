@@ -2982,6 +2982,7 @@ int main() {
 					v *= num(N);
 				}
 				v *= fact(cur_nprime);
+				num v2 = 0;
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
