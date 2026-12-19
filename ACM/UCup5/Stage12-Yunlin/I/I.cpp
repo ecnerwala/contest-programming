@@ -1444,6 +1444,7 @@ int main() {
 			ans += int64_t(res[0]) * int64_t(res[1]) * (nh - h);
 			return res;
 		}(ct.root, 0);
+
 		// counted all substrings that were equal
 
 		ans += int64_t(l) * int64_t(l+1) / 2;
