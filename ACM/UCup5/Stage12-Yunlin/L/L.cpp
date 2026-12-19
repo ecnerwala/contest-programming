@@ -2966,6 +2966,8 @@ int main() {
 			return r;
 		};
 		wala::vec<num> fact(N+1);
+		fact[0] = 1;
+		for (int i = 1; i <= N; i++) fact[i] = fact[i-1] * num(i);
 
 		using E = wala::fft::engines::ntt<num>;
 		using ps = wala::series::trunc<E>;
