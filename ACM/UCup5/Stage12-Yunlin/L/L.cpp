@@ -2960,7 +2960,7 @@ int main() {
 
 	using num = wala::modnum<998244353>;
 	auto solve = [&](int N, int K, int M) -> num {
-		[&](this auto&& self, int cur, int cur_sum, int cur_nprime) -> num {
+		[&](this auto&& self, int cur, int cur_sum, int cnt_last, int cur_nprime) -> num {
 			if (cur_nprime > N) return;
 			if (cur == M) {
 			}
