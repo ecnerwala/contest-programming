@@ -12,7 +12,7 @@ int main() {
 		if (S[i] == 'n') n_locs.push_back(i);
 	}
 	{
-		std::array<int, 5> cnt; cnt.fill(0);
+		std::array<int, 6> cnt; cnt.fill(0);
 		for (int i = 0; i < N; i++) {
 			if (S[i] == 'y') {
 				cnt[0]++;
