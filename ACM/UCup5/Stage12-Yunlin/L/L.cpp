@@ -2969,7 +2969,7 @@ int main() {
 		using ps = wala::series::trunc<E>;
 
 		ps root_vals(N+1);
-		for (int d = 2; d <= K; i++) {
+		for (int d = 2; d <= K; d++) {
 		}
 
 		num ans = 0;
