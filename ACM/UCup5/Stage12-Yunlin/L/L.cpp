@@ -2958,9 +2958,9 @@ S::engine_t::value_type kth_term_of_linear_recurrence(
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	using num = wala::modnum<998244353>;
-
 	int N, K, M; std::cin >> N >> K >> M;
+
+	using num = wala::modnum<998244353>;
 	[&](this auto&& self, int cur, int cur_sum, int cur_nprime) -> num {
 		if (cur == M) {
 		}
