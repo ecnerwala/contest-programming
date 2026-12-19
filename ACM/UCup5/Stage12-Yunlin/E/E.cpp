@@ -48,6 +48,7 @@ int main() {
 				if (cnt[4]) { cnt[4]--, cnt[5]++; }
 			}
 		}
+		std::cout << cnt[5] << '\n';
 	}
 
 	return 0;
