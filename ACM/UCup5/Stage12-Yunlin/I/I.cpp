@@ -1417,5 +1417,8 @@ int main() {
 	S[1].reserve(N);
 	std::cin >> S[0] >> S[1];
 
+	auto cnt_substrings = [&](int lo, int hi) -> void {
+	};
+
 	return 0;
 }
