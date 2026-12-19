@@ -2983,7 +2983,7 @@ int main() {
 		ps r = ps_pow(vals, M-1) * (vals - vals1) * num(N);
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
-			ans += r * ifact[N - cur_nprime];
+			ans += r[cur_nprime] * ifact[N - cur_nprime];
 		}
 
 		ans *= fact[N-1];
