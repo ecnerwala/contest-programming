@@ -2987,7 +2987,7 @@ int main() {
 					v *= inv(fact(d-1));
 					v *= num(N);
 				}
-				v *= 1 - num_small / num(N);
+				v *= num(N) - num_small;
 				v *= fact(N) / fact(N - cur_nprime);
 				ans += v;
 			} else {
