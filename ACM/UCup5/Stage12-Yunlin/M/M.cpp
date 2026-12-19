@@ -1221,5 +1221,8 @@ int main() {
 		}
 	}
 
+	using num = modnum<998244353>;
+	tensor<
+
 	return 0;
 }
