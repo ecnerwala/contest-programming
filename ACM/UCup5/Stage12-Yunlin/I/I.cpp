@@ -1415,7 +1415,7 @@ int main() {
 	std::array<std::string, 2> S;
 	S[0].reserve(N);
 	S[1].reserve(N);
-	std::string 
+	std::cin >> S[0] >> S[1];
 
 	return 0;
 }
