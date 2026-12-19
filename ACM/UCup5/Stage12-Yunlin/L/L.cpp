@@ -2978,7 +2978,7 @@ int main() {
 		}
 		for (int d = 2; d <= K; d++) {
 			vals[d-1] += ifact[d-1] * num(N);
-			vals[d-1] += ifact[d-2] * num(N);
+			vals1[d-1] += ifact[d-2] * num(N);
 		}
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
 			return {a[0] * b[0], a[0] * b[1] + a[1] * b[0]};
