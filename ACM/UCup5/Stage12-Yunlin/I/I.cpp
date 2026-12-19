@@ -1447,6 +1447,7 @@ int main() {
 
 		// counted all nonempty substrings that were equal, now we need
 
+		// empty substrings
 		ans += int64_t(l) * int64_t(l+1) / 2;
 	};
 	int lo = 0;
