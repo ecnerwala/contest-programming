@@ -2968,6 +2968,7 @@ int main() {
 
 		num ans = 0;
 		std::vector<int> roots;
+		std::vector<int> non_roots;
 		[&](this auto&& self, int cur, int cur_sum, int cnt_non_root, int cur_nprime) -> void {
 			if (cur_nprime > N) return 0;
 			if (cur == M) {
