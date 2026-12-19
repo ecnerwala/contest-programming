@@ -1423,6 +1423,9 @@ int main() {
 	};
 	int lo = 0;
 	while (lo < N && S[0][lo] == S[1][lo]) lo++;
+	int hi = N-1;
+	while (hi >= 0 && S[0][hi] == S[1][hi]) hi--;
+	hi++;
 
 	return 0;
 }
