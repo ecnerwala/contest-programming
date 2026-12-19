@@ -2967,7 +2967,7 @@ int main() {
 		};
 
 		using E = wala::fft::engines::ntt<num>;
-		wala::
+		using ps = wala::series::trunc<E>;
 
 		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
