@@ -2974,7 +2974,7 @@ int main() {
 		ps vals(N+1, 0);
 		ps vals1(N+1, 0);
 		for (int d = 2; d <= K; d++) {
-			vals[d] += ifact[d] - ifact[d-1];
+			vals[d] += ifact[d] * num(1-d);
 		}
 		for (int d = 2; d <= K; d++) {
 			vals[d-1] += ifact[d-1] * num(N);
