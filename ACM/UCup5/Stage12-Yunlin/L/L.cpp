@@ -3011,6 +3011,7 @@ int main() {
 				}
 			}
 		}(0, 0);
+		ans /= fact(M);
 		return ans;
 	};
 
