@@ -2970,14 +2970,18 @@ int main() {
 		std::vector<int> roots; roots.reserve(M);
 		std::vector<int> non_roots; non_roots.reserve(M);
 		[&](this auto&& self, int cur, int cur_sum_deg, int cur_nprime) -> void {
-			if (cur_nprime > N) return 0;
+			if (cur_nprime > N) return;
 			if (cur == M) {
 				num v = 0;
 				for (int c : roots) {
 				}
 			} else {
 				for (int d = 1; d <= K; d++) {
-					roots.push_back(d); self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
+					{
+					roots.push_back(d);
+					self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
+					roots.pop_back();
+					}
 				}
 			}
 		}(0, 0, 0, 0);
