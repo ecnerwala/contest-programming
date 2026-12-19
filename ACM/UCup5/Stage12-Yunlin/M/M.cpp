@@ -1241,8 +1241,8 @@ int main() {
 				}
 
 				{
-					int ni = nxt[0][i][0];
-					int nj = nxt[1][j][1];
+					int ni = nxt[0][i][1];
+					int nj = nxt[1][j][0];
 					if (ni == -1 || nj == -1) continue;
 					dp[{ni, nj, 1}] += a;
 				}
