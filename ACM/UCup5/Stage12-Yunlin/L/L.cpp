@@ -2976,7 +2976,7 @@ int main() {
 				num v = 1;
 				for (int d : roots) {
 					v *= 1 - d;
-					v *= inv(fact(d));
+					v *= inv(fact(d-1));
 				}
 			} else {
 				for (int d = 2; d <= K; d++) {
