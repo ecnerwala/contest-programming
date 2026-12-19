@@ -2973,7 +2973,7 @@ int main() {
 			if (cur_nprime > N) return;
 			if (cur == M) {
 				num v = 0;
-				for (int c : roots) {
+				for (int d : roots) {
 				}
 			} else {
 				for (int d = 1; d <= K; d++) {
