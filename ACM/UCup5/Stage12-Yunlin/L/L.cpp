@@ -2992,7 +2992,7 @@ int main() {
 				std::cerr << "non_roots "; for (auto d : non_roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << "cur_nprime " << cur_nprime << '\n';
 				std::cerr << v << '\n';
-				v *= fact(N) / fact(cur_nprime) / fact(N - cur_nprime);
+				v *= fact(N) / fact(N - cur_nprime);
 				std::cerr << v << '\n';
 				for (int d : roots) {
 					v *= 1-d;
