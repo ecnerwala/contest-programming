@@ -1445,7 +1445,15 @@ int main() {
 			return res;
 		}(ct.root, 0);
 
-		// counted all nonempty substrings that were equal, now we need
+		// counted all nonempty substrings that were equal, now we need to subtract things in the same position
+		{
+			int v = 0;
+			for (int i = lo; i < hi; i++) {
+				if (S[0][i] == S[1][i]) {
+					v++;
+				}
+			}
+		}
 
 		// empty substrings
 		ans += int64_t(l) * int64_t(l+1) / 2;
