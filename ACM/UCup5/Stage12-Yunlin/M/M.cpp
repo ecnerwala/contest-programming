@@ -1222,7 +1222,7 @@ int main() {
 	}
 
 	using num = wala::modnum<998244353>;
-	wala::tensor<num, 2> dp({N, M});
+	wala::tensor<num, 2> dp_eq({N, M});
 
 	return 0;
 }
