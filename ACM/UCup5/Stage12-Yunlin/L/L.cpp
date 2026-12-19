@@ -2980,6 +2980,8 @@ int main() {
 			non_root_vals[d-1] = ifact[d-1] * num(N);
 		}
 		auto v1 = ps_pow(root_vals + non_root_vals, M);
+		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
+		}
 
 		num ans = 0;
 		std::vector<int> roots; roots.reserve(M);
