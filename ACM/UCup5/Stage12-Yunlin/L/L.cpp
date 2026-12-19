@@ -2978,9 +2978,14 @@ int main() {
 			} else {
 				for (int d = 1; d <= K; d++) {
 					{
-					roots.push_back(d);
-					self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
-					roots.pop_back();
+						roots.push_back(d);
+						self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
+						roots.pop_back();
+					}
+					{
+						roots.push_back(d);
+						self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
+						roots.pop_back();
 					}
 				}
 			}
