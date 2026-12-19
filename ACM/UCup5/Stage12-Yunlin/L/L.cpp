@@ -2964,6 +2964,9 @@ int main() {
 		wala::vec<num> fact(N+1);
 		fact[0] = 1;
 		for (int i = 1; i <= N; i++) fact[i] = fact[i-1] * num(i);
+		wala::vec<num> ifact(N+1);
+		ifact[N] = inv(fact[N]);
+		for (int i = N; i >= 1; i--) ifact[i-1] = ifact[i] * num(i);
 
 		using E = wala::fft::engines::ntt<num>;
 		using ps = wala::series::trunc<E>;
@@ -2974,7 +2977,7 @@ int main() {
 		}
 		ps non_root_vals(N+1);
 		for (int d = 2; d <= K; d++) {
-			non_root_vals[d]
+			non_root_vals[d-1]
 		}
 
 		num ans = 0;
