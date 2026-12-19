@@ -1411,5 +1411,11 @@ public:
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	int N; std::cin >> N;
+	std::array<std::string, 2> S;
+	S[0].reserve(N);
+	S[1].reserve(N);
+	std::string 
+
 	return 0;
 }
