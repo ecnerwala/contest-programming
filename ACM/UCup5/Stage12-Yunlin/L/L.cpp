@@ -3020,8 +3020,8 @@ int main() {
 				}
 			}
 		}(0, 0);
-				v *= fact[N-1];
-		ans /= fact[M];
+		ans *= fact[N-1];
+		ans *= ifact[M];
 		return ans;
 	};
 
