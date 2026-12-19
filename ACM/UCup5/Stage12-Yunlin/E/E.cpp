@@ -22,7 +22,7 @@ int main() {
 				if (cnt[1]) {
 					cnt[1]--;
 					// mark the last guy as capital N
-					assert(n_locs.back() >= i);
+					assert(!n_locs.empty() && n_locs.back() >= i);
 					S[n_locs.back()] = 'N';
 					S.pop_back();
 				}
