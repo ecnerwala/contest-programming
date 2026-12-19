@@ -1436,8 +1436,8 @@ int main() {
 				return res;
 			}
 			int nh = sa.lcp[cur >> 1];
-			auto c0 = self();
-			auto c1 = self();
+			auto c0 = self(ct[cur].c[0], nh);
+			auto c1 = self(ct[cur].c[1], nh);
 		}(ct.root, 0);
 
 		int64_t ans = 0;
