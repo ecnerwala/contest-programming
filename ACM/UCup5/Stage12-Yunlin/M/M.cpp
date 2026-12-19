@@ -1237,7 +1237,6 @@ int main() {
 					int ni = nxt[0][i][z];
 					int nj = nxt[1][j][z];
 					if (ni == -1 || nj == -1) continue;
-					if (a != 0) std::cerr << i << ',' << j << ',' << 0 << ' ' << ni << ',' << nj << ',' << 0 << ' ' << a << '\n';
 					dp[{ni, nj, 0}] += a;
 				}
 
@@ -1245,7 +1244,6 @@ int main() {
 					int ni = nxt[0][i][1];
 					int nj = nxt[1][j][0];
 					if (ni == -1 || nj == -1) continue;
-					if (a != 0) std::cerr << i << ',' << j << ',' << 0 << ' ' << ni << ',' << nj << ',' << 1 << ' ' << a << '\n';
 					dp[{ni, nj, 1}] += a;
 				}
 			}
@@ -1256,7 +1254,6 @@ int main() {
 						int ni = nxt[0][i][zi];
 						int nj = nxt[1][j][zj];
 						if (ni == -1 || nj == -1) continue;
-						if (a != 0) std::cerr << i << ',' << j << ',' << 1 << ' ' << ni << ',' << nj << ',' << 1 << ' ' << a << '\n';
 						dp[{ni, nj, 1}] += a;
 					}
 				}
@@ -1267,7 +1264,6 @@ int main() {
 					int ni = i;
 					int nj = nxt[1][j][zj];
 					if (ni == -1 || nj == -1) continue;
-					if (a != 0) std::cerr << i << ',' << j << ',' << 2 << ' ' << ni << ',' << nj << ',' << 2 << ' ' << a << '\n';
 					dp[{ni, nj, 2}] += a;
 				}
 			}
