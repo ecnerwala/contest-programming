@@ -1224,6 +1224,7 @@ int main() {
 	using num = wala::modnum<998244353>;
 	wala::tensor<num, 3> dp({N[0]+1, N[1]+1, 3});
 	{
+		// must each have leading 1
 		int ni = nxt[0][0][1];
 		int nj = nxt[1][0][1];
 		if (ni != -1 && nj != -1) dp[{ni, nj, 0}] = num(1);
