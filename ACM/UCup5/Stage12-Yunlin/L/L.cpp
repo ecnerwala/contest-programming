@@ -2989,6 +2989,8 @@ int main() {
 				std::cerr << "roots "; for (auto d : roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << "non_roots "; for (auto d : non_roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << v << '\n';
+				for (int d : roots) {
+				}
 				ans += v;
 			} else {
 				for (int d = 2; d <= K; d++) {
