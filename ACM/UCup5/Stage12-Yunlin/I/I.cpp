@@ -1445,7 +1445,7 @@ int main() {
 			return res;
 		}(ct.root, 0);
 
-		// counted all substrings that were equal
+		// counted all nonempty substrings that were equal, now we need
 
 		ans += int64_t(l) * int64_t(l+1) / 2;
 	};
