@@ -1429,7 +1429,8 @@ int main() {
 		auto sa = wala::SuffixArrayLCP::shift_and_construct(tmp);
 		auto ct = wala::CartesianTree::build_min_tree(sa.lcp);
 		[&](this auto&& self, int cur, int h) -> std::array<int, 2> {
-			if (cur & 1) {
+			if (!(cur & 1)) {
+				// we're at a leaf
 			}
 		}(ct.root, 0);
 
