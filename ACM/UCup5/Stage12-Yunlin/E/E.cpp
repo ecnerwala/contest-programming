@@ -21,6 +21,8 @@ int main() {
 			if (cnt[1]) {
 				cnt[1]--, cnt[2]++;
 				// mark the last guy as capital N
+				if (n_locs.back() >= i) {
+				}
 			}
 		} else if (S[i] == 'l') {
 			if (cnt[2]) {cnt[2]--, cnt[3]++;}
