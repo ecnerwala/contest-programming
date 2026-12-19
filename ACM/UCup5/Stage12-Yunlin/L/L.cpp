@@ -2976,7 +2976,8 @@ int main() {
 				for (int c : roots) {
 				}
 			} else {
-				for (int i = 0; i < )
+				for (int d = 0; cur_sum_deg + d <= N; d++) {
+				}
 			}
 		}(0, 0, 0, 0);
 	};
