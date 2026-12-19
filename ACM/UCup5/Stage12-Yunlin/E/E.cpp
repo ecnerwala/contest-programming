@@ -22,7 +22,9 @@ int main() {
 		} else if (S[i] == 'l') {
 			if (cnt[2]) {cnt[2]--, cnt[3]++;}
 		} else if (S[i] == 'i') {
-			if (cnt[3]) {cnt[3]--, cnt[4]++;}
+			if (cnt[3]) {
+				cnt[3]--, cnt[4]++;
+			}
 		}
 	}
 	for (int i = 0; i < N; i++) {
