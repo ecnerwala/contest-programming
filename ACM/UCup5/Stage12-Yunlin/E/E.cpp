@@ -44,6 +44,8 @@ int main() {
 				if (cnt[2]) {cnt[2]--, cnt[3]++;}
 			} else if (S[i] == 'i') {
 				if (cnt[3]) { cnt[3]--, cnt[4]++; }
+			} else if (S[i] == 'N') {
+				if (cnt[3]) { cnt[3]--, cnt[4]++; }
 			}
 		}
 	}
