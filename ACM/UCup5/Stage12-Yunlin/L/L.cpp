@@ -2980,7 +2980,8 @@ int main() {
 			vals[d-1] += ifact[d-1] * num(N);
 			vals1[d-1] += ifact[d-2] * num(N);
 		}
-		ps r0 = ps_pow(vals, M) * vals * num(N) - vals1) * num(M);
+		ps r0 = ps_pow(vals, M);
+		ps r1 = ps_pow(vals, M-1) * vals1 * num(M);
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
 			ans += r[cur_nprime] * ifact[N - cur_nprime];
