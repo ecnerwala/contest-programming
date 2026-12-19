@@ -1215,6 +1215,8 @@ int main() {
 	for (int z = 0; z < 2; z++) {
 		nxt[z].reserve(N[z]+1);
 		nxt[z][N[z]] = {-1, -1};
+		for (int i = N[z]-1; i >= 0; i--) {
+		}
 	}
 
 	return 0;
