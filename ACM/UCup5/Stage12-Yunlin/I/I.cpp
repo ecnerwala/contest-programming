@@ -1421,6 +1421,8 @@ int main() {
 	auto cnt_substrings = [&](int lo, int hi) -> int64_t {
 		if (lo >= hi) return 0;
 	};
+	int lo = 0;
+	while (lo < N && S[0][lo] == S[1][lo]) lo++;
 
 	return 0;
 }
