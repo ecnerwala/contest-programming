@@ -1428,6 +1428,7 @@ int main() {
 
 		auto sa = wala::SuffixArrayLCP::shift_and_construct(tmp);
 		auto ct = wala::CartesianTree::build_min_tree(sa.lcp);
+		int64_t ans = 0;
 		[&](this auto&& self, int cur, int h) -> std::array<int, 2> {
 			if (!(cur & 1)) {
 				// we're at a leaf
@@ -1439,9 +1440,10 @@ int main() {
 			auto c0 = self(ct[cur].c[0], nh);
 			auto c1 = self(ct[cur].c[1], nh);
 			std::array<int, 2> res{c0[0] + c1[0], c0[1] + c1[1]};
+			ans += int64_t(res[0]) * int64_t(res[1]) * (nh - h);
+			return res;
 		}(ct.root, 0);
 
-		int64_t ans = 0;
 		ans += int64_t(l) * int64_t(l+1) / 2;
 	};
 	int lo = 0;
