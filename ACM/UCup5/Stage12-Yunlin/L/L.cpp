@@ -2974,9 +2974,9 @@ int main() {
 		ps vals(N+1, 0);
 		ps vals1(N+1, 0);
 		for (int d = 2; d <= K; d++) {
+			// root case
 			vals[d] += ifact[d] - ifact[d-1];
-		}
-		for (int d = 2; d <= K; d++) {
+			// non-root case
 			vals[d-1] += ifact[d-1] * num(N);
 			vals1[d-1] += ifact[d-2] * num(N);
 		}
