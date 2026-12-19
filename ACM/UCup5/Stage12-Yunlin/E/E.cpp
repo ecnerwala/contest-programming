@@ -26,12 +26,6 @@ int main() {
 					S[n_locs.back()] = 'N';
 					S.pop_back();
 				}
-			} else if (S[i] == 'l') {
-				if (cnt[2]) {cnt[2]--, cnt[3]++;}
-			} else if (S[i] == 'i') {
-				if (cnt[3]) {
-					cnt[3]--, cnt[4]++;
-				}
 			}
 		}
 	}
