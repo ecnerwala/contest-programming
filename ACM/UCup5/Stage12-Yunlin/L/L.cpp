@@ -2985,7 +2985,7 @@ int main() {
 		};
 		ps2 r{ps(N+1, 0), ps(N+1, 0)};
 		r[0][0] = num(1);
-		for (int b = 0; b <= M; b++) {
+		for (int b = 0; b <= M; b <<= 1) {
 		}
 		auto v1 = ps_pow(root_vals + non_root_vals, M);
 		num ans = 0;
