@@ -1421,7 +1421,7 @@ int main() {
 	auto cnt_substrings = [&](int lo, int hi) -> int64_t {
 		if (lo >= hi) return 0;
 		int l = hi - lo;
-		std::string tmp();
+		std::string tmp; tmp.reserve(2 * (hi - lo) + 2);
 	};
 	int lo = 0;
 	while (lo < N && S[0][lo] == S[1][lo]) lo++;
