@@ -2983,15 +2983,16 @@ int main() {
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
 			return {a[0] * b[0], a[0] * b[1] + b[1] * a[0]};
 		};
+		ps2 base = vals;
 		ps2 r{ps(N+1, 0), ps(N+1, 0)};
 		r[0][0] = num(1);
 		for (int b = 1; b <= M; b <<= 1) {
-			if (M & b) r = mul(r, vals);
-			vals = mul(vals, vals);
+			if (M & b) r = mul(r, base);
+			base = mul(base, base);
 		}
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
-			ans += (vals[0][cur_nprime] * num(N) - vals[1][cur_nprime] * 0) * ifact[N - cur_nprime];
+			ans += (r[0][cur_nprime] * num(N) - r[1][cur_nprime] * 0) * ifact[N - cur_nprime];
 		}
 
 		std::vector<int> roots; roots.reserve(M);
