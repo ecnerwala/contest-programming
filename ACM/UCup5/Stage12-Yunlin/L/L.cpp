@@ -2961,8 +2961,6 @@ int main() {
 	int N, K, M; std::cin >> N >> K >> M;
 	[&](this auto&& self, int cur) -> void {
 	};
-	for (int i = 0; i < n; i++) {
-	}
 
 	return 0;
 }
