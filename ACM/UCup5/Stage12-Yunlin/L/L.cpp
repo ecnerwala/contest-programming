@@ -2973,7 +2973,7 @@ int main() {
 			if (cur_sum_deg > N) return;
 			if (cur_nprime > N) return;
 			if (cur == M) {
-				num v = 0;
+				num v = 1;
 				for (int d : roots) {
 					1 - d;
 				}
