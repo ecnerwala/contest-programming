@@ -1228,6 +1228,10 @@ int main() {
 		for (int j = 0; j <= N[1]; j++) {
 			{
 				num a = dp[{i, j, 0}];
+				for (int z = 0; z < 2; z++) {
+					if (nxt[0][i][z] != -1 && nxt[1][i][z] != -1) {
+					}
+				}
 			}
 		}
 	}
