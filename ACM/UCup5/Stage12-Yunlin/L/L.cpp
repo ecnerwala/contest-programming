@@ -2980,7 +2980,6 @@ int main() {
 			non_root_vals[d-1] = ifact[d-1] * num(N);
 		}
 		using ps2 = std::array<ps, 2>;
-		ps2 base;
 		auto v1 = ps_pow(root_vals + non_root_vals, M);
 		num ans = 0;
 		for (int cur_nprime = M; cur_nprime <= N; cur_nprime++) {
