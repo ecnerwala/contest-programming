@@ -2989,8 +2989,6 @@ int main() {
 				}
 				v *= 1 - num_small / num(N);
 				v *= fact(N) / fact(N - cur_nprime);
-				for (int d : roots) {
-				}
 				ans += v;
 			} else {
 				for (int d = 2; d <= K; d++) {
