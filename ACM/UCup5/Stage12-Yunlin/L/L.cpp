@@ -2980,7 +2980,7 @@ int main() {
 			vals[d-1] += ifact[d-1] * num(N);
 			vals1[d-1] += ifact[d-2] * num(N);
 		}
-		ps_pow(vals, M-1) * (vals + vals1);
+		ps_pow(vals, M-1) * (vals * num(N) + vals1);
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
 			return {a[0] * b[0], a[0] * b[1] + a[1] * b[0]};
 		};
