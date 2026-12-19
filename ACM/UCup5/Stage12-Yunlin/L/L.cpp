@@ -2991,7 +2991,6 @@ int main() {
 				for (int d : roots) {
 					v *= 1-d;
 				}
-				std::cerr << v << '\n';
 				ans += v;
 			} else {
 				for (int d = 2; d <= K; d++) {
