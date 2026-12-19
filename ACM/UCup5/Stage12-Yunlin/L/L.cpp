@@ -2985,6 +2985,7 @@ int main() {
 				}
 				v *= fact(cur_nprime);
 				v -= v * num_small / num(N);
+				std::cerr << v << '\n';
 				ans += v;
 			} else {
 				for (int d = 2; d <= K; d++) {
