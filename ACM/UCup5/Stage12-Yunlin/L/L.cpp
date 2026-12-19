@@ -2981,7 +2981,7 @@ int main() {
 			vals[1][d-1] += ifact[d-1] * num(N) * num(d-1);
 		}
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
-			return {a[0] * b[0], a[0] * b[1] + b[1] * a[0]};
+			return {a[0] * b[0], a[0] * b[1] + a[1] * b[0]};
 		};
 		ps2 base = vals;
 		ps2 r{ps(N+1, 0), ps(N+1, 0)};
