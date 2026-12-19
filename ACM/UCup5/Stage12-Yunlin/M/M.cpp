@@ -1206,6 +1206,10 @@ int main() {
 
 	int N, M; std::cin >> N >> M;
 	std::array<std::string, 2> S;
+	for (int z = 0; z < 2; z++) {
+		S[z].reserve(N[z]);
+		std::cin >> S[i];
+	}
 	std::string S; S.reserve(N); std::cin >> S;
 	std::string T; T.reserve(M); std::cin >> T;
 
