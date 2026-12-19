@@ -2965,6 +2965,7 @@ int main() {
 			for (int i = 1; i <= k; i++) r *= i;
 			return r;
 		};
+
 		[&](this auto&& self, int cur, int cur_sum, int cnt_last, int cur_nprime) -> num {
 			if (cur_nprime > N) return;
 			if (cur == M) {
