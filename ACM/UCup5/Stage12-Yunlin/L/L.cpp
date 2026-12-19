@@ -2977,6 +2977,7 @@ int main() {
 				}
 			} else {
 				for (int d = 0; cur_sum_deg + d <= N; d++) {
+					self(cur+1, cur_sum_deg + d, cur_nprime + d);
 				}
 			}
 		}(0, 0, 0, 0);
