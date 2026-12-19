@@ -1225,6 +1225,7 @@ int main() {
 	wala::tensor<num, 3> dp({N[0]+1, N[1]+1, 3});
 	for (int i = 0; i <= N[0]; i++) {
 		for (int j = 0; j <= N[1]; j++) {
+			dp[{i, j}];
 		}
 	}
 
