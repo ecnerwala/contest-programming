@@ -2972,7 +2972,7 @@ int main() {
 		[&](this auto&& self, int cur, int cur_sum, int cur_nprime) -> void {
 			if (cur_nprime > N) return 0;
 			if (cur == M) {
-				return fact(cur_nprime);
+				num v = 0;
 			}
 		}(0, 0, 0, 0);
 	};
