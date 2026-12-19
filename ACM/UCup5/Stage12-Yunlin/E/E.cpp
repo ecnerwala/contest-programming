@@ -20,6 +20,7 @@ int main() {
 		} else if (S[i] == 'n') {
 			if (cnt[1]) {
 				cnt[1]--, cnt[2]++;
+				// mark the last guy as capital N
 			}
 		} else if (S[i] == 'l') {
 			if (cnt[2]) {cnt[2]--, cnt[3]++;}
