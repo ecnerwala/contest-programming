@@ -1468,6 +1468,7 @@ int main() {
 	int hi = N-1;
 	while (hi >= 0 && S[0][hi] == S[1][hi]) hi--;
 	int64_t ans = cnt_substrings(0, N) - cnt_substrings(lo, N) - cnt_substrings(0, hi) + cnt_substrings(lo, hi);
+	std::cout << ans << '\n';
 
 	return 0;
 }
