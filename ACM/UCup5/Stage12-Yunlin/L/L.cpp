@@ -2991,7 +2991,6 @@ int main() {
 				}
 				v *= num(N) - num_small;
 				v *= fact[N-1] / fact[N-cur_nprime];
-				v *= fact(N-1) / fact(N - cur_nprime);
 				ans += v;
 			} else {
 				for (int d = 2; d <= K; d++) {
