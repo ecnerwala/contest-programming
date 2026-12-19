@@ -1432,7 +1432,7 @@ int main() {
 			if (!(cur & 1)) {
 				// we're at a leaf
 				std::array<int, 2> res{0, 0};
-				res[sa.N >= l]
+				res[sa.N >= l];
 			}
 		}(ct.root, 0);
 
