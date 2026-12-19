@@ -2971,14 +2971,14 @@ int main() {
 		using E = wala::fft::engines::ntt<num>;
 		using ps = wala::series::trunc<E>;
 
+		using ps2 = std::array<ps, 2>;
+		ps2 vals{ps(N+1), ps(N+1)};
 		for (int d = 2; d <= K; d++) {
 			root_vals[d] += ifact[d] * num(1-d);
 		}
-		ps non_root_vals(N+1);
 		for (int d = 2; d <= K; d++) {
 			non_root_vals[d-1] = ifact[d-1] * num(N);
 		}
-		using ps2 = std::array<ps, 2>;
 		auto mul = [&](ps2 a, ps2 b) -> ps2 {
 			return {a[0] * b[0], a[0] * b[1] + b[1] * a[0]};
 		};
