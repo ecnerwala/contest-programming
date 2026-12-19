@@ -30,7 +30,7 @@ int main() {
 		}
 	}
 	{
-		std::array<int, 4> cnt; cnt.fill(0);
+		std::array<int, 5> cnt; cnt.fill(0);
 		for (int i = 0; i < N; i++) {
 			if (S[i] == 'y') {
 				cnt[0]++;
