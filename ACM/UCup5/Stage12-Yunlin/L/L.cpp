@@ -2982,7 +2982,7 @@ int main() {
 					v *= inv(fact(d-1));
 					v *= num(N);
 				}
-				v *= fact(cur_nprime);
+				v *= fact(cur_sum_deg);
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
