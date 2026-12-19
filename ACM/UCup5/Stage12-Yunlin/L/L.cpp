@@ -2976,7 +2976,7 @@ int main() {
 				for (int c : roots) {
 				}
 			} else {
-				for (int d = 1; cur_sum_deg + (d <= N; d++) {
+				for (int d = 1; d <= K; d++) {
 					self(cur+1, cur_sum_deg + d - 1, cur_nprime + d);
 				}
 			}
