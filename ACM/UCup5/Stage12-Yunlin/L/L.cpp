@@ -2996,45 +2996,6 @@ int main() {
 			ans += (r[0][cur_nprime] * num(N) - r[1][cur_nprime]) * ifact[N - cur_nprime];
 		}
 
-		std::vector<int> roots; roots.reserve(M);
-		std::vector<int> non_roots; non_roots.reserve(M);
-		[&](this auto&& self, int cur, int cur_nprime) -> void {
-			return;
-			if (cur_nprime > N) return;
-			assert(cur_nprime <= N);
-			if (cur == M) {
-				num v = 1;
-				int cur_nprime = 0;
-				for (int d : roots) {
-					cur_nprime += d;
-					v *= 1-d;
-					v *= ifact[d];
-				}
-				int num_small = 0;
-				for (int d : non_roots) {
-					cur_nprime += d-1;
-					num_small += d-1;
-					v *= ifact[d-1];
-					v *= num(N);
-				}
-				v *= num_small;
-				v *= ifact[N-cur_nprime];
-				ans -= v;
-			} else {
-				for (int d = 2; d <= K; d++) {
-					{
-						roots.push_back(d);
-						self(cur+1, cur_nprime + d);
-						roots.pop_back();
-					}
-					{
-						non_roots.push_back(d);
-						self(cur+1, cur_nprime + d - 1);
-						non_roots.pop_back();
-					}
-				}
-			}
-		}(0, 0);
 		ans *= fact[N-1];
 		ans *= ifact[M];
 		return ans;
