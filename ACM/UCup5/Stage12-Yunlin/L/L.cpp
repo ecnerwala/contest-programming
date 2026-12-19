@@ -2986,12 +2986,13 @@ int main() {
 					v *= inv(fact(d-1));
 					v *= num(N);
 				}
-				v -= v * num_small;
-				v *= fact(N-1) / fact(N - cur_nprime);
+				v *= fact(cur_nprime);
+				v -= v * num_small / num(N);
 				std::cerr << "roots "; for (auto d : roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << "non_roots "; for (auto d : non_roots) { std::cerr << d << ' '; } std::cerr << '\n';
 				std::cerr << "cur_nprime " << cur_nprime << '\n';
 				std::cerr << v << '\n';
+				v *= fact(N) / fact(N - cur_nprime);
 				std::cerr << v << '\n';
 				for (int d : roots) {
 					v *= 1-d;
