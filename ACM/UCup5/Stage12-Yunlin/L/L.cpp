@@ -2975,7 +2975,7 @@ int main() {
 			if (cur == M) {
 				num v = 0;
 				for (int d : roots) {
-					1 - d
+					1 - d;
 				}
 			} else {
 				for (int d = 2; d <= K; d++) {
