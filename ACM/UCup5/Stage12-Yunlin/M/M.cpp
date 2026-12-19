@@ -1204,11 +1204,11 @@ template <typename T> struct mod_constraint {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
-	int N, M; std::cin >> N >> M;
+	std::array<int, 2> N; std::cin >> N[0] >> N[1];
 	std::array<std::string, 2> S;
 	for (int z = 0; z < 2; z++) {
 		S[z].reserve(N[z]);
-		std::cin >> S[i];
+		std::cin >> S[z];
 	}
 	std::string S; S.reserve(N); std::cin >> S;
 	std::string T; T.reserve(M); std::cin >> T;
