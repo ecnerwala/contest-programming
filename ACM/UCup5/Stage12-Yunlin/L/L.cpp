@@ -2975,7 +2975,6 @@ int main() {
 			if (cur == M) {
 				num v = 1;
 				for (int d : roots) {
-					v *= 1 - d;
 					v *= inv(fact(d));
 				}
 				int num_small = 0;
