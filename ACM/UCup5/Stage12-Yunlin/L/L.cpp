@@ -3003,7 +3003,7 @@ int main() {
 					v *= num(N);
 				}
 				v *= num(N) - num_small;
-				v *= fact[N-1] / fact[N-cur_nprime];
+				v *= ifact[N-cur_nprime];
 				ans += v;
 			} else {
 				for (int d = 2; d <= K; d++) {
@@ -3020,6 +3020,7 @@ int main() {
 				}
 			}
 		}(0, 0);
+				v *= fact[N-1];
 		ans /= fact[M];
 		return ans;
 	};
