@@ -2960,6 +2960,8 @@ int main() {
 
 	int N, K, M; std::cin >> N >> K >> M;
 	[&](this auto&& self, int cur, int cur_sum) -> void {
+		if (cur == M) {
+		}
 	}(0);
 
 	return 0;
