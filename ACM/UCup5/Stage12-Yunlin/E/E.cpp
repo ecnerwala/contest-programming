@@ -18,7 +18,7 @@ int main() {
 		} else if (S[i] == 'u') {
 			if (cnt[0]) {cnt[0]--, cnt[1]++;}
 		} else if (S[i] == 'n') {
-			if (cnt[0]) {cnt[0]--, cnt[1]++;}
+			if (cnt[1]) {cnt[1]--, cnt[2]++;}
 		}
 	}
 	for (int i = 0; i < N; i++) {
