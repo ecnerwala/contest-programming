@@ -2996,6 +2996,7 @@ int main() {
 				}
 				std::cerr << v << '\n';
 				ans += v;
+				return;
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
