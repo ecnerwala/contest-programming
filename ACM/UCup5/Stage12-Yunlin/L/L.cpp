@@ -2980,9 +2980,9 @@ int main() {
 				}
 				for (int d : non_roots) {
 					v *= inv(fact(d-1));
-					v *= num(n);
+					v *= num(N);
 				}
-				n - cur_nprime;
+				v *= fact(cur_nprime);
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
