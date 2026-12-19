@@ -2978,6 +2978,9 @@ int main() {
 					v *= 1 - d;
 					v *= inv(fact(d-1));
 				}
+				for (int d : non_roots) {
+					v *= 1;
+				}
 			} else {
 				for (int d = 2; d <= K; d++) {
 					{
