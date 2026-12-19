@@ -1248,7 +1248,7 @@ int main() {
 				}
 			}
 			{
-				num a = dp[{i, j, 0}];
+				num a = dp[{i, j, 1}];
 				for (int z = 0; z < 2; z++) {
 					int ni = nxt[0][i][z];
 					int nj = nxt[1][j][z];
