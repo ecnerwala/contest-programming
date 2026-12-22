@@ -11,7 +11,8 @@ int main() {
 		std::array<std::vector<std::array<int, 2>>, 2> edges;
 		for (auto& e : edges) {
 			e.resize(M);
-			for (auto& e : M) {
+			for (auto& [x, y] : e) {
+				std::cin >> x >> y; x--, y--;
 			}
 		}
 		std::vector<std::vector<int>> adj(N);
