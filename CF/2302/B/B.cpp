@@ -24,7 +24,7 @@ int main() {
 					// 
 				}
 			}
-			return -1;
+			return dp[V[N-1] - V[0]] <= K ? V[N-1] - V[0] : -1;
 		}() << '\n';
 	}
 
