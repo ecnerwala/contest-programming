@@ -53,6 +53,8 @@ int main() {
 							locs[mins[i+1]] = x;
 							locs[mins[i+2]] = x;
 						}
+						for (int j = i+3; j < r; j += 2) {
+						}
 						return;
 					}
 				}
