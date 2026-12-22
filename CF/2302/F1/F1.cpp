@@ -28,6 +28,11 @@ int main() {
 			while (r < int(mins.size()) && bounds[mins[r]][0] <= bounds[mins[r-1]][1]) r++;
 
 			if ((r - l) & 1) {
+				for (int i = l; i < r; i += 2) {
+					if (bounds[mins[i+2]][0] <= bounds[mins[i]][1]) {
+						// We can link these two
+					}
+				}
 			}
 		}
 	}
