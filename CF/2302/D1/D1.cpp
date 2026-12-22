@@ -29,7 +29,7 @@ int main() {
 		int64_t tot_D = 0;
 		for (int i = 0; i < N; i++) {
 			val[0] += i128(D[i]) * i128(D[i]);
-			val[1] += y * 
+			val[1] += y * D[i];
 			tot_D += D[i];
 		}
 	}
