@@ -70,7 +70,7 @@ int main() {
 				for (; it != by_left.end() && bounds[*it][0] <= bounds[mins[r-1]][1]; ++it) {
 					int v = *it;
 					if (is_min[v]) continue;
-					non_mins.insert({});
+					non_mins.insert({bounds[v][1]});
 				}
 
 				// Otherwise, we need to take these
