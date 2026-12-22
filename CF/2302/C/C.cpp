@@ -10,6 +10,7 @@ int main() {
 		std::vector<int> C(N); for (auto& c : C) std::cin >> c;
 
 		// Consider the element N: rooting at N gives the max value.
+		// Each guy is either
 	}
 
 	return 0;
