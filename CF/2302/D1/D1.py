@@ -50,6 +50,7 @@ def solve(N, A, B):
         cnd = [d + x + i * y for i, d in enumerate(D)]
         if sorted(cnd) != sorted(A):
             continue
+        return cnd
     return [-1]
 
 for _ in range(read_int()):
