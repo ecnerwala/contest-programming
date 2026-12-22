@@ -13,3 +13,10 @@ for _ in range(read_int()):
         D[i+1] = D[i] + C[i]
 
     v0, v1, v2 = 0, 0, 0
+    totD = 0
+
+    totA = 0
+    totA2 = 0
+    for a in A:
+        totA += a
+        totA2 += a * a
