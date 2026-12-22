@@ -24,6 +24,8 @@ int main() {
 		// Var[D] = N * sum((D[i] + x + y * i)^2) - sum(D[i] + x + y * i)^2
 		// Var[D] = N * sum((D[i] + y * i)^2) - sum(D[i] + y * i)^2
 		using i128 = __int128_t;
+		std::array<i128, 3> val{0, 0, 0};
+		val[0] = 0;
 		for (int i = 0; i < N; i++) {
 			D[i] * D[i]
 		}
