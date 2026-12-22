@@ -51,3 +51,4 @@ for _ in range(read_int()):
     N = read_int()
     A = [read_int() for _ in range(N)]
     B = [read_int() for _ in range(N-2)]
+    solve(N, A, B)
