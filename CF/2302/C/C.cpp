@@ -27,6 +27,8 @@ int main() {
 				if (C[i] == max_val) return i;
 			}
 		}();
+		int hi = N-1;
+		int lo = 0;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 		}(0, -1, max_val+1);
 	}
