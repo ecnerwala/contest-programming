@@ -128,6 +128,9 @@ int main() {
 				assert(bounds[i][0] <= ans[i] && ans[i] <= bounds[i][1]);
 			}
 			std::cout << "YES" << '\n';
+			for (int i = 0; i < N; i++) {
+				std::cout << ans[i] << '\n';
+			}
 		} else {
 			std::cout << "NO" << '\n';
 		}
