@@ -14,10 +14,6 @@ int main() {
 		for (int i = 0; i < N; i++) { pref[i+1] = pref[i] + A[i]; }
 
 		std::vector<int64_t> vals;
-		auto remove = [&](int64_t v) -> void {
-		};
-		auto insert = [&](int64_t v) -> void {
-		};
 
 		std::vector<int64_t> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
