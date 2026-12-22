@@ -38,6 +38,7 @@ int main() {
 				rank[z][q[i]] = i;
 			}
 		}
+		std::vector<std::pair<std::array<int, 2>, std::array<int, 2>>> ops; ops.reserve(M);
 		for (int e = 0; e < M; e++) {
 			auto a = edges[0][e];
 			auto b = edges[1][e];
