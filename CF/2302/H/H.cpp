@@ -335,9 +335,9 @@ int main() {
 		std::vector<int> idx(N, -1);
 		for (int i = 0; i < N; i++) idx[vals[i].second] = i;
 
-		wala::seg_tree::in_order_layout layout(N);
 		struct seg_node {
 		};
+		wala::seg_tree::in_order_layout layout(N);
 
 		auto it = removes.begin();
 		for (int i = N-1; i >= 0; i--) {
