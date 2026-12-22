@@ -22,6 +22,11 @@ int main() {
 				adj[x].push_back(y);
 				in_deg[y]++;
 			}
+			std::vector<int> q; q.reserve(N);
+			for (int i = 0; i < N; i++) if (!in_deg[i]) q.push_back(i);
+			for (int it = 0; it < int(q.size()); it++) {
+			}
+			assert(int(q.size()) == N);
 		}
 	}
 
