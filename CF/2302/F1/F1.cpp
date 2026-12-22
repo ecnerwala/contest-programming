@@ -18,7 +18,7 @@ int main() {
 		std::vector<int> mins; mins.reserve(N);
 		for (int i : by_left) {
 			while (!mins.empty() && bounds[mins.back()][1] >= bounds[i][1]) {
-				bounds.pop_back();
+				mins.pop_back();
 			}
 			mins.push_back(i);
 		}
