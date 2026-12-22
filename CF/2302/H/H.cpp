@@ -34,6 +34,7 @@ int main() {
 		}
 
 		std::sort(vals.begin(), vals.end());
+		std::vector<int> idx(N);
 	}
 
 	return 0;
