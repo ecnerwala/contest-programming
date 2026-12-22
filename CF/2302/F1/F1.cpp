@@ -15,6 +15,7 @@ int main() {
 		std::sort(A.begin(), A.end(), [&](int i, int j) -> bool {
 			return bounds[i] < bounds[j];
 		});
+		std::vector<int> minimal;
 	}
 
 	return 0;
