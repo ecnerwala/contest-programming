@@ -10,9 +10,9 @@ int main() {
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
 		std::vector<int> C(N-1);
-		B[0] = 0;
+		C[0] = 0;
 		for (int i = 0; i < N-2; i++) {
-			B[i+1] = B[i] + C[i];
+			C[i+1] = C[i] + B[i];
 		}
 		// We just want to measure the variance
 	}
