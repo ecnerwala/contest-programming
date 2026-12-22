@@ -32,6 +32,8 @@ int main() {
 			}
 			stk.push_back(vals[i] = {cur, i});
 		}
+
+		std::sort(vals.begin(), vals.end());
 	}
 
 	return 0;
