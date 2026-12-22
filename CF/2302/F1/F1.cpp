@@ -33,7 +33,9 @@ int main() {
 				if (!((r - l) & 1)) {
 					for (int i = l; i < r; i += 2) {
 						int x = bounds[mins[i]][1];
-						locs[mins]
+						assert(bounds[mins[i+1]][0] <= x);
+						locs[mins[i]] = x;
+						locs[mins[i+1]] = x;
 					}
 				}
 				for (int i = l; i+2 < r; i += 2) {
