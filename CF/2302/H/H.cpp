@@ -13,7 +13,8 @@ int main() {
 		std::vector<int64_t> pref(N+1);
 		for (int i = 0; i < N; i++) { pref[i+1] = pref[i] + A[i]; }
 
-		std::vector<int64_t> vals;
+		std::vector<int64_t> vals(N);
+		std::vector<int> remove_time
 
 		struct evt_t {
 		};
