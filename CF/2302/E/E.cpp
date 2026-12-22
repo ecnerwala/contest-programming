@@ -15,6 +15,7 @@ int main() {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
+		std::vector<int> inds;
 		for (int z = 0; z < 2; z++) {
 			std::vector<std::vector<int>> adj(N);
 			std::vector<int> in_deg(N);
