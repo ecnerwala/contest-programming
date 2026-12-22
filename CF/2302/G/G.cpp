@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, K; std::cin >> N >> K;
+		std::vector<std::vector<int>> adj(N);
 		for (int e = 0; e < N-1; e++) {
 			int u, v; std::cin >> u >> v; u--, v--;
 			adj[u].push_back(v);
