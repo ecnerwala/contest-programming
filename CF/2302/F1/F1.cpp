@@ -24,6 +24,7 @@ int main() {
 		}
 
 		for (int l = 0, r = 0; l < int(mins.size()); l = r) {
+			while (r < int(mins.size()) && bounds[mins[r-1]][1] )
 		}
 	}
 
