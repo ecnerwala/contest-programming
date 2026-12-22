@@ -27,7 +27,8 @@ int main() {
 		std::vector<bool> is_min(N);
 		for (auto v : mins) is_min[v] = true;
 
-		std::vector<int> locs(N, -1);
+		std::vector<int> locs; locs.reserve(N);
+		std::vector<int> ans(N, -1);
 
 		auto it = by_left.begin();
 		min_pq<std::pair<int, int>> non_mins;
@@ -41,8 +42,8 @@ int main() {
 					for (int i = l; i < r; i += 2) {
 						int x = bounds[mins[i]][1];
 						assert(bounds[mins[i+1]][0] <= x);
-						locs[mins[i]] = x;
-						locs[mins[i+1]] = x;
+						ans[mins[i]] = x;
+						ans[mins[i+1]] = x;
 					}
 					return;
 				}
@@ -51,19 +52,19 @@ int main() {
 						// link them
 						for (int j = l; j < i; j += 2) {
 							int x = bounds[mins[j]][1];
-							locs[mins[j]] = x;
-							locs[mins[j+1]] = x;
+							ans[mins[j]] = x;
+							ans[mins[j+1]] = x;
 						}
 						{
 							int x = bounds[mins[i]][1];
-							locs[mins[i]] = x;
-							locs[mins[i+1]] = x;
-							locs[mins[i+2]] = x;
+							ans[mins[i]] = x;
+							ans[mins[i+1]] = x;
+							ans[mins[i+2]] = x;
 						}
 						for (int j = i+3; j < r; j += 2) {
 							int x = bounds[mins[j]][1];
-							locs[mins[j]] = x;
-							locs[mins[j+1]] = x;
+							ans[mins[j]] = x;
+							ans[mins[j+1]] = x;
 						}
 						return;
 					}
@@ -83,7 +84,7 @@ int main() {
 
 				// Otherwise, we need to take these
 				for (int i = l; i < r; i += 1) {
-					locs[i] = -2;
+					ans[i] = -2;
 				}
 			}();
 
