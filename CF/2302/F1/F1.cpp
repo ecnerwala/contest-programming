@@ -6,6 +6,8 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
+		int N; std::cin >> N;
+		std::vector<std::array<int, 2>> V(N);
 	}
 
 	return 0;
