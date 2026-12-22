@@ -17,6 +17,9 @@ int main() {
 		for (int i = N-1; i >= 0; i--) {
 			int cur = A[i];
 			while (!stk.empty() && stk.back() >= cur) {
+				if (stk.size() == 1) {
+					stk.pop_back();
+				}
 			}
 		}
 	}
