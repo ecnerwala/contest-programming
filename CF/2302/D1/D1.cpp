@@ -13,7 +13,7 @@ int main() {
 			{
 				int max_a = *std::max_element(A.begin(), A.end());
 				for (auto b : B) {
-					if (b >= 2 * max_a)
+					if (b > 2 * max_a || b < -2 * max_a) return std::nullopt;
 				}
 			}
 			std::vector<int64_t> C(N-1);
