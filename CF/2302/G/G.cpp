@@ -30,6 +30,7 @@ int main() {
 		std::vector<std::array<std::array<int, 2>, 2>> dp_root(N+1);
 		[&](this auto&& self, int cur, int prv, std::vector<std::array<std::array<int, 2>, 2>>& v, int off) -> void {
 			if (max_ch[cur].second == -1) {
+				// no leaves, just update ourselves
 			}
 			assert(max_ch[cur].second != -1);
 			{
