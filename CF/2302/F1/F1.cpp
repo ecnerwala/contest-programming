@@ -125,6 +125,7 @@ int main() {
 				if (ans[i] == -1) {
 					ans[i] = *std::lower_bound(locs.begin(), locs.end(), bounds[i][0]);
 				}
+				assert(bounds[i][0] <= ans[i] && ans[i] <= bounds[i][1]);
 			}
 			std::cout << "YES" << '\n';
 		} else {
