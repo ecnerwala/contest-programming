@@ -23,7 +23,7 @@ int main() {
 			mins.push_back(i);
 		}
 
-		for (int l = 0, r = 0; l < int(mins.size()); l++) {
+		for (int l = 0, r = 0; l < int(mins.size()); l = r) {
 		}
 	}
 
