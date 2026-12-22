@@ -8,6 +8,7 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
+		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
 	}
 
 	return 0;
