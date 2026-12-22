@@ -10,7 +10,7 @@ int main() {
 		std::vector<int> V(N);
 		for (int i = 0; i < N; i++) {
 			int x, h; std::cin >> x >> h;
-			V[i] = int64_t(x) + h;
+			V[i] = x + h;
 		}
 	}
 
