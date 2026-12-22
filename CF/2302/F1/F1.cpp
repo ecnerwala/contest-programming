@@ -9,6 +9,8 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<std::array<int, 2>> bounds(N);
 		for (auto& [l, r] : bounds) std::cin >> l >> r;
+
+		std::vector<int> A(N0)
 	}
 
 	return 0;
