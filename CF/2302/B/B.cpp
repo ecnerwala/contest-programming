@@ -12,6 +12,8 @@ int main() {
 			int x, h; std::cin >> x >> h;
 			V[i] = x + h;
 		}
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
