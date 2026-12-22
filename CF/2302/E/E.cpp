@@ -38,6 +38,11 @@ int main() {
 				rank[z][q[i]] = i;
 			}
 		}
+		for (int e = 0; e < M; e++) {
+			auto a = edges[0][e];
+			auto b = edges[1][e];
+			if (a == b) continue;
+		}
 	}
 
 	return 0;
