@@ -44,7 +44,6 @@ int main() {
 			auto b = edges[1][e];
 			if (a == b) continue;
 			assert(a[0] == b[1] && a[1] == b[0]);
-			assert(rank[0][a[0]] < 0);
 			ops.push_back({{rank[0][a[1]], -rank[1][a[1]]}, a});
 		}
 		std::sort(ops.begin(), ops.end());
