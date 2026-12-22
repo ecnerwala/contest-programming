@@ -320,7 +320,7 @@ int main() {
 			while (!stk.empty() && stk.back().first >= cur) {
 				if (stk.size() == 1) {
 					stk.pop_back();
-					continue;
+					break;
 				}
 				removes.push_back({stk.back().second, i});
 				cur -= stk.back().first; stk.pop_back();
