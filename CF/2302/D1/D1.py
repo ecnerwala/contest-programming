@@ -35,5 +35,7 @@ for _ in range(read_int()):
 
     v0 -= totA2 * N - totA
 
-    v1 * v1 - v0 * v2
+    if v1 * v1 - v0 * v2 < 0:
+        print(-1)
+        continue
     math.isqrt(v1 * v1 - v0 * v2)
