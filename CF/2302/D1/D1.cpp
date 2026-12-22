@@ -19,6 +19,8 @@ int main() {
 			for (int i = 0; i < N-2; i++) {
 				C[i+1] = C[i] + B[i];
 			}
+			for (auto c : C) {
+			}
 			std::vector<int64_t> D(N);
 			D[0] = 0;
 			for (int i = 0; i < N-1; i++) {
