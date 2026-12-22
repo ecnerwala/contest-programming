@@ -73,6 +73,7 @@ int main() {
 					if (is_min[v]) continue;
 					non_mins.push({bounds[v][1], v});
 				}
+				while (!non_mins.empty() && non_mins.)
 
 				// Otherwise, we need to take these
 				for (int i = l; i < r; i += 1) {
