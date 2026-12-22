@@ -19,6 +19,7 @@ int main() {
 			while (!stk.empty() && stk.back() >= cur) {
 				if (stk.size() == 1) {
 					stk.pop_back();
+					continue;
 				}
 			}
 		}
