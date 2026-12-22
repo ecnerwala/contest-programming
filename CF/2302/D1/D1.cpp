@@ -37,16 +37,19 @@ int main() {
 			// TODO: val[0] may overflow??
 			std::array<i128, 3> val{0, 0, 0};
 			i128 tot_D = 0;
+			i128 tot_i = 0;
 			for (int i = 0; i < N; i++) {
 				val[0] += i128(D[i]) * i128(D[i]);
 				val[1] += i128(i) * i128(D[i]);
 				val[2] += i128(i) * i128(i);
 				tot_D += D[i];
+				tot_i += i;
 			}
 			val[0] *= N;
 			val[1] *= N;
 			val[2] *= N;
-			val[0] - tot_D * tot_D;
+			val[0] -= tot_D * tot_D;
+			val[1] -= tot_D * 
 		}();
 		if (res) {
 			for (int i = 0; i < N; i++) {
