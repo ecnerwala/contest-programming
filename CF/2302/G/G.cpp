@@ -26,7 +26,7 @@ int main() {
 			}
 		}(0, -1);
 
-		std::vector<std::array<int, 2>> dp_root(N+1);
+		std::vector<std::array<int, 2>> dp_root;
 		[&](this auto&& self, int cur, int prv, std::vector<std::array<int, 2>>& v) -> void {
 			if (max_ch[cur].second != -1) {
 			}
