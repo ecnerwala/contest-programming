@@ -47,9 +47,9 @@ def solve(N, A, B):
 
     for y in [rt, -rt]:
         y -= v1
-        if y % v0 != 0:
+        if y % v2 != 0:
             continue
-        y //= v0
+        y //= v2
         assert v0 + v1 * y + v2 * y * y == 0
         x = min(A) - min((d + i * y for i, d in enumerate(D)))
         cnd = [d + x + i * y for i, d in enumerate(D)]
