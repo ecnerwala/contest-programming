@@ -343,8 +343,8 @@ int main() {
 		std::vector<seg_node> seg(layout.N * 2);
 		auto update_node = [&](wala::seg_tree::point a) -> void {
 			assert(a < layout.N);
-			seg[a].v = seg[a.c(1)].v;
-			seg[a].v = seg[a.c(0)].v;
+			seg[a].v = seg[a.c(1)].v + (seg[a.c(1)].flip ? -1 : +1) * seg[a.c(0)].v;
+			seg[a].flip = seg[a.c(0)].flip ^ seg[a.c(1)].flip;
 		};
 
 		auto it = removes.begin();
