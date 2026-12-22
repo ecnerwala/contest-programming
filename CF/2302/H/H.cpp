@@ -21,6 +21,8 @@ int main() {
 					stk.pop_back();
 					continue;
 				}
+				cur -= stk.back(); stk.pop_back();
+				cur += stk.back(); stk.pop_back();
 			}
 		}
 	}
