@@ -33,6 +33,7 @@ int main() {
 		bool good = true;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
+				// must not be a leaf
 			}
 		}(rt, -1, max_val+1);
 	}
