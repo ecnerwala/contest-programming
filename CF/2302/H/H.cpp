@@ -348,7 +348,10 @@ int main() {
 		};
 
 		auto it = removes.begin();
-		for (int i = N-1; i > 0; i--) {
+		for (int i = N-1; i >= 0; i--) {
+			if (i == 0) {
+				std::cout << 0 << '\n';
+			}
 			while (it != removes.end() && it->second == i) {
 				int v = idx[it->first];
 				if (vals[v].first > 0) {
