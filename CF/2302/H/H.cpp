@@ -13,7 +13,7 @@ int main() {
 		std::vector<int64_t> pref(N+1);
 		for (int i = 0; i < N; i++) { pref[i+1] = pref[i] + A[i]; }
 
-		std::vector<int64_t> vals(N);
+		std::vector<std::pair<int64_t, int>> vals(N);
 		std::vector<std::pair<int, int>> removes;
 
 		std::vector<std::pair<int64_t, int>> stk; stk.reserve(N);
