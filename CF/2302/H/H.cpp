@@ -339,6 +339,7 @@ int main() {
 		for (int i = N-1; i >= 0; i--) {
 			while (it != removes.end() && it->second == i) {
 				int j = it->first;
+				idx[j];
 			}
 		}
 	}
