@@ -361,6 +361,7 @@ int main() {
 				int v = idx[i];
 				if (vals[v].first > 0) {
 					auto a = layout.get_point(v);
+					seg[a] = {vals[v].first, true};
 				}
 			}
 		}
