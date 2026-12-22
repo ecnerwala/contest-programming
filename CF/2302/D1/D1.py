@@ -48,6 +48,7 @@ def solve(N, A, B):
         y //= v0
         cnd = [d + i * y for i, d in enumerate(D)]
         x = min(*A) - min(*cnd)
+        cnd = [d + x + i * y for i, d in enumerate(D)]
     return [-1]
 
 for _ in range(read_int()):
