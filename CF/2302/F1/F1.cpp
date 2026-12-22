@@ -27,10 +27,14 @@ int main() {
 
 		std::vector<int> locs(N, -1);
 
+		auto it = by_left.begin();
 		std::set<std::pair<int, int>> non_mins;
 		for (int l = 0, r = 0; l < int(mins.size()); l = r) {
 			r = l+1;
 			while (r < int(mins.size()) && bounds[mins[r]][0] <= bounds[mins[r-1]][1]) r++;
+
+			while (it != by_left.end() && bounds[*it][0] <= bounds[mins[r-1]][1])
+
 
 			[&]() -> void {
 				if (!((r - l) & 1)) {
