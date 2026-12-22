@@ -11,5 +11,3 @@ for _ in range(read_int()):
     D = [0 for _ in range(n)]
     for i in range(n-1):
         D[i+1] = D[i] + C[i]
-        C[i+1] = C[i] + B[i]
-    for i in range()
