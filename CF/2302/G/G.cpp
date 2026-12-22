@@ -32,6 +32,7 @@ int main() {
 			assert(max_ch[cur].second != -1);
 			{
 				for (auto [nxt, d] : adj[cur]) {
+					if (nxt == prv) continue;
 					if (nxt == max_ch[cur].second) {
 					}
 				}
