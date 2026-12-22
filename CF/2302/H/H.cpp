@@ -337,6 +337,8 @@ int main() {
 
 		auto it = removes.begin();
 		for (int i = N-1; i >= 0; i--) {
+			while (it != removes.end() && it->second == i) {
+			}
 		}
 	}
 
