@@ -14,7 +14,9 @@ int main() {
 		}
 		std::vector<std::pair<int, int>> locs; locs.reserve(N);
 		for (int i = 1; i+1 < N; i++) {
-			if (lo)
+			if (V[0] < V[i] && V[i] < V[N-1]) {
+				locs.push_back()
+			}
 		}
 	}
 
