@@ -129,7 +129,7 @@ int main() {
 			}
 			std::cout << "YES" << '\n';
 			for (int i = 0; i < N; i++) {
-				std::cout << ans[i] << '\n';
+				std::cout << ans[i] << " \n"[i+1==N];
 			}
 		} else {
 			std::cout << "NO" << '\n';
