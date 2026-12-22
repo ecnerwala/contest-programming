@@ -21,10 +21,10 @@ int main() {
 		int max_val = *std::max_element(C.begin(), C.end());
 		int rt = [&]() -> int {
 			for (int i = 0; i < N; i++) {
-				if (C[i] == max_val && adj[i].size() <= 1) return i;
+				if (C[i] == max_val && adj[i].size() == 1) return i;
 			}
 			for (int i = 0; i < N; i++) {
-				if (C[i] == max_val) <= 1) return i;
+				if (C[i] == max_val) return i;
 			}
 		}();
 	}
