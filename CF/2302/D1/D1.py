@@ -46,6 +46,7 @@ def solve(N, A, B):
         if y % v0 != 0:
             continue
         y //= v0
+    return []
 
 for _ in range(read_int()):
     N = read_int()
