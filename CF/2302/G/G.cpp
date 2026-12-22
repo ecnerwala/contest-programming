@@ -31,6 +31,7 @@ int main() {
 		[&](this auto&& self, int cur, int prv, std::vector<std::array<std::array<int, 2>, 2>>& v, int off) -> void {
 			assert(max_ch[cur].second != -1);
 			{
+				int nd;
 			}
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
