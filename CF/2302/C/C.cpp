@@ -30,7 +30,7 @@ int main() {
 		int hi = N-1;
 		int lo = 0;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
-		}(0, -1, max_val+1);
+		}(rt, -1, max_val+1);
 	}
 
 	return 0;
