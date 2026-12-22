@@ -18,13 +18,12 @@ int main() {
 		std::vector<std::pair<int64_t, int>> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
 			int64_t cur = A[i];
-			while (!stk.empty() && stk.back() >= cur) {
+			while (!stk.empty() && stk.back().first >= cur) {
 				if (stk.size() == 1) {
 					stk.pop_back();
 					continue;
 				}
-				remove(stk.back());
-				cur -= stk.back(); stk.pop_back();
+				cur -= stk.back().first; stk.pop_back();
 				remove(stk.back());
 				cur += stk.back(); stk.pop_back();
 				// cur should decrease
