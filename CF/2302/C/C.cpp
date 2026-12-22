@@ -31,6 +31,7 @@ int main() {
 		int lo = 0;
 		std::vector<int> A(N);
 		bool good = true;
+		int tot_cnt = 0;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
 			} else if (C[cur] + 1 == prv_val) {
