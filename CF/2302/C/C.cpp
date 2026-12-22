@@ -12,6 +12,9 @@ int main() {
 		// Consider the element N: rooting at N gives the max value.
 		// Guy N is good always.
 		// Everything else is good iff they're good in the max and not on the path from [r, N)
+		int max_val = *std::max_element(C.begin(), C.end());
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
