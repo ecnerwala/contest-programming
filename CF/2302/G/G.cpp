@@ -34,6 +34,7 @@ int main() {
 				if (nxt == prv) continue;
 				if (nxt == max_ch[cur].second) continue;
 				if (max_ch[nxt].second == -1) {
+					// just update this edge
 				}
 				std::vector<std::array<int, 2>> nxt_
 			}
