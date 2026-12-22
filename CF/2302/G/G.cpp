@@ -29,8 +29,7 @@ int main() {
 		assert(N >= 2);
 		std::vector<std::array<int, 2>> dp_root(N+1);
 		[&](this auto&& self, int cur, int prv, std::vector<std::array<int, 2>>& v, int off) -> void {
-			if (max_ch[cur].second != -1) {
-			}
+			assert(max_ch[cur].second != -1);
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
 				if (nxt == max_ch[cur].second) continue;
