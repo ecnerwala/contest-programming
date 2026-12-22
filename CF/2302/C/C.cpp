@@ -11,7 +11,7 @@ int main() {
 
 		// Consider the element N: rooting at N gives the max value.
 		// Guy N is good always.
-		// Everything else is good iff they're good in the max not on the path
+		// Everything else is good iff they're good in the max and not on the path
 	}
 
 	return 0;
