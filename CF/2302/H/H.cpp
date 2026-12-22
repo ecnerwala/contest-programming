@@ -15,6 +15,9 @@ int main() {
 
 		std::vector<int> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
+			int cur = A[i];
+			while (!stk.empty() && stk.back() >= A[i]) {
+			}
 		}
 	}
 
