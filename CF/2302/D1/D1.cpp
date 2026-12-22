@@ -27,7 +27,7 @@ int main() {
 		std::array<i128, 3> val{0, 0, 0};
 		int64_t tot_D = 0;
 		for (int i = 0; i < N; i++) {
-			N * i128(D[i]) * i128(D[i]);
+			i128(D[i]) * i128(D[i]);
 			tot_D += D[i];
 		}
 	}
