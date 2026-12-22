@@ -42,6 +42,7 @@ int main() {
 					for (int i = l; i < r; i += 2) {
 						int x = bounds[mins[i]][1];
 						assert(bounds[mins[i+1]][0] <= x);
+						locs.push_back(x);
 						ans[mins[i]] = x;
 						ans[mins[i+1]] = x;
 					}
@@ -52,17 +53,20 @@ int main() {
 						// link them
 						for (int j = l; j < i; j += 2) {
 							int x = bounds[mins[j]][1];
+							locs.push_back(x);
 							ans[mins[j]] = x;
 							ans[mins[j+1]] = x;
 						}
 						{
 							int x = bounds[mins[i]][1];
+							locs.push_back(x);
 							ans[mins[i]] = x;
 							ans[mins[i+1]] = x;
 							ans[mins[i+2]] = x;
 						}
 						for (int j = i+3; j < r; j += 2) {
 							int x = bounds[mins[j]][1];
+							locs.push_back(x);
 							ans[mins[j]] = x;
 							ans[mins[j+1]] = x;
 						}
