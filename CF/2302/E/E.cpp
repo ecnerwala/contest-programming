@@ -44,7 +44,7 @@ int main() {
 			auto b = edges[1][e];
 			if (a == b) continue;
 			assert(a[0] == b[1] && a[1] == b[0]);
-			{{rank[0][a[0]], rank[1][a[1]]}, a};
+			ops.push_back({{rank[0][a[0]], rank[1][a[1]]}, a});
 		}
 	}
 
