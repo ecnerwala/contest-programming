@@ -43,7 +43,7 @@ int main() {
 			}
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
-				self(nxt, cur)
+				self(nxt, cur, C[cur]);
 			}
 		}(rt, -1, max_val+1);
 		if (tot_cnt != max_val) good = false;
