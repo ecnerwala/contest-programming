@@ -22,6 +22,7 @@ int main() {
 			for (auto [nxt, _] : adj[cur]) {
 				if (nxt == prv) continue;
 				self(nxt, cur);
+				max_ch[cur] = std::max(max_ch[cur], {max_ch[nxt].first, nxt});
 			}
 		}(0, -1);
 	}
