@@ -45,8 +45,3 @@ for _ in range(read_int()):
         print(-1, flush=False)
         continue
 
-    rt = (math.isqrt(dis) - v1) // v2
-    if rt * rt * v2 + rt * v1 + v0 != 0:
-        print(-1, flush=False)
-        continue
-    
