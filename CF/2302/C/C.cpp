@@ -34,7 +34,7 @@ int main() {
 		int tot_cnt = 0;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
-				(prv == -1);
+				int(adj[cur].size()) - (prv == -1);
 				A[cur] = ++lo;
 			} else if (C[cur] + 1 == prv_val) {
 				tot_cnt++;
