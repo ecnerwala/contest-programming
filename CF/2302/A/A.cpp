@@ -9,6 +9,7 @@ int main() {
 		int N, K; std::cin >> N >> K;
 		std::string S; std::cin >> S;
 		std::vector<int> pref_o(N+1);
+		std::vector<int> suff_l(N+1);
 		for (int i = 0; i < N; i++) {
 		}
 	}
