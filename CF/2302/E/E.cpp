@@ -25,6 +25,9 @@ int main() {
 			std::vector<int> q; q.reserve(N);
 			for (int i = 0; i < N; i++) if (!in_deg[i]) q.push_back(i);
 			for (int it = 0; it < int(q.size()); it++) {
+				int i = q[it];
+				for (int j : adj[i]) {
+				}
 			}
 			assert(int(q.size()) == N);
 		}
