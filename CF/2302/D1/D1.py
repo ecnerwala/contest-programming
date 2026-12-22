@@ -41,7 +41,7 @@ def solve(N, A, B):
     if disc < 0:
         return [-1]
     rt = math.isqrt(disc)
-    print(disc, rt)
+    print(disc, rt, file=sys.stderr)
     if rt * rt != disc:
         return [-1]
 
