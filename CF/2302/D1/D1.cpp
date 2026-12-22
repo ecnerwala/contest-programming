@@ -43,7 +43,10 @@ int main() {
 				val[2] += i128(i) * i128(i);
 				tot_D += D[i];
 			}
-			tot_D * tot_D;
+			val[0] *= N;
+			val[1] *= N;
+			val[2] *= N;
+			val[0] - tot_D * tot_D;
 		}();
 		if (res) {
 			for (int i = 0; i < N; i++) {
