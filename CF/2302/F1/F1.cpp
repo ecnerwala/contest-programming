@@ -22,6 +22,7 @@ int main() {
 			}
 			mins.push_back(i);
 		}
+		std::vector<bool> is_min(N);
 
 		std::vector<int> locs(N, -1);
 
