@@ -21,6 +21,7 @@ int main() {
 		for (int i = 0; i+1 < N; i++) {
 			int cost = (S[i] != 'w') + (suff_l[i+1] == 0);
 			if (cost <= K) {
+				ans = std::max(ans, std::min(i, pref_o[i] + (K - cost)) + 2);
 			}
 		}
 		std::cout << ans << '\n';
