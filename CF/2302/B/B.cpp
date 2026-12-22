@@ -12,12 +12,14 @@ int main() {
 			int x, h; std::cin >> x >> h;
 			V[i] = x + h;
 		}
+		[&]() -> int {
 		std::vector<std::pair<int, int>> locs; locs.reserve(N);
 		for (int i = 1; i+1 < N; i++) {
 			if (V[0] < V[i] && V[i] < V[N-1]) {
 				locs.push_back()
 			}
 		}
+		}();
 	}
 
 	return 0;
