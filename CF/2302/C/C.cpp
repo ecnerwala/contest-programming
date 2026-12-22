@@ -19,9 +19,11 @@ int main() {
 		// Guy N is good always.
 		// Everything else is good iff they're good in the max and not on the path from [r, N)
 		int max_val = *std::max_element(C.begin(), C.end());
-		int rt = -1;
-		for (int i = 0; i < N; i++) {
-		}
+		int rt = [&]() -> int {
+			for (int i = 0; i < N; i++) {
+				if (C[i] == max_val && adj[i].size() <= 1)
+			}
+		}();
 	}
 
 	return 0;
