@@ -64,6 +64,7 @@ int main() {
 
 				// Otherwise, we need to take these
 				for (int i = l; i < r; i += 1) {
+					locs[i] = -2;
 				}
 			}();
 		}
