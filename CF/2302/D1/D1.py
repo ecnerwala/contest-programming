@@ -13,7 +13,13 @@ for _ in range(read_int()):
         D[i+1] = D[i] + C[i]
 
     v0, v1, v2 = 0, 0, 0
-    totD = 0
+    totD, totI = 0, 0
+    for i, d in enumerate(D):
+        v0 += d * d
+        v1 += d * i
+        v2 += i * i
+        totD += d
+        totI += i
 
     totA = 0
     totA2 = 0
