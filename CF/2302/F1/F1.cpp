@@ -47,6 +47,9 @@ int main() {
 							locs[mins[j]] = x;
 							locs[mins[j+1]] = x;
 						}
+						{
+							int x = bounds[mins[i]][1];
+						}
 						return;
 					}
 				}
