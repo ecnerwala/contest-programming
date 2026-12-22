@@ -14,7 +14,7 @@ int main() {
 		}
 		std::vector<int> suff_l(N+1);
 		for (int i = N-1; i >= 0; i--) {
-			suff_l[i] = suff_l[i+1] + (S[i] == 'l'):
+			suff_l[i] = suff_l[i+1] + (S[i] == 'l');
 		}
 	}
 
