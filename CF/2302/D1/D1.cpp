@@ -9,31 +9,31 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
-		[&]() -> void {
-		std::vector<int64_t> C(N-1);
-		C[0] = 0;
-		for (int i = 0; i < N-2; i++) {
-			C[i+1] = C[i] + B[i];
-		}
-		std::vector<int64_t> D(N);
-		D[0] = 0;
-		for (int i = 0; i < N-1; i++) {
-			D[i+1] = D[i] + C[i];
-		}
-		// We want {D[i] + x + y * i} = {A}
-		// Compute the variance: Var[S] = sum(s_i^2) / N - (sum(s_i))^2 / N^2 ~ N * sum(s_i^2) - sum(s_i)^2
-		// Var[D] = N * sum((D[i] + x + y * i)^2) - sum(D[i] + x + y * i)^2
-		// Var[D] = N * sum((D[i] + y * i)^2) - sum(D[i] + y * i)^2
-		using i128 = __int128_t;
-		// val[0] + 2 val[1] y + val[2] y^2 = 0
-		std::array<i128, 3> val{0, 0, 0};
-		int64_t tot_D = 0;
-		for (int i = 0; i < N; i++) {
-			val[0] += i128(D[i]) * i128(D[i]);
-			val[1] += i128(i) * i128(D[i]);
-			val[2] += i128(i) * i128(D[i]);
-			tot_D += D[i];
-		}
+		[&]() -> bool {
+			std::vector<int64_t> C(N-1);
+			C[0] = 0;
+			for (int i = 0; i < N-2; i++) {
+				C[i+1] = C[i] + B[i];
+			}
+			std::vector<int64_t> D(N);
+			D[0] = 0;
+			for (int i = 0; i < N-1; i++) {
+				D[i+1] = D[i] + C[i];
+			}
+			// We want {D[i] + x + y * i} = {A}
+			// Compute the variance: Var[S] = sum(s_i^2) / N - (sum(s_i))^2 / N^2 ~ N * sum(s_i^2) - sum(s_i)^2
+			// Var[D] = N * sum((D[i] + x + y * i)^2) - sum(D[i] + x + y * i)^2
+			// Var[D] = N * sum((D[i] + y * i)^2) - sum(D[i] + y * i)^2
+			using i128 = __int128_t;
+			// val[0] + 2 val[1] y + val[2] y^2 = 0
+			std::array<i128, 3> val{0, 0, 0};
+			int64_t tot_D = 0;
+			for (int i = 0; i < N; i++) {
+				val[0] += i128(D[i]) * i128(D[i]);
+				val[1] += i128(i) * i128(D[i]);
+				val[2] += i128(i) * i128(D[i]);
+				tot_D += D[i];
+			}
 		}();
 	}
 
