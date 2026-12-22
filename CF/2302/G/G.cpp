@@ -44,7 +44,7 @@ int main() {
 				if (max_ch[nxt].second == -1) {
 					// just update this edge
 				}
-				std::vector<std::array<int, 2>> nxt_
+				std::vector<std::array<int, 2>> nxt_;
 			}
 		}(0, -1, dp_root, 0);
 	}
