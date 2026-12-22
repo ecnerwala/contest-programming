@@ -26,8 +26,6 @@ def solve(N, A, B):
     v1 -= totD * totI
     v2 -= totI * totI
 
-    print(D, v0, v1, v2, file=sys.stderr)
-
     totA = 0
     totA2 = 0
     for a in A:
@@ -35,13 +33,11 @@ def solve(N, A, B):
         totA2 += a * a
 
     v0 -= totA2 * N - totA * totA
-    print(D, v0, v1, v2, file=sys.stderr)
 
     disc = v1 * v1 - v0 * v2
     if disc < 0:
         return [-1]
     rt = math.isqrt(disc)
-    print(disc, rt, file=sys.stderr)
     if rt * rt != disc:
         return [-1]
 
@@ -54,7 +50,6 @@ def solve(N, A, B):
         assert v0 + 2 * v1 * y + v2 * y * y == 0
         x = min(A) - min((d + i * y for i, d in enumerate(D)))
         cnd = [d + x + i * y for i, d in enumerate(D)]
-        print(cnd, file=sys.stderr)
         if sorted(cnd) != sorted(A):
             continue
         return cnd
