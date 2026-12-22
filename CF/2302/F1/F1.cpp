@@ -11,6 +11,7 @@ int main() {
 		for (auto& [l, r] : bounds) std::cin >> l >> r;
 
 		std::vector<int> A(N);
+		std::iota(A.begin(), A.end());
 	}
 
 	return 0;
