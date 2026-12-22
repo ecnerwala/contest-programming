@@ -9,8 +9,7 @@ int main() {
 		int N, M; std::cin >> N >> M;
 		// We kinda just want to bubble sort?
 		std::vector<std::array<std::array<int, 2>, 2>> edges(M);
-		for (auto& e : edges) {
-			e.resize(M);
+		for (int z = 0; z < 2; z++) {
 			for (auto& [x, y] : e) {
 				std::cin >> x >> y; x--, y--;
 			}
