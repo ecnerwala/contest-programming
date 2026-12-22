@@ -33,6 +33,7 @@ int main() {
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
 				if (nxt == max_ch[cur].second) continue;
+				std::vector<std::array<int, 2>> nxt_
 			}
 		}(0, -1, dp_root, 0);
 	}
