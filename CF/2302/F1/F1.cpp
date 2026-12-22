@@ -16,7 +16,7 @@ int main() {
 			return std::make_pair(bounds[i][0], -bounds[i][1]) < std::make_pair(bounds[j][0], -bounds[j][1]);
 		});
 		std::vector<int> minimals; minimals.reserve(N);
-		for (int z = 0; z < N; z++) {
+		for (int i : by_left) {
 		}
 	}
 
