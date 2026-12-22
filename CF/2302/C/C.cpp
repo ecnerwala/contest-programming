@@ -27,7 +27,7 @@ int main() {
 				if (C[i] == max_val) return i;
 			}
 		}();
-		int hi = N-1;
+		int hi = N;
 		int lo = 0;
 		std::vector<int> A(N);
 		bool good = true;
