@@ -352,7 +352,7 @@ int main() {
 			while (it != removes.end() && it->second == i) {
 				int v = idx[it->first];
 				if (vals[v].first > 0) {
-					layout.get_point(v);
+					auto a = layout.get_point(v);
 				}
 			}
 		}
