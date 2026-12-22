@@ -8,6 +8,8 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		std::vector<int> C(N); for (auto& c : C) std::cin >> c;
+
+		// Every time you move along an edge,
 	}
 
 	return 0;
