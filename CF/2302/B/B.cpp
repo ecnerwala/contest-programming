@@ -20,7 +20,8 @@ int main() {
 			for (int i = 1; i < N; i++) {
 				if (V[0] < V[i] && V[i] <= V[N-1]) {
 					int a = V[i] - V[0];
-					// if we're at state 1
+					// if we're at state a-1, then we have to pay 1
+					dp[a-1]++;
 				}
 			}
 			for (int i = 0; i < V[N-1] - V[0]; i++) {
