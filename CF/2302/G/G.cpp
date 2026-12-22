@@ -32,7 +32,9 @@ int main() {
 			assert(max_ch[cur].second != -1);
 			{
 				for (auto [nxt, d] : adj[cur]) {
-					if (nxt == max_ch[cur].second) d = nd;
+					if (nxt == max_ch[cur].second) {
+						d = nd;
+					}
 				}
 				self(nxt, cur);
 				for (int z = 0; z < 2; z++) {
