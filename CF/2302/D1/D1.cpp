@@ -28,7 +28,6 @@ int main() {
 		int64_t tot_D = 0;
 		for (int i = 0; i < N; i++) {
 			tot_D += D[i];
-			D[i] * D[i]
 		}
 	}
 
