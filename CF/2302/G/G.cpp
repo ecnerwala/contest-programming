@@ -33,6 +33,7 @@ int main() {
 				// no leaves, just update ourselves
 				v[depth[cur] - off][0] = {0, 0};
 				v[depth[cur] - off][1] = {0, 0};
+				return;
 			}
 			assert(max_ch[cur].second != -1);
 			{
