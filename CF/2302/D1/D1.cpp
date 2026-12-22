@@ -14,6 +14,7 @@ int main() {
 		for (int i = 0; i < N-2; i++) {
 			B[i+1] = B[i] + C[i];
 		}
+		// We just want to measure the variance
 	}
 
 	return 0;
