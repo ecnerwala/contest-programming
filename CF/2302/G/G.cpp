@@ -29,6 +29,7 @@ int main() {
 		[&](this auto&& self, int cur, int prv) -> void {
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
+				if (nxt == max_ch[cur].second) continue;
 			}
 		}(0, -1);
 	}
