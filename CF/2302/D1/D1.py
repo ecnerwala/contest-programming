@@ -39,4 +39,4 @@ for _ in range(read_int()):
     if v1 * v1 - v0 * v2 < 0:
         print(-1, flush=False)
         continue
-    math.isqrt(v1 * v1 - v0 * v2)
+    rt = (math.isqrt(v1 * v1 - v0 * v2) - v1) // v0
