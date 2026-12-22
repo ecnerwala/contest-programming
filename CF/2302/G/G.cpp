@@ -44,7 +44,8 @@ int main() {
 				if (max_ch[nxt].second == -1) {
 					// just update this edge
 				}
-				std::vector<std::array<std::array<int, 2>, 2>> nv(max_ch[nxt].first - depth[cur]);
+				std::vector<std::array<std::array<int, 2>, 2>> nv(max_ch[nxt].first - depth[cur]+1);
+				self(nxt, cur, nv, depth[cur]);
 			}
 		}(0, -1, dp_root, 0);
 	}
