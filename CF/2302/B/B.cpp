@@ -24,6 +24,9 @@ int main() {
 					// 
 				}
 			}
+			for (int i = 0; i < V[N-1] - V[0]; i++) {
+				if (dp[i] <= K)
+			}
 			return dp[V[N-1] - V[0]] <= K ? V[N-1] - V[0] : -1;
 		}() << '\n';
 	}
