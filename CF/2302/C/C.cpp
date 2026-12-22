@@ -34,6 +34,7 @@ int main() {
 		int tot_cnt = 0;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
+				assert(prv != -1);
 				if (int(adj[cur].size()) == 1) {
 					good = false;
 				}
