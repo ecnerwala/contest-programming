@@ -35,7 +35,7 @@ int main() {
 			using i128 = __int128_t;
 			// val[0] + 2 val[1] y + val[2] y^2 = 0
 			std::array<i128, 3> val{0, 0, 0};
-			int64_t tot_D = 0;
+			i128 tot_D = 0;
 			for (int i = 0; i < N; i++) {
 				val[0] += i128(D[i]) * i128(D[i]);
 				val[1] += i128(i) * i128(D[i]);
