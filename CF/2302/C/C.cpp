@@ -38,7 +38,9 @@ int main() {
 			} else if (C[cur] + 1 == prv_val) {
 				tot_cnt++;
 				A[cur] = hi--;
-			} else assert(false);
+			} else {
+				good = false;
+			}
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
 				self(nxt, cur)
