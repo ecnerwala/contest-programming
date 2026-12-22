@@ -23,6 +23,7 @@ int main() {
 		// Compute the variance: Var[S] = sum(s_i^2) / N - (sum(s_i))^2 / N^2 ~ N * sum(s_i^2) - sum(s_i)^2
 		// Var[D] = N * sum((D[i] + x + y * i)^2) - sum(D[i] + x + y * i)^2
 		// Var[D] = N * sum((D[i] + y * i)^2) - sum(D[i] + y * i)^2
+		using i128 = __int128_t;
 		for (int i = 0; i < N; i++) {
 			D[i] * D[i]
 		}
