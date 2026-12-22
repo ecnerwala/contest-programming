@@ -14,11 +14,8 @@ int main() {
 		for (int i = 0; i < N; i++) { pref[i+1] = pref[i] + A[i]; }
 
 		std::vector<int64_t> vals(N);
-		std::vector<int> remove_time
+		std::vector<std::pair<int, int>> removes;
 
-		struct evt_t {
-		};
-		std::vector<
 		std::vector<std::pair<int64_t, int>> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
 			int64_t cur = A[i];
