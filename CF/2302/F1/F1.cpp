@@ -22,6 +22,9 @@ int main() {
 			}
 			mins.push_back(i);
 		}
+
+		for (int z = 0; z < int(mins.size()); z++) {
+		}
 	}
 
 	return 0;
