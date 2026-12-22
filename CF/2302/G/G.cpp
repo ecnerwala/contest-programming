@@ -34,9 +34,9 @@ int main() {
 				for (auto [nxt, d] : adj[cur]) {
 					if (nxt == prv) continue;
 					if (nxt == max_ch[cur].second) {
+						self(nxt, cur);
 					}
 				}
-				self(nxt, cur);
 				for (int z = 0; z < 2; z++) {
 					for (int h = 0; h < 2; h++) {
 					}
