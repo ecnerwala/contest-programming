@@ -15,6 +15,9 @@ int main() {
 
 		std::vector<int64_t> vals;
 
+		struct evt_t {
+		};
+		std::vector<
 		std::vector<std::pair<int64_t, int>> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
 			int64_t cur = A[i];
