@@ -32,8 +32,8 @@ int main() {
 			[&]() -> void {
 				if (!((r - l) & 1)) {
 					for (int i = l; i < r; i += 2) {
-							locs[i]
-						int x = bounds[mins[i][1]];
+						int x = bounds[mins[i]][1];
+						locs[mins]
 					}
 				}
 				for (int i = l; i+2 < r; i += 2) {
