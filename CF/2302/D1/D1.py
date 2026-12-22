@@ -26,6 +26,7 @@ def solve(N, A, B):
     v1 -= totD * totI
     v2 -= totI * totI
 
+    print(D, v0, v1, v2, file=sys.stderr)
     totA = 0
     totA2 = 0
     for a in A:
