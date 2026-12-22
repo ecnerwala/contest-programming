@@ -36,6 +36,8 @@ int main() {
 					if (nxt == max_ch[cur].second) d = nd;
 				}
 				for (int z = 0; z < 2; z++) {
+					for (int h = 0; h < 2; h++) {
+					}
 				}
 			}
 			for (auto [nxt, d] : adj[cur]) {
