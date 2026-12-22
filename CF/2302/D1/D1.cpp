@@ -34,6 +34,7 @@ int main() {
 			// Var[D] = N * sum((D[i] + y * i)^2) - sum(D[i] + y * i)^2
 			using i128 = __int128_t;
 			// val[0] + 2 val[1] y + val[2] y^2 = 0
+			// TODO: val[0] may overflow??
 			std::array<i128, 3> val{0, 0, 0};
 			i128 tot_D = 0;
 			for (int i = 0; i < N; i++) {
