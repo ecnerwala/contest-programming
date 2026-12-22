@@ -92,12 +92,12 @@ int main() {
 					for (int i = l; true; i += 1) {
 						assert(i < r);
 						if (std::max(bounds[mins[i]][0], bounds[k][0]) <= std::min(bounds[mins[i]][1], bounds[k][1])) {
-						for (int j = l; j < i; j += 2) {
-							int x = bounds[mins[j]][1];
-							locs.push_back(x);
-							ans[mins[j]] = x;
-							ans[mins[j+1]] = x;
-						}
+							for (int j = l; j < i; j += 2) {
+								int x = bounds[mins[j]][1];
+								locs.push_back(x);
+								ans[mins[j]] = x;
+								ans[mins[j+1]] = x;
+							}
 							{
 								int x = std::min(bounds[mins[i]][1], bounds[k][1]);
 								locs.push_back(x);
