@@ -348,7 +348,7 @@ int main() {
 		};
 
 		auto it = removes.begin();
-		for (int i = N-1; i >= 0; i--) {
+		for (int i = N-1; i > 0; i--) {
 			while (it != removes.end() && it->second == i) {
 				int v = idx[it->first];
 				if (vals[v].first > 0) {
