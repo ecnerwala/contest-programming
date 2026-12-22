@@ -26,6 +26,7 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				if (C[i] == max_val) return i;
 			}
+			assert(false);
 		}();
 		int hi = N;
 		int lo = 0;
