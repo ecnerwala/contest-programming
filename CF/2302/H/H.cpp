@@ -365,7 +365,7 @@ int main() {
 					a.for_parents_up(update_node);
 				}
 			}
-			- pref[i];
+			int a = seg[1].v - pref[i];
 		}
 	}
 
