@@ -353,7 +353,7 @@ int main() {
 				int v = idx[it->first];
 				if (vals[v].first > 0) {
 					auto a = layout.get_point(v);
-					vals[v] = {0, false};
+					seg[a] = {0, false};
 				}
 			}
 		}
