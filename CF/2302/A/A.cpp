@@ -18,7 +18,7 @@ int main() {
 		}
 
 		for (int i = 0; i+1 < N; i++) {
-			suff_l[i+1];
+			int cost = (S[i] != 'w') + (suff_l[i+1] == 0);
 		}
 	}
 
