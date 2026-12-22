@@ -15,7 +15,7 @@ int main() {
 
 		std::vector<int64_t> vals;
 
-		std::vector<int64_t> stk; stk.reserve(N);
+		std::vector<std::pair<int64_t, int>> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
 			int64_t cur = A[i];
 			while (!stk.empty() && stk.back() >= cur) {
