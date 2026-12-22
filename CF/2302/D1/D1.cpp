@@ -20,6 +20,7 @@ int main() {
 				C[i+1] = C[i] + B[i];
 			}
 			for (auto c : C) {
+				if (c > 2 * max_a || c < -2 * max_a) return std::nullopt;
 			}
 			std::vector<int64_t> D(N);
 			D[0] = 0;
