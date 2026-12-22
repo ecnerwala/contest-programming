@@ -20,6 +20,7 @@ int main() {
 			while (!minimals.empty() && bounds[minimals.back()][1] >= bounds[i][1]) {
 				bounds.pop_back();
 			}
+			bounds.push_back(i);
 		}
 	}
 
