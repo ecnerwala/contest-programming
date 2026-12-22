@@ -123,7 +123,7 @@ int main() {
 		if (good) {
 			for (int i = 0; i < N; i++) {
 				if (ans[i] == -1) {
-					std::lower_bound()
+					std::lower_bound(locs.begin(), locs.end(), bounds[i][0]);
 				}
 			}
 			std::cout << "YES" << '\n';
