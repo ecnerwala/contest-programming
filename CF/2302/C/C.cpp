@@ -41,6 +41,12 @@ int main() {
 				self(nxt, cur)
 			}
 		}(rt, -1, max_val+1);
+		if (tot_cnt != max_val) good = false;
+		if (good) {
+			for (int i = 0; i < N; i++) std::cout << A[i] << " \n"[i+1==N];
+		} else {
+			std::cout << -1 << '\n';
+		}
 	}
 
 	return 0;
