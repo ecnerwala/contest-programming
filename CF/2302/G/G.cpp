@@ -31,6 +31,10 @@ int main() {
 				if (nxt == prv) continue;
 				if (nxt == max_ch[cur].second) continue;
 			}
+			for (auto [nxt, d] : adj[cur]) {
+				if (nxt == prv) continue;
+				if (nxt == max_ch[cur].second) continue;
+			}
 		}(0, -1);
 	}
 
