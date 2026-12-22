@@ -42,7 +42,7 @@ int main() {
 				for (int i = l; i+2 < r; i += 2) {
 					if (bounds[mins[i+2]][0] <= bounds[mins[i]][1]) {
 						// link them
-						for (int j = l; j <= i; j++) {
+						for (int j = l; j < i; j++) {
 							int x = bounds[mins[j]][1];
 							locs[mins[j]] = x;
 							locs[mins[j+1]] = x;
