@@ -15,7 +15,6 @@ int main() {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
-		std::array<std::vector<int>, 2> ord;
 		std::array<std::vector<int>, 2> rank;
 		std::vector<int> inds;
 		for (int z = 0; z < 2; z++) {
@@ -34,6 +33,7 @@ int main() {
 				}
 			}
 			assert(int(q.size()) == N);
+			rank[i].resize(N);
 		}
 	}
 
