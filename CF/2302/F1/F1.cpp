@@ -13,11 +13,11 @@ int main() {
 		std::vector<int> by_left(N);
 		std::iota(by_left.begin(), by_left.end(), 0);
 		std::sort(by_left.begin(), by_left.end(), [&](int i, int j) -> bool {
-			return bounds[i] < bounds[j];
+			return std::make_pair(bounds[i][0], -bounds[i][1]) < std::make_pair(bounds[j][0], -bounds[j][1]);
 		});
 		std::vector<int> minimals; minimals.reserve(N);
 		for (int z = 0; z < N; z++) {
-			if (z > 0 && bounds[i])
+			if (z > 0 && bounds[by_left[z]][0] == bounds)
 		}
 	}
 
