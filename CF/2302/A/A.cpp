@@ -24,6 +24,7 @@ int main() {
 				ans = std::max(ans, std::min(i, pref_o[i] + (K - cost)) + 2);
 			}
 		}
+		if (ans < 3) ans = 0;
 		std::cout << ans << '\n';
 	}
 
