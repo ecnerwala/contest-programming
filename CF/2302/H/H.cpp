@@ -340,6 +340,8 @@ int main() {
 			int64_t v;
 			bool flip;
 		};
+		auto update_node = [&](wala::seg_tree::point a) -> void {
+		};
 
 		auto it = removes.begin();
 		for (int i = N-1; i >= 0; i--) {
