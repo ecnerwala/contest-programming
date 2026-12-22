@@ -33,6 +33,7 @@ def solve(N, A, B):
         totA2 += a * a
 
     v0 -= totA2 * N - totA
+    print(v0, v1, v2)
 
     disc = v1 * v1 - v0 * v2
     if disc < 0:
