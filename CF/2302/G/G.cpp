@@ -37,10 +37,6 @@ int main() {
 						self(nxt, cur, v, off);
 					}
 				}
-				for (int z = 0; z < 2; z++) {
-					for (int h = 0; h < 2; h++) {
-					}
-				}
 			}
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
