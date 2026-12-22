@@ -23,7 +23,6 @@ int main() {
 				}
 				cur -= stk.back(); stk.pop_back();
 				cur += stk.back(); stk.pop_back();
-				// cur should decrease
 			}
 		}
 	}
