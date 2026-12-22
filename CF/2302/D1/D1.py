@@ -46,6 +46,7 @@ def solve(N, A, B):
         return [-1]
 
     for y in [rt, -rt]:
+        assert y * y == disc
         y -= v1
         if y % v2 != 0:
             continue
