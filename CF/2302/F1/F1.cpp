@@ -121,6 +121,11 @@ int main() {
 		}
 
 		if (good) {
+			for (int i = 0; i < N; i++) {
+				if (locs[i] == -1) {
+				}
+			}
+			std::cout << "YES" << '\n';
 		} else {
 			std::cout << "NO" << '\n';
 		}
