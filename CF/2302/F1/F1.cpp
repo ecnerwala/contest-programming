@@ -88,7 +88,7 @@ int main() {
 
 				{
 					int k = non_mins.top().second; non_mins.pop();
-					assert(bounds[k][1] >= bounds[l][0]);
+					assert(bounds[k][1] >= bounds[mins[l]][0]);
 					for (int i = l; true; i += 1) {
 						assert(i < r);
 						if (std::max(bounds[mins[i]][0], bounds[k][0]) <= std::min(bounds[mins[i]][1], bounds[k][1])) {
