@@ -12,6 +12,7 @@ int main() {
 		if ([&]() -> std::optional<int> {
 			int max_a = std::max_element(A.begin(), A.end());
 			for (auto b : B) {
+				if (b >= 2 * max_a)
 			}
 			std::vector<int64_t> C(N-1);
 			C[0] = 0;
