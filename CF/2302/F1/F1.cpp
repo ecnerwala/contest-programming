@@ -112,11 +112,8 @@ int main() {
 							}
 							return;
 						}
-						ans[i] = -2;
 					}
 				}
-
-				// Otherwise, we need to take these
 			}();
 
 			if (!good) break;
