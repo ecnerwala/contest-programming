@@ -98,7 +98,7 @@ int main() {
 								ans[mins[i]] = x;
 								ans[k] = x;
 							}
-							for (int j = i+2; j < r; j += 2) {
+							for (int j = i+1; j < r; j += 2) {
 								int x = bounds[mins[j]][1];
 								locs.push_back(x);
 								ans[mins[j]] = x;
