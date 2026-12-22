@@ -354,6 +354,7 @@ int main() {
 				if (vals[v].first > 0) {
 					auto a = layout.get_point(v);
 					seg[a] = {0, false};
+					a.for_parents_up(update_node);
 				}
 			}
 		}
