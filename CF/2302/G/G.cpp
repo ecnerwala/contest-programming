@@ -28,11 +28,6 @@ int main() {
 
 		[&](this auto&& self, int cur, int prv) -> void {
 			if (max_ch[cur].second != -1) {
-				int nxt = max_ch[cur].second;
-			}
-			for (auto [nxt, d] : adj[cur]) {
-				if (nxt == prv) continue;
-				if (nxt == max_ch[cur].second) continue;
 			}
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
