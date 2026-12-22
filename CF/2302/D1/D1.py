@@ -40,7 +40,10 @@ for _ in range(read_int()):
     if disc < 0:
         print(-1, flush=False)
         continue
-    rt = (math.isqrt(v1 * v1 - v0 * v2) - v1) // v2
+    rt = math.isqrt(disc)
+    if rt * rt != disc:
+        print(-1, flush=False)
+    rt = (math.isqrt(dis) - v1) // v2
     if rt * rt * v2 + rt * v1 + v0 != 0:
         print(-1, flush=False)
         continue
