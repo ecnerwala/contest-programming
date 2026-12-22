@@ -33,9 +33,10 @@ int main() {
 		bool good = true;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
-				// must not be a leaf
 			}
 			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+				self(nxt, cur)
 			}
 		}(rt, -1, max_val+1);
 	}
