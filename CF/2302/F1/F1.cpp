@@ -37,7 +37,7 @@ int main() {
 						// link them
 					}
 				}
-			};
+			}();
 		}
 	}
 
