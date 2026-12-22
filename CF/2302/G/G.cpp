@@ -13,6 +13,8 @@ int main() {
 			adj[u].push_back({v, 0});
 			adj[v].push_back({u, 1});
 		}
+		[&](this auto&& self, int cur, int prv) -> void {
+		}();
 	}
 
 	return 0;
