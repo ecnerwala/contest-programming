@@ -15,7 +15,7 @@ int main() {
 		std::cout << [&]() -> int {
 			if (V[N-1] <= V[0]) return 0;
 			if (V[N-1] - V[0] >= N) return -1;
-			std::vector<int> dp(V[N-1] - V[0]);
+			std::vector<int> dp(V[N-1] - V[0], -1);
 			for (int i = 1; i+1 < N; i++) {
 				if (V[0] < V[i] && V[i] < V[N-1]) {
 					locs.push_back({V[i] - V[0], i});
