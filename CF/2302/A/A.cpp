@@ -8,6 +8,9 @@ int main() {
 	while (T--) {
 		int N, K; std::cin >> N >> K;
 		std::string S; std::cin >> S;
+		std::vector<int> pref_o(N+1);
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
