@@ -7,7 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, K; std::cin >> N >> K;
-		std::vector<int64_t> V(N);
+		std::vector<int> V(N);
 		for (int i = 0; i < N; i++) {
 			int x, h; std::cin >> x >> h;
 			V[i] = int64_t(x) + h;
