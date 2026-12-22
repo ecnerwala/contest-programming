@@ -29,6 +29,9 @@ int main() {
 		assert(N >= 2);
 		std::vector<std::array<std::array<int, 2>, 2>> dp_root(N+1);
 		[&](this auto&& self, int cur, int prv, std::vector<std::array<std::array<int, 2>, 2>>& v, int off) -> void {
+				if (max_ch[nxt].second == -1) {
+					// just update this edge
+				}
 			assert(max_ch[cur].second != -1);
 			{
 				for (auto [nxt, d] : adj[cur]) {
@@ -41,9 +44,6 @@ int main() {
 			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
 				if (nxt == max_ch[cur].second) continue;
-				if (max_ch[nxt].second == -1) {
-					// just update this edge
-				}
 				std::vector<std::array<std::array<int, 2>, 2>> nv(max_ch[nxt].first - depth[cur] + 1);
 				self(nxt, cur, nv, depth[cur]);
 			}
