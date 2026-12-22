@@ -114,6 +114,7 @@ int main() {
 						}
 					}
 				}
+				assert(false);
 			}();
 
 			if (!good) break;
