@@ -12,14 +12,15 @@ int main() {
 			int x, h; std::cin >> x >> h;
 			V[i] = x + h;
 		}
-		std::cout << [&]() -> int {
+		std::cout << ([&]() -> bool {
+			if (V[N-1] <= V[0]) return 0;
 			std::vector<std::pair<int, int>> locs; locs.reserve(N);
 			for (int i = 1; i+1 < N; i++) {
 				if (V[0] < V[i] && V[i] < V[N-1]) {
 					locs.push_back()
 				}
 			}
-		}() << '\n';
+		}() ? V[N-1] - V[0] << '\n';
 	}
 
 	return 0;
