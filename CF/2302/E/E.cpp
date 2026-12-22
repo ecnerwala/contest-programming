@@ -17,6 +17,8 @@ int main() {
 		}
 		for (int z = 0; z < 2; z++) {
 			std::vector<std::vector<int>> adj(N);
+			std::vector<int> in_deg(N);
+			for (auto& [x, y] : e) in_deg.[y]++;
 		}
 	}
 
