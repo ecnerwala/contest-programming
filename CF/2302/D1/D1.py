@@ -2,6 +2,8 @@ import sys
 import math
 inputs = map(int, sys.stdin.read().split())
 read_int = lambda: next(inputs)
+
+def solve(N, A, D):
 for _ in range(read_int()):
     N = read_int()
     A = [read_int() for _ in range(N)]
