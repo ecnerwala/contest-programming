@@ -50,6 +50,7 @@ int main() {
 			val[2] *= N;
 			val[0] -= tot_D * tot_D;
 			val[1] -= tot_D * tot_i;
+			val[2] -= tot_i * tot_i;
 		}();
 		if (res) {
 			for (int i = 0; i < N; i++) {
