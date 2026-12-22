@@ -87,7 +87,9 @@ int main() {
 				}
 
 				{
-					int i = non_mins.top().second;
+					int k = non_mins.top().second;
+					int i = l;
+					while (bounds[i][0])
 				}
 
 				// Otherwise, we need to take these
