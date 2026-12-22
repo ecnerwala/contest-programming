@@ -340,9 +340,9 @@ int main() {
 			int64_t v;
 			bool flip;
 		};
+		std::vector<seg_node> seg(layout.N * 2);
 		auto update_node = [&](wala::seg_tree::point a) -> void {
-			if (a < layout.N) {
-			}
+			assert(a < layout.N);
 		};
 
 		auto it = removes.begin();
