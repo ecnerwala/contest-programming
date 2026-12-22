@@ -51,7 +51,7 @@ def solve(N, A, B):
         if y % v2 != 0:
             continue
         y //= v2
-        assert v0 + v1 * y + v2 * y * y == 0
+        assert v0 + 2 * v1 * y + v2 * y * y == 0
         x = min(A) - min((d + i * y for i, d in enumerate(D)))
         cnd = [d + x + i * y for i, d in enumerate(D)]
         print(cnd, file=sys.stderr)
