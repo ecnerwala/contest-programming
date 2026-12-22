@@ -35,3 +35,5 @@ for _ in range(read_int()):
 
     v0 -= totA2 * N - totA
 
+    v1 * v1 - v0 * v2
+    math.isqrt(v1 * v1 - v0 * v2)
