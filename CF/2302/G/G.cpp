@@ -25,6 +25,9 @@ int main() {
 				max_ch[cur] = std::max(max_ch[cur], {max_ch[nxt].first, nxt});
 			}
 		}(0, -1);
+
+		[&](this auto&& self, int cur) -> void {
+		};
 	}
 
 	return 0;
