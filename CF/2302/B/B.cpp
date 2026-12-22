@@ -12,6 +12,7 @@ int main() {
 			int x, h; std::cin >> x >> h;
 			V[i] = x + h;
 		}
+		std::vector<std::pair<int, int>> locs;
 	}
 
 	return 0;
