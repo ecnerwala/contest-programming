@@ -47,7 +47,9 @@ int main() {
 			ops.push_back({{rank[0][a[0]], rank[1][a[1]]}, a});
 		}
 		std::sort(ops.begin(), ops.end());
-		for (int i = 0; i < N; i++) {
+		std::cout << ops.size() << '\n';
+		for (auto [_, o] : ops) {
+			std::cout << o[0]+1 << ' ' << o[1]+1 << '\n';
 		}
 	}
 
