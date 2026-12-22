@@ -8,14 +8,14 @@ int main() {
 	while (T--) {
 		int N, M; std::cin >> N >> M;
 		// We kinda just want to bubble sort?
-		std::vector<std::array<std::array<int, 2>, 2>> edges(M);
-		for (int z = 0; z < 2; z++) {
-			for (auto& e : edges) {
-				auto& [x, y] = e[z];
+		std::array<std::vector<std::array<int, 2>>, 2> edges;
+		for (auto& e : edges) {
+			e.resize(M);
+			for (auto& [x, y] : e) {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
-		for (int i = 0; i < N; i++) {
+		for (int z = 0; z < 2; z++) {
 		}
 	}
 
