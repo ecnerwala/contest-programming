@@ -42,6 +42,8 @@ int main() {
 			auto a = edges[0][e];
 			auto b = edges[1][e];
 			if (a == b) continue;
+			if (a > b) {
+			}
 		}
 	}
 
