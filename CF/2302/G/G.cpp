@@ -14,6 +14,7 @@ int main() {
 			adj[v].push_back({u, 1});
 		}
 		std::vector<int> depth(N);
+		std::vector<int> max_depth(N);
 		[&](this auto&& self, int cur, int prv) -> void {
 		}(0, -1);
 	}
