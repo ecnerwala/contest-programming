@@ -6,6 +6,7 @@ import http.server
 import json
 from pathlib import Path
 import re
+import subprocess
 import sys
 from typing import Any
 
@@ -106,15 +107,31 @@ def get_prob_name(data: ProblemData) -> str:
     print(f"For data: {json.dumps(data, indent=2)}")
     return input("What name to give? ")
 
-def save_samples(data: ProblemData, prob_dir: Path) -> None:
-    with open(prob_dir / 'problem.json', 'w') as f:
+def save_samples(data: ProblemData, prob_dir: Path) -> list[Path]:
+    files = [prob_dir / 'problem.json']
+    with open(files[0], 'w') as f:
         json.dump(data, f)
 
     for i, t in enumerate(data['tests'], start=1):
-        with open(prob_dir / f'sample{i}.in', 'w') as f:
-            f.write(t['input'])
-        with open(prob_dir / f'sample{i}.out', 'w') as f:
-            f.write(t['output'])
+        for ext, key in (('in', 'input'), ('out', 'output')):
+            files.append(prob_dir / f'sample{i}.{ext}')
+            with open(files[-1], 'w') as f:
+                f.write(t[key])
+    return files
+
+def autocommit(files: list[Path], prob_dir: Path) -> None:
+    def git(*args: str) -> subprocess.CompletedProcess[str]:
+        return subprocess.run(
+            ['git', *args], cwd=prob_dir, capture_output=True, text=True, check=False,
+        )
+
+    root = git('rev-parse', '--show-toplevel')
+    if root.returncode != 0 or not (Path(root.stdout.strip()) / '.autocommit').exists():
+        return
+    prefix = git('rev-parse', '--show-prefix').stdout.strip().rstrip('/')
+    names = [str(f.relative_to(prob_dir)) for f in files]
+    if git('add', '--', *names).returncode == 0:
+        git('commit', '-q', '-m', f'[autocommit] download {prefix}', '--', *names)
 
 # Providing name = '.'
 def make_prob(data: ProblemData, name: str | None = None) -> None:
@@ -136,7 +153,7 @@ def make_prob(data: ProblemData, name: str | None = None) -> None:
             return
 
     print("Saving samples...")
-    save_samples(data, prob_dir)
+    autocommit(save_samples(data, prob_dir), prob_dir)
 
     print()
 
