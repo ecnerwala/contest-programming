@@ -88,14 +88,12 @@ int main() {
 
 				{
 					int k = non_mins.top().second;
-					int i = l;
-					while (bounds[i][0])
+					for (int i = l; true; i += 1) {
+						ans[i] = -2;
+					}
 				}
 
 				// Otherwise, we need to take these
-				for (int i = l; i < r; i += 1) {
-					ans[i] = -2;
-				}
 			}();
 
 			if (!good) break;
