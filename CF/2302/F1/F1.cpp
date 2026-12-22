@@ -17,6 +17,7 @@ int main() {
 		});
 		std::vector<int> minimals; minimals.reserve(N);
 		for (int i = 0; i < N; i++) {
+			if (bounds[i])
 		}
 	}
 
