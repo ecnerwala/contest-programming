@@ -54,6 +54,9 @@ int main() {
 							locs[mins[i+2]] = x;
 						}
 						for (int j = i+3; j < r; j += 2) {
+							int x = bounds[mins[j]][1];
+							locs[mins[j]] = x;
+							locs[mins[j+1]] = x;
 						}
 						return;
 					}
