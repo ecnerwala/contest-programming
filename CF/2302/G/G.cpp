@@ -34,7 +34,7 @@ int main() {
 				if (nxt == prv) continue;
 				if (nxt == max_ch[cur].second) continue;
 			}
-		}(0, -1);
+		}(0, -1, dp_root, 0);
 	}
 
 	return 0;
