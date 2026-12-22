@@ -16,6 +16,7 @@ int main() {
 			}
 		}
 		for (int z = 0; z < 2; z++) {
+			std::vector<std::vector<int>> adj(N);
 		}
 	}
 
