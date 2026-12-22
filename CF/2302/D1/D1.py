@@ -34,7 +34,7 @@ def solve(N, A, B):
         totA += a
         totA2 += a * a
 
-    v0 -= totA2 * N - totA
+    v0 -= totA2 * N - totA * totA
     print(D, v0, v1, v2, file=sys.stderr)
 
     disc = v1 * v1 - v0 * v2
