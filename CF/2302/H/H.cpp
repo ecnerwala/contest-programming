@@ -31,6 +31,7 @@ int main() {
 				// cur should decrease
 			}
 			vals[i] = cur;
+			stk.push_back(i);
 		}
 	}
 
