@@ -24,8 +24,7 @@ int main() {
 					continue;
 				}
 				cur -= stk.back().first; stk.pop_back();
-				remove(stk.back());
-				cur += stk.back(); stk.pop_back();
+				cur += stk.back().first; stk.pop_back();
 				// cur should decrease
 			}
 			insert(cur);
