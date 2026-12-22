@@ -43,6 +43,10 @@ def solve(N, A, B):
 
     for y in [rt, -rt]:
         y -= v1
+        if y % v0 != 0:
+            continue
+        y //= v0
+
 for _ in range(read_int()):
     N = read_int()
     A = [read_int() for _ in range(N)]
