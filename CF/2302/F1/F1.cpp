@@ -89,6 +89,7 @@ int main() {
 				{
 					int k = non_mins.top().second;
 					for (int i = l; true; i += 1) {
+						assert(i < r);
 						ans[i] = -2;
 					}
 				}
