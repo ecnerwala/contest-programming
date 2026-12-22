@@ -10,7 +10,7 @@ int main() {
 		std::vector<std::array<int, 2>> bounds(N);
 		for (auto& [l, r] : bounds) std::cin >> l >> r;
 
-		std::vector<int> A(N)0
+		std::vector<int> A(N);
 	}
 
 	return 0;
