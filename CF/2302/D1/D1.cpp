@@ -21,7 +21,8 @@ int main() {
 		}
 		// We want {D[i] + x + y * i} = {A}
 		// Compute the variance: Var[S] = sum(s_i^2) / N - (sum(s_i))^2 / N^2 ~ N * sum(s_i^2) - sum(s_i)^2
-		// Var[D] = N * sum(s_i)
+		// Var[D] = N * sum((D[i] + x + y * i)^2) - sum(D[i] + x + y * i)^2
+		// Var[D] = N * sum((D[i] + y * i)^2) - sum(D[i] + y * i)^2
 	}
 
 	return 0;
