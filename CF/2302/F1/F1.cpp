@@ -42,6 +42,7 @@ int main() {
 				for (int i = l; i+2 < r; i += 2) {
 					if (bounds[mins[i+2]][0] <= bounds[mins[i]][1]) {
 						// link them
+						return;
 					}
 				}
 			}();
