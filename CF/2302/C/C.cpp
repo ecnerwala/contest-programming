@@ -35,6 +35,7 @@ int main() {
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
 				if (int(adj[cur].size()) == 1) {
+					good = false;
 				}
 				A[cur] = ++lo;
 			} else if (C[cur] + 1 == prv_val) {
