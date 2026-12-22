@@ -373,6 +373,7 @@ int main() {
 			a *= 2;
 			a += (seg[1].flip ? -1 : +1);
 			if (a > 0) {
+				std::cout << pref[i];
 				break;
 			}
 		}
