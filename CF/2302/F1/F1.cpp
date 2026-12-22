@@ -13,7 +13,7 @@ int main() {
 		std::vector<int> A(N);
 		std::iota(A.begin(), A.end(), 0);
 		std::sort(A.begin(), A.end(), [&](int i, int j) -> bool {
-			return bounds[i][0] < bounds[j][0];
+			return bounds[i] < bounds[j];
 		});
 	}
 
