@@ -19,7 +19,7 @@ int main() {
 		for (int i = 0; i < N-1; i++) {
 			D[i+1] = D[i] + C[i];
 		}
-		// We have D[i] + x + y * i
+		// We want {D[i] + x + y * i} = {A[i]}
 	}
 
 	return 0;
