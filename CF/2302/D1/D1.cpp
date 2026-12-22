@@ -11,6 +11,7 @@ int main() {
 		std::vector<int> C(N-2); for (auto& c : C) std::cin >> c;
 		std::vector<int> B(N-1);
 		for (int i = 0; i < N-2; i++) {
+			B[i+1] = B[i] + C[i];
 		}
 	}
 
