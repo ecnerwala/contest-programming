@@ -86,6 +86,8 @@ int main() {
 					return;
 				}
 
+				int i = non_mins.top().second;
+
 				// Otherwise, we need to take these
 				for (int i = l; i < r; i += 1) {
 					ans[i] = -2;
