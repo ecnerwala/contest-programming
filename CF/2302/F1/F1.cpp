@@ -23,6 +23,7 @@ int main() {
 			mins.push_back(i);
 		}
 		std::vector<bool> is_min(N);
+		for (auto v : mins) is_min[v] = true;
 
 		std::vector<int> locs(N, -1);
 
