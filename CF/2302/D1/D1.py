@@ -36,6 +36,7 @@ for _ in range(read_int()):
 
     v0 -= totA2 * N - totA
 
+    disc = v1 * v1 - v0 * v2
     if v1 * v1 - v0 * v2 < 0:
         print(-1, flush=False)
         continue
@@ -43,3 +44,4 @@ for _ in range(read_int()):
     if rt * rt * v2 + rt * v1 + v0 != 0:
         print(-1, flush=False)
         continue
+    
