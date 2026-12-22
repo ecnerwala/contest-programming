@@ -26,7 +26,7 @@ int main() {
 			}
 		}(0, -1);
 
-		[&](this auto&& self, int cur, int prv, std::vector<int>& v) -> void {
+		[&](this auto&& self, int cur, int prv, std::vector<std::array<int, 2>>& v) -> void {
 			if (max_ch[cur].second != -1) {
 			}
 			for (auto [nxt, d] : adj[cur]) {
