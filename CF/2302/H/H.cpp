@@ -334,6 +334,9 @@ int main() {
 		std::sort(vals.begin(), vals.end());
 		std::vector<int> idx(N, -1);
 		for (int i = 0; i < N; i++) idx[vals[i].second] = i;
+
+		for (int i = N-1; i >= 0; i--) {
+		}
 	}
 
 	return 0;
