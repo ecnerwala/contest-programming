@@ -11,7 +11,10 @@ int main() {
 		for (auto& [l, r] : bounds) std::cin >> l >> r;
 
 		std::vector<int> A(N);
-		std::iota(A.begin(), A.end());
+		std::iota(A.begin(), A.end(), 0);
+		std::sort(A.begin(), A.end(), [&](int i, int j) -> bool {
+			return bounds[i][1] < bounds[j][1];
+		});
 	}
 
 	return 0;
