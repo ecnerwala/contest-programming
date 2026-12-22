@@ -60,7 +60,7 @@ int main() {
 			}
 			val[0] -= tot_A2 * N - tot_A;
 
-			// Now, solve this quadratic
+			// Now, solve this quadratic: (sqrt(b^2 - ac) - b) / a
 		}();
 		if (res) {
 			for (int i = 0; i < N; i++) {
