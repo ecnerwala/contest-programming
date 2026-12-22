@@ -19,7 +19,6 @@ int main() {
 			for (int i = 1; i+1 < N; i++) {
 				if (V[0] < V[i] && V[i] < V[N-1]) {
 					int a = V[i] - V[0];
-					locs.push_back({V[i] - V[0], i});
 				}
 			}
 			return -1;
