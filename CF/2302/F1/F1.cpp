@@ -10,14 +10,13 @@ int main() {
 		std::vector<std::array<int, 2>> bounds(N);
 		for (auto& [l, r] : bounds) std::cin >> l >> r;
 
-		std::vector<int> A(N);
-		std::iota(A.begin(), A.end(), 0);
-		std::sort(A.begin(), A.end(), [&](int i, int j) -> bool {
+		std::vector<int> by_left(N);
+		std::iota(by_left.begin(), by_left.end(), 0);
+		std::sort(by_left.begin(), by_left.end(), [&](int i, int j) -> bool {
 			return bounds[i] < bounds[j];
 		});
 		std::vector<int> minimals; minimals.reserve(N);
 		for (int i = 0; i < N; i++) {
-			if (bounds[i])
 		}
 	}
 
