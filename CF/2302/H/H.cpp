@@ -351,7 +351,9 @@ int main() {
 		for (int i = N-1; i >= 0; i--) {
 			while (it != removes.end() && it->second == i) {
 				int v = idx[it->first];
-				layout.get_point(v);
+				if (vals[v].first > 0) {
+					layout.get_point(v);
+				}
 			}
 		}
 	}
