@@ -59,6 +59,8 @@ int main() {
 				tot_A2 += i128(A[i]) * i128(A[i]);
 			}
 			val[0] -= tot_A2 * N - tot_A;
+
+			// Now, solve this quadratic
 		}();
 		if (res) {
 			for (int i = 0; i < N; i++) {
