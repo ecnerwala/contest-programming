@@ -13,6 +13,7 @@ int main() {
 			adj[u].push_back({v, 0});
 			adj[v].push_back({u, 1});
 		}
+		std::vector<int> detph(N);
 		[&](this auto&& self, int cur, int prv) -> void {
 		}(0, -1);
 	}
