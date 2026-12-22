@@ -16,7 +16,8 @@ int main() {
 			return bounds[i] < bounds[j];
 		});
 		std::vector<int> minimals; minimals.reserve(N);
-		for (int i = 0; i < N; i++) {
+		for (int z = 0; z < N; z++) {
+			if (i > 0 && bounds[i])
 		}
 	}
 
