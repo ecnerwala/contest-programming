@@ -9,7 +9,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
-		if ([&]() -> std::optional<int> {
+		auto res = [&]() -> std::optional<int> {
 			{
 				int max_a = *std::max_element(A.begin(), A.end());
 				for (auto b : B) {
@@ -40,7 +40,11 @@ int main() {
 				val[2] += i128(i) * i128(D[i]);
 				tot_D += D[i];
 			}
-		}()) {
+		}();
+		if (res) {
+			for (int i = 0; i < N; i++) {
+				std::cout << (*res)[i]
+			}
 		} else {
 		}
 	}
