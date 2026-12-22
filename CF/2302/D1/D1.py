@@ -32,4 +32,5 @@ for _ in range(read_int()):
     for a in A:
         totA += a
         totA2 += a * a
+    v0 -= totA2 * N - totA
 
