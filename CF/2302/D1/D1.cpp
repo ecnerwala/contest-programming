@@ -10,6 +10,8 @@ int main() {
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
 		if ([&]() -> std::optional<int> {
+			for (auto b : B) {
+			}
 			std::vector<int64_t> C(N-1);
 			C[0] = 0;
 			for (int i = 0; i < N-2; i++) {
