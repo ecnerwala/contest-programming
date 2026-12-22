@@ -15,6 +15,8 @@ int main() {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
