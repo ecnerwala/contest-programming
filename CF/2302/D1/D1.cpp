@@ -55,7 +55,8 @@ int main() {
 			i128 tot_A = 0;
 			i128 tot_A2 = 0;
 			for (int i = 0; i < N; i++) {
-				val[0] -= A[i] * A[i];
+				tot_A += A[i];
+				tot_A2 += i128(A[i]) * i128(A[i]);
 			}
 		}();
 		if (res) {
