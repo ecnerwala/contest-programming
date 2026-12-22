@@ -74,7 +74,8 @@ int main() {
 					if (is_min[v]) continue;
 					non_mins.push({bounds[v][1], v});
 				}
-				while (!non_mins.empty() && non_mins.)
+				while (!non_mins.empty() && non_mins.top().first <= bounds[l][0]) {
+				}
 
 				// Otherwise, we need to take these
 				for (int i = l; i < r; i += 1) {
