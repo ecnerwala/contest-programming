@@ -20,9 +20,14 @@ for _ in range(read_int()):
         v2 += i * i
         totD += d
         totI += i
+    v0 *= N
+    v1 *= N
+    v2 *= N
+    v0 -= 
 
     totA = 0
     totA2 = 0
     for a in A:
         totA += a
         totA2 += a * a
+
