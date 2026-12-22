@@ -86,6 +86,13 @@ int main() {
 					locs[i] = -2;
 				}
 			}();
+
+			if (!good) break;
+		}
+
+		if (good) {
+		} else {
+			std::cout << "NO" << '\n';
 		}
 	}
 
