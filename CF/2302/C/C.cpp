@@ -12,7 +12,6 @@ int main() {
 		// Consider the element N: rooting at N gives the max value.
 		// Guy N is good always.
 		// Everything else is good iff they're good in the max and not on the path from [r, N)
-		// It must look like
 	}
 
 	return 0;
