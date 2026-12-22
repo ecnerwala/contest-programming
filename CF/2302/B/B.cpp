@@ -12,7 +12,7 @@ int main() {
 			int x, h; std::cin >> x >> h;
 			V[i] = x + h;
 		}
-		std::cout << ([&]() -> bool {
+		std::cout << ([&]() -> int {
 			if (V[N-1] <= V[0]) return 0;
 			std::vector<std::pair<int, int>> locs; locs.reserve(N);
 			for (int i = 1; i+1 < N; i++) {
@@ -20,7 +20,7 @@ int main() {
 					locs.push_back()
 				}
 			}
-		}() ? V[N-1] - V[0] << '\n';
+		}() << '\n';
 	}
 
 	return 0;
