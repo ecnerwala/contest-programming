@@ -45,4 +45,5 @@ for _ in range(read_int()):
         print(-1, flush=False)
         continue
 
-    for y in [(rt - v1) // v0, (-rt - v1) // v0]:
+    for y in [rt, -rt]:
+        y -= v1
