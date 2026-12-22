@@ -15,12 +15,12 @@ int main() {
 		std::sort(by_left.begin(), by_left.end(), [&](int i, int j) -> bool {
 			return std::make_pair(bounds[i][0], -bounds[i][1]) < std::make_pair(bounds[j][0], -bounds[j][1]);
 		});
-		std::vector<int> minimals; minimals.reserve(N);
+		std::vector<int> mins; mins.reserve(N);
 		for (int i : by_left) {
-			while (!minimals.empty() && bounds[minimals.back()][1] >= bounds[i][1]) {
+			while (!mins.empty() && bounds[mins.back()][1] >= bounds[i][1]) {
 				bounds.pop_back();
 			}
-			bounds.push_back(i);
+			mins.push_back(i);
 		}
 	}
 
