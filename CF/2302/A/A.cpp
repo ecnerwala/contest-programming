@@ -13,6 +13,9 @@ int main() {
 			pref_o[i+1] = pref_o[i] + (S[i] == 'o');
 		}
 		std::vector<int> suff_l(N+1);
+		for (int i = N-1; i >= 0; i--) {
+			suff_l[i] = suff_l[i+1] + (S[i] == 'l'):
+		}
 	}
 
 	return 0;
