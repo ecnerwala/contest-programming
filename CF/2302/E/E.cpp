@@ -42,8 +42,7 @@ int main() {
 			auto a = edges[0][e];
 			auto b = edges[1][e];
 			if (a == b) continue;
-			if (a > b) {
-			}
+			assert(a[0] == b[1] && a[1] == b[0]);
 		}
 	}
 
