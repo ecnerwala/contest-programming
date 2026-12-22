@@ -18,6 +18,11 @@ int main() {
 		[&](this auto&& self, int cur, int prv) -> void {
 			if (prv == -1) depth[cur] = 0;
 			else depth[cur] = depth[prv] + 1;
+			max_ch[cur] = {depth[cur], -1};
+			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+				self(nxt, cur);
+			}
 		}(0, -1);
 	}
 
