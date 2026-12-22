@@ -17,7 +17,7 @@ int main() {
 			if (V[N-1] - V[0] >= N) return -1;
 			std::vector<int> dp(V[N-1] - V[0] + 1, K+1);
 			dp[0] = 0;
-			for (int i = 1; i < N; i++) {
+			for (int i = 1; i+1 < N; i++) {
 				if (V[0] < V[i] && V[i] <= V[N-1]) {
 					int a = V[i] - V[0];
 					// if we're at state a-1, then we have to pay 1
