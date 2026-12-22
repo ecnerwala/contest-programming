@@ -13,9 +13,9 @@ int main() {
 		std::vector<int64_t> pref(N+1);
 		for (int i = 0; i < N; i++) { pref[i+1] = pref[i] + A[i]; }
 
-		std::vector<int> stk; stk.reserve(N);
+		std::vector<int64_t> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
-			int cur = A[i];
+			int64_t cur = A[i];
 			while (!stk.empty() && stk.back() >= cur) {
 				if (stk.size() == 1) {
 					stk.pop_back();
