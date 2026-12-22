@@ -35,6 +35,8 @@ int main() {
 			if (C[cur] == prv_val) {
 				// must not be a leaf
 			}
+			for (int nxt : adj[cur]) {
+			}
 		}(rt, -1, max_val+1);
 	}
 
