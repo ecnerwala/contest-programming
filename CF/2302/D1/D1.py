@@ -4,10 +4,6 @@ inputs = map(int, sys.stdin.read().split())
 read_int = lambda: next(inputs)
 
 def solve(N, A, B):
-for _ in range(read_int()):
-    N = read_int()
-    A = [read_int() for _ in range(N)]
-    B = [read_int() for _ in range(N-2)]
     C = [0 for _ in range(N-1)]
     for i in range(N-2):
         C[i+1] = C[i] + B[i]
@@ -40,12 +36,14 @@ for _ in range(read_int()):
 
     disc = v1 * v1 - v0 * v2
     if disc < 0:
-        print(-1, flush=False)
-        continue
+        return [-1]
     rt = math.isqrt(disc)
     if rt * rt != disc:
-        print(-1, flush=False)
-        continue
+        return [-1]
 
     for y in [rt, -rt]:
         y -= v1
+for _ in range(read_int()):
+    N = read_int()
+    A = [read_int() for _ in range(N)]
+    B = [read_int() for _ in range(N-2)]
