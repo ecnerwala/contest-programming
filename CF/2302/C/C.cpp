@@ -27,7 +27,8 @@ int main() {
 				if (C[i] == max_val) return i;
 			}
 		}();
-		// If a guy is not the root and not equal to its parent,
+		[&]() -> void {
+		};
 	}
 
 	return 0;
