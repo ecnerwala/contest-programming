@@ -17,8 +17,11 @@ int main() {
 			suff_l[i] = suff_l[i+1] + (S[i] == 'l');
 		}
 
+		int ans = 0;
 		for (int i = 0; i+1 < N; i++) {
 			int cost = (S[i] != 'w') + (suff_l[i+1] == 0);
+			if (cost <= K) {
+			}
 		}
 	}
 
