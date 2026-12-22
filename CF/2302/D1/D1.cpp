@@ -9,7 +9,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
-		std::vector<int> C(N-1);
+		std::vector<int64_t> C(N-1);
 		C[0] = 0;
 		for (int i = 0; i < N-2; i++) {
 			C[i+1] = C[i] + B[i];
@@ -30,6 +30,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			val[0] += i128(D[i]) * i128(D[i]);
 			val[1] += i128(i) * i128(D[i]);
+			val[2] += i128(i) * i128(D[i]);
 			tot_D += D[i];
 		}
 	}
