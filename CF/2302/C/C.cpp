@@ -10,7 +10,8 @@ int main() {
 		std::vector<int> C(N); for (auto& c : C) std::cin >> c;
 
 		// Consider the element N: rooting at N gives the max value.
-		// Each guy is either good
+		// Guy N is good always.
+		// Everything else is good iff they're good in the max not on the path
 	}
 
 	return 0;
