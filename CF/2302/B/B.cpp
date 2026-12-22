@@ -21,6 +21,7 @@ int main() {
 					locs.push_back({V[i] - V[0], i});
 				}
 			}
+			return -1;
 		}() << '\n';
 	}
 
