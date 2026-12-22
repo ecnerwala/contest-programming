@@ -15,6 +15,7 @@ int main() {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
+		std::array<std::vector<int>> locs;
 		std::vector<int> inds;
 		for (int z = 0; z < 2; z++) {
 			std::vector<std::vector<int>> adj(N);
