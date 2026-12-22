@@ -43,9 +43,10 @@ int main() {
 		}();
 		if (res) {
 			for (int i = 0; i < N; i++) {
-				std::cout << (*res)[i]
+				std::cout << (*res)[i] << " \n"[i+1==N];
 			}
 		} else {
+			std::cout << -1 << '\n';
 		}
 	}
 
