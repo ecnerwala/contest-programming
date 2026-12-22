@@ -78,7 +78,7 @@ int main() {
 
 				if (non_mins.empty()) {
 					good = false;
-					break;
+					return;
 				}
 
 				// Otherwise, we need to take these
@@ -86,6 +86,8 @@ int main() {
 					locs[i] = -2;
 				}
 			}();
+
+			if (!good) break;
 		}
 	}
 
