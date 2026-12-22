@@ -8,6 +8,12 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		std::vector<int> C(N); for (auto& c : C) std::cin >> c;
+		std::vector<std::vector<int>> adj(N);
+		for (int e = 0; e < N-1; e++) {
+			int u, v; std::cin >> u >> v; u--, v--;
+			adj[u].push_back(v);
+			adj[v].push_back(u);
+		}
 
 		// Consider the element N: rooting at N gives the max value.
 		// Guy N is good always.
