@@ -43,6 +43,7 @@ int main() {
 					if (bounds[mins[i+2]][0] <= bounds[mins[i]][1]) {
 						// link them
 						for (int j = l; j < i; j++) {
+							int x = bounds[mins[j]][1];
 						}
 						return;
 					}
