@@ -7,7 +7,7 @@
 PROBLEM_NAME := D1
 DEBUG := true
 ALLOW_FAILS := false
-LANG := cpp
+LANG := python
 RUN_TARGET := __run_default
 
 # Local config overrides (e.g. from a layered .template); optional.
