@@ -14,7 +14,7 @@ int main() {
 			adj[v].push_back({u, 1});
 		}
 		[&](this auto&& self, int cur, int prv) -> void {
-		}();
+		}(0, -1);
 	}
 
 	return 0;
