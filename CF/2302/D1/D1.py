@@ -2,14 +2,14 @@ import sys
 inputs = map(int, sys.stdin.read().split())
 read_int = lambda: next(inputs)
 for _ in range(read_int()):
-    n = read_int()
-    A = [read_int() for _ in range(n)]
-    B = [read_int() for _ in range(n-2)]
-    C = [0 for _ in range(n-1)]
-    for i in range(n-2):
+    N = read_int()
+    A = [read_int() for _ in range(N)]
+    B = [read_int() for _ in range(N-2)]
+    C = [0 for _ in range(N-1)]
+    for i in range(N-2):
         C[i+1] = C[i] + B[i]
-    D = [0 for _ in range(n)]
-    for i in range(n-1):
+    D = [0 for _ in range(N)]
+    for i in range(N-1):
         D[i+1] = D[i] + C[i]
 
     v0, v1, v2 = 0, 0, 0
@@ -23,7 +23,9 @@ for _ in range(read_int()):
     v0 *= N
     v1 *= N
     v2 *= N
-    v0 -= 
+    v0 -= totD * totD
+    v1 -= totD * totI
+    v2 -= totI * totI
 
     totA = 0
     totA2 = 0
