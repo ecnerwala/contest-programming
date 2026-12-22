@@ -20,7 +20,7 @@ int main() {
 			D[i+1] = D[i] + C[i];
 		}
 		// We want {D[i] + x + y * i} = {A}
-		// Compute the variance: Var[S] = N * sum(s_i ^2)
+		// Compute the variance: Var[S] = N * sum(s_i^2)
 	}
 
 	return 0;
