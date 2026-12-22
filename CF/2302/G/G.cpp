@@ -17,6 +17,7 @@ int main() {
 		std::vector<std::pair<int, int>> max_ch(N);
 		[&](this auto&& self, int cur, int prv) -> void {
 			if (prv == -1) depth[cur] = 0;
+			else depth[cur] = depth[prv] + 1;
 		}(0, -1);
 	}
 
