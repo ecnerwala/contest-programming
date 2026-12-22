@@ -10,6 +10,7 @@ int main() {
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
 
+		std::vector<int> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
 		}
 	}
