@@ -27,6 +27,7 @@ int main() {
 			for (int i = 0; i < N-1; i++) {
 				D[i+1] = D[i] + C[i];
 			}
+			// x = A[0], y = A[1]-A[0]
 			// We want {D[i] + x + y * i} = {A}
 			// Compute the variance: Var[S] = sum(s_i^2) / N - (sum(s_i))^2 / N^2 ~ N * sum(s_i^2) - sum(s_i)^2
 			// Var[D] = N * sum((D[i] + x + y * i)^2) - sum(D[i] + x + y * i)^2
@@ -38,7 +39,7 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				val[0] += i128(D[i]) * i128(D[i]);
 				val[1] += i128(i) * i128(D[i]);
-				val[2] += i128(i) * i128(D[i]);
+				val[2] += i128(i) * i128(i);
 				tot_D += D[i];
 			}
 		}();
