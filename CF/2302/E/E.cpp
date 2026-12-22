@@ -33,7 +33,10 @@ int main() {
 				}
 			}
 			assert(int(q.size()) == N);
-			rank[i].resize(N);
+			rank[z].resize(N);
+			for (int i = 0; i < N; i++) {
+				rank[z][q[i]] = i;
+			}
 		}
 	}
 
