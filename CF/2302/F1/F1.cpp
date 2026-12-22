@@ -33,7 +33,7 @@ int main() {
 				if (!((r - l) & 1)) {
 				}
 				if ((r - l) & 1) {
-					for (int i = l; i < r; i += 2) {
+					for (int i = l; i+2 < r; i += 2) {
 						if (bounds[mins[i+2]][0] <= bounds[mins[i]][1]) {
 							// link them
 						}
