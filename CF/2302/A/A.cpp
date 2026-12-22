@@ -23,6 +23,7 @@ int main() {
 			if (cost <= K) {
 			}
 		}
+		std::cout << ans << '\n';
 	}
 
 	return 0;
