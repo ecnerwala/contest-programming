@@ -49,7 +49,11 @@ int main() {
 				if (nxt == max_ch[cur].second) continue;
 				std::vector<std::array<std::array<int, 2>, 2>> nv(max_ch[nxt].first - depth[cur] + 1);
 				self(nxt, cur, nv, depth[cur]);
-				for (int i = depth[nxt]; i <= max_ch[nxt].first; i++) {
+				for (int z = 0; z < 2; z++) {
+					for (int nz = 0; nz < 2; nz++) {
+						for (int i = depth[nxt]; i <= max_ch[nxt].first; i++) {
+						}
+					}
 				}
 			}
 		}(0, -1, dp_root, 0);
