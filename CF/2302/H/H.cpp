@@ -30,8 +30,8 @@ int main() {
 				cur += stk.back().first; stk.pop_back();
 				// cur should decrease
 			}
-			vals[i] = cur;
-			stk.push_back(i);
+			vals[i] = {cur, i};
+			stk.push_back(vals[i]);
 		}
 	}
 
