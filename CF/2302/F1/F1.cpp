@@ -7,7 +7,8 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N; std::cin >> N;
-		std::vector<std::array<int, 2>> V(N);
+		std::vector<std::array<int, 2>> bounds(N);
+		for (auto& [l, r] : bounds) std::cin >> l >> r;
 	}
 
 	return 0;
