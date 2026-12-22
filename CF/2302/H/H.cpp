@@ -15,6 +15,8 @@ int main() {
 
 		auto remove = [&](int64_t v) -> void {
 		};
+		auto insert = [&](int64_t v) -> void {
+		};
 
 		std::vector<int64_t> stk; stk.reserve(N);
 		for (int i = N-1; i >= 0; i--) {
