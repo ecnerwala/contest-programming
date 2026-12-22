@@ -27,6 +27,7 @@ int main() {
 			for (int it = 0; it < int(q.size()); it++) {
 				int i = q[it];
 				for (int j : adj[i]) {
+					if (!--in_deg[j]) q.push_back(j);
 				}
 			}
 			assert(int(q.size()) == N);
