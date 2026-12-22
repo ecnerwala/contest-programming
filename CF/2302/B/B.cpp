@@ -14,7 +14,7 @@ int main() {
 		}
 		std::cout << ([&]() -> int {
 			if (V[N-1] <= V[0]) return 0;
-			if (V[N-1] - V[0] >= N) return false;
+			if (V[N-1] - V[0] >= N-K) return false;
 			std::vector<std::pair<int, int>> locs; locs.reserve(N);
 			for (int i = 1; i+1 < N; i++) {
 				if (V[0] < V[i] && V[i] < V[N-1]) {
