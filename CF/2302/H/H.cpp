@@ -351,6 +351,7 @@ int main() {
 		for (int i = N-1; i >= 0; i--) {
 			if (i == 0) {
 				std::cout << 0 << '\n';
+				break;
 			}
 			while (it != removes.end() && it->second == i) {
 				int v = idx[it->first];
