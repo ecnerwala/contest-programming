@@ -32,6 +32,8 @@ int main() {
 		std::vector<int> A(N);
 		bool good = true;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
+			if (C[cur] == prv_val) {
+			}
 		}(rt, -1, max_val+1);
 	}
 
