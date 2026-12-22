@@ -337,10 +337,10 @@ int main() {
 
 		wala::seg_tree::in_order_layout layout(N);
 		struct seg_node {
-			int64_t v;
-			bool flip;
+			int64_t v = 0;
+			bool flip = false;
 		};
-		std::vector<seg_node> seg(layout.N * 2, {0, false});
+		std::vector<seg_node> seg(layout.N * 2);
 		auto update_node = [&](wala::seg_tree::point a) -> void {
 			assert(a < layout.N);
 		};
