@@ -368,6 +368,8 @@ int main() {
 			int64_t a = seg[1].v - pref[i];
 			a *= 2;
 			a += (seg[1].flip ? -1 : +1);
+			if (a > 0) {
+			}
 		}
 	}
 
