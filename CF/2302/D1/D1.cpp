@@ -10,9 +10,11 @@ int main() {
 		std::vector<int> A(N); for (auto& a : A) std::cin >> a;
 		std::vector<int> B(N-2); for (auto& b : B) std::cin >> b;
 		if ([&]() -> std::optional<int> {
-			int max_a = *std::max_element(A.begin(), A.end());
-			for (auto b : B) {
-				if (b >= 2 * max_a)
+			{
+				int max_a = *std::max_element(A.begin(), A.end());
+				for (auto b : B) {
+					if (b >= 2 * max_a)
+				}
 			}
 			std::vector<int64_t> C(N-1);
 			C[0] = 0;
