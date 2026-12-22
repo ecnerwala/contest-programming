@@ -21,6 +21,7 @@ int main() {
 				if (V[0] < V[i] && V[i] <= V[N-1]) {
 					int a = V[i] - V[0];
 					// if we're at state a-1, then we have to pay 1
+					dp[a] = std::min(dp[a], dp[a-1]);
 					dp[a-1]++;
 				}
 			}
