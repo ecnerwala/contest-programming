@@ -46,6 +46,9 @@ int main() {
 			assert(a[0] == b[1] && a[1] == b[0]);
 			ops.push_back({{rank[0][a[0]], rank[1][a[1]]}, a});
 		}
+		std::sort(ops.begin(), ops.end());
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
