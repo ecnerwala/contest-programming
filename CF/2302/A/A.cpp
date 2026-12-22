@@ -17,7 +17,7 @@ int main() {
 			suff_l[i] = suff_l[i+1] + (S[i] == 'l');
 		}
 
-		for (int i = 0; i < N; i++) {
+		for (int i = 0; i+1 < N; i++) {
 
 		}
 	}
