@@ -15,7 +15,7 @@ int main() {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
-		std::array<std::vector<int>, 2> locs;
+		std::array<std::vector<int>, 2> rank;
 		std::array<std::vector<int>> locs;
 		std::vector<int> inds;
 		for (int z = 0; z < 2; z++) {
