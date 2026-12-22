@@ -9,7 +9,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> C(N); for (auto& c : C) std::cin >> c;
 
-		// Consider the max element: rooting at the max gives the max value.
+		// Consider the element N: rooting at the max gives the max value.
 	}
 
 	return 0;
