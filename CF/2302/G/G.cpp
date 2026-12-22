@@ -33,7 +33,7 @@ int main() {
 			{
 				bool d = false;
 				for (auto [nxt, nd] : adj[cur]) {
-					if (nxt == max_ch[cur])
+					if (nxt == max_ch[cur].second) d = nd;
 				}
 			}
 			for (auto [nxt, d] : adj[cur]) {
