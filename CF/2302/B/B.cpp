@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, K; std::cin >> N >> K;
+		std::vector<int64_t> V(N);
 	}
 
 	return 0;
