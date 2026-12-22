@@ -13,6 +13,9 @@ int main() {
 			V[i] = x + h;
 		}
 		std::vector<std::pair<int, int>> locs; locs.reserve(N);
+		for (int i = 1; i+1 < N; i++) {
+			if (lo)
+		}
 	}
 
 	return 0;
