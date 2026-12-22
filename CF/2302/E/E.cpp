@@ -43,6 +43,7 @@ int main() {
 			auto b = edges[1][e];
 			if (a == b) continue;
 			assert(a[0] == b[1] && a[1] == b[0]);
+			rank[a[0]]
 		}
 	}
 
