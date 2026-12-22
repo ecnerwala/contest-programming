@@ -15,9 +15,6 @@ int main() {
 				std::cin >> x >> y; x--, y--;
 			}
 		}
-		std::vector<std::vector<int>> adj(N);
-		[&]() -> void {
-		};
 	}
 
 	return 0;
