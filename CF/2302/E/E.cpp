@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, M; std::cin >> N >> M;
+		// We kinda just want to bubble sort?
 	}
 
 	return 0;
