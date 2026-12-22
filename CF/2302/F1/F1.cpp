@@ -86,8 +86,6 @@ int main() {
 					locs[i] = -2;
 				}
 			}();
-
-			if (!good) break;
 		}
 	}
 
