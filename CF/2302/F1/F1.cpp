@@ -44,6 +44,8 @@ int main() {
 						// link them
 						for (int j = l; j < i; j++) {
 							int x = bounds[mins[j]][1];
+							locs[mins[j]] = x;
+							locs[mins[j+1]] = x;
 						}
 						return;
 					}
