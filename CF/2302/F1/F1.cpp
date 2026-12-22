@@ -87,7 +87,7 @@ int main() {
 				}
 
 				{
-					int k = non_mins.top().second;
+					int k = non_mins.top().second; non_mins.pop();
 					assert(bounds[k][1] >= bounds[l][0]);
 					for (int i = l; true; i += 1) {
 						assert(i < r);
