@@ -357,6 +357,9 @@ int main() {
 					a.for_parents_up(update_node);
 				}
 			}
+			{
+				int v = idx[i];
+			}
 		}
 	}
 
