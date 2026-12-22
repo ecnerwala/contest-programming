@@ -92,6 +92,7 @@ int main() {
 					for (int i = l; true; i += 1) {
 						assert(i < r);
 						if (std::max(bounds[i][0], bounds[k][0]) <= std::min(bounds[i][1], bounds[k][1])) {
+							int x = std::min(bounds[i][1], bounds[k][1]);
 							return;
 						}
 						ans[i] = -2;
