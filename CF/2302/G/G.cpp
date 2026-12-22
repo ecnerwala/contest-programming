@@ -27,7 +27,7 @@ int main() {
 		}(0, -1);
 
 		[&](this auto&& self, int cur, int prv) -> void {
-			for (int nxt : adj[cur]) {
+			for (auto [nxt, d] : adj[cur]) {
 				if (nxt == prv) continue;
 			}
 		}(0, -1);
