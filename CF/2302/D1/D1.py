@@ -43,6 +43,7 @@ def solve(N, A, B):
         return [-1]
 
     for y in [rt, -rt]:
+        print(rt)
         y -= v1
         if y % v0 != 0:
             continue
