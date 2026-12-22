@@ -33,11 +33,6 @@ int main() {
 			r = l+1;
 			while (r < int(mins.size()) && bounds[mins[r]][0] <= bounds[mins[r-1]][1]) r++;
 
-			for (; it != by_left.end() && bounds[*it][0] <= bounds[mins[r-1]][1]; ++it) {
-				int v = *it;
-				if (is_min[v]) continue;
-			}
-
 
 			[&]() -> void {
 				if (!((r - l) & 1)) {
@@ -71,6 +66,11 @@ int main() {
 						return;
 					}
 				}
+
+			for (; it != by_left.end() && bounds[*it][0] <= bounds[mins[r-1]][1]; ++it) {
+				int v = *it;
+				if (is_min[v]) continue;
+			}
 
 				// Otherwise, we need to take these
 				for (int i = l; i < r; i += 1) {
