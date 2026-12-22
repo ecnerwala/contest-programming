@@ -41,9 +41,9 @@ def solve(N, A, B):
     rt = math.isqrt(disc)
     if rt * rt != disc:
         return [-1]
+    print(rt)
 
     for y in [rt, -rt]:
-        print(rt)
         y -= v1
         if y % v0 != 0:
             continue
