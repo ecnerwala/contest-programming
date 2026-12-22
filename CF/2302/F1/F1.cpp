@@ -33,7 +33,8 @@ int main() {
 			r = l+1;
 			while (r < int(mins.size()) && bounds[mins[r]][0] <= bounds[mins[r-1]][1]) r++;
 
-			while (it != by_left.end() && bounds[*it][0] <= bounds[mins[r-1]][1]) {
+			for (; it != by_left.end() && bounds[*it][0] <= bounds[mins[r-1]][1]; ++it) {
+				int v = *it;
 			}
 
 
