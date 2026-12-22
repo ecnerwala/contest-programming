@@ -8,6 +8,8 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		std::vector<int> C(N); for (auto& c : C) std::cin >> c;
+
+		// Consider the max element: rooting at the max gives the
 	}
 
 	return 0;
