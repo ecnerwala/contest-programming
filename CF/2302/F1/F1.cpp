@@ -95,7 +95,7 @@ int main() {
 							{
 								int x = std::min(bounds[mins[i]][1], bounds[k][1]);
 								locs.push_back(x);
-								ans[i] = 
+								ans[i] = 0;
 							}
 							return;
 						}
