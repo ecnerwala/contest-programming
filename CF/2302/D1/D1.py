@@ -52,6 +52,7 @@ def solve(N, A, B):
         y //= v0
         x = min(A) - min((d + i * y for i, d in enumerate(D)))
         cnd = [d + x + i * y for i, d in enumerate(D)]
+        print(cnd)
         if sorted(cnd) != sorted(A):
             continue
         return cnd
