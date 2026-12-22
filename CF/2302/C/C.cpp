@@ -33,7 +33,8 @@ int main() {
 		bool good = true;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			if (C[cur] == prv_val) {
-			}
+			} else if (C[cur] + 1 == prv_val) {
+			} else assert(false);
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
 				self(nxt, cur)
