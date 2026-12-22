@@ -8,6 +8,8 @@ int main() {
 	while (T--) {
 		int N, M; std::cin >> N >> M;
 		// We kinda just want to bubble sort?
+		[&]() -> void {
+		};
 		std::vector<std::vector<int>> adj(N);
 	}
 
