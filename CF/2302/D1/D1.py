@@ -47,7 +47,7 @@ def solve(N, A, B):
             continue
         y //= v0
         cnd = [d + i * y for i, d in enumerate(D)]
-        x = min(A) - min(*cnd)
+        x = min(A) - min(cnd)
         cnd = [d + x + i * y for i, d in enumerate(D)]
     return [-1]
 
