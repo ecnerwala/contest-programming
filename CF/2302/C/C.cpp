@@ -29,6 +29,8 @@ int main() {
 		}();
 		int hi = N-1;
 		int lo = 0;
+		std::vector<int> A(N);
+		bool good = true;
 		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 		}(rt, -1, max_val+1);
 	}
