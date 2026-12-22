@@ -24,6 +24,7 @@ int main() {
 		}
 
 		std::vector<int> locs(N, -1);
+
 		for (int l = 0, r = 0; l < int(mins.size()); l = r) {
 			r = l+1;
 			while (r < int(mins.size()) && bounds[mins[r]][0] <= bounds[mins[r-1]][1]) r++;
