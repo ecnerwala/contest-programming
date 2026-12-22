@@ -341,7 +341,7 @@ int main() {
 			bool flip;
 		};
 		auto update_node = [&](wala::seg_tree::point a) -> void {
-			if (a >= layout.N) {
+			if (a < layout.N) {
 			}
 		};
 
