@@ -28,6 +28,9 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			hub[i] = A[i] * min_hub;
 		}
+		for (int i = 0; i < N; i++) {
+			hub[i+1] = std::min(hub[i+1], hub[i]);
+		}
 	}
 
 	return 0;
