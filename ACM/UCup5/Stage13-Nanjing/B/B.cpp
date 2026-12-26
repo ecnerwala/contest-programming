@@ -34,6 +34,12 @@ int main() {
 				hub[j] = std::min(hub[j], hub[i]);
 			}
 		}
+		for (int z = 0; z < 2; z++) {
+			for (int i = N-1; i >= 0; i--) {
+				int j = (i+1)%N;
+				hub[j] = std::min(hub[j], hub[i]);
+			}
+		}
 	}
 
 	return 0;
