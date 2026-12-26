@@ -83,6 +83,7 @@ int main() {
 			std::sort(c.begin(), c.end());
 		}
 
+		int ans = 0;
 		for (int cur = 0; cur < N; cur++) {
 			int mi = 0, ma = V;
 			while (ma - mi > 1) {
