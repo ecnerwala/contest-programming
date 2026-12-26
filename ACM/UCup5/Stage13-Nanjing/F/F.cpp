@@ -34,7 +34,7 @@ int main() {
 							int64_t g1 = (n1 - c126) / 3;
 							cnd += g1 * 1000 + c126 * 1500;
 							if (3 * (g1 + 1) <= n1) {
-								cnd += std::max(1000 - (c126 - (n1 - 3 * (g1 + 1))) * 750, int64_t(0);
+								cnd += std::max(1000 - (c126 - (n1 - 3 * (g1 + 1))) * 750, int64_t(0));
 							}
 						}
 						ans = std::max(ans, cnd);
