@@ -113,6 +113,7 @@ int main() {
 				ans = std::max(ans, cnt);
 			}
 		}
+		std::cout << ans << '\n';
 	}
 
 	return 0;
