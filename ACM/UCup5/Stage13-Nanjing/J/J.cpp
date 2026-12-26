@@ -26,6 +26,7 @@ int main() {
 		[&](this auto&& self, int cur, int prv) -> int {
 			int sz = 1;
 			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
 			}
 		};
 
