@@ -85,7 +85,7 @@ int main() {
 						circ = ~circ;
 						w = -1;
 					}
-					circs[cur].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md - d));
+					circs[cur].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md + d));
 				}
 			}
 		}
