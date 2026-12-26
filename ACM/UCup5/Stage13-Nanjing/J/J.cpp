@@ -95,6 +95,7 @@ int main() {
 				if (cnt >= K) mi = md;
 				else ma = md;
 			}
+			int cnt = 0;
 			for (auto [circ, d] : rts[cur]) {
 				int w = 1;
 				if (circ < 0) {
