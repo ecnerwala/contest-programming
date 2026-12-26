@@ -15,6 +15,10 @@ int main() {
 			int p; std::cin >> p; p--;
 			min_hub = std::min(min_hub, A[p]);
 		}
+
+		std::vector<int> cost(N);
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
