@@ -24,10 +24,12 @@ int main() {
 
 		std::vector<int> weight(N);
 		[&](this auto&& self, int cur, int prv) -> int {
+			int w = 0;
 			int sz = 1;
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
-				self(nxt, cur);
+				int ch = self(nxt, cur);
+				w ^= ch;
 			}
 			return sz;
 		}(0, -1);
