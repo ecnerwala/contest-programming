@@ -369,6 +369,10 @@ int main() {
 		std::vector<int> dp_up(N);
 		dp_up[0] = -1;
 		[&](this auto&& self, int cur, int prv) -> void {
+			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+				dp_down[cur];
+			}
 		}(0, -1);
 	}
 
