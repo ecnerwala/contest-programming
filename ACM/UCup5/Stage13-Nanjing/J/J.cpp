@@ -27,6 +27,7 @@ int main() {
 		while ((1 << bit) < 2 * N) bit++;
 		assert((1 << bit) >= 2 * N);
 		for (; bit >= 0; bit--) {
+			// max_rad += (1 << bit)
 		}
 	}
 
