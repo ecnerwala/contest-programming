@@ -16,9 +16,10 @@ int main() {
 			adj[e].push_back(u);
 			adj[e].push_back(v);
 		}
-		std::vector<std::vector<int>> centers;
+		std::vector<std::vector<int>> centers(2*N-1);
 		for (int m = 0; m < M; m++) {
 			int x, r; std::cin >> x >> r; x--;
+			cneters[]
 		}
 	}
 
