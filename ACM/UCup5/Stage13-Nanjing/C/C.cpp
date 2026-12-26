@@ -7,7 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, M, K; std::cin >> N >> M >> K;
-		int msk = 0;
+		std::array<int, 5> cnt; cnt.fill(0);
 		for (int k = 0; k < K; k++) {
 			int x, y, h; std::cin >> x >> y >> h;
 			assert(h >= N + M - 2);
