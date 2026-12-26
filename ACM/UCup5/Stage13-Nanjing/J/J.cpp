@@ -79,6 +79,8 @@ int main() {
 			int mi = 0, ma = V;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
+				for (int nxt : adj[cur]) {
+				}
 			}
 		}
 	}
