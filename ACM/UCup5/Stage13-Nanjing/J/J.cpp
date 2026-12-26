@@ -33,6 +33,7 @@ int main() {
 				sz += ch;
 			}
 			w ^= sz;
+			assert(w);
 			weight[cur] = 31 - __builtin_clz(w);
 			return sz;
 		}(0, -1);
