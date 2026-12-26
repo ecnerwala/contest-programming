@@ -80,7 +80,6 @@ int main() {
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
 			}
-			int cnd = max_rad[cur] + (1 << bit);
 		}
 	}
 
