@@ -108,7 +108,7 @@ int main() {
 			kactl::LineContainer lc;
 			int64_t p = 0;
 			for (int i = 0; i < N; i++) {
-				lc.add(A[i], 0);
+				lc.add(A[i], p);
 				p += A[i] * A[(i+1)%N];
 			}
 			for (int i = 0; i < N; i++) {
