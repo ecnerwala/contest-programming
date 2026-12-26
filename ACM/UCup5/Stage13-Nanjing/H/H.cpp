@@ -367,7 +367,8 @@ int main() {
 			}
 		}(0, -1);
 		std::vector<int> dp_up(N);
-		[&]
+		[&](this auto&& self, int cur, int prv) -> void {
+		};
 	}
 
 	return 0;
