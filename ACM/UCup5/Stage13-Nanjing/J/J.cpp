@@ -45,7 +45,7 @@ int main() {
 
 		int nxt_circ = 0;
 
-		for (int center = 0; center < N; center++) {
+		for (int center = 0; center < V; center++) {
 			int w = weight[center];
 			int center_circ = nxt_circ++;
 			if (center < N) {
