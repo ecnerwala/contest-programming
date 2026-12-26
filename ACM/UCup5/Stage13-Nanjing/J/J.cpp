@@ -57,6 +57,7 @@ int main() {
 			rts[center].push_back({center_circ, 0});
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
+				assert(weight[sub_rt] != w);
 				int sub_rt_circ = nxt_circ++;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
 					rts[cur].push_back({center_circ, d});
@@ -74,6 +75,7 @@ int main() {
 					for (int nxt : adj[cur]) {
 						if (nxt == prv) continue;
 						if (weight[nxt] > w) continue;
+						assert(weight[nxt] != w);
 						self(nxt, cur, d+1);
 					}
 				}(sub_rt, center, 1);
