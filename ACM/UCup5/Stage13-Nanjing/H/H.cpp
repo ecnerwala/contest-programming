@@ -403,7 +403,7 @@ int main() {
 
 		std::vector<num> ways_subtree(N+1);
 		for (int i = 0; i <= K; i++) {
-			ways_subtree[i] = ; // ways for all i of these to be chosen, and K-2-i
+			ways_subtree[i] = ; // ways for all i of these to be chosen, and K-i
 		}
 
 		num ans = 0;
