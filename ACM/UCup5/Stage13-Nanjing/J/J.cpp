@@ -62,6 +62,11 @@ int main() {
 							circs[sub_rt_circ].push_back(r - d);
 						}
 					}
+					for (int nxt : adj[cur]) {
+						if (nxt == prv) continue;
+						if (weight[nxt] >= w) continue;
+						self(nxt, cur);
+					}
 				}(sub_rt, center, 1);
 			}
 		}
