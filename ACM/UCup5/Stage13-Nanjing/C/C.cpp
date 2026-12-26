@@ -25,7 +25,7 @@ int main() {
 					vals.push_back(cnt[a*2+b]);
 				}
 			}
-			int r = std::max_element(vals.begin(), vals.end());
+			int r = *std::max_element(vals.begin(), vals.end());
 			int ans = 0;
 			for (auto& v : vals) ans += v - r;
 			std::cout << ans << '\n';
