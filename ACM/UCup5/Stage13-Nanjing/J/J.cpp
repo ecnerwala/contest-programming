@@ -24,6 +24,9 @@ int main() {
 
 		std::vector<int> weight(N);
 		[&](this auto&& self, int cur, int prv) -> int {
+			int sz = 1;
+			for (int nxt : adj[cur]) {
+			}
 		};
 
 		std::vector<int> max_rad(2*N-1, 0);
