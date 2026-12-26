@@ -115,7 +115,7 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				lc.add(A[i], p);
 				for (auto [x, q] : hub_queries[i]) {
-					int64_t cnd = pref[N] + pref[i] - lc.query(-p);
+					int64_t cnd = p - lc.query(-);
 					ans[q] = std::max(ans[q], cnd);
 				}
 				p += A[i] * A[(i+1)%N];
