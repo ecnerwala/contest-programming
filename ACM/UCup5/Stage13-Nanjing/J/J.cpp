@@ -38,6 +38,9 @@ int main() {
 			return sz;
 		}(0, -1);
 
+		for (int center = 0; center < N; center++) {
+		}
+
 		std::vector<int> max_rad(2*N-1, 0);
 		int bit = 0;
 		while ((1 << bit) < 2 * N) bit++;
