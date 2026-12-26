@@ -82,6 +82,7 @@ int main() {
 		for (; bit >= 0; bit--) {
 			// max_rad += (1 << bit)
 			for (int i = 0; i < N; i++) {
+				int cnd = max_rad[i];
 			}
 		}
 	}
