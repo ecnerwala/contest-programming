@@ -406,7 +406,7 @@ int main() {
 			// probability of the chosen ones to be these i and K-i from N-i-2
 			ways_subtree[i] = fact[K] * ifact[K-i] * fact[N-2-i] * ifact[N-1] * num(N-1-K);
 			//ways_subtree[i] = fact[K] * ifact[i] * fact[N-i-2] * ifact[N-2-K] * ifact[N-1] * fact[N-1-K];
-			std::cerr << i << ' ' << ways_subtree[i] * (fact[N-1] * ifact[N-1-K] * ifact[K]) << '\n';
+			//std::cerr << i << ' ' << ways_subtree[i] * (fact[N-1] * ifact[N-1-K] * ifact[K]) << '\n';
 		}
 
 		num ans = 0;
@@ -416,7 +416,7 @@ int main() {
 				if (nxt == prv) continue;
 				int ch = self(nxt, cur);
 				sz += ch + 1;
-				std::cerr << cur << ' ' << nxt << ' ' << ch << ' ' << dp_down[nxt] << ' ' << dp_up[nxt] << '\n';
+				//std::cerr << cur << ' ' << nxt << ' ' << ch << ' ' << dp_down[nxt] << ' ' << dp_up[nxt] << '\n';
 				ans += ways_subtree[N-2-ch] * dp_up[nxt];
 				ans += ways_subtree[ch] * dp_down[nxt];
 			}
