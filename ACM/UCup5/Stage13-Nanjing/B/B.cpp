@@ -22,6 +22,7 @@ int main() {
 			cost[i] = A[i] * A[(i+1)%N];
 			pref[i+1] = pref[i] + cost[i];
 		}
+
 		std::vector<int64_t> hub(N);
 		for (int i = 0; i < N; i++) {
 		}
