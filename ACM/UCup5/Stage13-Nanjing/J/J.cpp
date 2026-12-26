@@ -39,7 +39,9 @@ int main() {
 		}(0, -1);
 
 		for (int center = 0; center < N; center++) {
+			int w = weight[center];
 			for (int sub_rt : adj[center]) {
+				if (weight[sub_rt] >= w) continue;
 			}
 		}
 
