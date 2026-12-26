@@ -10,7 +10,7 @@ int main() {
 		int msk = 0;
 		for (int k = 0; k < K; k++) {
 			int x, y, h; std::cin >> x >> y >> h;
-			assert(h >= N + M -2);
+			assert(h >= N + M - 2);
 		}
 	}
 
