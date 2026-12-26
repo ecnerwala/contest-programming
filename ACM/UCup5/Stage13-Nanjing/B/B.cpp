@@ -118,6 +118,7 @@ int main() {
 					int64_t cnd = pref[N] + pref[i] - lc.query(-x);
 					ans[q] = std::max(ans[q], cnd);
 				}
+				p += A[i] * A[(i+1)%N];
 			}
 		}
 		for (int q = 0; q < Q; q++) {
