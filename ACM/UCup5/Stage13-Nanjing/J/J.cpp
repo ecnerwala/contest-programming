@@ -20,8 +20,6 @@ int main() {
 		for (int m = 0; m < M; m++) {
 			int x, r; std::cin >> x >> r; x--;
 		}
-		for (int q = 0; q < Q; q++) {
-		}
 	}
 
 	return 0;
