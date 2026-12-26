@@ -34,7 +34,6 @@ struct LineContainer : multiset<Line, less<>> {
 		return l.k * x + l.m;
 	}
 };
-
 }
 
 int main() {
