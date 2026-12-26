@@ -8,6 +8,9 @@ int main() {
 	while (T--) {
 		int N, M, K; std::cin >> N >> M >> K;
 		assert(1 <= K && K <= M);
+		for (int e = 0; e < N-1; e++) {
+			int u, v; std::cin >> u >> v;
+		}
 	}
 
 	return 0;
