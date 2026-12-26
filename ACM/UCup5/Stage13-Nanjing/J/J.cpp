@@ -82,6 +82,7 @@ int main() {
 				for (auto [circ, d] : rts[cur]) {
 					if (circ < 0) {
 						circ = ~circ;
+					} else {
 					}
 				}
 			}
