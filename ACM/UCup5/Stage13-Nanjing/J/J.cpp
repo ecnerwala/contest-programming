@@ -101,7 +101,7 @@ int main() {
 				else ma = md;
 			}
 			std::cerr << cur << ' ' << mi << '\n';
-			{
+			if (mi > 0) {
 				int cnt = 0;
 				for (auto [circ, d] : rts[cur]) {
 					int w = 1;
