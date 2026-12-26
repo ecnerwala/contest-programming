@@ -112,6 +112,8 @@ int main() {
 			}
 			for (int i = 0; i < N; i++) {
 				lc.add(A[i], -(pref[N] + pref[i]));
+				for (auto [x, q] : hub_queries[i]) {
+				}
 			}
 		}
 		for (int q = 0; q < Q; q++) {
