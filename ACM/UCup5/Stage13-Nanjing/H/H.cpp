@@ -396,6 +396,8 @@ int main() {
 			int sz = 0;
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
+				int ch = self(nxt, cur);
+				sz += ch;
 				dp_down[nxt];
 				dp_up[nxt];
 			}
