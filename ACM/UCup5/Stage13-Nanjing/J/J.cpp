@@ -19,7 +19,7 @@ int main() {
 		std::vector<std::vector<int>> centers(2*N-1);
 		for (int m = 0; m < M; m++) {
 			int x, r; std::cin >> x >> r; x--;
-			cneters[]
+			centers[x].push_back(r);
 		}
 	}
 
