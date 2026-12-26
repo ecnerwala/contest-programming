@@ -8,6 +8,10 @@ int main() {
 	while (T--) {
 		std::array<int, 7> A; A.fill(0);
 		for (int i = 1; i <= 6; i++) std::cin >> A[i];
+		for (int c1 = 0; c1 <= 2 && c1 <= A[1]; c1++) {
+			for (int c5 = 0; c5 <= 2 && c5 <= A[5]; c5++) {
+			}
+		}
 	}
 
 	return 0;
