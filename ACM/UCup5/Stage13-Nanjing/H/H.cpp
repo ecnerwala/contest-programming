@@ -405,8 +405,8 @@ int main() {
 		for (int i = 0; i <= K; i++) {
 			// probability of the chosen ones to be these i and K-i from N-i-2
 			num w = fact[K] * ifact[K-i];
-			w * w * ifact[i] * fact[N-2-i] * ifavt[N-1] * num(N-1-K);
-			ways_subtree[i] = fact[K] * ifact[i] * fact[N-i-2] * ifact[N-2-K] * ifact[N-1] * fact[N-1-K];
+			ways_subtree[i] = w * w * ifact[i] * fact[N-2-i] * ifavt[N-1] * num(N-1-K);
+			//ways_subtree[i] = fact[K] * ifact[i] * fact[N-i-2] * ifact[N-2-K] * ifact[N-1] * fact[N-1-K];
 			std::cerr << i << ' ' << ways_subtree[i] * (fact[N-1] * ifact[N-1-K] * ifact[K]) << '\n';
 		}
 
