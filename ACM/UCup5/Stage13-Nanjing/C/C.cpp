@@ -27,7 +27,7 @@ int main() {
 			}
 			int r = *std::max_element(vals.begin(), vals.end());
 			int ans = 0;
-			for (auto& v : vals) ans += v - r;
+			for (auto& v : vals) ans += r - v;
 			std::cout << ans << '\n';
 		}
 	}
