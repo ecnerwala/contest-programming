@@ -17,11 +17,15 @@ int main() {
 				cnt[4]++;
 			}
 		}
-		std::vector<int> vals; vals.reserve(4);
-		for (int a = 0; a < (N == 1 ? 1 : 2); a++) {
-			for (int b = 0; b < (M == 1 ? 1 : 2); b++) {
-				vals.push_back(cnt[a*2+b]);
+		if (cnt[4]) std::cout << -1 << '\n';
+		else {
+			std::vector<int> vals; vals.reserve(4);
+			for (int a = 0; a < (N == 1 ? 1 : 2); a++) {
+				for (int b = 0; b < (M == 1 ? 1 : 2); b++) {
+					vals.push_back(cnt[a*2+b]);
+				}
 			}
+			int r = std::max_element(vals.begin(), vals.end());
 		}
 	}
 
