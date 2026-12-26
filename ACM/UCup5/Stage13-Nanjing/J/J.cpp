@@ -95,14 +95,16 @@ int main() {
 				if (cnt >= K) mi = md;
 				else ma = md;
 			}
-			int cnt = 0;
-			for (auto [circ, d] : rts[cur]) {
-				int w = 1;
-				if (circ < 0) {
-					circ = ~circ;
-					w = -1;
+			{
+				int cnt = 0;
+				for (auto [circ, d] : rts[cur]) {
+					int w = 1;
+					if (circ < 0) {
+						circ = ~circ;
+						w = -1;
+					}
+					cnt += w * int(std::upper_bound(pts[circ].begin(), pts[circ].end(), mi - d) - pts.begin());
 				}
-				cnt += w * int(std::upper_bound(pts[circ].begin(), pts[circ].end(), md - d) - pts.begin());
 			}
 		}
 	}
