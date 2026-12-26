@@ -84,6 +84,9 @@ int main() {
 		for (auto& c : circs) {
 			std::sort(c.begin(), c.end());
 		}
+		for (auto& c : pts) {
+			std::sort(c.begin(), c.end());
+		}
 
 		int ans = 0;
 		for (int cur = 0; cur < V; cur++) {
