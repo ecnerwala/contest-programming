@@ -84,6 +84,7 @@ int main() {
 				hub[i] = std::min(hub[i], hub[j] + cost[i]);
 			}
 		}
+
 		std::vector<int64_t> ans(Q, -1);
 		std::vector<std::vector<std::pair<int64_t, int>>> hub_queries(Q);
 		for (int q = 0; q < Q; q++) {
