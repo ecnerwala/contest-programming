@@ -22,7 +22,7 @@ int main() {
 						A[6]
 					};
 					int64_t num_groups = std::min({S[2], S[3], S[4], S[5], S[6]});
-					for (int64_t c126 = std::max(num_groups - 2, 0); c126 <= num_groups; c126++) {
+					for (int64_t c126 = std::max(num_groups - 2, int64_t(0)); c126 <= num_groups; c126++) {
 						int64_t cnd = c1 * 100 + c5 * 50 + c15 * 500;
 						for (int i = 2; i <= 6; i++) {
 							cnd += (S[i] - num_groups) / 3 * (i * 100);
