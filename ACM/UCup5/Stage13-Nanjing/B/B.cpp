@@ -84,10 +84,6 @@ int main() {
 				hub[i] = std::min(hub[i], hub[j] + cost[i]);
 			}
 		}
-		for (int i = 0; i < N; i++) {
-			std::cerr << i << ' ' << A[i] << ' ' << hub[i] << '\n';
-		}
-
 		std::vector<int64_t> ans(Q, -1);
 		std::vector<std::vector<std::pair<int64_t, int>>> hub_queries(Q);
 		for (int q = 0; q < Q; q++) {
@@ -111,6 +107,7 @@ int main() {
 		{
 			kactl::LineContainer lc;
 			for (int i = 0; i < N; i++) {
+				lc.
 			}
 		}
 		for (int q = 0; q < Q; q++) {
