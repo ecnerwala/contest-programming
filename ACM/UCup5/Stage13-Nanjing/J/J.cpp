@@ -87,8 +87,9 @@ int main() {
 		for (auto& c : pts) {
 			std::sort(c.begin(), c.end());
 		}
+
 		int ans = 0;
-		for (int cur = 0; cur < V; cur++) {
+		[&](this auto&& self, int cur, int prv, int prv_val) -> void {
 			//std::cerr << "cur " << cur << '\n';
 			//for (auto [circ, d] : rts[cur]) { std::cerr << circ << ' ' << d << ": "; for (auto v : circs[std::max(circ, ~circ)]) std::cerr << v << ' '; std::cerr << '\n'; }
 			int mi = -1, ma = V;
