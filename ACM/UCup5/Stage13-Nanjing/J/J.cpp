@@ -59,8 +59,10 @@ int main() {
 				[&](this auto&& self, int cur, int prv, int d) -> void {
 					rts[cur].push_back({center_circ, d});
 					rts[cur].push_back({~sub_rt_circ, d});
-					pts[center_circ].push_back(d);
-					pts[sub_rt_circ].push_back(d);
+					if (cur < N) {
+						pts[center_circ].push_back(d);
+						pts[sub_rt_circ].push_back(d);
+					}
 					for (int r : givens[cur]) {
 						if (r >= d) {
 							circs[center_circ].push_back(r - d);
