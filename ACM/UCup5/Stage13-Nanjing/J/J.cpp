@@ -16,6 +16,7 @@ int main() {
 			adj[e].push_back(u);
 			adj[e].push_back(v);
 		}
+		std::vector<std::vector<int>> centers;
 		for (int q = 0; q < Q; q++) {
 		}
 	}
