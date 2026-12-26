@@ -419,6 +419,7 @@ int main() {
 			}
 			return sz;
 		}(0, -1);
+		std::cout << ans << '\n';
 	}
 
 	return 0;
