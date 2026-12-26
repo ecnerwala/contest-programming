@@ -56,16 +56,6 @@ int main() {
 		std::cerr << "min_hub " << min_hub << '\n';
 		int64_t min_pt = *std::min_element(A.begin(), A.end());
 
-		std::vector<int> ans(N);
-		for (int q = 0; q < Q; q++) {
-			int u, v; std::cin >> u >> v; u--, v--;
-			assert(u != v);
-			if (u > v) std::swap(u, v);
-			assert(u < v);
-			if (is_hub[u] && is_hub[v]) {
-			}
-		}
-
 		std::vector<int64_t> cost(N);
 		std::vector<int64_t> pref(N+1);
 		pref[0] = 0;
@@ -96,6 +86,16 @@ int main() {
 		}
 		for (int i = 0; i < N; i++) {
 			std::cerr << i << ' ' << A[i] << ' ' << hub[i] << '\n';
+		}
+
+		std::vector<int> ans(N);
+		for (int q = 0; q < Q; q++) {
+			int u, v; std::cin >> u >> v; u--, v--;
+			assert(u != v);
+			if (u > v) std::swap(u, v);
+			assert(u < v);
+			if (is_hub[u] && is_hub[v]) {
+			}
 		}
 
 		for (int q = 0; q < Q; q++) {
