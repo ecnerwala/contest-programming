@@ -404,7 +404,7 @@ int main() {
 		std::vector<num> ways_subtree(N+1);
 		for (int i = 0; i <= K; i++) {
 			// probability of the chosen ones to be these i and K-i from N-i-2
-			ways_subtree[i] = fact[K] * ifact[i] * ifact[K-i] * fact[N-i-2] * ifact[K-i] * ifact[N-2-K];
+			ways_subtree[i] = fact[K] * ifact[i] * fact[N-i-2] * ifact[N-2-K];
 		}
 
 		num ans = 0;
