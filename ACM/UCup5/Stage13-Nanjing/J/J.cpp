@@ -51,6 +51,7 @@ int main() {
 			for (int r : givens[center]) {
 				circs[center_circ].push_back(r);
 			}
+			elems[center].push_back();
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
 				int sub_rt_circ = nxt_circ++;
