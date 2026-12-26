@@ -95,6 +95,14 @@ int main() {
 				if (cnt >= K) mi = md;
 				else ma = md;
 			}
+				for (auto [circ, d] : rts[cur]) {
+					int w = 1;
+					if (circ < 0) {
+						circ = ~circ;
+						w = -1;
+					}
+					cnt += w * int(circs[circ].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md + d));
+				}
 		}
 	}
 
