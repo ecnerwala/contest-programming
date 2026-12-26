@@ -90,12 +90,8 @@ int main() {
 
 		int ans = 0;
 		for (int cur = 0; cur < V; cur++) {
-			std::cerr << "cur " << cur << '\n';
-			for (auto [circ, d] : rts[cur]) {
-				std::cerr << circ << ' ' << d << ": ";
-				for (auto v : circs[std::max(circ, ~circ)]) std::cerr << v << ' ';
-				std::cerr << '\n';
-			}
+			//std::cerr << "cur " << cur << '\n';
+			//for (auto [circ, d] : rts[cur]) { std::cerr << circ << ' ' << d << ": "; for (auto v : circs[std::max(circ, ~circ)]) std::cerr << v << ' '; std::cerr << '\n'; }
 			int mi = -1, ma = V;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
