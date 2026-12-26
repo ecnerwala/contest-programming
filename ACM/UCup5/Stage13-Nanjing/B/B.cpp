@@ -95,8 +95,9 @@ int main() {
 			if (u > v) std::swap(u, v);
 			assert(u < v);
 			if (is_hub[u] && is_hub[v]) {
+			} else if (!is_hub[u] && !is_hub[v]) {
+				std::cout << std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]}) << '\n';
 			}
-			std::cout << std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]}) << '\n';
 		}
 
 		for (int q = 0; q < Q; q++) {
