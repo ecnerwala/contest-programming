@@ -40,6 +40,7 @@ int main() {
 		}(0, -1);
 
 		std::vector<std::vector<int>> circs(2*V);
+		std::vector<std::vector<int>> circs(2*V);
 		std::vector<std::vector<std::pair<int, int>>> rts(V);
 
 		int nxt_circ = 0;
