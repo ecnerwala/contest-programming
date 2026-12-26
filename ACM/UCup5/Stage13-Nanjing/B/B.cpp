@@ -56,6 +56,10 @@ int main() {
 		std::cerr << "min_hub " << min_hub << '\n';
 		int64_t min_pt = *std::min_element(A.begin(), A.end());
 
+		for (int q = 0; q < Q; q++) {
+
+		}
+
 		std::vector<int64_t> cost(N);
 		std::vector<int64_t> pref(N+1);
 		pref[0] = 0;
