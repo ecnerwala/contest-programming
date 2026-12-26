@@ -88,6 +88,8 @@ int main() {
 					}
 					cnt += int(circs[cur].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md + d));
 				}
+				if (cnt >= K) mi = md;
+				else ma = md;
 			}
 		}
 	}
