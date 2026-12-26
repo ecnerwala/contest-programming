@@ -88,14 +88,15 @@ int main() {
 			std::cerr << i << ' ' << A[i] << ' ' << hub[i] << '\n';
 		}
 
-		std::vector<int> ans(Q);
+		std::vector<int64_t> ans(Q, -1);
 		for (int q = 0; q < Q; q++) {
 			int u, v; std::cin >> u >> v; u--, v--;
 			assert(u != v);
-			if (u > v) std::swap(u, v);
-			assert(u < v);
 			if (is_hub[u] && is_hub[v]) {
+				ans[q] = std::min(A[u])
 			} else if (!is_hub[u] && !is_hub[v]) {
+				if (u > v) std::swap(u, v);
+				assert(u < v);
 				std::cout << std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]}) << '\n';
 			}
 		}
