@@ -57,7 +57,12 @@ int main() {
 		int64_t min_pt = *std::min_element(A.begin(), A.end());
 
 		for (int q = 0; q < Q; q++) {
-
+			int u, v; std::cin >> u >> v; u--, v--;
+			assert(u != v);
+			if (u > v) std::swap(u, v);
+			assert(u < v);
+			if (is_hub[u] && is_hub[v]) {
+			}
 		}
 
 		std::vector<int64_t> cost(N);
