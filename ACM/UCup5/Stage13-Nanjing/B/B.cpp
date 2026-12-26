@@ -96,10 +96,16 @@ int main() {
 			assert(u < v);
 			if (is_hub[u] && is_hub[v]) {
 			}
+			std::cout << std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]}) << '\n';
 		}
 
 		for (int q = 0; q < Q; q++) {
 			std::cout << ans[q] << '\n';
+			int u, v; std::cin >> u >> v; u--, v--;
+			assert(u != v);
+			if (u > v) std::swap(u, v);
+			assert(u < v);
+			std::cerr << "query " << u << ' ' << v << '\n';
 		}
 	}
 
