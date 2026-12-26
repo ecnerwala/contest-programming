@@ -359,7 +359,7 @@ int main() {
 		}
 		std::vector<int> dp_down(N);
 		std::vector<int> dp_up(N);
-		[&](this auto&& self, int cur) -> void {
+		[&](this auto&& self, int cur) -> int {
 		};
 	}
 
