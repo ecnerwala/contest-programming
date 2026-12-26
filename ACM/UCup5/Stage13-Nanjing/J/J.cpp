@@ -72,6 +72,9 @@ int main() {
 				}(sub_rt, center, 1);
 			}
 		}
+		for (auto& c : circs) {
+			std::sort(c.begin(), c.end());
+		}
 
 		std::vector<int> max_rad(2*N-1, 0);
 		int bit = 0;
