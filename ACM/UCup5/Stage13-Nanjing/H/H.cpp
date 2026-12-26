@@ -394,6 +394,9 @@ int main() {
 		}(0, -1);
 		[&](this auto&& self, int cur, int prv) -> int {
 			int sz = 0;
+			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+			}
 		};
 	}
 
