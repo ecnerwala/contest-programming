@@ -109,7 +109,7 @@ int main() {
 					}
 					cnt += w * int(std::upper_bound(pts[circ].begin(), pts[circ].end(), mi - d) - pts[circ].begin());
 				}
-				ans = std::max(ans, 0);
+				ans = std::max(ans, cnt);
 			}
 		}
 	}
