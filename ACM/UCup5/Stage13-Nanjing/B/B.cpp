@@ -110,11 +110,6 @@ int main() {
 
 		for (int q = 0; q < Q; q++) {
 			std::cout << ans[q] << '\n';
-			int u, v; std::cin >> u >> v; u--, v--;
-			assert(u != v);
-			if (u > v) std::swap(u, v);
-			assert(u < v);
-			std::cerr << "query " << u << ' ' << v << '\n';
 		}
 	}
 
