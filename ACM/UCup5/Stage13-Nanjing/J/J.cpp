@@ -90,7 +90,7 @@ int main() {
 			std::cerr << "cur " << cur << '\n';
 			for (auto [circ, d] : rts[cur]) {
 				std::cerr << circ << ' ' << d << ": ";
-				for (auto v : circs[circ]) std::cerr << v << ' ';
+				for (auto v : circs[std::max(circ, ~circ)]) std::cerr << v << ' ';
 				std::cerr << '\n';
 			}
 			int mi = -1, ma = V;
