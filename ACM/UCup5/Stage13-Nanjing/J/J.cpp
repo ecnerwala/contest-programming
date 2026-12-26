@@ -30,7 +30,10 @@ int main() {
 				if (nxt == prv) continue;
 				int ch = self(nxt, cur);
 				w ^= ch;
+				sz += ch;
 			}
+			w ^= sz;
+			weight[cur] = 31 - __builtin_clz(w)
 			return sz;
 		}(0, -1);
 
