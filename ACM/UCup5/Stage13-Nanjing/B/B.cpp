@@ -7,6 +7,8 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, K, Q; std::cin >> N >> K >> Q;
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
