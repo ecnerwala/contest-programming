@@ -397,7 +397,8 @@ int main() {
 		std::vector<num> fact(N+1);
 		for (int i = 1; i <= N; i++) fact[i] = fact[i-1] * num(i);
 		std::vector<num> ifact(N+1);
-		for (int i = 1; i <= N; i++) fact[i] = fact[i-1] * num(i);
+		for (int i = N; i >= 1; i--) ifact[i-1] = ifact[i] * num(i);
+
 		[&](this auto&& self, int cur, int prv) -> int {
 			int sz = 0;
 			for (int nxt : adj[cur]) {
