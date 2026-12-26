@@ -23,6 +23,8 @@ int main() {
 		}
 
 		std::vector<int> weight(N);
+		[&](this auto&& self, int cur, int prv) -> void {
+		};
 
 		std::vector<int> max_rad(2*N-1, 0);
 		int bit = 0;
