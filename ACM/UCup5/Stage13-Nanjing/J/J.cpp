@@ -10,7 +10,11 @@ int main() {
 		assert(1 <= K && K <= M);
 		std::vector<std::vector<int>> adj(2*N-1);
 		for (int e = N; e < 2*N-1; e++) {
-			int u, v; std::cin >> u >> v;
+			int u, v; std::cin >> u >> v; u--, v--;
+			adj[u].push_back(e);
+			adj[v].push_back(e);
+			adj[e].push_back(u);
+			adj[e].push_back(v);
 		}
 	}
 
