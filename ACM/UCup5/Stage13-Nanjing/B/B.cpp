@@ -43,6 +43,9 @@ int main() {
 
 		for (int q = 0; q < Q; q++) {
 			int u, v; std::cin >> u >> v; u--, v--;
+			assert(u != v);
+			if (u > v) std::swap(u, v);
+			assert(u < v);
 		}
 	}
 
