@@ -85,7 +85,7 @@ int main() {
 
 		int ans = 0;
 		for (int cur = 0; cur < V; cur++) {
-			int mi = 0, ma = V;
+			int mi = -1, ma = V;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
 				int cnt = 0;
