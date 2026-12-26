@@ -10,6 +10,7 @@ int main() {
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
 
+		assert(K > 0);
 		int min_hub = *std::max_element(A.begin(), A.end());
 		for (int k = 0; k < K; k++) {
 			int p; std::cin >> p; p--;
