@@ -103,7 +103,7 @@ int main() {
 						circ = ~circ;
 						w = -1;
 					}
-					cnt += w * int(std::upper_bound(pts[circ].begin(), pts[circ].end(), mi - d) - pts.begin());
+					cnt += w * int(std::upper_bound(pts[circ].begin(), pts[circ].end(), mi - d) - pts[circ].begin());
 				}
 			}
 		}
