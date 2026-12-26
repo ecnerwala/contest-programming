@@ -21,6 +21,8 @@ int main() {
 						A[6]
 					};
 					int num_groups = std::min({S[2], S[3], S[4], S[5], S[6]});
+					for (int i = 0; i <= num_groups; i++) {
+					}
 				}
 			}
 		}
