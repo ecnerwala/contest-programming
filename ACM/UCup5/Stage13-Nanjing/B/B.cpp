@@ -7,7 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, K, Q; std::cin >> N >> K >> Q;
-		std::vector<int> A(N);
+		std::vector<int64_t> A(N);
 		for (auto& a : A) std::cin >> a;
 
 		assert(K > 0);
