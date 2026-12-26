@@ -42,6 +42,8 @@ int main() {
 			int w = weight[center];
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
+				[&](this auto&& self, int cur, int prv) -> void {
+				};
 			}
 		}
 
