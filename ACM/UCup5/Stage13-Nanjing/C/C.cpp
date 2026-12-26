@@ -25,10 +25,13 @@ int main() {
 					vals.push_back(cnt[a*2+b]);
 				}
 			}
-			int r = *std::max_element(vals.begin(), vals.end());
-			int ans = 0;
-			for (auto& v : vals) ans += r - v;
-			std::cout << ans << '\n';
+			if (int(vals.size()) == 1) {
+				std::cout << 0 << '\n';
+			} else if (int(vals.size()) == 2) {
+				std::cout << std::abs(vals[0] - vals[1]) << '\n';
+			} else {
+				std::cout << std::abs(vals[0] - vals[3]) + std::abs(vals[2] - vals[1]) << '\n';
+			}
 		}
 	}
 
