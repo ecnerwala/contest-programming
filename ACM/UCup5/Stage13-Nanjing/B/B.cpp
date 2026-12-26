@@ -105,10 +105,10 @@ int main() {
 			}
 		}
 
-		{
+		for (int z = 0; z < 2; z++) {
 			kactl::LineContainer lc;
 			for (int i = 0; i < N; i++) {
-				lc.
+				lc.insert()
 			}
 		}
 		for (int q = 0; q < Q; q++) {
