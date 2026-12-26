@@ -108,6 +108,10 @@ int main() {
 			}
 		}
 
+		{
+			for (int i = 0; i < N; i++) {
+			}
+		}
 		for (int q = 0; q < Q; q++) {
 			std::cout << ans[q] << '\n';
 		}
