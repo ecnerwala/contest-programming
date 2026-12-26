@@ -127,6 +127,7 @@ int main() {
 			}
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
+				self(nxt, cur);
 			}
 		}(0, -1, -1);
 		std::cout << ans << '\n';
