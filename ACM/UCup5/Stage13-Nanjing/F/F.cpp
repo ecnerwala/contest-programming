@@ -27,6 +27,7 @@ int main() {
 						for (int i = 2; i <= 6; i++) {
 							cnd += (S[i] - num_groups) / 3 * (i * 100);
 						}
+						int c1 = S[1];
 					}
 				}
 			}
