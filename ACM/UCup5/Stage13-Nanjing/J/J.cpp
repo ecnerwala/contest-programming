@@ -121,7 +121,7 @@ int main() {
 				}
 				ans = std::max(ans, cnt);
 			}
-		}
+		}(0, -1, -1);
 		std::cout << ans << '\n';
 	}
 
