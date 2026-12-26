@@ -12,7 +12,7 @@ int main() {
 			int x, y, h; std::cin >> x >> y >> h;
 			assert(h >= N + M - 2);
 			if ((x == 1 || x == N) && (y == 1 || y == M)) {
-				cnt[(x == 1) || ()]
+				cnt[(x == 1) || ()];
 			} else {
 				cnt[4]++;
 			}
