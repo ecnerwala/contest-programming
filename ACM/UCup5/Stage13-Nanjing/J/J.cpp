@@ -47,6 +47,7 @@ int main() {
 
 		for (int center = 0; center < N; center++) {
 			int w = weight[center];
+			int center_circ = nxt_circ++;
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
