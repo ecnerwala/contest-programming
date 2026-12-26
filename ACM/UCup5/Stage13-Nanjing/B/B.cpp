@@ -110,6 +110,7 @@ int main() {
 			int64_t p = 0;
 			for (int i = 0; i < N; i++) {
 				lc.add(A[i], 0);
+				p += A[i] * A[(i+1)%N];
 			}
 			for (int i = 0; i < N; i++) {
 				lc.add(A[i], pref[N] + pref[i]);
