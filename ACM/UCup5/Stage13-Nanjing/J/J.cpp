@@ -46,7 +46,7 @@ int main() {
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
-					circs[2*sub_rt+1];
+					circs[2*sub_rt+1].push-back();
 				}(sub_rt, center, 1);
 			}
 		}
