@@ -39,7 +39,7 @@ int main() {
 		}(0, -1);
 
 		for (int center = 0; center < N; center++) {
-			for (int nxt : adj[center]) {
+			for (int sub_rt : adj[center]) {
 			}
 		}
 
