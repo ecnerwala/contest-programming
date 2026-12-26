@@ -54,6 +54,7 @@ int main() {
 			min_hub = std::min(min_hub, A[p]);
 		}
 		std::cerr << "min_hub " << min_hub << '\n';
+		int64_t min_pt = std::min(min_pt);
 
 		for (int q = 0; q < Q; q++) {
 		}
