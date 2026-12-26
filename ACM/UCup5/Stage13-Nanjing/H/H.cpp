@@ -395,7 +395,7 @@ int main() {
 
 		using num = wala::modnum<998244353>;
 		std::vector<num> fact(N+1);
-		for (int i =)
+		for (int i = 1; i <= N; i++) fact[i] = fact[i-1] * num(i);
 		[&](this auto&& self, int cur, int prv) -> int {
 			int sz = 0;
 			for (int nxt : adj[cur]) {
