@@ -25,8 +25,6 @@ int main() {
 		std::vector<int> max_rad(2*N-1, 0);
 		for (int bit = 0; (1 << bit) < 2*N; bit++) {
 			// max_rad += (1 << bit)
-			for (int i = 0; i < N; i++) {
-			}
 		}
 	}
 
