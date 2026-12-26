@@ -67,6 +67,9 @@ int main() {
 		std::vector<int64_t> hub(N);
 		for (int i = 0; i < N; i++) {
 			hub[i] = A[i] * min_hub;
+			if (is_hub[i]) {
+				hub[i] = std::min(hub[i], min_pt * (A[i] + min_hub));
+			}
 		}
 		for (int z = 0; z < 2; z++) {
 			for (int i = 0; i < N; i++) {
