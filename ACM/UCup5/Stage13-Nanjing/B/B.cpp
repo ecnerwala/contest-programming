@@ -30,7 +30,7 @@ int main() {
 		}
 		for (int i = 0; i < N; i++) {
 			int j = (i+1)%N;
-			hub[i+1] = std::min(hub[i+1], hub[i]);
+			hub[j] = std::min(hub[j], hub[i]);
 		}
 	}
 
