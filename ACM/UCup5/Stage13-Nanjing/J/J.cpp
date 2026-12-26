@@ -125,6 +125,9 @@ int main() {
 				}
 				ans = std::max(ans, cnt);
 			}
+			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+			}
 		}(0, -1, -1);
 		std::cout << ans << '\n';
 	}
