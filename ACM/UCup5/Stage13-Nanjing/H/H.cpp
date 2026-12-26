@@ -358,6 +358,7 @@ int main() {
 			adj[v].push_back(u);
 		}
 		std::vector<int> dp_down(N);
+		std::vector<int> dp_up(N);
 	}
 
 	return 0;
