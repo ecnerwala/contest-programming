@@ -392,6 +392,8 @@ int main() {
 				self(nxt, cur);
 			}
 		}(0, -1);
+		[&](this auto&& self, int cur, int prv) -> int {
+		};
 	}
 
 	return 0;
