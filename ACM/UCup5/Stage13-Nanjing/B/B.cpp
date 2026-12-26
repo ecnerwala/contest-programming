@@ -33,13 +33,13 @@ int main() {
 		for (int z = 0; z < 2; z++) {
 			for (int i = 0; i < N; i++) {
 				int j = (i+1)%N;
-				hub[j] = std::min(hub[j], hub[i]);
+				hub[j] = std::min(hub[j], hub[i] + cost[i]);
 			}
 		}
 		for (int z = 0; z < 2; z++) {
 			for (int i = N-1; i >= 0; i--) {
 				int j = (i+1)%N;
-				hub[i] = std::min(hub[i], hub[j]);
+				hub[i] = std::min(hub[i], hub[j] + cost[i]);
 			}
 		}
 		for (int i = 0; i < N; i++) {
