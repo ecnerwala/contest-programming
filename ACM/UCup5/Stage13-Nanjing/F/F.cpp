@@ -31,7 +31,7 @@ int main() {
 						if (n1 <= c126) {
 							cnd += n1 * 1500 + (c126 - n1) * 750;
 						} else {
-							cnd += std::max(n1 - c126);
+							int g1 = (n1 - c126) / 3;
 						}
 					}
 				}
