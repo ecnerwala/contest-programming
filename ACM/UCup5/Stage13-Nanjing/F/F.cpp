@@ -21,7 +21,7 @@ int main() {
 						A[6]
 					};
 					int num_groups = std::min({S[2], S[3], S[4], S[5], S[6]});
-					for (int i = 0; i <= 5; i++) {
+					for (int c26 = std::max(num_groups - 2, 0); c26 <= num_groups; c26++) {
 					}
 				}
 			}
