@@ -350,6 +350,11 @@ int main() {
 		int N, K; std::cin >> N >> K;
 		assert(K <= N-2);
 		std::vector<int> A(N);
+		for (auto& a : A) std::cin >> a;
+		std::vector<std::vector<int>> adj(N);
+		for (int e = 0; e < N-1; e++) {
+			int u, v; std::cin >> u >> v; u--, v--;
+		}
 	}
 
 	return 0;
