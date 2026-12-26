@@ -16,6 +16,8 @@ int main() {
 			adj[e].push_back(u);
 			adj[e].push_back(v);
 		}
+		for (int q = 0; q < Q; q++) {
+		}
 	}
 
 	return 0;
