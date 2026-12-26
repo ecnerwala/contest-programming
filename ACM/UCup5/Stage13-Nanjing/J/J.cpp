@@ -29,7 +29,7 @@ int main() {
 				if (nxt == prv) continue;
 			}
 			return sz;
-		};
+		}(0, -1);
 
 		std::vector<int> max_rad(2*N-1, 0);
 		int bit = 0;
