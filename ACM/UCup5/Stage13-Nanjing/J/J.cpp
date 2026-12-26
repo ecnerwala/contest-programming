@@ -100,7 +100,7 @@ int main() {
 				if (cnt >= K) mi = md;
 				else ma = md;
 			}
-			std::cerr << cur << 
+			std::cerr << cur << ' ' << mi << '\n';
 			{
 				int cnt = 0;
 				for (auto [circ, d] : rts[cur]) {
