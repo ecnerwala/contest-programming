@@ -26,6 +26,7 @@ int main() {
 
 		std::vector<int64_t> hub(N);
 		for (int i = 0; i < N; i++) {
+			hub[i] = A[i] * min_hub;
 		}
 	}
 
