@@ -39,6 +39,8 @@ int main() {
 		}(0, -1);
 
 		for (int center = 0; center < N; center++) {
+			for (int nxt : adj[center]) {
+			}
 		}
 
 		std::vector<int> max_rad(2*N-1, 0);
