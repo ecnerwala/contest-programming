@@ -16,7 +16,7 @@ int main() {
 			min_hub = std::min(min_hub, A[p]);
 		}
 
-		std::vector<int> cost(N);
+		std::vector<int64_t> cost(N);
 		for (int i = 0; i < N; i++) {
 		}
 	}
