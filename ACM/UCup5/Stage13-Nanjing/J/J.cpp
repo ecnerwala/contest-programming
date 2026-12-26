@@ -84,7 +84,6 @@ int main() {
 					if (circ < 0) {
 						circ = ~circ;
 						w = -1;
-					} else {
 					}
 				}
 			}
