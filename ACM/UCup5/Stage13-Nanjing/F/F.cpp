@@ -28,7 +28,7 @@ int main() {
 							cnd += (S[i] - num_groups) / 3 * (i * 100);
 						}
 						int c1 = S[1];
-						c1 / 3;
+						c1 % 3;
 					}
 				}
 			}
