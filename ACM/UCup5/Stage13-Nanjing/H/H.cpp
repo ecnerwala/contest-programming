@@ -354,6 +354,8 @@ int main() {
 		std::vector<std::vector<int>> adj(N);
 		for (int e = 0; e < N-1; e++) {
 			int u, v; std::cin >> u >> v; u--, v--;
+			adj[u].push_back(v);
+			adj[v].push_back(u);
 		}
 	}
 
