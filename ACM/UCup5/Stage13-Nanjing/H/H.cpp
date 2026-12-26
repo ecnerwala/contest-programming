@@ -7,6 +7,8 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, K; std::cin >> N >> K;
+		assert(K <= N-2);
+		std::vector<int> A(N);
 	}
 
 	return 0;
