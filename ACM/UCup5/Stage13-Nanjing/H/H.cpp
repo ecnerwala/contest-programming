@@ -401,7 +401,7 @@ int main() {
 		ifact[N] = inv(fact[N]);
 		for (int i = N; i >= 1; i--) ifact[i-1] = ifact[i] * num(i);
 
-		std::vector<num> ways_subtree(K+1);
+		std::vector<num> ways_subtree(N+1);
 		for (int i = 0; i <= K; i++) {
 		}
 
