@@ -76,7 +76,7 @@ int main() {
 		}
 
 		for (int cur = 0; cur < N; cur++) {
-			int mi = 0, ma = 2 * V;
+			int mi = 0, ma = V - 1;
 			int cnd = max_rad[cur] + (1 << bit);
 		}
 	}
