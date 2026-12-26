@@ -8,7 +8,8 @@ int main() {
 	while (T--) {
 		int N, M, K; std::cin >> N >> M >> K;
 		assert(1 <= K && K <= M);
-		std::vector<std::vector<int>> adj(2*N-1);
+		const int V = 2*N-1;
+		std::vector<std::vector<int>> adj(V);
 		for (int e = N; e < 2*N-1; e++) {
 			int u, v; std::cin >> u >> v; u--, v--;
 			adj[u].push_back(e);
