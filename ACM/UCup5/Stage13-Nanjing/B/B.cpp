@@ -11,7 +11,7 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 
 		assert(K > 0);
-		int min_hub = *std::max_element(A.begin(), A.end());
+		int64_t min_hub = *std::max_element(A.begin(), A.end());
 		for (int k = 0; k < K; k++) {
 			int p; std::cin >> p; p--;
 			min_hub = std::min(min_hub, A[p]);
