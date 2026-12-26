@@ -79,13 +79,14 @@ int main() {
 			int mi = 0, ma = V;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
+				int cnt = 0;
 				for (auto [circ, d] : rts[cur]) {
 					int w = 1;
 					if (circ < 0) {
 						circ = ~circ;
 						w = -1;
 					}
-					circs[cur].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md + d));
+					cnt += int(circs[cur].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md + d));
 				}
 			}
 		}
