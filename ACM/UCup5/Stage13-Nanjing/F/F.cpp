@@ -9,9 +9,9 @@ int main() {
 		std::array<int64_t, 7> A; A.fill(0);
 		int64_t ans = 0;
 		for (int i = 1; i <= 6; i++) std::cin >> A[i];
-		for (int c1 = 0; c1 <= 2 && c1 <= A[1]; c1++) {
-			for (int c5 = 0; c5 <= 2 && c5 <= A[5]; c5++) {
-				for (int c15 = 0; c15 <= 2 && c15 <= std::min({A[1] - c1, A[2], A[3], A[4], A[5]-c5}); c15++) {
+		for (int64_t c1 = 0; c1 <= 2 && c1 <= A[1]; c1++) {
+			for (int64_t c5 = 0; c5 <= 2 && c5 <= A[5]; c5++) {
+				for (int64_t c15 = 0; c15 <= 2 && c15 <= std::min({A[1] - c1, A[2], A[3], A[4], A[5]-c5}); c15++) {
 					std::array<int64_t, 7> S{
 						0,
 						A[1] - c1 - c15,
