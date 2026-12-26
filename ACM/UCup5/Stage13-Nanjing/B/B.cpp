@@ -56,6 +56,7 @@ int main() {
 		std::cerr << "min_hub " << min_hub << '\n';
 		int64_t min_pt = *std::min_element(A.begin(), A.end());
 
+		std::vector<int> ans(N);
 		for (int q = 0; q < Q; q++) {
 			int u, v; std::cin >> u >> v; u--, v--;
 			assert(u != v);
