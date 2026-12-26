@@ -24,7 +24,7 @@ int main() {
 					for (int c126 = std::max(num_groups - 2, 0); c126 <= num_groups; c126++) {
 						int cnd = 0;
 						for (int i = 2; i <= 6; i++) {
-							(S[i] - num_groups) / 3 * (i * 100);
+							cnd += (S[i] - num_groups) / 3 * (i * 100);
 						}
 					}
 				}
