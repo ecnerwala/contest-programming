@@ -17,6 +17,9 @@ int main() {
 			adj[e].push_back(v);
 		}
 		std::vector<std::vector<int>> centers;
+		for (int m = 0; m < M; m++) {
+			int x, r; std::cin >> x >> r; x--;
+		}
 		for (int q = 0; q < Q; q++) {
 		}
 	}
