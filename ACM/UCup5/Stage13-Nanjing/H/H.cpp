@@ -403,6 +403,7 @@ int main() {
 
 		std::vector<num> ways_subtree(N+1);
 		for (int i = 0; i <= K; i++) {
+			ways_subtree
 		}
 
 		[&](this auto&& self, int cur, int prv) -> int {
@@ -411,6 +412,7 @@ int main() {
 				if (nxt == prv) continue;
 				int ch = self(nxt, cur);
 				sz += ch;
+				ways_subtree(N-2-sz);
 				dp_down[nxt];
 				dp_up[nxt];
 			}
