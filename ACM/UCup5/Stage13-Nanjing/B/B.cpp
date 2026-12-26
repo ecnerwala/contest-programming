@@ -120,6 +120,7 @@ int main() {
 				}
 				p += A[i] * A[(i+1)%N];
 			}
+			std::reverse(A.begin(), A.end());
 		}
 		for (int q = 0; q < Q; q++) {
 			std::cout << ans[q] << '\n';
