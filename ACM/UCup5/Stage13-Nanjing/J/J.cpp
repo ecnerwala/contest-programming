@@ -87,7 +87,7 @@ int main() {
 		for (auto& c : pts) {
 			std::sort(c.begin(), c.end());
 		}
-		auto cnt_pts = [&](int cur, int mi) -> void { };
+		auto cnt_pts = [&](int cur, int ) -> void { };
 
 		int ans = 0;
 		for (int cur = 0; cur < V; cur++) {
