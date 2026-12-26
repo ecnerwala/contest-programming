@@ -49,6 +49,7 @@ int main() {
 			int w = weight[center];
 			int center_circ = nxt_circ++;
 			for (int r : givens[center]) {
+				circs[center_circ].push_back(r);
 			}
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
