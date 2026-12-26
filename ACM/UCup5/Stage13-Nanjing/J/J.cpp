@@ -56,7 +56,10 @@ int main() {
 				int sub_rt_circ = nxt_circ++;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
 					for (int r : givens[cur]) {
-						circs[center_circ].push_back(r);
+						if (r >= d) {
+							circs[center_circ].push_back(r - d);
+							circs[sub_rt_circ].push_back(r - d);
+						}
 					}
 					circs[center_circ].push_back();
 					circs[sub_rt_circ].push_back();
