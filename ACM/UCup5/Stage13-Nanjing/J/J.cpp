@@ -22,6 +22,8 @@ int main() {
 			centers[x].push_back(2*r);
 		}
 
+		std::vector<int> weight(N);
+
 		std::vector<int> max_rad(2*N-1, 0);
 		int bit = 0;
 		while ((1 << bit) < 2 * N) bit++;
