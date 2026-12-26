@@ -403,7 +403,7 @@ int main() {
 
 		std::vector<num> ways_subtree(N+1);
 		for (int i = 0; i <= K; i++) {
-			ways_subtree[i] = ; // probability of 
+			ways_subtree[i] = ; // probability of the chosen ones to be these i and K-i from N-i-2
 		}
 
 		num ans = 0;
