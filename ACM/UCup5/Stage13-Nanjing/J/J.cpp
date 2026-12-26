@@ -42,6 +42,7 @@ int main() {
 		int max_weight = *std::max_element(weight.begin(), weight.end());
 		std::vector<std::vector<int>> circs(2*V);
 		std::vector<std::vector<int>> elems(V);
+
 		int nxt_circ = 0;
 
 		for (int center = 0; center < N; center++) {
