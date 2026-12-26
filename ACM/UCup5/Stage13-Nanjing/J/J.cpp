@@ -84,7 +84,7 @@ int main() {
 		}
 
 		int ans = 0;
-		for (int cur = 0; cur < N; cur++) {
+		for (int cur = 0; cur < V; cur++) {
 			int mi = 0, ma = V;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
@@ -100,6 +100,7 @@ int main() {
 				if (cnt >= K) mi = md;
 				else ma = md;
 			}
+			std::cerr << cur << 
 			{
 				int cnt = 0;
 				for (auto [circ, d] : rts[cur]) {
