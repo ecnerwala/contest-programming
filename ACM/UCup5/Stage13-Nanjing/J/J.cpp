@@ -21,6 +21,7 @@ int main() {
 			int x, r; std::cin >> x >> r; x--;
 			centers[x].push_back(r);
 		}
+
 	}
 
 	return 0;
