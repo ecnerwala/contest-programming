@@ -40,7 +40,7 @@ int main() {
 		}(0, -1);
 
 		std::vector<std::vector<int>> circs(2*V);
-		std::vector<std::vector<std::pair<int, int>>> elems(V);
+		std::vector<std::vector<std::pair<int, int>>> rts(V);
 
 		int nxt_circ = 0;
 
@@ -50,13 +50,13 @@ int main() {
 			for (int r : givens[center]) {
 				circs[center_circ].push_back(r);
 			}
-			elems[center].push_back({center_circ, 0});
+			rts[center].push_back({center_circ, 0});
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
 				int sub_rt_circ = nxt_circ++;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
-					elems[cur].push_back({center_circ, d});
-					elems[cur].push_back({~sub_rt_circ, d});
+					rts[cur].push_back({center_circ, d});
+					rts[cur].push_back({~sub_rt_circ, d});
 					for (int r : givens[cur]) {
 						if (r >= d) {
 							circs[center_circ].push_back(r - d);
@@ -79,7 +79,7 @@ int main() {
 			int mi = 0, ma = V;
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
-				for (int nxt : elemns[cur]) {
+				for (int nxt : rts[cur]) {
 				}
 			}
 		}
