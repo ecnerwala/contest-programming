@@ -95,7 +95,7 @@ int main() {
 			int mi = -1, ma = V;
 			if (prv != -1) {
 				mi = std::max(prv_val - 1, -1);
-				ma = std::min(prv_val + 1, V);
+				ma = std::min(prv_val + 2, V);
 			}
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
