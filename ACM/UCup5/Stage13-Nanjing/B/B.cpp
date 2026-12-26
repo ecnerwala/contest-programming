@@ -46,6 +46,7 @@ int main() {
 			assert(u != v);
 			if (u > v) std::swap(u, v);
 			assert(u < v);
+			std::cout << std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]}) << '\n';
 		}
 	}
 
