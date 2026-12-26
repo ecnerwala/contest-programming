@@ -40,6 +40,10 @@ int main() {
 				hub[i] = std::min(hub[i], hub[j]);
 			}
 		}
+
+		for (int q = 0; q < Q; q++) {
+			int u, v; std::cin >> u >> v; u--, v--;
+		}
 	}
 
 	return 0;
