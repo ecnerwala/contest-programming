@@ -23,7 +23,7 @@ int main() {
 			centers[x].push_back(2*r);
 		}
 
-		std::vector<int> weight(N);
+		std::vector<int> weight(V);
 		[&](this auto&& self, int cur, int prv) -> int {
 			int w = 0;
 			int sz = 1;
