@@ -38,6 +38,7 @@ int main() {
 			return sz;
 		}(0, -1);
 
+		int max_weight = 0;
 		for (int center = 0; center < N; center++) {
 			int w = weight[center];
 			for (int sub_rt : adj[center]) {
