@@ -367,7 +367,7 @@ int main() {
 			}
 		}(0, -1);
 		std::vector<int> dp_up(N);
-		dp_up[0] = -1;
+		dp_up[0] = 1;
 		[&](this auto&& self, int cur, int prv) -> void {
 			{
 				int m1 = dp_up[cur];
