@@ -61,8 +61,6 @@ int main() {
 							circs[sub_rt_circ].push_back(r - d);
 						}
 					}
-					circs[center_circ].push_back();
-					circs[sub_rt_circ].push_back();
 				}(sub_rt, center, 1);
 			}
 		}
