@@ -81,6 +81,7 @@ int main() {
 				int md = (mi + ma) / 2;
 				for (auto [circ, d] : rts[cur]) {
 					if (circ < 0) {
+						circ = ~circ;
 					}
 				}
 			}
