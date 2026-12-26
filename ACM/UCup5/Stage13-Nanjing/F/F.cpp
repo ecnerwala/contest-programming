@@ -32,7 +32,7 @@ int main() {
 							cnd += n1 * 1500 + (c126 - n1) * 750;
 						} else {
 							int g1 = (n1 - c126) / 3;
-							cnd += std::max()
+							cnd += g1 * 1000 + c126 * 1500;
 						}
 					}
 				}
