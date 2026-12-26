@@ -56,7 +56,8 @@ int main() {
 				if (weight[sub_rt] > w) continue;
 				int sub_rt_circ = nxt_circ++;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
-					elems[cur].push_back({center_circ, 0});
+					elems[cur].push_back({center_circ, d});
+					elems[cur].push_back({~sub_rt_circ, d});
 					for (int r : givens[cur]) {
 						if (r >= d) {
 							circs[center_circ].push_back(r - d);
