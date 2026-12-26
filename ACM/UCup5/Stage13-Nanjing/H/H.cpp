@@ -401,6 +401,9 @@ int main() {
 		ifact[N] = inv(fact[N]);
 		for (int i = N; i >= 1; i--) ifact[i-1] = ifact[i] * num(i);
 
+		for (int i = 0; i <= N; i++) {
+		}
+
 		[&](this auto&& self, int cur, int prv) -> int {
 			int sz = 0;
 			for (int nxt : adj[cur]) {
