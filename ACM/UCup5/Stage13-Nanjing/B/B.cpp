@@ -88,7 +88,7 @@ int main() {
 			std::cerr << i << ' ' << A[i] << ' ' << hub[i] << '\n';
 		}
 
-		std::vector<int> ans(N);
+		std::vector<int> ans(Q);
 		for (int q = 0; q < Q; q++) {
 			int u, v; std::cin >> u >> v; u--, v--;
 			assert(u != v);
