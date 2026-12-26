@@ -42,6 +42,9 @@ int main() {
 				hub[i] = std::min(hub[i], hub[j]);
 			}
 		}
+		for (int i = 0; i < N; i++) {
+			std::cerr << i << ' ' << A[i] << ' ' << hub[i] << '\n';
+		}
 
 		for (int q = 0; q < Q; q++) {
 			int u, v; std::cin >> u >> v; u--, v--;
