@@ -22,6 +22,8 @@ int main() {
 			centers[x].push_back(r);
 		}
 
+		for (int bit = 0; (1 << bit) < N; bit++) {
+		}
 	}
 
 	return 0;
