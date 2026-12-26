@@ -104,7 +104,7 @@ int main() {
 					}
 					cnt += w * int(circs[circ].end() - std::lower_bound(circs[circ].begin(), circs[circ].end(), md + d));
 				}
-				std::cerr << cur << ' ' << md << ' ' << cnt << '\n';
+				//std::cerr << cur << ' ' << md << ' ' << cnt << '\n';
 				if (cnt >= K) mi = md;
 				else ma = md;
 			}
