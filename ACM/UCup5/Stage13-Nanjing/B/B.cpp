@@ -104,6 +104,7 @@ int main() {
 				assert(!is_hub[u]);
 				assert(is_hub[v]);
 				ans[q] = hub[u] + hub[v];
+				hub_queries[u].push_back({A[v], q});
 			}
 		}
 
