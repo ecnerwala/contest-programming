@@ -27,6 +27,7 @@ int main() {
 			int sz = 1;
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
+				self(nxt, cur);
 			}
 			return sz;
 		}(0, -1);
