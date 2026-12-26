@@ -406,6 +406,7 @@ int main() {
 			ways_subtree
 		}
 
+		num ans = 0;
 		[&](this auto&& self, int cur, int prv) -> int {
 			int sz = 0;
 			for (int nxt : adj[cur]) {
