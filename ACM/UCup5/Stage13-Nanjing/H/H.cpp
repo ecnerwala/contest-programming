@@ -392,7 +392,7 @@ int main() {
 				self(nxt, cur);
 			}
 		}(0, -1);
-		using num = modnum<998244353>;
+		using num = wala::modnum<998244353>;
 		std::vector<num> fact(N+1);
 		for (int i =)
 		[&](this auto&& self, int cur, int prv) -> int {
