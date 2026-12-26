@@ -93,6 +93,8 @@ int main() {
 			//std::cerr << "cur " << cur << '\n';
 			//for (auto [circ, d] : rts[cur]) { std::cerr << circ << ' ' << d << ": "; for (auto v : circs[std::max(circ, ~circ)]) std::cerr << v << ' '; std::cerr << '\n'; }
 			int mi = -1, ma = V;
+			if (prv != -1) {
+			}
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
 				int cnt = 0;
