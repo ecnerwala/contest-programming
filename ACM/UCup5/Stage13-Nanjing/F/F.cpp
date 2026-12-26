@@ -6,7 +6,7 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		std::array<int, 7> A; A.fill(0);
+		std::array<int64_t, 7> A; A.fill(0);
 		int ans = 0;
 		for (int i = 1; i <= 6; i++) std::cin >> A[i];
 		for (int c1 = 0; c1 <= 2 && c1 <= A[1]; c1++) {
