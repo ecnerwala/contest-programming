@@ -20,6 +20,7 @@ int main() {
 		std::vector<int64_t> pref(N+1);
 		for (int i = 0; i < N; i++) {
 			cost[i] = A[i] * A[(i+1)%N];
+			pref[i+1] = pref[i] + cost[i];
 		}
 		for (int i = 0; i < N; i++) {
 		}
