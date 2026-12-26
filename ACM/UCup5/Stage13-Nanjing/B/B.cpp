@@ -45,13 +45,13 @@ int main() {
 		std::vector<int64_t> A(N);
 		for (auto& a : A) std::cin >> a;
 
+		assert(K > 0);
+		int64_t min_hub = *std::max_element(A.begin(), A.end());
 		std::vector<int> is_hub(N);
 		for (int k = 0; k < K; k++) {
 			int p; std::cin >> p; p--;
 			is_hub[p] = true;
 		}
-		assert(K > 0);
-		int64_t min_hub = *std::max_element(A.begin(), A.end());
 		for (int k = 0; k < K; k++) {
 			int p; std::cin >> p; p--;
 			min_hub = std::min(min_hub, A[p]);
