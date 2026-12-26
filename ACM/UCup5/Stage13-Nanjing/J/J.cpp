@@ -38,7 +38,8 @@ int main() {
 			return sz;
 		}(0, -1);
 
-		int max_weight = 0;
+		int max_weight = *std::max_element(weight.begin(), weight.end());
+
 		for (int center = 0; center < N; center++) {
 			int w = weight[center];
 			for (int sub_rt : adj[center]) {
