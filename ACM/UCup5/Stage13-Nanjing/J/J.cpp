@@ -28,6 +28,7 @@ int main() {
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
 			}
+			return sz;
 		};
 
 		std::vector<int> max_rad(2*N-1, 0);
