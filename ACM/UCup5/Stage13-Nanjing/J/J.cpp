@@ -17,10 +17,10 @@ int main() {
 			adj[e].push_back(u);
 			adj[e].push_back(v);
 		}
-		std::vector<std::vector<int>> centers(V);
+		std::vector<std::vector<int>> givens(V);
 		for (int m = 0; m < M; m++) {
 			int x, r; std::cin >> x >> r; x--;
-			centers[x].push_back(2*r);
+			givens[x].push_back(2*r);
 		}
 
 		std::vector<int> weight(V);
@@ -48,10 +48,14 @@ int main() {
 		for (int center = 0; center < N; center++) {
 			int w = weight[center];
 			int center_circ = nxt_circ++;
+			for (int r : givens[center]) {
+			}
 			for (int sub_rt : adj[center]) {
 				if (weight[sub_rt] > w) continue;
 				int sub_rt_circ = nxt_circ++;
 				[&](this auto&& self, int cur, int prv, int d) -> void {
+					for (int r : circs[]) {
+					}
 					circs[center_circ].push_back();
 					circs[sub_rt_circ].push_back();
 				}(sub_rt, center, 1);
