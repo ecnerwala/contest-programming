@@ -17,6 +17,10 @@ int main() {
 		}
 
 		std::vector<int64_t> cost(N);
+		std::vector<int64_t> pref(N+1);
+		for (int i = 0; i < N; i++) {
+			cost[i] = A[i] * A[(i+1)%N];
+		}
 		for (int i = 0; i < N; i++) {
 		}
 	}
