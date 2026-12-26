@@ -45,6 +45,7 @@ int main() {
 		std::vector<int64_t> A(N);
 		for (auto& a : A) std::cin >> a;
 
+		std::vector<int> is_hub(N);
 		assert(K > 0);
 		int64_t min_hub = *std::max_element(A.begin(), A.end());
 		for (int k = 0; k < K; k++) {
