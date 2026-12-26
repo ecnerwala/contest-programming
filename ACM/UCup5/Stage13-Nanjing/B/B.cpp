@@ -2,6 +2,7 @@
 #include <cassert>
 
 namespace kactl {
+using namespace std;
 using ll = int64_t;
 struct Line {
 	mutable ll k, m, p;
