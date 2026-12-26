@@ -110,6 +110,9 @@ int main() {
 			for (int i = 0; i < N; i++) {
 				lc.add(A[i], -pref[i]);
 			}
+			for (int i = 0; i < N; i++) {
+				lc.add(A[i], -pref[i]);
+			}
 		}
 		for (int q = 0; q < Q; q++) {
 			std::cout << ans[q] << '\n';
