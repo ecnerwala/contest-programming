@@ -97,11 +97,12 @@ int main() {
 			} else if (!is_hub[u] && !is_hub[v]) {
 				if (u > v) std::swap(u, v);
 				assert(u < v);
-				std::cout << std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]}) << '\n';
+				ans[q] = std::min({pref[v] - pref[u], pref[N] - pref[v] + pref[u], hub[u] + hub[v]});
 			} else {
 				if (is_hub[u]) std::swap(u, v);
 				assert(!is_hub[u]);
 				assert(is_hub[v]);
+				ans[q] = hub[u] + hub[v];
 			}
 		}
 
