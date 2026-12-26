@@ -86,7 +86,7 @@ int main() {
 		}
 
 		std::vector<int64_t> ans(Q, -1);
-		std::vector<std::vector<std::pair<int64_t, int>>> hub_queries(Q);
+		std::vector<std::vector<std::pair<int64_t, int>>> hub_queries(N);
 		for (int q = 0; q < Q; q++) {
 			int u, v; std::cin >> u >> v; u--, v--;
 			assert(u != v);
