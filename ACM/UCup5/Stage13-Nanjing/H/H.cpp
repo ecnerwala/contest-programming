@@ -370,7 +370,7 @@ int main() {
 		dp_up[0] = 1;
 		[&](this auto&& self, int cur, int prv) -> void {
 			{
-				int m1 = dp_up[cur];
+				int m1 = std::max(dp_up[cur], A[cur]);
 				int m2 = -1;
 				for (int nxt : adj[cur]) {
 					if (nxt == prv) continue;
