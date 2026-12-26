@@ -68,6 +68,7 @@ int main() {
 		for (int i = 0; i < N; i++) {
 			hub[i] = A[i] * min_hub;
 			if (is_hub[i]) {
+				assert(A[i] >= min_hub);
 				hub[i] = std::min(hub[i], min_pt * (A[i] + min_hub));
 			}
 		}
