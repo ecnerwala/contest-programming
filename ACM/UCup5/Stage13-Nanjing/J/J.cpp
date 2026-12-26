@@ -48,6 +48,7 @@ int main() {
 		for (int center = 0; center < N; center++) {
 			int w = weight[center];
 			int center_circ = nxt_circ++;
+			pts[center_circ].push_back(0);
 			for (int r : givens[center]) {
 				circs[center_circ].push_back(r);
 			}
