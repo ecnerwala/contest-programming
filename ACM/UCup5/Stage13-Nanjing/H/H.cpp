@@ -416,7 +416,7 @@ int main() {
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
 				int ch = self(nxt, cur);
-				sz += ch;
+				sz += ch + 1;
 				std::cerr << cur << ' ' << nxt << ' ' << ch << ' ' << dp_down[nxt] << ' ' << dp_up[nxt] << '\n';
 				ans += ways_subtree[N-2-ch] * dp_up[nxt];
 				ans += ways_subtree[ch] * dp_down[nxt];
