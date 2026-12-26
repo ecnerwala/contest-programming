@@ -108,12 +108,12 @@ int main() {
 		for (int z = 0; z < 2; z++) {
 			kactl::LineContainer lc;
 			for (int i = 0; i < N; i++) {
-				lc.add(A[i], -pref[i]);
+				lc.add(A[i], pref[i]);
 			}
 			for (int i = 0; i < N; i++) {
-				lc.add(A[i], -(pref[N] + pref[i]));
+				lc.add(A[i], pref[N] + pref[i]);
 				for (auto [x, q] : hub_queries[i]) {
-					pref[N] + pref[i] + lc.query(x);
+					pref[N] + pref[i] - lc.query(x);
 				}
 			}
 		}
