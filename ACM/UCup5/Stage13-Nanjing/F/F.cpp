@@ -27,9 +27,9 @@ int main() {
 						for (int i = 2; i <= 6; i++) {
 							cnd += (S[i] - num_groups) / 3 * (i * 100);
 						}
-						int c1 = S[1];
-						if (c1 <= c126) {
-							cnd += c1 * 1500 + (c126 - c1) * 750;
+						int n1 = S[1];
+						if (n1 <= c126) {
+							cnd += n1 * 1500 + (c126 - n1) * 750;
 						} else {
 						}
 					}
