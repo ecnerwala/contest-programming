@@ -51,9 +51,6 @@ int main() {
 		for (int k = 0; k < K; k++) {
 			int p; std::cin >> p; p--;
 			is_hub[p] = true;
-		}
-		for (int k = 0; k < K; k++) {
-			int p; std::cin >> p; p--;
 			min_hub = std::min(min_hub, A[p]);
 		}
 		std::cerr << "min_hub " << min_hub << '\n';
