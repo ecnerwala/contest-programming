@@ -40,6 +40,7 @@ int main() {
 									, 0);
 							}
 						}
+						and = std::max(ans, cnd);
 					}
 				}
 			}
