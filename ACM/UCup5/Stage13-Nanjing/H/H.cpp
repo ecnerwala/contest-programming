@@ -412,7 +412,7 @@ int main() {
 				if (nxt == prv) continue;
 				int ch = self(nxt, cur);
 				sz += ch;
-				ans += ways_subtree[N-2-ch) * dp_up[nxt];
+				ans += ways_subtree[N-2-ch] * dp_up[nxt];
 				dp_down[nxt];
 				dp_up[nxt];
 			}
