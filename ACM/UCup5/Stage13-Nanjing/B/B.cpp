@@ -16,6 +16,7 @@ int main() {
 			int p; std::cin >> p; p--;
 			min_hub = std::min(min_hub, A[p]);
 		}
+		std::cerr << "min_hub " << min_hub << '\n';
 
 		std::vector<int64_t> cost(N);
 		std::vector<int64_t> pref(N+1);
