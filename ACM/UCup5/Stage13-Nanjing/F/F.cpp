@@ -28,8 +28,8 @@ int main() {
 							cnd += (S[i] - num_groups) / 3 * (i * 100);
 						}
 						int c1 = S[1];
-						int a = std::min(c1 % 3, c126);
-						c126 - a;
+						if (c1 <= c126) {
+						}
 					}
 				}
 			}
