@@ -380,6 +380,11 @@ int main() {
 					m2 = dp_down[nxt];
 				}
 			}
+			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+				if (dp_down[nxt] == m1) dp_up[nxt] = m2;
+				else dp_up[nxt] = m1;
+			}
 		}(0, -1);
 	}
 
