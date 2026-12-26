@@ -373,7 +373,12 @@ int main() {
 			int m2 = -1;
 			for (int nxt : adj[cur]) {
 				if (nxt == prv) continue;
-				dp_down[cur];
+				if (dp_down[nxt] > m1) {
+					m2 = m1;
+					m1 = dp_down[nxt];
+				} else if (dp_down[nxt] > m2){
+					m2 = dp_down[nxt];
+				}
 			}
 		}(0, -1);
 	}
