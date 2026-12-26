@@ -359,8 +359,14 @@ int main() {
 		}
 		std::vector<int> dp_down(N);
 		std::vector<int> dp_up(N);
-		[&](this auto&& self, int cur) -> int {
-		};
+		[&](this auto&& self, int cur, int prv) -> int {
+			dp_down[cur] = A[cur];
+			for (int nxt : adj[cur]) {
+				if (nxt == prv) continue;
+				self(nxt, cur);
+				dp_down[cur] = std::max(dp_down[cur], dp_down[nxt]);
+			}
+		}(0, -1);
 	}
 
 	return 0;
