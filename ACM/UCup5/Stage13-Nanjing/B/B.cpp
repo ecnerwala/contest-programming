@@ -93,7 +93,7 @@ int main() {
 			int u, v; std::cin >> u >> v; u--, v--;
 			assert(u != v);
 			if (is_hub[u] && is_hub[v]) {
-				ans[q] = std::min(A[u])
+				ans[q] = std::min({A[u] * A[v], min_pt * (A[u] + A[v])})
 			} else if (!is_hub[u] && !is_hub[v]) {
 				if (u > v) std::swap(u, v);
 				assert(u < v);
