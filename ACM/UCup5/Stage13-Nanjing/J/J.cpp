@@ -65,7 +65,7 @@ int main() {
 					for (int nxt : adj[cur]) {
 						if (nxt == prv) continue;
 						if (weight[nxt] > w) continue;
-						self(nxt, cur);
+						self(nxt, cur, d+1);
 					}
 				}(sub_rt, center, 1);
 			}
