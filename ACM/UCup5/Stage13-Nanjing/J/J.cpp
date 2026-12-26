@@ -39,7 +39,6 @@ int main() {
 			return sz;
 		}(0, -1);
 
-		int max_weight = *std::max_element(weight.begin(), weight.end());
 		std::vector<std::vector<int>> circs(2*V);
 		std::vector<std::vector<std::pair<int, int>>> elems(V);
 
