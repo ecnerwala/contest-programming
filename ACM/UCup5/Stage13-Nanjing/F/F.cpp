@@ -29,6 +29,7 @@ int main() {
 						}
 						int c1 = S[1];
 						int a = std::min(c1 % 3, c126);
+						c126 - a;
 					}
 				}
 			}
