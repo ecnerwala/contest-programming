@@ -80,6 +80,8 @@ int main() {
 			while (ma - mi > 1) {
 				int md = (mi + ma) / 2;
 				for (auto [circ, d] : rts[cur]) {
+					if (circ < 0) {
+					}
 				}
 			}
 		}
