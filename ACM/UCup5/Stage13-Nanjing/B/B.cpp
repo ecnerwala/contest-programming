@@ -9,6 +9,11 @@ int main() {
 		int N, K, Q; std::cin >> N >> K >> Q;
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
+
+		int min_hub = *std::max_element(A.begin(), A.end());
+		for (int k = 0; k < K; k++) {
+			int p; std::cin >> p; p--;
+		}
 	}
 
 	return 0;
