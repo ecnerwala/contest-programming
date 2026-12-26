@@ -107,13 +107,9 @@ int main() {
 
 		for (int z = 0; z < 2; z++) {
 			kactl::LineContainer lc;
-			pref[0] = 0;
+			int64_t p = 0;
 			for (int i = 0; i < N; i++) {
-				cost[i] = A[i] * A[(i+1)%N];
-				pref[i+1] = pref[i] + cost[i];
-			}
-			for (int i = 0; i < N; i++) {
-				lc.add(A[i], pref[i]);
+				lc.add(A[i], 0);
 			}
 			for (int i = 0; i < N; i++) {
 				lc.add(A[i], pref[N] + pref[i]);
