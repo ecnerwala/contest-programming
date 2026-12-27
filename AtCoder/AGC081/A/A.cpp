@@ -371,8 +371,6 @@ int main() {
 	} else {
 		ans *= fact[C[D-1] - 1];
 	}
-	for (int i = 0; i < D; i++) {
-	}
 	std::cout << ans << '\n';
 
 	return 0;
