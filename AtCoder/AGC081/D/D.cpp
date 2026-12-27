@@ -347,7 +347,7 @@ int main() {
 
 	using num = wala::modnum<998244353>;
 	auto distinct_ways = [&](int N) -> num {
-		std::vector<int> 
+		std::vector<int> ways(N+1);
 		for (int i = 1; i < N; i++) {
 		}
 	};
