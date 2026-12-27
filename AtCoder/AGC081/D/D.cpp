@@ -351,7 +351,7 @@ int main() {
 		ways[1] = 1;
 		for (int i = 1; i < N; i++) {
 			for (int j = 1; j <= i; j++) {
-				ways[j]
+				ways[j] *= j;
 			}
 		}
 	};
