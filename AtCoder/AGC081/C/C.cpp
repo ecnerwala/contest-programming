@@ -362,7 +362,7 @@ int main() {
 				if (d & 1) {
 					int c = 0;
 					for (int i = l+1; i < r; i++) {
-						u
+						c += S[i] == '1';
 					}
 					break;
 				} else {
