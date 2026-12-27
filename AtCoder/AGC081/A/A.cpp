@@ -364,7 +364,7 @@ int main() {
 	ans *= ifact[C[0]-1] * ifact[C[0]];
 	for (int i = 1; i < D; i++) {
 		ans *= fact[C[i-1] + C[i] - 1];
-		ans *= ifact[C[i]] * ifact[C[i]];
+		ans *= ifact[C[i]-1] * ifact[C[i]];
 	}
 	if (C[0] >= 2) {
 		ans *= fact[C[D-1] + C[0] - 2] * fact[C[0] - 2];
