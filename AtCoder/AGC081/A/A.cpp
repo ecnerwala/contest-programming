@@ -349,9 +349,9 @@ int main() {
 	std::vector<int> C(D);
 	for (auto& c : C) std::cin >> c;
 
-	int V = *std::max_element(C.begin(), C.end());
+	int V = (*std::max_element(C.begin(), C.end())) * 2;
 	using num = wala::modnum<998244353>;
-	std::vector<num> fact()
+	std::vector<num> fact(2*V)
 
 	return 0;
 }
