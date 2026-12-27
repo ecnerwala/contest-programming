@@ -2984,6 +2984,7 @@ int main() {
 	chooses[2] = 1;
 	for (int i = 3; i <= H+W; i++) {
 		chooses[i] = chooses[i-1] * num((P+1)-i+1);
+		ans += ways[i] * chooses[i];
 	}
 
 
