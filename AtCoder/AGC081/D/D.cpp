@@ -2960,7 +2960,7 @@ int main() {
 
 	using num = wala::modnum<998244353>;
 	using E = wala::fft::engines::ntt<num>;
-	using ps = wala::series::trunc<num>;
+	using ps = wala::series::trunc<E>;
 	auto distinct_ways = [&](int N) -> std::vector<num> {
 		std::vector<num> ways(N+1);
 		ways[1] = 1;
