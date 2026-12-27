@@ -347,6 +347,8 @@ int main() {
 
 	using num = wala::modnum<998244353>;
 	auto distinct_ways = [&](int N) -> num {
+		for (int i = 0; i < N; i++) {
+		}
 	};
 
 	int H, W; std::cin >> H >> W;
