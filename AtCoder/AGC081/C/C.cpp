@@ -364,7 +364,6 @@ int main() {
 					for (int i = l+1; i < r; i++) {
 						c += S[i] == '1';
 					}
-					assert(c <= d/2);
 					c = std::min(c, d/2);
 					ans += power(num(2), d/2 + 1) - power(num(2), d/2-c);
 					break;
