@@ -349,7 +349,7 @@ int main() {
 	auto distinct_ways = [&](int N) -> std::vector<num> {
 		std::vector<num> ways(N+1);
 		ways[0] = 1;
-		for (int i = 1; i < N; i++) {
+		for (int i = 0; i < N; i++) {
 			for (int j = i; j >= 1; j++) {
 				ways[j+1] += ways[j];
 				ways[j] *= num(j-1);
