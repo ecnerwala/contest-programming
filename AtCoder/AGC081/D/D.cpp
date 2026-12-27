@@ -2983,6 +2983,7 @@ int main() {
 	num ans = 0;
 	for (int i = H+W; i >= 2; i--) {
 		ans += ways[i];
+		ans *= num((P+1) - i + 1);
 	}
 	std::vector<num> chooses(H+W+1);
 	chooses[2] = 1;
