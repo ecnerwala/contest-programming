@@ -369,6 +369,7 @@ int main() {
 					break;
 				} else {
 					ans += power(num(2), d/2);
+					l++, r--;
 				}
 			}
 		}
