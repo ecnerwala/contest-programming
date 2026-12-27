@@ -2966,7 +2966,7 @@ int main() {
 		assert(N >= 2);
 		pse ways(N+1);
 		for (int i = 1; i <= N; i++) {
-			ways[i] = power(num(i-1), N-1);
+			ways[i] = num(i) * power(num(i-1), N-1);
 		}
 		ways[1] = 1;
 		for (int i = 1; i < N; i++) {
