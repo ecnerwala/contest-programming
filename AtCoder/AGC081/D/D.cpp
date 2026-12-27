@@ -2961,7 +2961,8 @@ int main() {
 	using num = wala::modnum<998244353>;
 	using E = wala::fft::engines::ntt<num>;
 	using ps = wala::series::trunc<E>;
-	auto distinct_ways = [&](int N) -> std::vector<num> {
+	using pse = wala::series::exact<E>;
+	auto distinct_ways = [&](int N) -> pse {
 		std::vector<num> ways(N+1);
 		ways[1] = 1;
 		for (int i = 1; i < N; i++) {
