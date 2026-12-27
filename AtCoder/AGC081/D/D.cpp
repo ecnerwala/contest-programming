@@ -364,7 +364,7 @@ int main() {
 	auto ways_W = distinct_ways(W);
 
 	std::vector<num> chooses(H+W+1);
-	chooses[0] = 1;
+	chooses[2] = 0;
 	for (int i = 1; i <= H+W; i++) {
 		chooses[i] = chooses[i-1] * num((P+1)-i+1);
 	}
