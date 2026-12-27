@@ -7,5 +7,5 @@ int main() {
 	return 0;
 }
 
-// We just count Euler tours?
+// We just count Euler tours with winding number 0?
 // Without the mod D condition, we have prod (C_i + C_{i+1} - 1)!
