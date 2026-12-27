@@ -363,6 +363,7 @@ int main() {
 	auto ways_H = distinct_ways(H);
 	auto ways_W = distinct_ways(H);
 
+	num ans = 0;
 	for (int h = 1; h <= H; h++) {
 		for (int w = 1; w <= W; w++) {
 			num v = ways_H[h] * ways_W[w];
