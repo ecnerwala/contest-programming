@@ -361,7 +361,7 @@ int main() {
 	int H, W, P; std::cin >> H >> W >> P;
 
 	auto ways_H = distinct_ways(H);
-	auto ways_W = distinct_ways(H);
+	auto ways_W = distinct_ways(W);
 
 	std::vector<num> chooses(H+W+1);
 	chooses[0] = 0;
