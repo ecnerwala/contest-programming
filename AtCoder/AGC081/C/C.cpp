@@ -358,12 +358,13 @@ int main() {
 			else if (S[r] == '0') r--;
 			else {
 				assert(S[l] == '1' && S[r] == '1');
-				int d = r - l + 1;
+				int d = r - l - 1;
 				if (d & 1) {
 					int c = 0;
 					for (int i = l+1; i < r; i++) {
 						c += S[i] == '1';
 					}
+					c = std::min(c, d/2);
 					break;
 				} else {
 					ans += power(num(2), d/2 - 1);
