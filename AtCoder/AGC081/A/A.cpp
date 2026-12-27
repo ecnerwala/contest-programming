@@ -349,7 +349,7 @@ int main() {
 	std::vector<int> C(D);
 	for (auto& c : C) std::cin >> c;
 
-	using num = modnum<998244353>;
+	using num = wala::modnum<998244353>;
 
 	return 0;
 }
