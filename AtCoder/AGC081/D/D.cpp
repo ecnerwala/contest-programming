@@ -377,6 +377,8 @@ int main() {
 		}
 	}
 
+	ans /= num(P+1);
+	ans /= num(P);
 	ans *= num(P-1);
 
 	// How many ways are there to have l distinct options
