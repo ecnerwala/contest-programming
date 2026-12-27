@@ -2981,14 +2981,9 @@ int main() {
 
 	auto ways = ways_H * ways_W;
 	num ans = 0;
-	for (int i = H+W; i >= 2; i--) {
+	for (int i = H+W; i >= 3; i--) {
 		ans += ways[i];
 		ans *= num((P+1) - i + 1);
-	}
-	std::vector<num> chooses(H+W+1);
-	chooses[2] = 1;
-	for (int i = 3; i <= H+W; i++) {
-		chooses[i] = chooses[i-1] * num((P+1)-i+1);
 	}
 
 
