@@ -19,6 +19,6 @@ int main() {
 // [a b c d e]
 // [f g h i j]
 //
-// Where every row after the first a/f is normalized to det 1.
+// Where every row after the first a/f is normalized to det 1 with the previous row.
 // There are p+1 different possible fractions in each slot.
 // You can't pick the sam
