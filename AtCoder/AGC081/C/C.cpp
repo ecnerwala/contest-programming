@@ -360,6 +360,10 @@ int main() {
 				assert(S[l] == '1' && S[r] == '1');
 				int d = r - l + 1;
 				if (d & 1) {
+					int c = ;
+					for (int i = l+1; i < r; i++) {
+						u
+					}
 					break;
 				} else {
 					ans += power(num(2), d/2 - 1);
