@@ -2980,6 +2980,10 @@ int main() {
 	auto ways_W = distinct_ways(W);
 
 	auto ways = ways_H * ways_W;
+	num ans = 0;
+	for (int i = H+W; i >= 2; i--) {
+		ans += ways[i];
+	}
 	std::vector<num> chooses(H+W+1);
 	chooses[2] = 1;
 	for (int i = 3; i <= H+W; i++) {
