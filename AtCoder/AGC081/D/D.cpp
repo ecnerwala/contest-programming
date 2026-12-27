@@ -2985,7 +2985,6 @@ int main() {
 		ans += ways[i];
 		ans *= num((P+1) - i + 1);
 	}
-
 	ans *= num(P-1);
 
 	// How many ways are there to have l distinct options
