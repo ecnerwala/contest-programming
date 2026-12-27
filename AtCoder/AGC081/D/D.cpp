@@ -2963,7 +2963,7 @@ int main() {
 	using ps = wala::series::trunc<E>;
 	using pse = wala::series::exact<E>;
 	auto distinct_ways = [&](int N) -> pse {
-		pse<num> ways(N+1);
+		pse ways(N+1);
 		ways[1] = 1;
 		for (int i = 1; i < N; i++) {
 			for (int j = i; j >= 1; j--) {
