@@ -9,6 +9,10 @@ int main() {
 
 // This is rank 2: c_i = k * (c_{i-1} + c_{i+1}) for some (possibly zero) k
 // We just have fractions
+// [1 0]
+// [0 1]
+// [x y]
+// [z w]
 // [a b c d e]
 // [f g h i j]
 // There are p+1 different possible fractions in each slot.
