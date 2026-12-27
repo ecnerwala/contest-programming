@@ -360,6 +360,7 @@ int main() {
 				assert(S[l] == '1' && S[r] == '1');
 				int d = r - l + 1;
 				if (d & 1) {
+				} else {
 				}
 			}
 		}
