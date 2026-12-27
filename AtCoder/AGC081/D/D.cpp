@@ -8,3 +8,5 @@ int main() {
 }
 
 // This is rank 2: c_i = k * (c_{i-1} + c_{i+1}) for some (possibly zero) k
+// There are p+1 different possible fractions in each slot.
+// You can't pick the sam
