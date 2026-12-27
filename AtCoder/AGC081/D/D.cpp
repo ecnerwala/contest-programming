@@ -2965,7 +2965,8 @@ int main() {
 	auto distinct_ways = [&](int N) -> pse {
 		assert(N >= 2);
 		pse ways(N+1);
-		for (int i = )
+		for (int i = 1; i <= N; i++) {
+		}
 		ways[1] = 1;
 		for (int i = 1; i < N; i++) {
 			for (int j = i; j >= 1; j--) {
