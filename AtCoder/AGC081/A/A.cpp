@@ -366,6 +366,7 @@ int main() {
 	} else {
 		ans *= fact[C[D-1] - 1];
 	}
+	std::cout << ans << '\n'
 
 	return 0;
 }
