@@ -357,7 +357,7 @@ int main() {
 
 	// We have * -C[0]-> * -C[1]-> * ... -C[0]-1-> *
 	// We want product(degree-1)
-	for (int i = 0; i < N; i++) {
+	for (int i = 0; i < D; i++) {
 	}
 
 	return 0;
