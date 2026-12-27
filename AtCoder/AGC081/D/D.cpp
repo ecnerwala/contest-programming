@@ -346,7 +346,7 @@ int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
 	using num = wala::modnum<998244353>;
-	auto distinct_ways = [&]() -> num {
+	auto distinct_ways = [&](int N) -> num {
 	};
 
 	int H, W; std::cin >> H >> W;
