@@ -345,6 +345,10 @@ template <typename T> struct mod_constraint {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	using num = wala::modnum<998244353>;
+	auto distinct_ways = [&]() -> num {
+	};
+
 	int H, W; std::cin >> H >> W;
 
 	// How many ways are there to have l distinct options
