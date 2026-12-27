@@ -11,6 +11,9 @@ int main() {
 		assert(int(S.size()) == N);
 		int l = 0, r = N-1;
 		while (l < r) {
+			if (S[l] == '0') l++;
+			else if (S[r] == '0') r--;
+		}
 	}
 
 	return 0;
