@@ -8,4 +8,4 @@ int main() {
 }
 
 // We just count Euler tours?
-// Without the mod D condition, we have
+// Without the mod D condition, we have prod (C_i - 1)!
