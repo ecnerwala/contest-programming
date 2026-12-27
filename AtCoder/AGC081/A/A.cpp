@@ -8,3 +8,4 @@ int main() {
 }
 
 // We just count Euler tours?
+// Without the mod D condition,
