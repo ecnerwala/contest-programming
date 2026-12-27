@@ -21,4 +21,6 @@ int main() {
 //
 // Where every pair after the first a/f is normalized to det 1 with the previous row.
 // There are p+1 different possible fractions in each slot.
-// You can't pick the same as the previous row.
+// You can't pick the same as the previous row, so there are exactly p choices for each.
+//
+// Also, an entry is 0 iff (a,f) dot (x,y) = 0, i.e. the row and column are
