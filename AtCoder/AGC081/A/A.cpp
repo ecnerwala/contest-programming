@@ -356,6 +356,7 @@ int main() {
 	for (int i = 1; i <= V; i++) fact[i] = fact[i-1] * num(i);
 
 	// We have * -C[0]-> * -C[1]-> * ... -C[0]-1-> *
+	// We want product(degree-1)
 
 	return 0;
 }
