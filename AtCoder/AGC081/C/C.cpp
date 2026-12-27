@@ -10,6 +10,7 @@ int main() {
 		std::string S; std::cin >> S;
 		assert(int(S.size()) == N);
 		int l = 0, r = N-1;
+		while (l < r) {
 	}
 
 	return 0;
