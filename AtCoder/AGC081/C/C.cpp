@@ -367,7 +367,7 @@ int main() {
 					c = std::min(c, d/2);
 					break;
 				} else {
-					ans += power(num(2), d/2 - 1);
+					ans += power(num(2), d/2);
 				}
 			}
 		}
