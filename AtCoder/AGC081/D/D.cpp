@@ -8,4 +8,4 @@ int main() {
 }
 
 // This is rank 2: c_i = k * (c_{i-1} + c_{i+1}) for some (possibly zero) k
-// We pick
+// We pick fractions c_i
