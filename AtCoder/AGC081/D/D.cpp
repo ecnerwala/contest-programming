@@ -14,6 +14,8 @@ int main() {
 // [x y]
 // [z w]
 //
+// *
+//
 // [a b c d e]
 // [f g h i j]
 // There are p+1 different possible fractions in each slot.
