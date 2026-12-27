@@ -345,6 +345,8 @@ template <typename T> struct mod_constraint {
 int main() {
 	std::ios_base::sync_with_stdio(false), std::cin.tie(nullptr);
 
+	int H, W; std::cin >> H >> W;
+
 	return 0;
 }
 
