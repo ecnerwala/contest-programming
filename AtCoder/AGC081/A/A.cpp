@@ -361,6 +361,7 @@ int main() {
 	// We have * -C[0]-> * -C[1]-> * ... -C[0]-1-> *
 	// We want product(degree-1)
 	num ans = fact[C[0]-1];
+	ans *= ifact[C[0]] * ifact[C[0]];
 	for (int i = 0; i+1 < D; i++) {
 		ans *= fact[C[i] + C[i+1] - 1];
 	}
