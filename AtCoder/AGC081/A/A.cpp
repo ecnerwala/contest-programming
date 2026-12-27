@@ -351,7 +351,9 @@ int main() {
 
 	int V = (*std::max_element(C.begin(), C.end())) * 2;
 	using num = wala::modnum<998244353>;
-	std::vector<num> fact(2*V)
+	std::vector<num> fact(V+1);
+	fact[0] = 1;
+	for (int i = 1; i <= V; i++) fact[i] = fact[i-1] * num(i);
 
 	return 0;
 }
