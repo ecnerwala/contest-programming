@@ -8,6 +8,8 @@ int main() {
 	while (T--) {
 		int N; std::cin >> N;
 		std::string S; std::cin >> S;
+		assert(int(S.size()) == N);
+		int l = 0, r = N-1;
 	}
 
 	return 0;
