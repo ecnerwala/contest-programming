@@ -23,4 +23,4 @@ int main() {
 // There are p+1 different possible fractions in each slot.
 // You can't pick the same as the previous row, so there are exactly p choices for each.
 //
-// Also, an entry is 0 iff (a,f) dot (x,y) = 0, i.e. the row and column are
+// Also, an entry is 0 iff (a,f) dot (x,y) = 0, i.e. the row and column are reciprocal inverses of each other.
