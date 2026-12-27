@@ -2967,8 +2967,8 @@ int main() {
 		num f = 1;
 		for (int i = 1; i <= N; i++) f *= num(i);
 		f = inv(f);
-		pse ways(N+1);
-		pse ifact(N+1);
+		ps ways(N+1);
+		ps ifact(N+1);
 		for (int i = N; i >= 1; i--) {
 			ifact[i] = (i & 1) ? -f : f;
 			f *= num(i);
