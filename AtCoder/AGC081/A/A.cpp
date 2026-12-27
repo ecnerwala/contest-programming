@@ -9,3 +9,5 @@ int main() {
 
 // We just count Euler tours?
 // Without the mod D condition, we have prod (C_i + C_{i+1} - 1)!
+//
+// We just have C_0 roots and C_0 - 1 things at depth D?
