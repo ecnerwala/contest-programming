@@ -362,8 +362,9 @@ int main() {
 	// We want product(degree-1)
 	num ans = fact[C[0]-1];
 	ans *= ifact[C[0]] * ifact[C[0]];
-	for (int i = 0; i+1 < D; i++) {
-		ans *= fact[C[i] + C[i+1] - 1];
+	for (int i = 1; i < D; i++) {
+		ans *= fact[C[i+1] + C[i] - 1];
+		ans *= ifact[C[i+1]] * ifact[C[i+1]];
 	}
 	if (C[0] >= 2) {
 		ans *= fact[C[D-1] + C[0] - 2] * fact[C[0] - 2];
