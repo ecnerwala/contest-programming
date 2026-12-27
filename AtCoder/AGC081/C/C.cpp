@@ -365,6 +365,7 @@ int main() {
 						c += S[i] == '1';
 					}
 					c = std::min(c, d/2);
+					ans += power(num(2), d/2+1) - power(num(2), d/2-c);
 					break;
 				} else {
 					ans += power(num(2), d/2);
