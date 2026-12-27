@@ -2964,7 +2964,8 @@ int main() {
 	using pse = wala::series::exact<E>;
 	auto distinct_ways = [&](int N) -> pse {
 		assert(N >= 1);
-		ps ifact(N+1);
+		num f = 1;
+		for (int i = 1; i <= N; i++) f *= num(f);
 		pse ways(N+1);
 		for (int i = N; i >= 1; i--) {
 			ways[i] = num(i) * power(num(i-1), N-1);
