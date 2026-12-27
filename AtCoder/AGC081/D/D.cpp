@@ -347,6 +347,8 @@ int main() {
 
 	int H, W; std::cin >> H >> W;
 
+	// How many ways are there to have l distinct options
+
 	return 0;
 }
 
