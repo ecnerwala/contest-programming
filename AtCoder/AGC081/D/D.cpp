@@ -2970,7 +2970,7 @@ int main() {
 		pse ways(N+1);
 		pse ifact(N+1);
 		for (int i = N; i >= 1; i--) {
-			ifact[i] = f;
+			ifact[i] = (i & 1) ? -f : f;
 			f *= num(i);
 			ways[i] = power(num(i-1), N-1) * num(f);
 		}
