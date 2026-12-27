@@ -14,6 +14,7 @@ int main() {
 			if (S[l] == '0') l++;
 			else if (S[r] == '0') r--;
 			else {
+				assert(S[l] == '1' && S[r] == '1');
 			}
 		}
 	}
