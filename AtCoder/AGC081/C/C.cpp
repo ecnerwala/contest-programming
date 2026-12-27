@@ -361,6 +361,7 @@ int main() {
 				int d = r - l + 1;
 				if (d & 1) {
 				} else {
+					ans += pow(num(2), r-l);
 				}
 			}
 		}
