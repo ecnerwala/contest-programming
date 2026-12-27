@@ -365,6 +365,9 @@ int main() {
 
 	std::vector<num> chooses(H+W+1);
 	chooses[0] = 0;
+	for (int i = 1; i <= H+W; i++) {
+		chooses[i] = chooses[i-1] * num(P-i);
+	}
 	for (int i = )
 
 	num ans = 0;
