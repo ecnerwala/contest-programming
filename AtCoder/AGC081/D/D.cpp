@@ -2968,7 +2968,9 @@ int main() {
 		for (int i = 1; i <= N; i++) f *= num(i);
 		f = inv(f);
 		pse ways(N+1);
+		pse ifact(N+1);
 		for (int i = N; i >= 1; i--) {
+			ifact[i] = f;
 			f *= num(i);
 			ways[i] = power(num(i-1), N-1) * num(f);
 		}
