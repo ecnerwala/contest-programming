@@ -6,3 +6,5 @@ int main() {
 
 	return 0;
 }
+
+// We just count Euler tours?
