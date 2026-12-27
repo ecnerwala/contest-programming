@@ -351,6 +351,7 @@ int main() {
 		std::string S; std::cin >> S;
 		assert(int(S.size()) == N);
 		using num = wala::modnum<998244353>;
+		num ans = 0;
 		int l = 0, r = N-1;
 		while (l < r) {
 			if (S[l] == '0') l++;
