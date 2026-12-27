@@ -358,7 +358,7 @@ int main() {
 		return ways;
 	};
 
-	int H, W; std::cin >> H >> W;
+	int H, W, P; std::cin >> H >> W >> P;
 
 	auto ways_H = distinct_ways(H);
 	auto ways_W = distinct_ways(H);
