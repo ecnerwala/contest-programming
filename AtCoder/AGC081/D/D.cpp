@@ -359,8 +359,14 @@ int main() {
 	};
 
 	int H, W; std::cin >> H >> W;
-	auto a = distinct_ways(H);
-	auto b = distinct_ways(H);
+
+	auto ways_H = distinct_ways(H);
+	auto ways_W = distinct_ways(H);
+
+	for (int h = 1; h <= H; h++) {
+		for (int w = 1; w <= W; w++) {
+		}
+	}
 
 	// How many ways are there to have l distinct options
 
