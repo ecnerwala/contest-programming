@@ -374,6 +374,7 @@ int main() {
 		for (int w = 2; w <= W; w++) {
 			num v = ways_H[h] * ways_W[w];
 			// P+1 choose h+w
+			chooses[h+w];
 		}
 	}
 
