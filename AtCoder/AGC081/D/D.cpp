@@ -372,7 +372,7 @@ int main() {
 	num ans = 0;
 	for (int h = 2; h <= H; h++) {
 		for (int w = 2; w <= W; w++) {
-			num v = ways_H[h] * ways_W[w] * chooses[h+w];
+			ans += ways_H[h] * ways_W[w] * chooses[h+w];
 			// P+1 choose h+w
 		}
 	}
@@ -382,6 +382,7 @@ int main() {
 	ans *= num(P-1);
 
 	// How many ways are there to have l distinct options
+	std::cout << ans << '\n';
 
 	return 0;
 }
