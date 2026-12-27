@@ -363,6 +363,8 @@ int main() {
 	}
 	if (C[0] >= 2) {
 		ans *= fact[C[D-1] + C[0] - 2];
+	} else {
+		ans *= fact[C[D-1]]];
 	}
 
 	return 0;
