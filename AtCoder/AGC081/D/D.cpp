@@ -8,7 +8,7 @@ int main() {
 }
 
 // This is rank 2: c_i = k * (c_{i-1} + c_{i+1}) for some (possibly zero) k
-// We just have fractions
+// We can uniquely write this of the form
 // [1 0]
 // [0 1]
 // [x y]
