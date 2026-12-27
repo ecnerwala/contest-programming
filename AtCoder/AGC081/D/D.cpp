@@ -366,7 +366,7 @@ int main() {
 	for (auto v : ways_W) { std::cerr << v << ' '; } std::cerr << '\n';
 
 	std::vector<num> chooses(H+W+1);
-	chooses[0] = 0;
+	chooses[0] = 1;
 	for (int i = 1; i <= H+W; i++) {
 		chooses[i] = chooses[i-1] * num((P+1)-i+1);
 	}
