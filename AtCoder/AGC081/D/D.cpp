@@ -2979,11 +2979,13 @@ int main() {
 	auto ways_H = distinct_ways(H);
 	auto ways_W = distinct_ways(W);
 
+	auto ways = ways_H * ways_W;
 	std::vector<num> chooses(H+W+1);
 	chooses[2] = 1;
 	for (int i = 3; i <= H+W; i++) {
 		chooses[i] = chooses[i-1] * num((P+1)-i+1);
 	}
+
 
 	num ans = 0;
 	for (int h = 2; h <= H; h++) {
