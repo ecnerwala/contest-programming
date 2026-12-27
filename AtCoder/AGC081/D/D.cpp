@@ -363,7 +363,7 @@ int main() {
 	auto ways_H = distinct_ways(H);
 	auto ways_W = distinct_ways(H);
 
-	std::vector<num> chooses();
+	std::vector<num> chooses(H+W+1);
 
 	num ans = 0;
 	for (int h = 2; h <= H; h++) {
