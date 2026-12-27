@@ -6,3 +6,5 @@ int main() {
 
 	return 0;
 }
+
+// This is rank 2: each row is
