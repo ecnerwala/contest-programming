@@ -368,6 +368,7 @@ int main() {
 	}
 	if (C[0] >= 2) {
 		ans *= fact[C[D-1] + C[0] - 2] * fact[C[0] - 2];
+		ans *= ifact[C[0]-1] * ifact[C[0]-1];
 	} else {
 		ans *= fact[C[D-1] - 1];
 	}
