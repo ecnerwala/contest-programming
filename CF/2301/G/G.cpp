@@ -28,6 +28,9 @@ int main() {
 				if (p == pfac[i]) break;
 			}
 		}
+
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
