@@ -63,6 +63,7 @@ int main() {
 
 		for (int i = 0; i < N; i++) {
 			for (int v = B[i]; v > 1; ) {
+				int p = pfac[v];
 			}
 		}
 		
