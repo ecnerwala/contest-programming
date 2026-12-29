@@ -33,9 +33,12 @@ int main() {
 			}
 			if (has_good) {
 				std::swap(A, buf);
+				msk += (1 << b);
 			} else {
+				ans += (1 << b);
 			}
 		}
+		std::cout << ans << '\n';
 	}
 
 
