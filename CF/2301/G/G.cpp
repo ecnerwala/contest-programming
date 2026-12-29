@@ -13,3 +13,5 @@ int main() {
 
 	return 0;
 }
+
+// Is there some permutation C so that inversions(C, A) ==
