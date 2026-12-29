@@ -35,7 +35,7 @@ int main() {
 		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> evts;
 		for (auto [fpos, ft] : fruit) {
 			while (!evts.empty() && evts.top().first <= ft) {
-				auto [a, t] = evts.top(); evts.pop();
+				auto [t, a] = evts.top(); evts.pop();
 				std::cerr << "evt" << a << ' ' << t << '\n';
 				dump_at(t);
 				auto ait = incr.find(a - t);
