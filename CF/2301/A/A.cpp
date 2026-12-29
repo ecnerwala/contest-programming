@@ -10,13 +10,17 @@ int main() {
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
 		for (int i = 0; i < N; i++) {
+			bool has = false;
 			for (int j = 0; j < i; j++) {
 				for (int k = 0; k < j; k++) {
 					if (A[j] + A[k] == A[i]) {
+						has = true;
 					}
 				}
 			}
+			ans += has;
 		}
+		std::cout << ans << '\n';
 	}
 
 	return 0;
