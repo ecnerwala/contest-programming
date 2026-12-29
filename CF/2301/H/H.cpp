@@ -99,8 +99,6 @@ int main() {
 				evts.push({nt, na});
 			}
 		}
-		while (!evts.end()) {
-		}
 	}
 
 	return 0;
