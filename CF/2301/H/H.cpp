@@ -67,7 +67,7 @@ int main() {
 				// insert a decr at fpos
 				auto [bit, _] = decr.insert({fpos + ft, 0});
 				bit->second++;
-				auto ait = incr.upper_bound(fpos - ft);
+				auto ait = incr.lower_bound(fpos - ft);
 				if (ait != incr.begin()) {
 					ait = std::prev(ait);
 					int64_t nt = (bit->first - ait->first) / 2;
@@ -79,7 +79,7 @@ int main() {
 			{
 				auto [ait, _] = incr.insert({fpos + S - ft, 0});
 				ait->second++;
-				auto bit = decr.lower_bound(fpos + S + ft);
+				auto bit = decr.upper_bound(fpos + S + ft);
 				if (bit != decr.end()) {
 					int64_t nt = (bit->first - ait->first) / 2;
 					int64_t na = (bit->first + ait->first) / 2;
