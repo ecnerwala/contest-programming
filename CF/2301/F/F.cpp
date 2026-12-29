@@ -372,6 +372,7 @@ int main() {
 				dp[c] = v;
 			}
 		}
+		std::cout << dp[K-N] << '\n';
 	}
 
 	return 0;
