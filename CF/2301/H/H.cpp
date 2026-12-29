@@ -98,7 +98,8 @@ int main() {
 				evts.push({nt, na});
 			}
 		}
-		int64_t ans = 0;
+		int ans = 0;
+		for (auto [_, c] : incr) ans += c;
 		for (auto [_, c] : incr) ans += c;
 		std::cout << ans << '\n';
 	}
