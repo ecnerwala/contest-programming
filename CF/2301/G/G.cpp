@@ -59,7 +59,7 @@ int main() {
 				int p = pfac[a];
 				a /= p;
 				if (a % p == 0) { mu = 0; break; }
-				while (a % p == 0) a /= p;
+				mu = -mu;
 			}
 		}
 
