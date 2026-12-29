@@ -9,6 +9,7 @@ int main() {
 		int N, M; std::cin >> N >> M;
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
+		std::vector<int> adj(M);
 	}
 
 	return 0;
