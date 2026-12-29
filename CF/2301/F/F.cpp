@@ -367,6 +367,9 @@ int main() {
 			num w = num(M-i);
 			num v = 0;
 			for (int c = 0; c <= K-N; c++) {
+				v *= w;
+				v += dp[c];
+				dp[c] = v;
 			}
 		}
 	}
