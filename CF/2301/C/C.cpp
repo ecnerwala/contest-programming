@@ -13,6 +13,7 @@ int main() {
 		int ans = 0;
 		for (int b = 19; b >= 0; b--) {
 			for (int i = 0, j = 0; i < N; i = j) {
+				std::array<int, 2> cnt{0, 0};
 				for (; j < N && (A[j] & msk) == (A[i] & msk); j++) {
 					cnt += (A[j] >> b) & 1;
 				}
