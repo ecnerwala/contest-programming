@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, M; std::cin >> N >> M;
+		assert(N >= 1 && M >= 1);
 	}
 
 	return 0;
