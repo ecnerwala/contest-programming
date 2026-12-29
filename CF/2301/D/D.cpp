@@ -21,7 +21,7 @@ int main() {
 		std::sort(vals.begin(), vals.end());
 
 		// As want to come from the lowest N, Bs want to come from the highest M
-		int64_t ans = 0;
+		int64_t ans = -2e18;
 		std::array<int, 3> perm{-1, 0, 1};
 		do {
 			int64_t cnd = 0;
