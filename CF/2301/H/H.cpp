@@ -49,6 +49,7 @@ int main() {
 					evts.push({nt, na});
 				}
 			}
+			incr.find();
 		}
 	}
 
