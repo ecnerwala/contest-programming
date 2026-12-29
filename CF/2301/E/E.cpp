@@ -9,7 +9,12 @@ int main() {
 		int N, M; std::cin >> N >> M;
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
-		std::vector<int> adj(M);
+		std::vector<std::vector<int>> adj(N);
+		for (int e = 0; e < M; e++) {
+			int u, v; std::cin >> u >> v;
+			adj[u].push_back(v);
+			adj[v].push_back(u);
+		}
 	}
 
 	return 0;
