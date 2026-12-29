@@ -56,6 +56,7 @@ int main() {
 		for (int v = 1; v <= N; v++) {
 			for (int a = v; a > 1; ) {
 				int p = pfac[a];
+				while (a % p == 0) a /= p;
 			}
 		}
 
