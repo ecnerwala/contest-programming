@@ -947,7 +947,6 @@ int main() {
 			}
 			for (int v = 1; v <= N; v++) {
 				assert(bit_sz[v] == (mu[v] ? N / v : 0));
-				int sz = mu[v] ? N / v : 0;
 			}
 		}
 
