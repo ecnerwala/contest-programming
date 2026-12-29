@@ -364,6 +364,7 @@ int main() {
 			dp[0] = numer / denom;
 		}
 		for (int i = 1; i <= N; i++) {
+			num v = num(M-i);
 			for (int c = 0; c <= K-N; c++) {
 			}
 		}
