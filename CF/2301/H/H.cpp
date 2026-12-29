@@ -6,7 +6,7 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		int N; int64_t S; std::cin >> N >> S;
+		int N; int64_t S; std::cin >> N >> S; S *= 2;
 		struct fruit_t {
 			int64_t pos, t;
 		};
