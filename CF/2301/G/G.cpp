@@ -927,12 +927,6 @@ int main() {
 			}
 		}
 
-		std::vector<wala::binary_indexed_tree<int>> bit(N+1);
-		for (int v = 1; v <= N; v++) {
-			if (!mu[v]) continue;
-			bit[v] = wala::binary_indexed_tree<int>(N / v);
-		}
-
 		std::vector<std::vector<std::pair<int, int>>> facs(N);
 		{
 			std::vector<int> bit_sz(N+1);
@@ -951,6 +945,14 @@ int main() {
 					idx = bit_sz[v]++;
 				}
 			}
+		for (int v = 1; v <= N; v++) {
+			int sz = mu[v] ? N / v : 0;
+		}
+
+		std::vector<wala::binary_indexed_tree<int>> bit(N+1);
+		for (int v = 1; v <= N; v++) {
+			int sz = mu[v] ? N / v : 0;
+			bit[v] = wala::binary_indexed_tree<int>(N / v);
 		}
 		
 		while (!pq.empty()) {
