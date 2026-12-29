@@ -941,8 +941,8 @@ int main() {
 				for (int v = B[i]; v > 1; ) {
 					int p = pfac[v];
 					while (v % p == 0) v /= p;
-					facs[i].reserve(facs[i].size() * 2);
-					int s = 0;
+					int s = int(facs[i].size());
+					facs[i].reserve(2 * s);
 					for (int z = 0; z < int(facs[i].size()); z++) {
 					}
 				}
