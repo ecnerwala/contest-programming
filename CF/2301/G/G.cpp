@@ -14,4 +14,4 @@ int main() {
 	return 0;
 }
 
-// Is there some permutation C so that inversions(C, A) ==
+// Is there some permutation C so that inversions(C, A) are all gcd 1, and inversions(B, A) are all gcd > 1?
