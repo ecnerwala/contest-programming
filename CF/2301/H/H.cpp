@@ -53,7 +53,7 @@ int main() {
 				// insert a decr at fpos
 				auto [bit, _] = decr.insert({fpos + ft, 0});
 				bit->second++;
-				auto ait = fpos
+				auto ait = incr.lower_bound(fpos - ft);
 			}
 			{
 				auto [ait, _] = incr.insert({fpos + S - ft, 0});
