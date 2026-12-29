@@ -112,6 +112,7 @@ int main() {
 				assert(nt > t);
 				evts.push({nt, na});
 			}
+				dump_at(t);
 		}
 		int ans = 0;
 		for (auto [_, c] : incr) ans += c;
