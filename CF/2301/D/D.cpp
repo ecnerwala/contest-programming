@@ -19,6 +19,8 @@ int main() {
 			vals[1+N+j] = {-b, -1};
 		}
 		std::sort(vals.begin(), vals.end());
+
+		// As want to come from the lowest N, Bs want to come from the highest M
 	}
 
 	return 0;
