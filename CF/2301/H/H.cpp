@@ -52,7 +52,7 @@ int main() {
 			{
 				// insert a decr at fpos
 				auto [bit, _] = decr.insert({fpos + ft, 0});
-				bit->second ++;
+				bit->second++;
 				auto ait = incr.find(fpos - ft);
 			}
 		}
