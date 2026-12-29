@@ -34,8 +34,11 @@ int main() {
 				} else {
 					tgt = -1;
 				}
-				if (tgt != vals[i].second) has_edge[i] = false;
+				if (tgt != vals[i].second) has_edge[tgt] = true;
 				cnd += int64_t(vals[i].first) * (vals[i].second - tgt);
+			}
+			if (has_edge[0] && has_edge[1] && has_edge[2]) {
+				ans = std::max(ans, cnd);
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
 	}
