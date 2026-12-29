@@ -12,6 +12,7 @@ int main() {
 		} else {
 			int cnt = N * M - 5;
 			if (cnt & 1) {
+				std::cout << "Alice" << '\n';
 			}
 		}
 	}
