@@ -28,6 +28,9 @@ int main() {
 				if (i < N-1) {
 					tgt = 1;
 				} else if (i <= N+1) {
+					tgt = perm[i-(N-1)];
+				} else {
+					tgt = -1;
 				}
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
