@@ -41,6 +41,8 @@ int main() {
 					ait = incr.erase(ait);
 					bit = decr.erase(bit);
 				}
+				if (ait != incr.begin() && bit != decr.end()) {
+				}
 			}
 		}
 	}
