@@ -54,6 +54,9 @@ int main() {
 				auto [bit, _] = decr.insert({fpos + ft, 0});
 				bit->second++;
 			}
+			{
+				auto [ait, _] = incr.insert({fpos - ft, 0});
+			}
 		}
 	}
 
