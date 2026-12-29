@@ -75,6 +75,30 @@ int main() {
 				}
 			}
 		}
+		while (!evts.empty()) {
+			auto [a, t] = evts.top(); evts.pop();
+			auto ait = incr.find(a - t);
+			auto bit = decr.find(a + t);
+			if (ait == incr.end() || bit == decr.end()) continue;
+			if (ait->second > bit->second) {
+				ait->second -= bit->second;
+				ait = std::next(ait);
+				bit = decr.erase(bit);
+			} else if (ait->second < bit->second) {
+				bit->second -= ait->second;
+				ait = incr.erase(ait);
+			} else {
+				ait = incr.erase(ait);
+				bit = decr.erase(bit);
+			}
+			if (ait != incr.begin() && bit != decr.end()) {
+				ait = std::prev(ait);
+				int64_t nt = (bit->first - ait->first) / 2;
+				int64_t na = (bit->first + ait->first) / 2;
+				assert(nt > t);
+				evts.push({nt, na});
+			}
+		}
 		while (!evts.end()) {
 		}
 	}
