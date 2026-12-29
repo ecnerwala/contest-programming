@@ -42,7 +42,7 @@ int main() {
 		for (int p : primes) {
 			std::reverse(lsts[p].begin(), lsts[p].end());
 			if (!lsts[p].empty()) {
-				lsts[p].back();
+				pq.push({lsts[p].back()});
 			}
 		}
 	}
