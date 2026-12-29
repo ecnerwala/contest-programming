@@ -947,6 +947,9 @@ int main() {
 						facs[i][z+s].first = facs[i][z].first * p;
 					}
 				}
+				for (auto& [v, idx] : facs) {
+					idx = bit_sz[v]++;
+				}
 			}
 		}
 		
