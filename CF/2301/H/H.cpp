@@ -6,15 +6,15 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		int N, S; std::cin >> N >> S;
+		int N; int64_t S; std::cin >> N >> S;
 		struct fruit_t {
-			int pos, t;
+			int64_t pos, t;
 		};
 		std::vector<fruit_t> fruit(N);
 		for (auto& [a, _] : fruit) std::cin >> a;
 		for (auto& [_, t] : fruit) std::cin >> t;
 
-		std::map<int, int> incr, decr;
+		std::map<int64_t, int> incr, decr;
 		std::priority_queue<std::pair<int, int>>
 	}
 
