@@ -17,7 +17,7 @@ int main() {
 		std::sort(fruit.begin(), fruit.end(), [&](auto a, auto b) -> bool { return a.t < b.t; });
 
 		std::map<int64_t, int> incr, decr;
-		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> pq;
+		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> evts;
 	}
 
 	return 0;
