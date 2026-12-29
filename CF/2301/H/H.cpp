@@ -32,8 +32,8 @@ int main() {
 				if (ait == incr.end() || bit == decr.end()) continue;
 				if (ait->second > bit->second) {
 					ait->second -= bit->second;
-					decr.erase(bit);
-				}
+					bit = decr.erase(bit);
+				} else if ()
 			}
 		}
 	}
