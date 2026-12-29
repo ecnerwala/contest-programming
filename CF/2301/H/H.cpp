@@ -27,7 +27,7 @@ int main() {
 			for (auto [a, c] : incr) {
 				std::cerr << "i " << a + t << ' ' << c << '\n';
 			}
-			for (auto [a, c] : incr) {
+			for (auto [a, c] : decr) {
 				std::cerr << "i " << a + t << ' ' << c << '\n';
 			}
 		};
