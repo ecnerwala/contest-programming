@@ -30,6 +30,10 @@ int main() {
 				auto ait = incr.find(a - t);
 				auto bit = decr.find(a + t);
 				if (ait == incr.end() || bit == decr.end()) continue;
+				if (ait->second > bit->second) {
+					ait->first -= bit->second;
+					decr.erase(bit);
+				}
 			}
 		}
 	}
