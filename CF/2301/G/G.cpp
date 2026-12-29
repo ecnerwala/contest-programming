@@ -948,12 +948,12 @@ int main() {
 			}
 			for (int v = 1; v <= N; v++) {
 				assert(bit_sz[v] == (mu[v] ? N / v : 0));
+			bit[v] = wala::binary_indexed_tree<int>(N / v);
 			}
 		}
 
 		for (int v = 1; v <= N; v++) {
 			if (!mu[v]) continue;
-			bit[v] = wala::binary_indexed_tree<int>(N / v);
 		}
 		
 		while (!pq.empty()) {
