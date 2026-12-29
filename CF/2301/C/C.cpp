@@ -9,6 +9,8 @@ int main() {
 		int N, K; std::cin >> N >> K;
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 
