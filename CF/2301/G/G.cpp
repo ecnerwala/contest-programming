@@ -934,11 +934,13 @@ int main() {
 		}
 
 		std::vector<std::vector<std::pair<int, int>>> facs(N);
-		std::vector<int> bit_sz(N+1);
-		for (int i = 0; i < N; i++) {
-			for (int v = B[i]; v > 1; ) {
-				int p = pfac[v];
-				while (v % p == 0) v /= p;
+		{
+			std::vector<int> bit_sz(N+1);
+			for (int i = 0; i < N; i++) {
+				for (int v = B[i]; v > 1; ) {
+					int p = pfac[v];
+					while (v % p == 0) v /= p;
+				}
 			}
 		}
 		
