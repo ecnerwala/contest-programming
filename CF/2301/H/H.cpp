@@ -51,7 +51,8 @@ int main() {
 			}
 			{
 				// insert a decr at fpos
-				incr.find();
+				if (incr.find(fpos - ft)) {
+				}
 			}
 		}
 	}
