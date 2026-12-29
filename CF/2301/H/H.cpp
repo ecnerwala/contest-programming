@@ -12,6 +12,7 @@ int main() {
 		};
 		std::vector<fruit_t> fruit(N);
 		for (auto& [a, _] : fruit) std::cin >> a;
+		for (auto& [_, t] : fruit) std::cin >> t;
 	}
 
 	return 0;
