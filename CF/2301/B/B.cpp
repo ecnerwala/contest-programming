@@ -8,6 +8,8 @@ int main() {
 	while (T--) {
 		int N, M, X, Y; std::cin >> N >> M >> X >> Y;
 		if (X == 1 || X == N || Y == 1 || Y == M) {
+			stD::cout << "Alice" << '\n';
+		}
 	}
 
 	return 0;
