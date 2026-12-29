@@ -54,7 +54,7 @@ int main() {
 		}
 
 		while (!pq.empty()) {
-			int v = pq.top(); pq.pop();
+			int j = pq.top(); pq.pop();
 		}
 	}
 
