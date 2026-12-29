@@ -15,4 +15,4 @@ int main() {
 }
 
 // Is there some permutation C so that inversions(C, A) are all gcd 1, and inversions(B, A) are all gcd > 1?
-// Modulo every prime, A must stay as is.
+// Modulo every prime, A must stay as is, which gives some partial ordering.
