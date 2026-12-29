@@ -38,6 +38,7 @@ int main() {
 			}
 		}
 
+		std::vector<std::vector<int>> succ(N);
 		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
 		for (int p : primes) {
 			std::reverse(lsts[p].begin(), lsts[p].end());
