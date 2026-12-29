@@ -57,6 +57,7 @@ int main() {
 					assert(nt > t);
 					evts.push({nt, na});
 				}
+				std::cerr << "evt " << '\n';
 				dump_at(t);
 			}
 			{
