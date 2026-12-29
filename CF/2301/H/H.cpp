@@ -52,8 +52,6 @@ int main() {
 			{
 				// insert a decr at fpos
 				auto ait = incr.find(fpos - ft);
-				if (ait != incr.end()) {
-				}
 			}
 		}
 	}
