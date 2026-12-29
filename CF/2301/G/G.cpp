@@ -29,6 +29,7 @@ int main() {
 			}
 		}
 
+		std::vector<std::vector<int>> lsts;
 		for (int i = 0; i < N; i++) {
 			for (int v = A[i]; v > 1; ) {
 				int p = pfac[v];
