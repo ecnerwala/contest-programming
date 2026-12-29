@@ -945,8 +945,10 @@ int main() {
 					idx = bit_sz[v]++;
 				}
 			}
-		for (int v = 1; v <= N; v++) {
-			int sz = mu[v] ? N / v : 0;
+			for (int v = 1; v <= N; v++) {
+				assert(bit_sz[v] == (mu[v] ? N / v : 0));
+				int sz = mu[v] ? N / v : 0;
+			}
 		}
 
 		std::vector<wala::binary_indexed_tree<int>> bit(N+1);
