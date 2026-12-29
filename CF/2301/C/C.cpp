@@ -16,7 +16,6 @@ int main() {
 			bool has_good = false;
 			for (int i = 0, j = 0; i < N; i = j) {
 				while (j < N && (A[j] & msk) == (A[i] & msk)) {
-					buf[j] = A[j];
 					j++;
 				}
 				int r = i;
