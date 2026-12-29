@@ -17,6 +17,15 @@ int main() {
 
 		std::vector<int> primes; primes.reserve(N);
 		std::vector<int> pfac(N+1);
+		for (int i = 2; i <= N; i++) {
+			if (!pfac[i]) {
+				primes.push_back(i);
+				pfac[i] = i;
+			}
+			for (int p : primes) {
+				if (int64_t(i) * int64_t(p) > N) break;
+			}
+		}
 	}
 
 	return 0;
