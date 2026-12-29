@@ -37,6 +37,9 @@ int main() {
 				lsts[p].push_back(i);
 			}
 		}
+
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
