@@ -52,6 +52,9 @@ int main() {
 				pq.push(invB[A[i]]);
 			}
 		}
+		
+		for (int v = 1; v <= N; v++) {
+		}
 
 		while (!pq.empty()) {
 			int j = pq.top(); pq.pop();
