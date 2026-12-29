@@ -23,6 +23,7 @@ int main() {
 					int cnt = 0;
 					for (int k = i; k < j; k++) {
 						if (((A[k] >> b) & 1) == z) {
+							buf[r++] = A[k];
 						}
 					}
 				}
