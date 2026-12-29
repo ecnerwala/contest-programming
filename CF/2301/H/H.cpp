@@ -49,7 +49,10 @@ int main() {
 					evts.push({nt, na});
 				}
 			}
-			incr.find();
+			{
+				// insert a decr at fpos
+				incr.find();
+			}
 		}
 	}
 
