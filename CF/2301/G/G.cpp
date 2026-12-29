@@ -52,12 +52,6 @@ int main() {
 				pq.push({invB[A[i]], A[i]});
 			}
 		}
-		for (int p : primes) {
-			std::reverse(lsts[p].begin(), lsts[p].end());
-			if (!lsts[p].empty()) {
-				pq.push({invB[A[lsts[p].back()]], p});
-			}
-		}
 
 		while (!pq.empty()) {
 		}
