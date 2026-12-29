@@ -33,7 +33,7 @@ int main() {
 				} else {
 					tgt = -1;
 				}
-				if (tgt != )
+				if (tgt != vals[i].second) has_edge[i] = false;
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
 	}
