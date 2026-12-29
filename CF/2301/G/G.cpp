@@ -28,7 +28,12 @@ int main() {
 			for (int p : primes) {
 				if (int64_t(i) * int64_t(p) > N) break;
 				pfac[i*p] = p;
-				if (p == pfac[i]) break;
+				if (p == pfac[i]) {
+					mu[i*p] = 0;
+					break;
+				} else {
+					mu[i*p] = -mu[i];
+				}
 			}
 		}
 
