@@ -354,7 +354,15 @@ int main() {
 		// Start with (M choose N), i.e. first of each set
 		// We need to take K-N step of the form *= M-#alive
 		std::vector<num> dp(K-N+1, num(0));
-		dp[0] = 1;
+		{
+			num numer = 1;
+			num denom = 1;
+			for (int i = 0; i < N; i++) {
+				numer *= M-i;
+				denom *= i+1;
+			}
+			dp[0] = numer / denom;
+		}
 	}
 
 	return 0;
