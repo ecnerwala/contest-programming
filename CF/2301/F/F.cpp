@@ -352,7 +352,7 @@ int main() {
 		assert(M >= N);
 		assert(K >= N);
 		// Start with (M choose N), i.e. first of each set
-		// We need to take K-1 steps, each step is either kill or move up
+		// We need to take K-N step of the form * K-#alive, each step is either kill or move up
 	}
 
 	return 0;
