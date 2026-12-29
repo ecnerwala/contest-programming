@@ -14,7 +14,7 @@ int main() {
 		for (auto& [a, _] : fruit) std::cin >> a;
 		for (auto& [_, t] : fruit) std::cin >> t;
 
-		std::map<int, int> mp;
+		std::map<int, int> incr, decr;
 	}
 
 	return 0;
