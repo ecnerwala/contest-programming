@@ -10,6 +10,7 @@ int main() {
 		if (X == 1 || X == N || Y == 1 || Y == M) {
 			std::cout << "Alice" << '\n';
 		} else {
+			int cnt = N * M - 5;
 		}
 	}
 
