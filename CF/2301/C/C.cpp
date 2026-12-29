@@ -22,7 +22,7 @@ int main() {
 				int r = i;
 				for (int z = 0; z < 2; z++) {
 					for (int k = i; k < j; k++) {
-						if (buf[j] &)
+						if (buf[j] & )
 					}
 				}
 			}
