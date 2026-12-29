@@ -14,7 +14,7 @@ int main() {
 		for (int b = 19; b >= 0; b--) {
 			for (int i = 0, j = 0; i < N; i = j) {
 				for (; j < N && (A[j] & msk) == (A[i] & msk); j++) {
-					cnt += A[j] >> b;
+					cnt += (A[j] >> b) & 1;
 				}
 			}
 		}
