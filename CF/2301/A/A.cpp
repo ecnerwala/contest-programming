@@ -9,6 +9,7 @@ int main() {
 		int N; std::cin >> N;
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
+		int ans = 0;
 		for (int i = 0; i < N; i++) {
 			bool has = false;
 			for (int j = 0; j < i; j++) {
