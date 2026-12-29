@@ -17,6 +17,7 @@ int main() {
 
 		std::vector<int> primes; primes.reserve(N);
 		std::vector<int> pfac(N+1);
+		std::vector<int> mu(N+1);
 		for (int i = 2; i <= N; i++) {
 			if (!pfac[i]) {
 				primes.push_back(i);
