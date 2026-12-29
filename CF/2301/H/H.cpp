@@ -28,8 +28,9 @@ int main() {
 				std::cerr << "i " << a + t << ' ' << c << '\n';
 			}
 			for (auto [a, c] : decr) {
-				std::cerr << "d " << a + t << ' ' << c << '\n';
+				std::cerr << "d " << a - t << ' ' << c << '\n';
 			}
+			std::cerr << '\n';
 		};
 		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> evts;
 		for (auto [fpos, ft] : fruit) {
