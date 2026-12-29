@@ -56,6 +56,7 @@ int main() {
 			}
 			{
 				auto [ait, _] = incr.insert({fpos - ft, 0});
+				ait->second++;
 			}
 		}
 	}
