@@ -65,7 +65,7 @@ int main() {
 			{
 				auto [ait, _] = incr.insert({fpos + S - ft, 0});
 				ait->second++;
-				if (ait != incr.begin()) {
+				if (bit != decr.end()) {
 					ait = std::prev(ait);
 					int64_t nt = (bit->first - ait->first) / 2;
 					int64_t na = (bit->first + ait->first) / 2;
