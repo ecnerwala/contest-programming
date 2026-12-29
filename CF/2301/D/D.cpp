@@ -32,6 +32,7 @@ int main() {
 				} else {
 					tgt = -1;
 				}
+				if (tgt != )
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
 	}
