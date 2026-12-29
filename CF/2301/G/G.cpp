@@ -63,7 +63,7 @@ int main() {
 				}
 			}
 
-			// Check if j is actually good: we need everything in the prefix to be a multiple of j
+			// Check if j is actually good: we need everything in the prefix to be a multiple of v
 		}
 	}
 
