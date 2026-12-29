@@ -63,7 +63,7 @@ int main() {
 				}
 			}
 
-			// Check if j is actually good
+			// Check if j is actually good: we need all prefixes to be emty
 		}
 	}
 
