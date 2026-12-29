@@ -47,6 +47,10 @@ int main() {
 		}
 
 		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
+		for (int i = 0; i < N; i++) {
+			if (!in_deg[i]) {
+			}
+		}
 		for (int p : primes) {
 			std::reverse(lsts[p].begin(), lsts[p].end());
 			if (!lsts[p].empty()) {
