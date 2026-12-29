@@ -100,7 +100,6 @@ int main() {
 		}
 		int ans = 0;
 		for (auto [_, c] : incr) ans += c;
-		for (auto [_, c] : incr) ans += c;
 		std::cout << ans << '\n';
 	}
 
