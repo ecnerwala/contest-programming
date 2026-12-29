@@ -12,8 +12,6 @@ int main() {
 		int msk = 0;
 		for (int b = 19; b >= 0; b--) {
 		}
-		for (int i = 0; i < N; i++) {
-		}
 	}
 
 
