@@ -356,12 +356,10 @@ int main() {
 		std::vector<num> dp(K-N+1, num(0));
 		{
 			num numer = 1;
-			num denom = 1;
 			for (int i = 0; i < N; i++) {
 				numer *= M-i;
-				denom *= i+1;
 			}
-			dp[0] = numer / denom;
+			dp[0] = numer;
 		}
 		for (int i = N-1; i >= 0; i--) {
 			num w = num(M-i);
