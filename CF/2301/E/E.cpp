@@ -27,6 +27,8 @@ int main() {
 			auto [d, cur] = pq.top(); pq.pop();
 			assert(d >= dist[cur]);
 			if (d != dist[cur]) continue;
+			for (int nxt : adj[cur]) {
+			}
 		}
 		std::cout << *std::max_element(dist.begin(), dist.end()) << '\n';
 	}
