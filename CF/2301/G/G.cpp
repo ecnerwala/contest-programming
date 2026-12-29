@@ -974,6 +974,7 @@ int main() {
 				int cnt = 0;
 				for (auto a : bit[m].prefix(i)) cnt += a;
 				tot += mu[m] * cnt;
+				for (auto& a : bit[m].suffix(i)) a--;
 			}
 		}
 	}
