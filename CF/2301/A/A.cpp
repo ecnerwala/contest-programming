@@ -11,7 +11,7 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 		for (int i = 0; i < N; i++) {
 			for (int j = 0; j < i; j++) {
-				for (int k = 0; k < N; k++) {
+				for (int k = 0; k < j; k++) {
 					if (A[j] + A[k] == A[i]) {
 					}
 				}
