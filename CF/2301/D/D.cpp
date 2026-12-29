@@ -42,6 +42,7 @@ int main() {
 				ans = std::max(ans, cnd);
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
+		std::cout << ans << '\n';
 	}
 
 	return 0;
