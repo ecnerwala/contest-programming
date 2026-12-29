@@ -29,11 +29,12 @@ int main() {
 			}
 		}
 
-		std::vector<std::vector<int>> lsts;
+		std::vector<std::vector<int>> lsts(N+1);
 		for (int i = 0; i < N; i++) {
 			for (int v = A[i]; v > 1; ) {
 				int p = pfac[v];
 				while (v % p == 0) v /= p;
+				lsts[p].push_back(i);
 			}
 		}
 	}
