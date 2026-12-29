@@ -14,7 +14,6 @@ int main() {
 		for (auto& [a, _] : fruit) std::cin >> a;
 		for (auto& [_, t] : fruit) std::cin >> t;
 
-		// We always just move to somewhere with left edge or right edge == a fruit
 	}
 
 	return 0;
