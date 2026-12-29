@@ -18,7 +18,10 @@ int main() {
 
 		std::map<int64_t, int> incr, decr;
 		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> evts;
-		std::vector<int> a;
+		for (auto [fpos, ft] : fruit) {
+			while (!evts.empty() && evts.top().first <= ft) {
+			}
+		}
 	}
 
 	return 0;
