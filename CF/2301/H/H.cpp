@@ -54,7 +54,12 @@ int main() {
 				auto [bit, _] = decr.insert({fpos + ft, 0});
 				bit->second++;
 				auto ait = incr.lower_bound(fpos - ft);
-				if (ait != incr.end()) {
+				if (ait != incr.begin()) {
+					ait = std::prev(ait);
+					int64_t nt = (bit->first - ait->first) / 2;
+					int64_t na = (bit->first + ait->first) / 2;
+					assert(nt > t);
+					evts.push({nt, na});
 				}
 			}
 			{
