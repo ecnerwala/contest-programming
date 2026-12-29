@@ -937,6 +937,7 @@ int main() {
 		{
 			std::vector<int> bit_sz(N+1);
 			for (int i = 0; i < N; i++) {
+				facs[i].push_back({1, -1});
 				for (int v = B[i]; v > 1; ) {
 					int p = pfac[v];
 					while (v % p == 0) v /= p;
