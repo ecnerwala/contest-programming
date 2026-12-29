@@ -952,7 +952,7 @@ int main() {
 
 		std::vector<wala::binary_indexed_tree<int>> bit(N+1);
 		for (int v = 1; v <= N; v++) {
-			int sz = mu[v] ? N / v : 0;
+			if (!mu[v]) continue;
 			bit[v] = wala::binary_indexed_tree<int>(N / v);
 		}
 		
