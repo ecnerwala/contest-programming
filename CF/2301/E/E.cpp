@@ -17,6 +17,10 @@ int main() {
 		}
 		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
 		int MX = *std::max_element(A.begin(), A.end());
+		for (int i = 0; i < N; i++) {
+			if (A[i] == MX) {
+			}
+		}
 	}
 
 	return 0;
