@@ -48,10 +48,7 @@ int main() {
 					assert(nt > t);
 					evts.push({nt, na});
 				}
-				dump_at(t);
 			}
-			std::cerr << "apple at " << ft << '\n';
-			dump_at(ft);
 			{
 				// insert a decr at fpos
 				auto [bit, _] = decr.insert({fpos + ft, 0});
@@ -76,12 +73,9 @@ int main() {
 					evts.push({nt, na});
 				}
 			}
-			dump_at(ft);
 		}
 		while (!evts.empty()) {
 			auto [t, a] = evts.top(); evts.pop();
-			std::cerr << "evt" << a << ' ' << t << '\n';
-			dump_at(t);
 			auto ait = incr.find(a - t);
 			auto bit = decr.find(a + t);
 			if (ait == incr.end() || bit == decr.end()) continue;
@@ -103,7 +97,6 @@ int main() {
 				assert(nt > t);
 				evts.push({nt, na});
 			}
-			dump_at(t);
 		}
 		int ans = 0;
 		for (auto [_, c] : incr) ans += c;
