@@ -29,6 +29,8 @@ int main() {
 			}
 		}
 
+		std::vector<std::vector<int>> out_edges(N);
+		std::vector<int> in_deg(N);
 		std::vector<std::vector<int>> lsts(N+1);
 		for (int i = 0; i < N; i++) {
 			for (int v = A[i]; v > 1; ) {
@@ -38,7 +40,6 @@ int main() {
 			}
 		}
 
-		std::vector<std::vector<int>> succ(N);
 
 		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
 		for (int p : primes) {
