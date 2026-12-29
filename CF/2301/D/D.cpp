@@ -23,7 +23,7 @@ int main() {
 		// As want to come from the lowest N, Bs want to come from the highest M
 		std::array<int, 3> perm{-1, 0, 1};
 		do {
-			std::array<int, 3> has_edge{false, false, false};
+			std::array<bool, 3> has_edge{false, false, false};
 			for (int i = 0; i < 1+N+M; i++) {
 				int tgt;
 				if (i < N-1) {
