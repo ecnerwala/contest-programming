@@ -35,7 +35,7 @@ int main() {
 				} else {
 					tgt = -1;
 				}
-				if (tgt != vals[i].second) has_edge[tgt] = true;
+				if (tgt != vals[i].second) has_edge[tgt+1] = true;
 				cnd += int64_t(vals[i].first) * (vals[i].second - tgt);
 			}
 			if (has_edge[0] && has_edge[1] && has_edge[2]) {
