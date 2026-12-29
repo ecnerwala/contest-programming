@@ -949,6 +949,9 @@ int main() {
 			for (int v = 1; v <= N; v++) {
 				assert(bit_sz[v] == (mu[v] ? N / v : 0));
 				bit[v] = wala::binary_indexed_tree<int>(bit_sz[v]);
+				for (int i = 0; i < bit_sz[v]; i++) {
+					for (auto& a : bit[v].suffix(i)) a++;
+				}
 			}
 		}
 		
