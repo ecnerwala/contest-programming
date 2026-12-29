@@ -29,6 +29,7 @@ int main() {
 					}
 					if (cnt >= K) has_good = true;
 				}
+				asesrt(r == j);
 			}
 			if (has_good) {
 				std::swap(A, buf);
