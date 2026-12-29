@@ -976,7 +976,9 @@ int main() {
 				tot += mu[m] * cnt;
 				for (auto& a : bit[m].suffix(i)) a--;
 			}
+			if (tot != 0) is_good = false;
 		}
+		std::cout << (is_good ? "YES" : "NO") << '\n';
 	}
 
 	return 0;
