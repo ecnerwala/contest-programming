@@ -350,6 +350,7 @@ int main() {
 		using num = wala::modnum<998244353>;
 		int N, K, M; std::cin >> N >> K >> M;
 		assert(M >= N);
+		assert(K >= N);
 		// We need to take K steps, each step
 	}
 
