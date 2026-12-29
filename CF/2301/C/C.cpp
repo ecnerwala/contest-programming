@@ -10,9 +10,11 @@ int main() {
 		std::vector<int> A(N);
 		for (auto& a : A) std::cin >> a;
 		int msk = 0;
+		int ans = 0;
 		for (int b = 19; b >= 0; b--) {
 			for (int i = 0, j = 0; i < N; i = j) {
-				while (j < N && (A[j] & msk) == (A[i] & msk)) {
+				for (; j < N && (A[j] & msk) == (A[i] & msk); j++) {
+					cnt += A[j] >> b;
 				}
 			}
 		}
