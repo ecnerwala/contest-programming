@@ -31,7 +31,7 @@ int main() {
 				auto bit = decr.find(a + t);
 				if (ait == incr.end() || bit == decr.end()) continue;
 				if (ait->second > bit->second) {
-					ait->first -= bit->second;
+					ait->second -= bit->second;
 					decr.erase(bit);
 				}
 			}
