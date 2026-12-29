@@ -43,7 +43,9 @@ int main() {
 				}
 				if (ait != incr.begin() && bit != decr.end()) {
 					ait = std::prev(ait);
-					evts.push({(bit->first - ait->first) / 2, (bit->first + ait->first) / 2});
+					int64_t nt = (bit->first - ait->first) / 2;
+					int64_t na = (bit->first + ait->first) / 2;
+					assert(nt > t);
 				}
 			}
 		}
