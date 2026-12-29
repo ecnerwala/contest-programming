@@ -11,7 +11,7 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 		std::vector<std::vector<int>> adj(N);
 		for (int e = 0; e < M; e++) {
-			int u, v; std::cin >> u >> v;
+			int u, v; std::cin >> u >> v; u--, v--;
 			adj[u].push_back(v);
 			adj[v].push_back(u);
 		}
