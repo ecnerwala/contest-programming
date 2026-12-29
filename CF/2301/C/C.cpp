@@ -11,6 +11,10 @@ int main() {
 		for (auto& a : A) std::cin >> a;
 		int msk = 0;
 		for (int b = 19; b >= 0; b--) {
+			for (int i = 0, j = 0; i < N; i = j) {
+				while (j < N && (A[j] & msk) == (A[i] & msk)) {
+				}
+			}
 		}
 	}
 
