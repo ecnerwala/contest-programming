@@ -943,7 +943,7 @@ int main() {
 					while (v % p == 0) v /= p;
 					int s = int(facs[i].size());
 					facs[i].reserve(2 * s);
-					for (int z = 0; z < int(facs[i].size()); z++) {
+					for (int z = 0; z < s; z++) {
 					}
 				}
 			}
