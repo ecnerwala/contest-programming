@@ -15,6 +15,7 @@ int main() {
 			adj[u].push_back(v);
 			adj[v].push_back(u);
 		}
+		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
 	}
 
 	return 0;
