@@ -35,7 +35,7 @@ int main() {
 					tgt = -1;
 				}
 				if (tgt != vals[i].second) has_edge[i] = false;
-				cnd += vals[i].first * (vals[i].second - tgt);
+				cnd += int64_t(vals[i].first) * (vals[i].second - tgt);
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
 	}
