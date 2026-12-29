@@ -23,7 +23,7 @@ int main() {
 		std::sort(fruit.begin(), fruit.end(), [&](auto a, auto b) -> bool { return a.t < b.t; });
 
 		std::map<int64_t, int> incr, decr;
-		auto dump_at = [&](int t) -> void {
+		auto dump_at = [&](int64_t t) -> void {
 			for (auto [a, c] : incr) {
 				std::cerr << "i " << a + t << ' ' << c << '\n';
 			}
