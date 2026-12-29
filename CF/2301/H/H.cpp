@@ -36,6 +36,8 @@ int main() {
 		for (auto [fpos, ft] : fruit) {
 			while (!evts.empty() && evts.top().first <= ft) {
 				auto [a, t] = evts.top(); evts.pop();
+				std::cerr << "evt" << a << ' ' << t << '\n';
+				dump_at(t);
 				auto ait = incr.find(a - t);
 				auto bit = decr.find(a + t);
 				if (ait == incr.end() || bit == decr.end()) continue;
@@ -57,7 +59,6 @@ int main() {
 					assert(nt > t);
 					evts.push({nt, na});
 				}
-				std::cerr << "evt " << '\n';
 				dump_at(t);
 			}
 			{
