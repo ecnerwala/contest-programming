@@ -7,6 +7,7 @@ int main() {
 	int T; std::cin >> T;
 	while (T--) {
 		int N, M, X, Y; std::cin >> N >> M >> X >> Y;
+		if (X == 1 || X == N || Y == 1 || Y == M) {
 	}
 
 	return 0;
