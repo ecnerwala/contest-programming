@@ -58,7 +58,7 @@ int main() {
 					ait = std::prev(ait);
 					int64_t nt = (bit->first - ait->first) / 2;
 					int64_t na = (bit->first + ait->first) / 2;
-					assert(nt > t);
+					assert(nt >= ft);
 					evts.push({nt, na});
 				}
 			}
