@@ -29,8 +29,8 @@ int main() {
 			if (d != dist[cur]) continue;
 			for (int nxt : adj[cur]) {
 				int nd = std::max(d+1, MX - A[nxt]);
-				if (dist[nxt] == -1) {
-					dist[nxt] = nd;
+				if (dist[nxt] == -1 || nd < dist[nxt]) {
+					pq.push({dist[nxt] = nd, nxt});
 				}
 			}
 		}
