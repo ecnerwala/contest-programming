@@ -14,6 +14,9 @@ int main() {
 		for (int i = 0; i < N; i++) { invA[A[i]] = i; }
 		std::vector<int> invB(N+1);
 		for (int i = 0; i < N; i++) { invB[B[i]] = i; }
+
+		std::vector<int> primes; primes.reserve(N);
+		std::vector<int> pfac(N+1);
 	}
 
 	return 0;
