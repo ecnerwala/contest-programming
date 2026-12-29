@@ -62,7 +62,6 @@ int main() {
 					pq.push(invB[A[nxt]]);
 				}
 			}
-
 		}
 	}
 
