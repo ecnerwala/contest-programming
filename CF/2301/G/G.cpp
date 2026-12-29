@@ -49,6 +49,7 @@ int main() {
 		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
 		for (int i = 0; i < N; i++) {
 			if (!in_deg[i]) {
+				pq.push({invB[A[i]], A[i]});
 			}
 		}
 		for (int p : primes) {
