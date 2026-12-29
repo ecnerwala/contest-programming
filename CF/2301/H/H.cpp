@@ -90,7 +90,7 @@ int main() {
 			dump_at(ft);
 		}
 		while (!evts.empty()) {
-			auto [a, t] = evts.top(); evts.pop();
+			auto [t, a] = evts.top(); evts.pop();
 			std::cerr << "evt" << a << ' ' << t << '\n';
 			dump_at(t);
 			auto ait = incr.find(a - t);
