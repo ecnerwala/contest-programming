@@ -46,6 +46,7 @@ int main() {
 					int64_t nt = (bit->first - ait->first) / 2;
 					int64_t na = (bit->first + ait->first) / 2;
 					assert(nt > t);
+					pq.push({nt, na});
 				}
 			}
 		}
