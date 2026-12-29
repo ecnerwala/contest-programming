@@ -8,7 +8,7 @@ int main() {
 	while (T--) {
 		int N, M; std::cin >> N >> M;
 		assert(N >= 1 && M >= 1);
-		std::vector<int> vals(N+M+1);
+		std::vector<std::pair<int, int>> vals(N+M+1);
 	}
 
 	return 0;
