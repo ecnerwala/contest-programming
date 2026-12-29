@@ -32,6 +32,7 @@ int main() {
 			}
 			if (has_good) {
 				std::swap(A, buf);
+			} else {
 			}
 		}
 	}
