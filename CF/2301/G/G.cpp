@@ -56,7 +56,12 @@ int main() {
 		while (!pq.empty()) {
 			int j = pq.top(); pq.pop();
 			int v = B[j];
-			int i = invA[v];
+			int a_pos = invA[v];
+			for (int nxt : out_edges[a_pos]) {
+				if (!--in_deg[nxt]) {
+					pq.push(invB[A[nxt]]);
+				}
+			}
 		}
 	}
 
