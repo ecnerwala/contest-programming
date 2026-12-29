@@ -55,6 +55,7 @@ int main() {
 
 		while (!pq.empty()) {
 			int j = pq.top(); pq.pop();
+			int v = B[j];
 		}
 	}
 
