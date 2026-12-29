@@ -927,7 +927,9 @@ int main() {
 			}
 		}
 
-		std::vector<binary_indexed_tree<int>> bit(N+1);
+		std::vector<wala::binary_indexed_tree<int>> bit(N+1);
+		for (int v = 1; v <= N; v++) {
+		}
 
 		for (int i = 0; i < N; i++) {
 			for (int v = B[i]; v > 1; ) {
