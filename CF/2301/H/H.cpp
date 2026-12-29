@@ -51,6 +51,7 @@ int main() {
 			}
 			{
 				// insert a decr at fpos
+				auto [bit, _] = decr.insert
 				auto ait = incr.find(fpos - ft);
 			}
 		}
