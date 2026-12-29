@@ -24,7 +24,8 @@ int main() {
 		std::array<int, 3> perm{-1, 0, 1};
 		do {
 			for (int i = 0; i < 1+N+M; i++) {
-				if (i == 0)
+				if (i < N-1) {
+				}
 			}
 		} while (std::next_permutation(perm.begin(), perm.end()));
 	}
