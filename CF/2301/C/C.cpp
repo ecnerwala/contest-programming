@@ -13,6 +13,7 @@ int main() {
 		int ans = 0;
 		std::vector<int> buf(N);
 		for (int b = 19; b >= 0; b--) {
+			bool has_good = false;
 			for (int i = 0, j = 0; i < N; i = j) {
 				while (j < N && (A[j] & msk) == (A[i] & msk)) {
 					buf[j] = A[j];
