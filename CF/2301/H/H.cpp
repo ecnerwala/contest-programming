@@ -10,7 +10,8 @@ int main() {
 		struct fruit_t {
 			int pos, t;
 		};
-		std::vector<
+		std::vector<fruit_t> fruit(N);
+		for (auto& [a, _] : fruit) std::cin >> a;
 	}
 
 	return 0;
