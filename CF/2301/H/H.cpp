@@ -11,8 +11,14 @@ int main() {
 			int64_t pos, t;
 		};
 		std::vector<fruit_t> fruit(N);
-		for (auto& [a, _] : fruit) std::cin >> a;
-		for (auto& [_, t] : fruit) std::cin >> t;
+		for (auto& [a, _] : fruit) {
+			std::cin >> a;
+			a *= 2;
+		}
+		for (auto& [_, t] : fruit) {
+			std::cin >> t;
+			t *= 2;
+		}
 
 		std::sort(fruit.begin(), fruit.end(), [&](auto a, auto b) -> bool { return a.t < b.t; });
 
