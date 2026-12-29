@@ -61,6 +61,7 @@ int main() {
 				if (a % p == 0) { mu = 0; break; }
 				mu = -mu;
 			}
+			if (!mu) continue;
 		}
 
 		while (!pq.empty()) {
