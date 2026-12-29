@@ -12,8 +12,8 @@ int main() {
 
 		std::vector<int> invA(N+1);
 		for (int i = 0; i < N; i++) { invA[A[i]] = i; }
-		std::vector<int> invA(N+1);
-		for (int i = 0; i < N; i++) { invA[A[i]] = i; }
+		std::vector<int> invB(N+1);
+		for (int i = 0; i < N; i++) { invB[B[i]] = i; }
 	}
 
 	return 0;
