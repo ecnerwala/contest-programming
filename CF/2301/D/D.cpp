@@ -12,7 +12,7 @@ int main() {
 		vals[0] = {0, 0};
 		for (int i = 0; i < N; i++) {
 			int a; std::cin >> a;
-			vals[i] = {0, 1};
+			vals[i] = {a, 1};
 		}
 	}
 
