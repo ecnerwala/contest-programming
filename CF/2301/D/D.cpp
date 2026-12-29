@@ -18,6 +18,7 @@ int main() {
 			int b; std::cin >> b;
 			vals[1+N+j] = {-b, -1};
 		}
+		std::sort(vals.begin(), vals.end());
 	}
 
 	return 0;
