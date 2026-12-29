@@ -955,6 +955,7 @@ int main() {
 			}
 		}
 		
+		bool is_good = true;
 		while (!pq.empty()) {
 			int j = pq.top(); pq.pop();
 			int v = B[j];
