@@ -352,7 +352,7 @@ int main() {
 		assert(M >= N);
 		assert(K >= N);
 		// Start with (M choose N), i.e. first of each set
-		// We need to take K-1 steps, each step
+		// We need to take K-1 steps, each step is either
 	}
 
 	return 0;
