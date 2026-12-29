@@ -100,6 +100,7 @@ int main() {
 		}
 		int64_t ans = 0;
 		for (auto [_, c] : incr) ans += c;
+		std::cout << ans << '\n';
 	}
 
 	return 0;
