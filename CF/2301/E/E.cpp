@@ -25,6 +25,7 @@ int main() {
 		}
 		while (!pq.empty()) {
 			auto [d, cur] = pq.top(); pq.pop();
+			if (d != dist[cur]) continue;
 		}
 		std::cout << *std::max_element(dist.begin(), dist.end()) << '\n';
 	}
