@@ -969,7 +969,11 @@ int main() {
 			}
 
 			// Check if j is actually good: we need everything in the prefix to be nonzero gcd with v
+			int tot = 0;
 			for (auto [m, i] : facs[j]) {
+				int cnt = 0;
+				for (auto a : bit[m].prefix(i)) cnt += a;
+				tot += mu[m] * cnt;
 			}
 		}
 	}
