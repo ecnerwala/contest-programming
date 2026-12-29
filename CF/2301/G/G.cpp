@@ -54,10 +54,11 @@ int main() {
 		}
 		
 		for (int v = 1; v <= N; v++) {
+			int mu = 1;
 			for (int a = v; a > 1; ) {
 				int p = pfac[a];
 				a /= p;
-				if (a % p == 0) break;
+				if (a % p == 0) { mu = 0; break; }
 				while (a % p == 0) a /= p;
 			}
 		}
