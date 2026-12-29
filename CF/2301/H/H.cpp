@@ -34,6 +34,10 @@ int main() {
 					ait->second -= bit->second;
 					bit = decr.erase(bit);
 				} else if (ait->second < bit->second) {
+					bit->second -= ait->second;
+				} else {
+					ait = incr.erase(ait);
+					bit = decr.erase(bit);
 				}
 			}
 		}
