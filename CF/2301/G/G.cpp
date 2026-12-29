@@ -32,12 +32,16 @@ int main() {
 		std::vector<std::vector<int>> out_edges(N);
 		std::vector<int> in_deg(N);
 		{
-			std::vector<int> lsts(N+1);
+			std::vector<int> lsts(N+1, -1);
 			for (int i = 0; i < N; i++) {
 				for (int v = A[i]; v > 1; ) {
 					int p = pfac[v];
 					while (v % p == 0) v /= p;
-					lsts[p].push_back(i);
+					if (lsts[p] != -1) {
+						out_edges[lsts[p]].push_back(i);
+						in_deg[i]++;
+					}
+					lsts[p] = i;
 				}
 			}
 		}
