@@ -54,6 +54,9 @@ int main() {
 		}
 		
 		for (int v = 1; v <= N; v++) {
+			for (int a = v; a > 1; ) {
+				int p = pfac[v];
+			}
 		}
 
 		while (!pq.empty()) {
