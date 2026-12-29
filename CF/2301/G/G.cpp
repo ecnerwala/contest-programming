@@ -63,7 +63,7 @@ int main() {
 				}
 			}
 
-			// Check if j is actually good: we need everything in the prefix to be a multiple of v
+			// Check if j is actually good: we need everything in the prefix to be nonzero gcd with v
 		}
 	}
 
