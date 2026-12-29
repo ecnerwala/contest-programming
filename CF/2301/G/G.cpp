@@ -54,6 +54,7 @@ int main() {
 		}
 
 		while (!pq.empty()) {
+			int v = pq.top().second;
 		}
 	}
 
