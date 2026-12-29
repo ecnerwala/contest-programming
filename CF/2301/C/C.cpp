@@ -24,9 +24,14 @@ int main() {
 					for (int k = i; k < j; k++) {
 						if (((A[k] >> b) & 1) == z) {
 							buf[r++] = A[k];
+							cnt++;
 						}
 					}
+					if (cnt >= K) has_good = true;
 				}
+			}
+			if (has_good) {
+				std::swap(A, buf);
 			}
 		}
 	}
