@@ -927,6 +927,8 @@ int main() {
 			}
 		}
 
+		std::vector<binary_indexed_tree> bit(N+1);
+
 		for (int i = 0; i < N; i++) {
 			for (int v = B[i]; v > 1; ) {
 				int p = pfac[v];
