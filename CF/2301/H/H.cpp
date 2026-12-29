@@ -24,6 +24,9 @@ int main() {
 
 		std::map<int64_t, int> incr, decr;
 		auto dump_at = [&](int t) -> void {
+			for (auto [a, c] : incr) {
+				a + c;
+			}
 		};
 		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> evts;
 		for (auto [fpos, ft] : fruit) {
