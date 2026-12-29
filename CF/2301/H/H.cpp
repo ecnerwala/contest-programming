@@ -75,6 +75,8 @@ int main() {
 				}
 			}
 		}
+		while (!evts.end()) {
+		}
 	}
 
 	return 0;
