@@ -42,6 +42,7 @@ int main() {
 					bit = decr.erase(bit);
 				}
 				if (ait != incr.begin() && bit != decr.end()) {
+					ait = std::prev(ait);
 				}
 			}
 		}
