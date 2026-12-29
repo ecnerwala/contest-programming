@@ -959,14 +959,17 @@ int main() {
 		while (!pq.empty()) {
 			int j = pq.top(); pq.pop();
 			int v = B[j];
-			int a_pos = invA[v];
-			for (int nxt : out_edges[a_pos]) {
-				if (!--in_deg[nxt]) {
-					pq.push(invB[A[nxt]]);
+			{
+				int a_pos = invA[v];
+				for (int nxt : out_edges[a_pos]) {
+					if (!--in_deg[nxt]) {
+						pq.push(invB[A[nxt]]);
+					}
 				}
 			}
 
 			// Check if j is actually good: we need everything in the prefix to be nonzero gcd with v
+			for (auto [m, i] : )
 		}
 	}
 
