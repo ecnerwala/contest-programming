@@ -16,6 +16,7 @@ int main() {
 			adj[v].push_back(u);
 		}
 		std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> pq;
+		int MX = *std::max_element(A.begin(), A.end());
 	}
 
 	return 0;
