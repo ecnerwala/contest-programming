@@ -22,6 +22,8 @@ int main() {
 
 		// As want to come from the lowest N, Bs want to come from the highest M
 		std::array<int, 3> perm{-1, 0, 1};
+		do {
+		} while (std::next_permutation(perm.begin(), perm.end()));
 		for (int i = 0; i < N; i++) {
 		}
 	}
