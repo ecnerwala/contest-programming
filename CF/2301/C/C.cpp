@@ -23,7 +23,7 @@ int main() {
 				for (int z = 0; z < 2; z++) {
 					int cnt = 0;
 					for (int k = i; k < j; k++) {
-						if (((buf[k] >> b) & 1) == z) {
+						if (((A[k] >> b) & 1) == z) {
 						}
 					}
 				}
