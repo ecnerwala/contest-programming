@@ -61,17 +61,6 @@ int main() {
 			}
 		}
 		
-		for (int v = 1; v <= N; v++) {
-			int mu = 1;
-			for (int a = v; a > 1; ) {
-				int p = pfac[a];
-				a /= p;
-				if (a % p == 0) { mu = 0; break; }
-				mu = -mu;
-			}
-			if (!mu) continue;
-		}
-
 		while (!pq.empty()) {
 			int j = pq.top(); pq.pop();
 			int v = B[j];
