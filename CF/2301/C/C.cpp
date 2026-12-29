@@ -21,6 +21,7 @@ int main() {
 				}
 				int r = i;
 				for (int z = 0; z < 2; z++) {
+					int cnt = 0;
 					for (int k = i; k < j; k++) {
 						if (buf[j] & )
 					}
