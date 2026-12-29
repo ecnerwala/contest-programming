@@ -43,7 +43,7 @@ int main() {
 				}
 				if (ait != incr.begin() && bit != decr.end()) {
 					ait = std::prev(ait);
-					ait->first + bit->first
+					(ait->first + bit->first) / 2;
 				}
 			}
 		}
