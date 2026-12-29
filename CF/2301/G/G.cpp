@@ -944,7 +944,7 @@ int main() {
 					int s = int(facs[i].size());
 					facs[i].resize(2 * s);
 					for (int z = 0; z < s; z++) {
-						facs[i].push_b
+						facs[i][z+s].first = facs[i][z].first * p;
 					}
 				}
 			}
