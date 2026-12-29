@@ -347,7 +347,7 @@ int main() {
 
 	int T; std::cin >> T;
 	while (T--) {
-		using num = modnum<998244353>;
+		using num = wala::modnum<998244353>;
 		int N, K, M; std::cin >> N >> K >> M;
 	}
 
