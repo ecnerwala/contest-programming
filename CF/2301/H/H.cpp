@@ -57,6 +57,7 @@ int main() {
 					assert(nt > t);
 					evts.push({nt, na});
 				}
+				dump_at(t);
 			}
 			{
 				// insert a decr at fpos
