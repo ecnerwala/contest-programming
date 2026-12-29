@@ -23,21 +23,10 @@ int main() {
 		std::sort(fruit.begin(), fruit.end(), [&](auto a, auto b) -> bool { return a.t < b.t; });
 
 		std::map<int64_t, int> incr, decr;
-		auto dump_at = [&](int64_t t) -> void {
-			for (auto [a, c] : incr) {
-				std::cerr << "i " << a + t << ' ' << c << '\n';
-			}
-			for (auto [a, c] : decr) {
-				std::cerr << "d " << a - t << ' ' << c << '\n';
-			}
-			std::cerr << '\n';
-		};
 		std::priority_queue<std::pair<int64_t, int64_t>, std::vector<std::pair<int64_t, int64_t>>, std::greater<std::pair<int64_t, int64_t>>> evts;
 		for (auto [fpos, ft] : fruit) {
 			while (!evts.empty() && evts.top().first <= ft) {
 				auto [t, a] = evts.top(); evts.pop();
-				std::cerr << "evt" << a << ' ' << t << '\n';
-				dump_at(t);
 				auto ait = incr.find(a - t);
 				auto bit = decr.find(a + t);
 				if (ait == incr.end() || bit == decr.end()) continue;
