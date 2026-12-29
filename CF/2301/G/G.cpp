@@ -62,6 +62,8 @@ int main() {
 					pq.push(invB[A[nxt]]);
 				}
 			}
+
+			// Check if j is actually good
 		}
 	}
 
