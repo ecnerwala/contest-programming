@@ -29,6 +29,9 @@ int main() {
 			if (d != dist[cur]) continue;
 			for (int nxt : adj[cur]) {
 				int nd = std::max(d+1, MX - A[nxt]);
+				if (dist[nxt] == -1) {
+					dist[nxt] = nd;
+				}
 			}
 		}
 		std::cout << *std::max_element(dist.begin(), dist.end()) << '\n';
