@@ -23,6 +23,8 @@ int main() {
 				pq.push({dist[i] = 0, i});
 			}
 		}
+		for (int i = 0; i < N; i++) {
+		}
 	}
 
 	return 0;
