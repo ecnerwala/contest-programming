@@ -21,6 +21,7 @@ int main() {
 		for (auto [fpos, ft] : fruit) {
 			while (!evts.empty() && evts.top().first <= ft) {
 				auto [a, t] = evts.top(); evts.pop();
+				auto ait = incr.find(a - t);
 			}
 		}
 	}
