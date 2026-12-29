@@ -45,6 +45,9 @@ int main() {
 				pq.push({invB[A[lsts[p].back()]], p});
 			}
 		}
+
+		while (!pq.empty()) {
+		}
 	}
 
 	return 0;
