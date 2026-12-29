@@ -14,7 +14,7 @@ int main() {
 		for (auto& [a, _] : fruit) std::cin >> a;
 		for (auto& [_, t] : fruit) std::cin >> t;
 
-		std::sort(fruit.begin(), fruit.end());
+		std::sort(fruit.begin(), fruit.end(), [&](auto a, auto b) -> bool { return a.t < b.t; });
 
 		std::map<int64_t, int> incr, decr;
 		std::priority_queue<std::pair<int, int>>
