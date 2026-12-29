@@ -351,7 +351,7 @@ int main() {
 		int N, K, M; std::cin >> N >> K >> M;
 		assert(M >= N);
 		assert(K >= N);
-		// We need to take K steps, each step
+		// We need to take M-K steps, each step
 	}
 
 	return 0;
