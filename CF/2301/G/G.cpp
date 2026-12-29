@@ -969,7 +969,8 @@ int main() {
 			}
 
 			// Check if j is actually good: we need everything in the prefix to be nonzero gcd with v
-			for (auto [m, i] : )
+			for (auto [m, i] : facs[v]) {
+			}
 		}
 	}
 
