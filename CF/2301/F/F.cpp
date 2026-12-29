@@ -349,7 +349,8 @@ int main() {
 	while (T--) {
 		using num = wala::modnum<998244353>;
 		int N, K, M; std::cin >> N >> K >> M;
-		if (M <= K) {
+		if (M < K) {
+		}
 	}
 
 	return 0;
